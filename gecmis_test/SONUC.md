@@ -15,3 +15,14 @@ Para (her tahmine 100 TL, ortalama büro oranıyla):
 - iddaa oranları genelde ortalama büro oranından düşük olduğu için gerçekte zarar daha fazla olur
 
 Kapanış oranlarıyla (maç başlarken) sonuç neredeyse aynı: Güçlü %78,9 tuttu, %0,5 zarar.
+
+## Düzeltme (3 Aralık 2026): pay çıkarma yöntemi
+Orantılı yöntem favorilerin ihtimalini ~3 puan düşük buluyordu. "Üs" yöntemine geçildi:
+
+| İhtimal bandı | Eski fark | Yeni fark |
+|---|---|---|
+| %65–70 | +3,1 | +0,7 |
+| %75–80 | +3,2 | +0,2 |
+| %85+ | +3,6 | +1,0 |
+
+Yeni yöntemle Güçlü: 5.060 tahmin, bot %77,6 dedi, %78,2 tuttu. Para sonucu değişmedi (Güçlü %1,3 zarar).

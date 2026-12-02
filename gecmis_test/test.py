@@ -102,11 +102,11 @@ def main():
         except Exception as ex:
             print("okunamadı", yol, ex); continue
         df = df.dropna(subset=["HomeTeam"])
-        for kap in (False, True):
+        for kap in ((False,) if os.environ.get("SADECE_ERKEN") else (False, True)):
             for t in tahminler(df, kap):
                 t.update(lig=lig, sezon=sezon, kapanis=kap)
                 satirlar.append(t)
-    pd.DataFrame(satirlar).to_csv("/home/claude/gecmis/sonuclar.csv", index=False)
+    pd.DataFrame(satirlar).to_csv(os.environ.get("CIKTI", "/home/claude/gecmis/sonuclar.csv"), index=False)
     print(len(satirlar))
 
 

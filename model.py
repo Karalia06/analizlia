@@ -11,11 +11,29 @@ from scipy.optimize import minimize
 MAX_GOL = 10
 
 
-def payi_cikar(oranlar):
-    """Oranlardan büro payını çıkarıp gerçek ihtimalleri döndürür (orantılı yöntem)."""
+YONTEM = "us"  # "orantili" ya da "us" (üs yöntemi)
+
+
+def payi_cikar(oranlar, yontem=None):
+    """Oranlardan büro payını çıkarıp gerçek ihtimalleri döndürür.
+
+    Üs yöntemi: büro payını favoriden az, sürprizden çok keser. Geçmiş testte
+    orantılı yönteme göre favorilerin ihtimalini daha doğru buldu."""
+    yontem = yontem or YONTEM
     ham = [1.0 / o for o in oranlar]
     toplam = sum(ham)
-    return [h / toplam for h in ham], toplam - 1.0
+    if yontem == "orantili" or toplam <= 1.0:
+        return [h / toplam for h in ham], toplam - 1.0
+    alt, ust = 1.0, 3.0
+    for _ in range(60):  # sum(q^k) = 1 olacak k'yı bul
+        k = (alt + ust) / 2
+        if sum(h ** k for h in ham) > 1:
+            alt = k
+        else:
+            ust = k
+    p = [h ** k for h in ham]
+    s = sum(p)
+    return [x / s for x in p], toplam - 1.0
 
 
 def _poisson(lmb):
