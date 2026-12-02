@@ -1,0 +1,355 @@
+"""Canlı takip: gün boyu açık kalır.
+
+- 3 dakikada bir seçilen maçların skoruna bakar (ESPN, ücretsiz)
+- Maç sırasında uygun anda canlı tahmin atar, tutunca/yatınca hemen haber verir
+- Sabah seçimlerinin sonucunu maç biter bitmez bildirir
+- Telegram komutlarına saniyeler içinde cevap verir (/bugun, /canli, /yardim)
+"""
+import json
+import math
+import os
+import subprocess
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
+
+import requests
+
+import kart
+import sonuc
+import telegram
+
+TR = ZoneInfo("Europe/Istanbul")
+KAYIT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "kayitlar")
+ARALIK = 180          # canlı kontrol aralığı (sn)
+SURE = float(os.environ.get("CALISMA_SURESI_SAAT", "5.8")) * 3600
+ESIK_ALT, ESIK_UST = 0.78, 0.95   # canlı tahmin ihtimal aralığı
+PENCERELER = [(25, 40), (55, 78)]  # her devrede en fazla bir canlı tahmin
+
+
+def simdi():
+    return datetime.now(timezone.utc)
+
+
+def zaman(s):
+    return datetime.fromisoformat(s.replace("Z", "+00:00"))
+
+
+# ---------------------------------------------------------------- durum
+def durum_yolu(gun):
+    return os.path.join(KAYIT, f"canli_{gun}.json")
+
+
+def durum_yukle(gun):
+    try:
+        with open(durum_yolu(gun), encoding="utf-8") as fh:
+            return json.load(fh)
+    except FileNotFoundError:
+        return {"tahminler": [], "bildirilen_sonuclar": []}
+
+
+def durum_kaydet(gun, d):
+    os.makedirs(KAYIT, exist_ok=True)
+    with open(durum_yolu(gun), "w", encoding="utf-8") as fh:
+        json.dump(d, fh, ensure_ascii=False, indent=1)
+
+
+def git_kaydet(mesaj):
+    """Durumu depoya kaydet ki sonraki çalışma kaldığı yerden devam etsin."""
+    if not os.environ.get("GITHUB_ACTIONS"):
+        return
+    try:
+        subprocess.run(["git", "add", "kayitlar/"], check=True)
+        if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0:
+            return
+        subprocess.run(["git", "commit", "-qm", mesaj], check=True)
+        for _ in range(3):
+            subprocess.run(["git", "pull", "-q", "--rebase"], check=False)
+            if subprocess.run(["git", "push", "-q"]).returncode == 0:
+                return
+            time.sleep(5)
+    except Exception as e:
+        print("git kaydı başarısız:", e, file=sys.stderr)
+
+
+# ---------------------------------------------------------------- maçlar
+def takip_edilecek_maclar():
+    """Bugünün ve dünün sabah kayıtlarındaki maçlar (gol beklentileriyle)."""
+    bugun = datetime.now(TR).date()
+    maclar = {}
+    for g in (bugun - timedelta(days=1), bugun):
+        yol = os.path.join(KAYIT, f"{g.isoformat()}.json")
+        if not os.path.exists(yol):
+            continue
+        with open(yol, encoding="utf-8") as fh:
+            k = json.load(fh)
+        sec = set(k["secilen"])
+        for m in k["tum"]:
+            m["sabah_secimi"] = m["id"] in sec
+            if not m.get("lig_kodu"):
+                m["lig_kodu"] = _lig_kodu(m["lig"])
+            maclar[m["id"]] = m
+    return list(maclar.values())
+
+
+_ters = None
+
+
+def _lig_kodu(ad):
+    global _ters
+    if _ters is None:
+        os.environ.setdefault("ODDS_API_KEY", "-")
+        from veri import LIGLER
+        _ters = {v: k for k, v in LIGLER.items()}
+    return _ters.get(ad)
+
+
+def espn_olayi(m):
+    """Maçın ESPN'deki canlı kaydını bul (isim + saat eşleştirme)."""
+    kod = sonuc.ESPN_LIG.get(m.get("lig_kodu"))
+    if not kod:
+        return None
+    bas = zaman(m["baslama"])
+    en_iyi, puan = None, 0
+    for o in sonuc.espn_maclari(kod, bas):
+        if abs((zaman(o["date"]) - bas).total_seconds()) > 3 * 3600:
+            continue
+        c = o["competitions"][0]["competitors"]
+        ev = next(x for x in c if x["homeAway"] == "home")["team"]["displayName"]
+        dep = next(x for x in c if x["homeAway"] == "away")["team"]["displayName"]
+        p = sonuc.benzerlik(m["ev"], ev) + sonuc.benzerlik(m["dep"], dep)
+        if p > puan:
+            en_iyi, puan = o, p
+    return en_iyi if puan >= 1.3 else None
+
+
+def canli_durum(o):
+    st = o["status"]
+    ad = st["type"]["name"]
+    c = o["competitions"][0]["competitors"]
+    ev = int(next(x for x in c if x["homeAway"] == "home").get("score") or 0)
+    dep = int(next(x for x in c if x["homeAway"] == "away").get("score") or 0)
+    dk = int((st.get("clock") or 0) // 60)
+    return ad, dk, ev, dep
+
+
+BITTI = {"STATUS_FULL_TIME", "STATUS_FINAL", "STATUS_FINAL_AET", "STATUS_FINAL_PEN",
+         "STATUS_END_OF_REGULATION", "STATUS_END_OF_EXTRATIME", "STATUS_OVERTIME",
+         "STATUS_FIRST_HALF_EXTRA_TIME", "STATUS_SECOND_HALF_EXTRA_TIME", "STATUS_SHOOTOUT"}
+OYNANIYOR = {"STATUS_FIRST_HALF", "STATUS_SECOND_HALF", "STATUS_IN_PROGRESS", "STATUS_HALFTIME"}
+
+
+# ---------------------------------------------------------------- canlı model
+def kalan_oran(dk):
+    """Kalan sürede atılacak gol payı (uzatmalar dahil ~95 dk)."""
+    return max(0.0, 95 - dk) / 93
+
+
+def poisson_en_az(lmb, k):
+    """Poisson(lmb) >= k ihtimali."""
+    return 1 - sum(math.exp(-lmb) * lmb ** i / math.factorial(i) for i in range(k))
+
+
+def lider_kazanir(lh, la, fark):
+    """Öndeki takımın maçı kazanma ihtimali (kalan goller Poisson)."""
+    p = 0.0
+    for i in range(12):
+        pi = math.exp(-lh) * lh ** i / math.factorial(i)
+        for j in range(12):
+            if fark + i - j > 0:
+                p += pi * math.exp(-la) * la ** j / math.factorial(j)
+    return p
+
+
+def adaylar(m, dk, ev, dep):
+    r = kalan_oran(dk)
+    lh, la = m["lh"] * r, m["la"] * r
+    top = ev + dep
+    c = []
+    c.append(("Kalan sürede gol olur", poisson_en_az(lh + la, 1), ("gol", top + 1)))
+    c.append((f"{top + 1},5 Alt (en fazla 1 gol daha)", 1 - poisson_en_az(lh + la, 2),
+              ("alt", top + 1)))
+    if ev != dep:
+        lider = m["ev"] if ev > dep else m["dep"]
+        p = lider_kazanir(lh, la, ev - dep) if ev > dep else lider_kazanir(la, lh, dep - ev)
+        c.append((f"{lider} kazanır", p, ("kazanir", "ev" if ev > dep else "dep")))
+    return [x for x in c if ESIK_ALT <= x[1] <= ESIK_UST]
+
+
+def tahmin_sonucu(t, ad, ev, dep):
+    """None: devam ediyor, True: tuttu, False: yattı."""
+    tur, deger = t["kural"]
+    bitti = ad in BITTI
+    if tur == "gol":
+        if ev + dep >= deger:
+            return True
+        return False if bitti else None
+    if tur == "alt":
+        if ev + dep > deger:
+            return False
+        return True if bitti else None
+    if tur == "kazanir":
+        if not bitti:
+            return None
+        return ev > dep if deger == "ev" else dep > ev
+    return None
+
+
+# ---------------------------------------------------------------- mesajlar
+def baslik(m, dk, ev, dep):
+    return f"{m['ev']} <b>{ev}-{dep}</b> {m['dep']}"
+
+
+def kontrol(durum, dun_durum=None):
+    """durum: bugünün kaydı (yeni tahminler buraya), dun_durum: gece yarısını geçen maçlar için."""
+    degisti = False
+    simd = simdi()
+    dun_durum = dun_durum or {"tahminler": [], "bildirilen_sonuclar": []}
+    tum_tahminler = durum["tahminler"] + dun_durum["tahminler"]
+    bildirilen = set(durum["bildirilen_sonuclar"]) | set(dun_durum["bildirilen_sonuclar"])
+    for m in takip_edilecek_maclar():
+        bas = zaman(m["baslama"])
+        if not (bas - timedelta(minutes=5) <= simd <= bas + timedelta(hours=3)):
+            continue
+        o = espn_olayi(m)
+        if not o:
+            continue
+        ad, dk, ev, dep = canli_durum(o)
+
+        # açık canlı tahminleri sonuçlandır
+        for t in tum_tahminler:
+            if t["mac_id"] != m["id"] or t.get("sonuc") is not None:
+                continue
+            s = tahmin_sonucu(t, ad, ev, dep)
+            if s is not None:
+                t["sonuc"] = s
+                t["bitis_skor"] = f"{ev}-{dep}"
+                isaret = "✅ <b>TUTTU</b>" if s else "❌ <b>YATTI</b>"
+                telegram.mesaj(f"{isaret} · canlı\n{baslik(m, dk, ev, dep)}"
+                               f"{'' if ad in BITTI else f'  ({dk}′)'}\n{t['metin']}")
+                degisti = True
+
+        # sabah seçiminin sonucu (maç bitince)
+        if ad in BITTI and m.get("sabah_secimi") and m["id"] not in bildirilen:
+            s90 = sonuc._skor_90(o, sonuc.ESPN_LIG.get(m["lig_kodu"]))
+            if s90:
+                tut = sonuc.tuttu_mu(m["secim"], *s90)
+                isaret = "✅ <b>TUTTU</b>" if tut else "❌ <b>YATTI</b>"
+                telegram.mesaj(f"{isaret} · günün seçimi\n{m['ev']} <b>{s90[0]}-{s90[1]}</b> "
+                               f"{m['dep']}\n{m['secim']} · %{m['ihtimal'] * 100:.0f} {m['guven']}")
+                durum["bildirilen_sonuclar"].append(m["id"])
+                degisti = True
+
+        # yeni canlı tahmin
+        if ad not in ("STATUS_FIRST_HALF", "STATUS_SECOND_HALF"):
+            continue
+        for i, (a, b) in enumerate(PENCERELER):
+            if not (a <= dk <= b):
+                continue
+            anahtar = f"{m['id']}#{i}"
+            if any(t["anahtar"] == anahtar for t in tum_tahminler):
+                continue
+            c = adaylar(m, dk, ev, dep)
+            if not c:
+                continue
+            metin, p, kural = max(c, key=lambda x: x[1])
+            durum["tahminler"].append({
+                "anahtar": anahtar, "mac_id": m["id"], "ev": m["ev"], "dep": m["dep"],
+                "dakika": dk, "skor": f"{ev}-{dep}", "metin": metin, "ihtimal": round(p, 3),
+                "kural": list(kural), "sonuc": None, "zaman": simd.isoformat()})
+            telegram.mesaj(f"⚡ <b>CANLI</b> · {dk}′ · {m['lig']}\n{baslik(m, dk, ev, dep)}\n"
+                           f"Tahmin: <b>{metin}</b> · %{p * 100:.0f}")
+            degisti = True
+    return degisti
+
+
+# ---------------------------------------------------------------- komutlar
+YARDIM = ("🤖 <b>Analizlia komutları</b>\n"
+          "/bugun – günün seçimlerini tekrar gönder\n"
+          "/canli – şu an takip edilen maçlar ve açık canlı tahminler\n"
+          "/yardim – bu liste")
+
+
+def komut(metin, durum):
+    k = metin.strip().split()[0].lower().split("@")[0]
+    if k in ("/start", "/yardim", "/help"):
+        telegram.mesaj(YARDIM)
+    elif k == "/bugun":
+        gun = datetime.now(TR).date().isoformat()
+        yol = os.path.join(KAYIT, f"{gun}.json")
+        if not os.path.exists(yol):
+            telegram.mesaj("Bugünün seçimleri henüz hazır değil (her sabah 09:30).")
+            return
+        with open(yol, encoding="utf-8") as fh:
+            k = json.load(fh)
+        sec = [m for m in k["tum"] if m["id"] in set(k["secilen"])]
+        sec.sort(key=lambda s: (s["guven"] != "GÜÇLÜ", s["baslama"]))
+        for i in range(0, max(len(sec), 1), 12):
+            telegram.gorsel(kart.ciz(sec[i:i + 12]))
+    elif k == "/canli":
+        simd = simdi()
+        satir = []
+        for m in takip_edilecek_maclar():
+            bas = zaman(m["baslama"])
+            if bas <= simd <= bas + timedelta(hours=2, minutes=30):
+                o = espn_olayi(m)
+                if o:
+                    ad, dk, ev, dep = canli_durum(o)
+                    if ad in OYNANIYOR:
+                        satir.append(f"• {m['ev']} <b>{ev}-{dep}</b> {m['dep']} ({dk}′)")
+        acik = [t for t in durum["tahminler"] if t.get("sonuc") is None]
+        msj = "🔴 <b>Şu an oynanan</b>\n" + ("\n".join(satir) if satir else "Takipte oynanan maç yok.")
+        if acik:
+            msj += "\n\n⚡ <b>Açık canlı tahminler</b>\n" + "\n".join(
+                f"• {t['ev']} – {t['dep']}: {t['metin']} (%{t['ihtimal'] * 100:.0f})" for t in acik)
+        telegram.mesaj(msj)
+    else:
+        telegram.mesaj("Bu komutu tanımıyorum. /yardim yazarak komutları görebilirsin.")
+
+
+def komutlari_dinle(sure, durum, ofset):
+    """`sure` saniye boyunca Telegram mesajlarını bekle ve cevapla."""
+    bitis = time.time() + sure
+    while time.time() < bitis:
+        bekle = int(min(25, max(1, bitis - time.time())))
+        try:
+            r = requests.get(f"{telegram.URL}/getUpdates",
+                             params={"offset": ofset, "timeout": bekle}, timeout=bekle + 10)
+            for u in r.json().get("result", []):
+                ofset = u["update_id"] + 1
+                msg = u.get("message") or {}
+                if str(msg.get("chat", {}).get("id")) != str(telegram.CHAT_ID):
+                    continue  # sadece sahibine cevap ver
+                if msg.get("text", "").startswith("/"):
+                    try:
+                        komut(msg["text"], durum)
+                    except Exception as e:
+                        print("komut hatası:", e, file=sys.stderr)
+        except Exception as e:
+            print("telegram dinleme hatası:", e, file=sys.stderr)
+            time.sleep(5)
+    return ofset
+
+
+def main():
+    basla = time.time()
+    ofset = None
+    while time.time() - basla < SURE:
+        gun = datetime.now(TR).date().isoformat()
+        dun = (datetime.now(TR).date() - timedelta(days=1)).isoformat()
+        durum, d2 = durum_yukle(gun), durum_yukle(dun)
+        try:
+            sonuc._onbellek.clear()  # canlı skor için önbelleği temizle
+            if kontrol(durum, d2):
+                durum_kaydet(gun, durum)
+                if os.path.exists(durum_yolu(dun)):
+                    durum_kaydet(dun, d2)
+                git_kaydet(f"Canlı takip {gun}")
+        except Exception as e:
+            print("kontrol hatası:", e, file=sys.stderr)
+        ofset = komutlari_dinle(ARALIK, durum, ofset)
+
+
+if __name__ == "__main__":
+    main()

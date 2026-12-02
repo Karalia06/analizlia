@@ -1,0 +1,50 @@
+name: Canlı takip
+
+# Her yarım saatte bir tetiklenir; aynı anda yalnızca bir kopya çalışır.
+# Çalışan kopya ~5,8 saat açık kalır, bitince sıradaki hemen başlar -> bot hiç uyumaz.
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch: {}
+  push:
+    paths: ["tetikle_canli.txt"]
+
+concurrency:
+  group: canli
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  canli:
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    steps:
+      - name: Depo herkese açık mı? (gizliyse ücretsiz dakikayı yememek için dur)
+        id: kontrol
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          OZEL=$(gh api repos/${{ github.repository }} --jq .private)
+          echo "ozel=$OZEL" >> "$GITHUB_OUTPUT"
+          echo "Depo gizli mi: $OZEL"
+      - uses: actions/checkout@v4
+        if: steps.kontrol.outputs.ozel == 'false'
+      - uses: actions/setup-python@v5
+        if: steps.kontrol.outputs.ozel == 'false'
+        with:
+          python-version: "3.12"
+          cache: pip
+      - if: steps.kontrol.outputs.ozel == 'false'
+        run: pip install -r requirements.txt
+      - name: Canlı takip (yaklaşık 5,8 saat)
+        if: steps.kontrol.outputs.ozel == 'false'
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          CALISMA_SURESI_SAAT: "5.8"
+        run: |
+          git config user.name "analizlia-bot"
+          git config user.email "bot@users.noreply.github.com"
+          python canli.py

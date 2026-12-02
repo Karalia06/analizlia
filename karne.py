@@ -93,6 +93,13 @@ def main(gonder=True):
     aciklama = f"Dün: <b>{t}/{len(satirlar)}</b> tuttu"
     if bekleyen:
         aciklama += f" · {bekleyen} maçın sonucu henüz yok"
+    try:
+        with open(os.path.join(KAYIT, f"canli_{gun}.json"), encoding="utf-8") as fh:
+            ct = [t for t in json.load(fh)["tahminler"] if t.get("sonuc") is not None]
+        if ct:
+            aciklama += f"\n⚡ Canlı tahminler: <b>{sum(t['sonuc'] for t in ct)}/{len(ct)}</b> tuttu"
+    except FileNotFoundError:
+        pass
     yz = lambda a: f"%{100 * a[0] / a[1]:.0f} ({a[0]}/{a[1]})" if a[1] else "–"
     aciklama += (f"\n📊 Başlangıçtan beri ({gun_sayisi} gün): "
                  f"Güçlü {yz(toplam['GÜÇLÜ'])} · Orta {yz(toplam['ORTA'])}")
