@@ -1,0 +1,141 @@
+"""The Odds API'den maç ve oran çekme."""
+import os
+import statistics
+from datetime import datetime, timedelta, timezone
+import requests
+
+API = "https://api.the-odds-api.com/v4"
+ANAHTAR = os.environ["ODDS_API_KEY"]
+
+# Öncelik sırasına göre (üstteki ligler önce). Ücretsiz pakette günlük sorgu sınırı var.
+LIGLER = {
+    "soccer_turkey_super_league": "Türkiye Süper Lig",
+    "soccer_uefa_champs_league": "Şampiyonlar Ligi",
+    "soccer_uefa_europa_league": "Avrupa Ligi",
+    "soccer_uefa_europa_conference_league": "Konferans Ligi",
+    "soccer_epl": "İngiltere Premier Lig",
+    "soccer_spain_la_liga": "İspanya La Liga",
+    "soccer_italy_serie_a": "İtalya Serie A",
+    "soccer_germany_bundesliga": "Almanya Bundesliga",
+    "soccer_france_ligue_one": "Fransa Ligue 1",
+    "soccer_netherlands_eredivisie": "Hollanda Eredivisie",
+    "soccer_portugal_primeira_liga": "Portekiz Primeira Liga",
+    "soccer_spain_copa_del_rey": "İspanya Kral Kupası",
+    "soccer_italy_coppa_italia": "İtalya Kupası",
+    "soccer_fa_cup": "İngiltere FA Cup",
+    "soccer_england_efl_cup": "İngiltere Lig Kupası",
+    "soccer_germany_dfb_pokal": "Almanya Kupası",
+    "soccer_efl_champ": "İngiltere Championship",
+    "soccer_belgium_first_div": "Belçika 1. Lig",
+    "soccer_spl": "İskoçya Premiership",
+    "soccer_greece_super_league": "Yunanistan Süper Lig",
+    "soccer_germany_bundesliga2": "Almanya 2. Bundesliga",
+    "soccer_france_ligue_two": "Fransa Ligue 2",
+    "soccer_italy_serie_b": "İtalya Serie B",
+    "soccer_spain_segunda_division": "İspanya La Liga 2",
+    "soccer_austria_bundesliga": "Avusturya Bundesliga",
+    "soccer_switzerland_superleague": "İsviçre Süper Lig",
+    "soccer_denmark_superliga": "Danimarka Superliga",
+    "soccer_saudi_arabia_pro_league": "Suudi Arabistan Pro Lig",
+    "soccer_brazil_campeonato": "Brezilya Serie A",
+    "soccer_argentina_primera_division": "Arjantin Primera",
+}
+
+# Ücretsiz paket: ayda 500 hak. Her lig sorgusu 2 hak (maç sonucu + alt/üst).
+GUNLUK_BUTCE = int(os.environ.get("GUNLUK_BUTCE", "14"))
+
+# Keskin büroları öncelikli kullan (payları düşük, oranları daha doğru)
+KESKIN = ["pinnacle", "betfair_ex_eu", "matchbook"]
+
+kalan_hak = None
+
+
+def _get(yol, **params):
+    global kalan_hak
+    params["apiKey"] = ANAHTAR
+    r = requests.get(f"{API}{yol}", params=params, timeout=30)
+    r.raise_for_status()
+    if "x-requests-remaining" in r.headers:
+        kalan_hak = r.headers["x-requests-remaining"]
+    return r.json()
+
+
+def _iso(t):
+    return t.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def gunun_maclari(saat=24):
+    """Önümüzdeki `saat` içindeki maçları oranlarıyla döndürür."""
+    simdi = datetime.now(timezone.utc)
+    bitis = simdi + timedelta(hours=saat)
+    maclar = []
+    harcanan = 0
+    for lig, lig_adi in LIGLER.items():
+        if harcanan + 2 > GUNLUK_BUTCE:
+            break
+        # events uç noktası ücretsiz: önce o ligde maç var mı bak
+        try:
+            olaylar = _get(f"/sports/{lig}/events",
+                           commenceTimeFrom=_iso(simdi), commenceTimeTo=_iso(bitis))
+        except requests.HTTPError:
+            continue
+        if not olaylar:
+            continue
+        veri = _get(f"/sports/{lig}/odds", regions="eu", markets="h2h,totals",
+                    oddsFormat="decimal",
+                    commenceTimeFrom=_iso(simdi), commenceTimeTo=_iso(bitis))
+        harcanan += 2
+        for m in veri:
+            mac = _isle(m)
+            if mac:
+                mac["lig"] = lig_adi
+                maclar.append(mac)
+    maclar.sort(key=lambda m: m["baslama"])
+    return maclar
+
+
+def _isle(m):
+    ev, dep = m["home_team"], m["away_team"]
+    ms, ust = [], {}
+    en_iyi = {"MS 1": 0, "MS X": 0, "MS 2": 0}
+    keskin_ms = None
+    for b in m.get("bookmakers", []):
+        for pz in b["markets"]:
+            if pz["key"] == "h2h":
+                o = {x["name"]: x["price"] for x in pz["outcomes"]}
+                if ev in o and dep in o and "Draw" in o:
+                    uc = (o[ev], o["Draw"], o[dep])
+                    ms.append(uc)
+                    if b["key"] in KESKIN and keskin_ms is None:
+                        keskin_ms = uc
+                    for ad, f in zip(("MS 1", "MS X", "MS 2"), uc):
+                        en_iyi[ad] = max(en_iyi[ad], f)
+            elif pz["key"] == "totals":
+                o = {x["name"]: x for x in pz["outcomes"]}
+                if "Over" in o and "Under" in o and o["Over"].get("point") == o["Under"].get("point"):
+                    c = o["Over"]["point"]
+                    ust.setdefault(c, []).append((o["Over"]["price"], o["Under"]["price"]))
+    if len(ms) < 2:
+        return None
+    from model import payi_cikar
+    if keskin_ms:
+        p_ms, pay = payi_cikar(keskin_ms)
+    else:
+        olasiliklar = [payi_cikar(u)[0] for u in ms]
+        p_ms = [statistics.median(x[i] for x in olasiliklar) for i in range(3)]
+        s = sum(p_ms)
+        p_ms = [x / s for x in p_ms]
+        pay = statistics.median(payi_cikar(u)[1] for u in ms)
+    cizgi = p_ust = None
+    if ust:
+        cizgi = max(ust, key=lambda c: len(ust[c]))
+        p_ust = statistics.median(payi_cikar(u)[0][0] for u in ust[cizgi])
+    return {
+        "id": m["id"],
+        "ev": ev, "dep": dep,
+        "baslama": m["commence_time"],
+        "p": p_ms, "pay": pay,
+        "cizgi": cizgi, "p_ust": p_ust,
+        "en_iyi_oran": en_iyi,
+        "buro_sayisi": len(ms),
+    }
