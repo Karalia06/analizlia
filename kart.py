@@ -76,3 +76,65 @@ def ciz(secimler, baslik="FUTBOL · GÜNÜN SEÇİMLERİ", tarih=None):
         d.text((x1 - 16 * S - d.textlength(o, font=fo), y + 46 * S), o, font=fo, fill=YAZI)
         y += satir + 10 * S
     return img
+
+
+KIRMIZI, KIRMIZI_A = (200, 50, 50), (252, 228, 228)
+
+
+def _isaret(d, x, y, tuttu, r=11):
+    """Yeşil tik ya da kırmızı çarpı (yazı tipine bağımlı olmasın diye çiziliyor)."""
+    r *= S
+    renk = YESIL if tuttu else KIRMIZI
+    d.ellipse((x, y, x + 2 * r, y + 2 * r), fill=renk)
+    w = int(2.6 * S)
+    if tuttu:
+        d.line([(x + r * 0.55, y + r * 1.05), (x + r * 0.9, y + r * 1.4), (x + r * 1.5, y + r * 0.65)],
+               fill="white", width=w, joint="curve")
+    else:
+        a, b = r * 0.65, r * 1.35
+        d.line([(x + a, y + a), (x + b, y + b)], fill="white", width=w)
+        d.line([(x + b, y + a), (x + a, y + b)], fill="white", width=w)
+
+
+def karne(satirlar, ozet, tarih):
+    """satirlar: [{ev, dep, secim, guven, skor, tuttu}], ozet: {GÜÇLÜ:(t,n), ORTA:(t,n)}"""
+    satir = 54 * S
+    ust = 176 * S
+    H = ust + max(len(satirlar), 1) * (satir + 6 * S) + 24 * S
+    img = Image.new("RGB", (G, H), ARKA)
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((8 * S, 8 * S, G - 8 * S, H - 8 * S), 16 * S, fill=PANEL)
+    d.text((24 * S, 22 * S), "DÜNÜN KARNESİ", font=f("Bold", 19), fill=(255, 255, 255))
+    d.text((24 * S, 48 * S), f"{tarih} · futbol", font=f("Regular", 13), fill=(170, 176, 188))
+    # özet kutuları
+    kw = (G - 18 * S * 2 - 12 * S) // 2
+    for i, (ad, renk, acik) in enumerate((("GÜÇLÜ", YESIL, YESIL_A), ("ORTA", TURUNCU, TURUNCU_A))):
+        t, n = ozet.get(ad, (0, 0))
+        x0 = 18 * S + i * (kw + 12 * S)
+        d.rounded_rectangle((x0, 76 * S, x0 + kw, 160 * S), 12 * S, fill=acik)
+        d.text((x0 + 16 * S, 86 * S), ad, font=f("Bold", 13), fill=renk)
+        d.text((x0 + 16 * S, 106 * S), f"{t}/{n}", font=f("Bold", 32), fill=YAZI)
+        yuzde = f"%{100 * t / n:.0f}" if n else "–"
+        fy = f("Bold", 20)
+        d.text((x0 + kw - 16 * S - d.textlength(yuzde, font=fy), 116 * S), yuzde, font=fy, fill=renk)
+    y = ust
+    if not satirlar:
+        d.text((24 * S, y + 10 * S), "Dün sonuçlanan seçim yok.", font=f("SemiBold", 15),
+               fill=(220, 220, 220))
+    for s in satirlar:
+        x0, x1 = 18 * S, G - 18 * S
+        d.rounded_rectangle((x0, y, x1, y + satir), 10 * S, fill=KART)
+        _isaret(d, x0 + 12 * S, y + 16 * S, s["tuttu"])
+        isim = f"{s['ev']} – {s['dep']}"
+        fi = f("SemiBold", 14)
+        while d.textlength(isim, font=fi) > 300 * S and len(isim) > 10:
+            isim = isim[:-2]
+        d.text((x0 + 44 * S, y + 8 * S), isim, font=fi, fill=YAZI)
+        renk = YESIL if s["guven"] == "GÜÇLÜ" else TURUNCU
+        d.text((x0 + 44 * S, y + 29 * S), f"{s['secim']} · %{s['ihtimal'] * 100:.0f}",
+               font=f("SemiBold", 12), fill=renk)
+        fs = f("Bold", 20)
+        d.text((x1 - 16 * S - d.textlength(s["skor"], font=fs), y + 14 * S), s["skor"],
+               font=fs, fill=YAZI)
+        y += satir + 6 * S
+    return img

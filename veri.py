@@ -89,6 +89,7 @@ def gunun_maclari(saat=24):
             mac = _isle(m)
             if mac:
                 mac["lig"] = lig_adi
+                mac["lig_kodu"] = lig
                 maclar.append(mac)
     maclar.sort(key=lambda m: m["baslama"])
     return maclar

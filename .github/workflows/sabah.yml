@@ -20,6 +20,12 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+      - name: Dünün karnesini gönder
+        continue-on-error: true   # karnede sorun olsa bile günün seçimleri gitsin
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python karne.py
       - name: Günün seçimlerini gönder
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
@@ -27,6 +33,7 @@ jobs:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
         run: python sabah.py
       - name: Kayıtları sakla (ertesi günün karnesi için)
+        if: always()
         run: |
           git config user.name "analizlia-bot"
           git config user.email "bot@users.noreply.github.com"
