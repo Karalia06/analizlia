@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: "30 6 * * *"   # 06:30 UTC = 09:30 Türkiye
   workflow_dispatch: {}     # elle çalıştırma düğmesi
+  push:
+    paths: ["tetikle.txt"]  # bu dosya değişince de çalışır (uzaktan deneme için)
 
 permissions:
   contents: write
