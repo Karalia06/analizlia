@@ -31,5 +31,5 @@ jobs:
           git config user.name "analizlia-bot"
           git config user.email "bot@users.noreply.github.com"
           git add kayitlar/
-          git diff --cached --quiet || git commit -m "Seçimler $(date +%F)"
+          git diff --cached --quiet || git commit -m "Seçimler $(TZ=Europe/Istanbul date +%F)"
           git push
