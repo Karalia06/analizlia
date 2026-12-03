@@ -471,8 +471,9 @@
     "gol",
     3
    ],
-   "sonuc": null,
-   "zaman": "2026-12-03T18:44:40.851207+00:00"
+   "sonuc": true,
+   "zaman": "2026-12-03T18:44:40.851207+00:00",
+   "bitis_skor": "3-0"
   }
  ],
  "bildirilen_sonuclar": [
