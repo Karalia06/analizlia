@@ -523,8 +523,9 @@
     "gol",
     2
    ],
-   "sonuc": null,
-   "zaman": "2026-12-03T20:25:00.926675+00:00"
+   "sonuc": true,
+   "zaman": "2026-12-03T20:25:00.926675+00:00",
+   "bitis_skor": "1-1"
   },
   {
    "anahtar": "55c3ffdacebbb1e48ce4100e4251579a#0",
