@@ -475,6 +475,22 @@
    "sonuc": true,
    "zaman": "2026-12-03T18:44:40.851207+00:00",
    "bitis_skor": "3-0"
+  },
+  {
+   "anahtar": "ee2694d85c3e4d110f15ae68cb0a2c18#1",
+   "mac_id": "ee2694d85c3e4d110f15ae68cb0a2c18",
+   "ev": "Real Ávila",
+   "dep": "Getafe",
+   "dakika": 66,
+   "skor": "1-0",
+   "metin": "2,5 Alt (en fazla 1 gol daha)",
+   "ihtimal": 0.791,
+   "kural": [
+    "alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T19:24:13.483523+00:00"
   }
  ],
  "bildirilen_sonuclar": [
