@@ -541,6 +541,70 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-03T20:25:00.926675+00:00"
+  },
+  {
+   "anahtar": "5403b4481ae6ed13304f38dddf4282d1#0",
+   "mac_id": "5403b4481ae6ed13304f38dddf4282d1",
+   "ev": "Zaragoza",
+   "dep": "Burgos CF",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.83,
+   "kural": [
+    "gol",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T20:28:05.287634+00:00"
+  },
+  {
+   "anahtar": "028b7319a04e5cdba2c60b3f2e89a1b2#0",
+   "mac_id": "028b7319a04e5cdba2c60b3f2e89a1b2",
+   "ev": "SD Amorebieta",
+   "dep": "CA Osasuna",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.897,
+   "kural": [
+    "gol",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T20:28:05.287634+00:00"
+  },
+  {
+   "anahtar": "19a51543f8073891571f19009fe9b2aa#0",
+   "mac_id": "19a51543f8073891571f19009fe9b2aa",
+   "ev": "CD Coria",
+   "dep": "Málaga",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.869,
+   "kural": [
+    "gol",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T20:28:05.287634+00:00"
+  },
+  {
+   "anahtar": "84361a5e9ddcf2cf009bcbbb3b2dfe37#0",
+   "mac_id": "84361a5e9ddcf2cf009bcbbb3b2dfe37",
+   "ev": "Real Jaen",
+   "dep": "Valencia",
+   "dakika": 25,
+   "skor": "0-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.884,
+   "kural": [
+    "gol",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T20:28:05.287634+00:00"
   }
  ],
  "bildirilen_sonuclar": [
