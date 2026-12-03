@@ -339,6 +339,22 @@
    "sonuc": true,
    "zaman": "2026-12-03T02:09:17.254819+00:00",
    "bitis_skor": "4-0"
+  },
+  {
+   "anahtar": "a8ddd8ea1a2ef2bac6ca6bae934e61a9#0",
+   "mac_id": "a8ddd8ea1a2ef2bac6ca6bae934e61a9",
+   "ev": "Al-Shabab",
+   "dep": "Al-Ettifaq",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.908,
+   "kural": [
+    "gol",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T15:06:13.209812+00:00"
   }
  ],
  "bildirilen_sonuclar": [
