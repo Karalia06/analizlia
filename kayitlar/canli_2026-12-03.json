@@ -164,8 +164,9 @@
     "gol",
     1
    ],
-   "sonuc": null,
-   "zaman": "2026-12-03T01:08:34.209147+00:00"
+   "sonuc": false,
+   "zaman": "2026-12-03T01:08:34.209147+00:00",
+   "bitis_skor": "0-0"
   },
   {
    "anahtar": "b7cfd6b3b43668980874ccc787032ae2#1",
@@ -180,8 +181,9 @@
     "gol",
     1
    ],
-   "sonuc": null,
-   "zaman": "2026-12-03T01:48:00.854334+00:00"
+   "sonuc": false,
+   "zaman": "2026-12-03T01:48:00.854334+00:00",
+   "bitis_skor": "0-0"
   },
   {
    "anahtar": "165493c8f1e4f0499e1e4ce2586cdd08#1",
@@ -329,5 +331,7 @@
    "zaman": "2026-12-03T02:09:17.254819+00:00"
   }
  ],
- "bildirilen_sonuclar": []
+ "bildirilen_sonuclar": [
+  "b7cfd6b3b43668980874ccc787032ae2"
+ ]
 }
