@@ -47,6 +47,38 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-03T21:16:42.859183+00:00"
+  },
+  {
+   "anahtar": "0c1ccc010b185ada698661a21316696c#1",
+   "mac_id": "0c1ccc010b185ada698661a21316696c",
+   "ev": "Tottenham Hotspur",
+   "dep": "Fulham",
+   "dakika": 65,
+   "skor": "1-1",
+   "metin": "3,5 Alt (en fazla 1 gol daha)",
+   "ihtimal": 0.783,
+   "kural": [
+    "alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T21:22:49.983794+00:00"
+  },
+  {
+   "anahtar": "5403b4481ae6ed13304f38dddf4282d1#1",
+   "mac_id": "5403b4481ae6ed13304f38dddf4282d1",
+   "ev": "Zaragoza",
+   "dep": "Burgos CF",
+   "dakika": 64,
+   "skor": "4-0",
+   "metin": "5,5 Alt (en fazla 1 gol daha)",
+   "ihtimal": 0.806,
+   "kural": [
+    "alt",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T21:22:49.983794+00:00"
   }
  ],
  "bildirilen_sonuclar": []
