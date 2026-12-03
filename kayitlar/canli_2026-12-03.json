@@ -62,8 +62,9 @@
     "gol",
     1
    ],
-   "sonuc": null,
-   "zaman": "2026-12-03T00:59:26.936899+00:00"
+   "sonuc": true,
+   "zaman": "2026-12-03T00:59:26.936899+00:00",
+   "bitis_skor": "1-0"
   },
   {
    "anahtar": "6e655b12fa409ea135d7e114cd7aec55#0",
@@ -177,6 +178,22 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-03T01:48:00.854334+00:00"
+  },
+  {
+   "anahtar": "165493c8f1e4f0499e1e4ce2586cdd08#1",
+   "mac_id": "165493c8f1e4f0499e1e4ce2586cdd08",
+   "ev": "Bragantino-SP",
+   "dep": "Fluminense",
+   "dakika": 60,
+   "skor": "1-0",
+   "metin": "Bragantino-SP kazanır",
+   "ihtimal": 0.834,
+   "kural": [
+    "kazanir",
+    "ev"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T01:57:04.595952+00:00"
   }
  ],
  "bildirilen_sonuclar": []
