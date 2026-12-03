@@ -161,6 +161,22 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-03T01:08:34.209147+00:00"
+  },
+  {
+   "anahtar": "b7cfd6b3b43668980874ccc787032ae2#1",
+   "mac_id": "b7cfd6b3b43668980874ccc787032ae2",
+   "ev": "Flamengo",
+   "dep": "Chapecoense",
+   "dakika": 56,
+   "skor": "0-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.84,
+   "kural": [
+    "gol",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T01:48:00.854334+00:00"
   }
  ],
  "bildirilen_sonuclar": []
