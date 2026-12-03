@@ -15,6 +15,38 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-03T21:13:39.472034+00:00"
+  },
+  {
+   "anahtar": "84361a5e9ddcf2cf009bcbbb3b2dfe37#1",
+   "mac_id": "84361a5e9ddcf2cf009bcbbb3b2dfe37",
+   "ev": "Real Jaen",
+   "dep": "Valencia",
+   "dakika": 56,
+   "skor": "0-1",
+   "metin": "Valencia kazanır",
+   "ihtimal": 0.799,
+   "kural": [
+    "kazanir",
+    "dep"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T21:16:42.859183+00:00"
+  },
+  {
+   "anahtar": "55c3ffdacebbb1e48ce4100e4251579a#1",
+   "mac_id": "55c3ffdacebbb1e48ce4100e4251579a",
+   "ev": "Juventus",
+   "dep": "Sassuolo",
+   "dakika": 56,
+   "skor": "2-1",
+   "metin": "Juventus kazanır",
+   "ihtimal": 0.888,
+   "kural": [
+    "kazanir",
+    "ev"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T21:16:42.859183+00:00"
   }
  ],
  "bildirilen_sonuclar": []
