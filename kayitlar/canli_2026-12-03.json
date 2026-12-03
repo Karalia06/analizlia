@@ -79,8 +79,9 @@
     "gol",
     1
    ],
-   "sonuc": null,
-   "zaman": "2026-12-03T00:59:26.936899+00:00"
+   "sonuc": true,
+   "zaman": "2026-12-03T00:59:26.936899+00:00",
+   "bitis_skor": "0-1"
   },
   {
    "anahtar": "2feedbf9bb8b37087910d1a2b6037955#0",
@@ -128,8 +129,9 @@
     "gol",
     1
    ],
-   "sonuc": null,
-   "zaman": "2026-12-03T00:59:26.936899+00:00"
+   "sonuc": true,
+   "zaman": "2026-12-03T00:59:26.936899+00:00",
+   "bitis_skor": "1-0"
   },
   {
    "anahtar": "f4e844987778d578b937092566e91229#0",
@@ -243,6 +245,54 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-03T02:03:10.844072+00:00"
+  },
+  {
+   "anahtar": "2feedbf9bb8b37087910d1a2b6037955#1",
+   "mac_id": "2feedbf9bb8b37087910d1a2b6037955",
+   "ev": "Palmeiras",
+   "dep": "Coritiba",
+   "dakika": 69,
+   "skor": "0-0",
+   "metin": "1,5 Alt (en fazla 1 gol daha)",
+   "ihtimal": 0.799,
+   "kural": [
+    "alt",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T02:06:13.308852+00:00"
+  },
+  {
+   "anahtar": "cc7fce6d5621c8f33842c205d48da2ae#1",
+   "mac_id": "cc7fce6d5621c8f33842c205d48da2ae",
+   "ev": "Cruzeiro",
+   "dep": "Internacional",
+   "dakika": 69,
+   "skor": "2-1",
+   "metin": "Cruzeiro kazanır",
+   "ihtimal": 0.789,
+   "kural": [
+    "kazanir",
+    "ev"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T02:06:13.308852+00:00"
+  },
+  {
+   "anahtar": "f4e844987778d578b937092566e91229#1",
+   "mac_id": "f4e844987778d578b937092566e91229",
+   "ev": "Vasco da Gama",
+   "dep": "Vitoria",
+   "dakika": 69,
+   "skor": "3-0",
+   "metin": "4,5 Alt (en fazla 1 gol daha)",
+   "ihtimal": 0.783,
+   "kural": [
+    "alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T02:06:13.308852+00:00"
   }
  ],
  "bildirilen_sonuclar": []
