@@ -491,6 +491,22 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-03T19:24:13.483523+00:00"
+  },
+  {
+   "anahtar": "dd1c0e594e8ef4e08ec6248f46a60c5b#1",
+   "mac_id": "dd1c0e594e8ef4e08ec6248f46a60c5b",
+   "ev": "Atlético Paso",
+   "dep": "Sevilla",
+   "dakika": 73,
+   "skor": "1-6",
+   "metin": "8,5 Alt (en fazla 1 gol daha)",
+   "ihtimal": 0.807,
+   "kural": [
+    "alt",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T19:36:25.214435+00:00"
   }
  ],
  "bildirilen_sonuclar": [
