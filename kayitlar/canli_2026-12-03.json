@@ -355,6 +355,22 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-03T15:06:13.209812+00:00"
+  },
+  {
+   "anahtar": "b830563e091ad5d2e3799ec51202825a#0",
+   "mac_id": "b830563e091ad5d2e3799ec51202825a",
+   "ev": "Al-Taawoun",
+   "dep": "Abha Club",
+   "dakika": 27,
+   "skor": "1-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.87,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T15:12:19.390385+00:00"
   }
  ],
  "bildirilen_sonuclar": [
