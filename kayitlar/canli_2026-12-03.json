@@ -1,0 +1,149 @@
+{
+ "tahminler": [
+  {
+   "anahtar": "78e59dc78684b1b59d153bde56710ba3#0",
+   "mac_id": "78e59dc78684b1b59d153bde56710ba3",
+   "ev": "Bahia",
+   "dep": "Atletico Mineiro",
+   "dakika": 25,
+   "skor": "1-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.902,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T00:59:26.936899+00:00"
+  },
+  {
+   "anahtar": "cb5725273f12840cd6f8ecc7ac1db23b#0",
+   "mac_id": "cb5725273f12840cd6f8ecc7ac1db23b",
+   "ev": "Atletico Paranaense",
+   "dep": "Sao Paulo",
+   "dakika": 26,
+   "skor": "1-0",
+   "metin": "Atletico Paranaense kazanır",
+   "ihtimal": 0.863,
+   "kural": [
+    "kazanir",
+    "ev"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T00:59:26.936899+00:00"
+  },
+  {
+   "anahtar": "daee481cabfc5ccc30c777d18e2bda08#0",
+   "mac_id": "daee481cabfc5ccc30c777d18e2bda08",
+   "ev": "Santos",
+   "dep": "Botafogo",
+   "dakika": 25,
+   "skor": "2-0",
+   "metin": "Santos kazanır",
+   "ihtimal": 0.926,
+   "kural": [
+    "kazanir",
+    "ev"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T00:59:26.936899+00:00"
+  },
+  {
+   "anahtar": "165493c8f1e4f0499e1e4ce2586cdd08#0",
+   "mac_id": "165493c8f1e4f0499e1e4ce2586cdd08",
+   "ev": "Bragantino-SP",
+   "dep": "Fluminense",
+   "dakika": 25,
+   "skor": "0-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.907,
+   "kural": [
+    "gol",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T00:59:26.936899+00:00"
+  },
+  {
+   "anahtar": "6e655b12fa409ea135d7e114cd7aec55#0",
+   "mac_id": "6e655b12fa409ea135d7e114cd7aec55",
+   "ev": "Remo",
+   "dep": "Corinthians",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.839,
+   "kural": [
+    "gol",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T00:59:26.936899+00:00"
+  },
+  {
+   "anahtar": "2feedbf9bb8b37087910d1a2b6037955#0",
+   "mac_id": "2feedbf9bb8b37087910d1a2b6037955",
+   "ev": "Palmeiras",
+   "dep": "Coritiba",
+   "dakika": 25,
+   "skor": "0-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.892,
+   "kural": [
+    "gol",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T00:59:26.936899+00:00"
+  },
+  {
+   "anahtar": "cc7fce6d5621c8f33842c205d48da2ae#0",
+   "mac_id": "cc7fce6d5621c8f33842c205d48da2ae",
+   "ev": "Cruzeiro",
+   "dep": "Internacional",
+   "dakika": 25,
+   "skor": "0-1",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.917,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T00:59:26.936899+00:00"
+  },
+  {
+   "anahtar": "6d6c976ccb5f9c3e83ca1d91fca1ac17#0",
+   "mac_id": "6d6c976ccb5f9c3e83ca1d91fca1ac17",
+   "ev": "Grêmio",
+   "dep": "Mirassol",
+   "dakika": 25,
+   "skor": "0-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.863,
+   "kural": [
+    "gol",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T00:59:26.936899+00:00"
+  },
+  {
+   "anahtar": "f4e844987778d578b937092566e91229#0",
+   "mac_id": "f4e844987778d578b937092566e91229",
+   "ev": "Vasco da Gama",
+   "dep": "Vitoria",
+   "dakika": 26,
+   "skor": "1-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.901,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T00:59:26.936899+00:00"
+  }
+ ],
+ "bildirilen_sonuclar": []
+}
