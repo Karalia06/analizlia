@@ -457,6 +457,22 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-03T18:29:27.361521+00:00"
+  },
+  {
+   "anahtar": "c985f1de7582c30c0c957430ad806502#1",
+   "mac_id": "c985f1de7582c30c0c957430ad806502",
+   "ev": "Al-Hilal",
+   "dep": "Diriyah Club",
+   "dakika": 55,
+   "skor": "2-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.802,
+   "kural": [
+    "gol",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T18:44:40.851207+00:00"
   }
  ],
  "bildirilen_sonuclar": [
