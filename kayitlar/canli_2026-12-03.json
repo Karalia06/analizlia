@@ -293,6 +293,38 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-03T02:06:13.308852+00:00"
+  },
+  {
+   "anahtar": "78e59dc78684b1b59d153bde56710ba3#1",
+   "mac_id": "78e59dc78684b1b59d153bde56710ba3",
+   "ev": "Bahia",
+   "dep": "Atletico Mineiro",
+   "dakika": 73,
+   "skor": "1-1",
+   "metin": "3,5 Alt (en fazla 1 gol daha)",
+   "ihtimal": 0.834,
+   "kural": [
+    "alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T02:09:17.254819+00:00"
+  },
+  {
+   "anahtar": "daee481cabfc5ccc30c777d18e2bda08#1",
+   "mac_id": "daee481cabfc5ccc30c777d18e2bda08",
+   "ev": "Santos",
+   "dep": "Botafogo",
+   "dakika": 72,
+   "skor": "3-0",
+   "metin": "4,5 Alt (en fazla 1 gol daha)",
+   "ihtimal": 0.805,
+   "kural": [
+    "alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T02:09:17.254819+00:00"
   }
  ],
  "bildirilen_sonuclar": []
