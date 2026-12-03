@@ -227,8 +227,9 @@
     "alt",
     1
    ],
-   "sonuc": null,
-   "zaman": "2026-12-03T02:00:07.373473+00:00"
+   "sonuc": false,
+   "zaman": "2026-12-03T02:00:07.373473+00:00",
+   "bitis_skor": "0-2"
   },
   {
    "anahtar": "6d6c976ccb5f9c3e83ca1d91fca1ac17#1",
