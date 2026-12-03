@@ -79,6 +79,22 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-03T21:22:49.983794+00:00"
+  },
+  {
+   "anahtar": "028b7319a04e5cdba2c60b3f2e89a1b2#1",
+   "mac_id": "028b7319a04e5cdba2c60b3f2e89a1b2",
+   "ev": "SD Amorebieta",
+   "dep": "CA Osasuna",
+   "dakika": 71,
+   "skor": "0-3",
+   "metin": "4,5 Alt (en fazla 1 gol daha)",
+   "ihtimal": 0.808,
+   "kural": [
+    "alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T21:28:55.326019+00:00"
   }
  ],
  "bildirilen_sonuclar": []
