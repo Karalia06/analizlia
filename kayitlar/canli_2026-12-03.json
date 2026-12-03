@@ -506,8 +506,9 @@
     "alt",
     8
    ],
-   "sonuc": null,
-   "zaman": "2026-12-03T19:36:25.214435+00:00"
+   "sonuc": false,
+   "zaman": "2026-12-03T19:36:25.214435+00:00",
+   "bitis_skor": "1-8"
   }
  ],
  "bildirilen_sonuclar": [
@@ -521,6 +522,7 @@
   "2feedbf9bb8b37087910d1a2b6037955",
   "a8ddd8ea1a2ef2bac6ca6bae934e61a9",
   "c985f1de7582c30c0c957430ad806502",
-  "ee2694d85c3e4d110f15ae68cb0a2c18"
+  "ee2694d85c3e4d110f15ae68cb0a2c18",
+  "dd1c0e594e8ef4e08ec6248f46a60c5b"
  ]
 }
