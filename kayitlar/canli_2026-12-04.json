@@ -1,4 +1,21 @@
 {
- "tahminler": [],
+ "tahminler": [
+  {
+   "anahtar": "19a51543f8073891571f19009fe9b2aa#1",
+   "mac_id": "19a51543f8073891571f19009fe9b2aa",
+   "ev": "CD Coria",
+   "dep": "Málaga",
+   "dakika": 57,
+   "skor": "0-1",
+   "metin": "Málaga kazanır",
+   "ihtimal": 0.788,
+   "kural": [
+    "kazanir",
+    "dep"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T21:13:39.472034+00:00"
+  }
+ ],
  "bildirilen_sonuclar": []
 }
