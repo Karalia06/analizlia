@@ -111,8 +111,9 @@
     "gol",
     2
    ],
-   "sonuc": null,
-   "zaman": "2026-12-03T00:59:26.936899+00:00"
+   "sonuc": true,
+   "zaman": "2026-12-03T00:59:26.936899+00:00",
+   "bitis_skor": "1-1"
   },
   {
    "anahtar": "6d6c976ccb5f9c3e83ca1d91fca1ac17#0",
@@ -194,6 +195,38 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-03T01:57:04.595952+00:00"
+  },
+  {
+   "anahtar": "cb5725273f12840cd6f8ecc7ac1db23b#1",
+   "mac_id": "cb5725273f12840cd6f8ecc7ac1db23b",
+   "ev": "Atletico Paranaense",
+   "dep": "Sao Paulo",
+   "dakika": 64,
+   "skor": "1-1",
+   "metin": "3,5 Alt (en fazla 1 gol daha)",
+   "ihtimal": 0.794,
+   "kural": [
+    "alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T02:00:07.373473+00:00"
+  },
+  {
+   "anahtar": "6e655b12fa409ea135d7e114cd7aec55#1",
+   "mac_id": "6e655b12fa409ea135d7e114cd7aec55",
+   "ev": "Remo",
+   "dep": "Corinthians",
+   "dakika": 64,
+   "skor": "0-0",
+   "metin": "1,5 Alt (en fazla 1 gol daha)",
+   "ihtimal": 0.802,
+   "kural": [
+    "alt",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T02:00:07.373473+00:00"
   }
  ],
  "bildirilen_sonuclar": []
