@@ -5,7 +5,7 @@ from datetime import datetime, timedelta, timezone
 from difflib import SequenceMatcher
 import requests
 
-ESPN = "https://site.api.espn.com/apis/site/v2/sports/soccer/{}/scoreboard"
+ESPN = "https://site.api.espn.com/apis/site/v2/sports/{}/scoreboard"
 
 # The Odds API lig anahtarı -> ESPN lig kodu
 ESPN_LIG = {
@@ -40,6 +40,17 @@ ESPN_LIG = {
     "soccer_brazil_campeonato": "bra.1",
     "soccer_argentina_primera_division": "arg.1",
 }
+
+# Futbol dışı: ESPN'de olanlar (ücretsiz, anlık). Olmayanlar oran servisinin skorlarından.
+ESPN_DIGER = {"basketball_nba": "basketball/nba", "icehockey_nhl": "hockey/nhl"}
+
+
+def espn_kodu(lig_kodu):
+    if lig_kodu in ESPN_DIGER:
+        return ESPN_DIGER[lig_kodu]
+    k = ESPN_LIG.get(lig_kodu)
+    return f"soccer/{k}" if k else None
+
 
 GEREKSIZ = {"fc", "cf", "sc", "ac", "afc", "sd", "cd", "ca", "club", "de", "the", "ud",
             "rc", "fk", "sk", "if", "bk", "as", "ss", "us", "calcio", "sp", "rj", "pr",
@@ -121,11 +132,39 @@ def _skor_90(olay, espn_kod=None):
     return None
 
 
-def sonucu_bul(mac):
-    """Bir maçın sonucunu döndürür: ('bitti', ev, dep) / ('iptal',) / ('bekliyor',)"""
-    kod = ESPN_LIG.get(mac.get("lig_kodu"))
-    if not kod:
+_odds_skor = {}
+
+
+def odds_api_sonucu(mac):
+    """ESPN'de olmayan ligler (Euroleague, tenis): oran servisinin skorları (lig başına 2 hak)."""
+    import os
+    lig = mac["lig_kodu"]
+    if lig not in _odds_skor:
+        try:
+            r = requests.get(f"https://api.the-odds-api.com/v4/sports/{lig}/scores",
+                             params={"apiKey": os.environ["ODDS_API_KEY"], "daysFrom": 3},
+                             timeout=30)
+            r.raise_for_status()
+            _odds_skor[lig] = {e["id"]: e for e in r.json()}
+        except Exception:
+            _odds_skor[lig] = {}
+    e = _odds_skor[lig].get(mac["id"])
+    if not e or not e.get("completed") or not e.get("scores"):
         return ("bekliyor",)
+    sk = {x["name"]: x["score"] for x in e["scores"]}
+    try:
+        return ("bitti", int(float(sk[mac["ev"]])), int(float(sk[mac["dep"]])))
+    except (KeyError, ValueError):
+        return ("bekliyor",)
+
+
+def sonucu_bul(mac, odds_api=False):
+    """Bir maçın sonucunu döndürür: ('bitti', ev, dep) / ('iptal',) / ('bekliyor',)
+    odds_api=True ise ESPN'de olmayan ligler için oran servisine sorar (hak harcar)."""
+    kod = espn_kodu(mac.get("lig_kodu"))
+    futbol = mac.get("spor", "futbol") == "futbol"
+    if not kod:
+        return odds_api_sonucu(mac) if odds_api and mac.get("lig_kodu") else ("bekliyor",)
     bas = datetime.fromisoformat(mac["baslama"].replace("Z", "+00:00"))
     en_iyi, puan = None, 0
     for o in espn_maclari(kod, bas):
@@ -145,6 +184,12 @@ def sonucu_bul(mac):
     durum = en_iyi["status"]["type"]["name"]
     if durum in ("STATUS_POSTPONED", "STATUS_CANCELED", "STATUS_ABANDONED"):
         return ("iptal",)
+    if not futbol:  # basketbol/hokey: uzatmalar dahil son skor
+        if not en_iyi["status"]["type"].get("completed"):
+            return ("bekliyor",)
+        c = en_iyi["competitions"][0]["competitors"]
+        return ("bitti", int(next(x for x in c if x["homeAway"] == "home")["score"]),
+                int(next(x for x in c if x["homeAway"] == "away")["score"]))
     s = _skor_90(en_iyi, kod)
     if s is None:
         return ("bekliyor",)

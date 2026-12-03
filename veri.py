@@ -42,7 +42,16 @@ LIGLER = {
 }
 
 # Ücretsiz paket: ayda 500 hak. Her lig sorgusu 2 hak (maç sonucu + alt/üst).
-GUNLUK_BUTCE = int(os.environ.get("GUNLUK_BUTCE", "14"))
+GUNLUK_BUTCE = int(os.environ.get("GUNLUK_BUTCE", "10"))
+
+# Diğer sporlar: sadece kazanan pazarı (her lig sorgusu 1 hak)
+DIGER_LIGLER = {
+    "basketball_euroleague": ("Euroleague", "basketbol"),
+    "basketball_nba": ("NBA", "basketbol"),
+    "icehockey_nhl": ("NHL", "hokey"),
+}
+DIGER_BUTCE = int(os.environ.get("DIGER_BUTCE", "5"))
+SPOR_ADI = {"futbol": "FUTBOL", "basketbol": "BASKETBOL", "hokey": "BUZ HOKEYİ", "tenis": "TENİS"}
 
 # Keskin büroları öncelikli kullan (payları düşük, oranları daha doğru)
 KESKIN = ["pinnacle", "betfair_ex_eu", "matchbook"]
@@ -88,6 +97,7 @@ def gunun_maclari(saat=24):
         for m in veri:
             mac = _isle(m)
             if mac:
+                mac["spor"] = "futbol"
                 mac["lig"] = lig_adi
                 mac["lig_kodu"] = lig
                 maclar.append(mac)
@@ -140,3 +150,75 @@ def _isle(m):
         "en_iyi_oran": en_iyi,
         "buro_sayisi": len(ms),
     }
+
+
+def _tenis_turnuvalari():
+    """Aktif tenis turnuvaları (/sports ücretsiz). Önce erkekler, sonra kadınlar."""
+    try:
+        sporlar = _get("/sports")
+    except Exception:
+        return {}
+    t = [x for x in sporlar if x["key"].startswith("tennis_") and x["active"]
+         and not x.get("has_outrights")]
+    t.sort(key=lambda x: (not x["key"].startswith("tennis_atp"), x["key"]))
+    return {x["key"]: (x["title"], "tenis") for x in t}
+
+
+def diger_maclar(saat=24):
+    """Basketbol, hokey ve tenis maçları (iki sonuçlu: kim kazanır)."""
+    simdi = datetime.now(timezone.utc)
+    bitis = simdi + timedelta(hours=saat)
+    ligler = dict(DIGER_LIGLER)
+    ligler.update(_tenis_turnuvalari())
+    maclar, harcanan = [], 0
+    for lig, (lig_adi, spor) in ligler.items():
+        if harcanan + 1 > DIGER_BUTCE:
+            break
+        try:
+            olaylar = _get(f"/sports/{lig}/events",
+                           commenceTimeFrom=_iso(simdi), commenceTimeTo=_iso(bitis))
+        except requests.HTTPError:
+            continue
+        if not olaylar:
+            continue
+        veri = _get(f"/sports/{lig}/odds", regions="eu", markets="h2h", oddsFormat="decimal",
+                    commenceTimeFrom=_iso(simdi), commenceTimeTo=_iso(bitis))
+        harcanan += 1
+        for m in veri:
+            mac = _isle_iki(m)
+            if mac:
+                mac.update(spor=spor, lig=lig_adi, lig_kodu=lig)
+                maclar.append(mac)
+    maclar.sort(key=lambda m: m["baslama"])
+    return maclar
+
+
+def _isle_iki(m):
+    from model import payi_cikar
+    ev, dep = m["home_team"], m["away_team"]
+    ikili, keskin = [], None
+    en_iyi = {"MS 1": 0, "MS 2": 0}
+    for b in m.get("bookmakers", []):
+        for pz in b["markets"]:
+            if pz["key"] != "h2h":
+                continue
+            o = {x["name"]: x["price"] for x in pz["outcomes"]}
+            if ev in o and dep in o and len(o) == 2:
+                ik = (o[ev], o[dep])
+                ikili.append(ik)
+                if b["key"] in KESKIN and keskin is None:
+                    keskin = ik
+                en_iyi["MS 1"] = max(en_iyi["MS 1"], ik[0])
+                en_iyi["MS 2"] = max(en_iyi["MS 2"], ik[1])
+    if len(ikili) < 2:
+        return None
+    if keskin:
+        p, pay = payi_cikar(keskin)
+    else:
+        ol = [payi_cikar(x)[0] for x in ikili]
+        p = [statistics.median(x[i] for x in ol) for i in range(2)]
+        s = sum(p)
+        p = [x / s for x in p]
+        pay = statistics.median(payi_cikar(x)[1] for x in ikili)
+    return {"id": m["id"], "ev": ev, "dep": dep, "baslama": m["commence_time"],
+            "p": p, "pay": pay, "en_iyi_oran": en_iyi, "buro_sayisi": len(ikili)}

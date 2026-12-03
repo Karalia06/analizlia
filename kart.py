@@ -49,16 +49,21 @@ def ciz(secimler, baslik="FUTBOL · GÜNÜN SEÇİMLERİ", tarih=None):
         d.rounded_rectangle((x0, y, x1, y + satir), 10 * S, fill=KART)
         d.rounded_rectangle((x0, y, x0 + 5 * S, y + satir), 3 * S, fill=renk)
         saat = datetime.fromisoformat(s["baslama"].replace("Z", "+00:00")).astimezone(TR)
-        d.text((x0 + 16 * S, y + 10 * S), f"{saat:%H:%M} · {s['lig']}",
+        ek = " · uzatmalar dahil" if s.get("spor") == "hokey" else ""
+        d.text((x0 + 16 * S, y + 10 * S), f"{saat:%H:%M} · {s['lig']}{ek}",
                font=f("Regular", 12), fill=GRI)
         isim = f"{s['ev']} – {s['dep']}"
         fi = f("Bold", 17)
-        while d.textlength(isim, font=fi) > 330 * S and len(isim) > 10:
-            isim = isim[:-2]
+        if d.textlength(isim, font=fi) > 330 * S:
+            while d.textlength(isim + "…", font=fi) > 330 * S and len(isim) > 10:
+                isim = isim[:-1]
+            isim = isim.rstrip() + "…"
         d.text((x0 + 16 * S, y + 28 * S), isim, font=fi, fill=YAZI)
         # tahmin rozeti
-        etiket = s["secim"]
+        etiket = s.get("secim_metin") or s["secim"]
         fe = f("Bold", 14)
+        while d.textlength(etiket, font=fe) > 230 * S and len(etiket) > 8:
+            etiket = etiket[:-10].rstrip() + "… kazanır" if etiket.endswith("kazanır") else etiket[:-2]
         w = d.textlength(etiket, font=fe)
         d.rounded_rectangle((x0 + 16 * S, y + 58 * S, x0 + 16 * S + w + 16 * S, y + 82 * S),
                             5 * S, fill=acik)
@@ -105,7 +110,7 @@ def karne(satirlar, ozet, tarih):
     d = ImageDraw.Draw(img)
     d.rounded_rectangle((8 * S, 8 * S, G - 8 * S, H - 8 * S), 16 * S, fill=PANEL)
     d.text((24 * S, 22 * S), "DÜNÜN KARNESİ", font=f("Bold", 19), fill=(255, 255, 255))
-    d.text((24 * S, 48 * S), f"{tarih} · futbol", font=f("Regular", 13), fill=(170, 176, 188))
+    d.text((24 * S, 48 * S), tarih, font=f("Regular", 13), fill=(170, 176, 188))
     # özet kutuları
     kw = (G - 18 * S * 2 - 12 * S) // 2
     for i, (ad, renk, acik) in enumerate((("GÜÇLÜ", YESIL, YESIL_A), ("ORTA", TURUNCU, TURUNCU_A))):
@@ -127,11 +132,16 @@ def karne(satirlar, ozet, tarih):
         _isaret(d, x0 + 12 * S, y + 16 * S, s["tuttu"])
         isim = f"{s['ev']} – {s['dep']}"
         fi = f("SemiBold", 14)
-        while d.textlength(isim, font=fi) > 300 * S and len(isim) > 10:
-            isim = isim[:-2]
+        if d.textlength(isim, font=fi) > 300 * S:
+            while d.textlength(isim + "…", font=fi) > 300 * S and len(isim) > 10:
+                isim = isim[:-1]
+            isim = isim.rstrip() + "…"
         d.text((x0 + 44 * S, y + 8 * S), isim, font=fi, fill=YAZI)
         renk = YESIL if s["guven"] == "GÜÇLÜ" else TURUNCU
-        d.text((x0 + 44 * S, y + 29 * S), f"{s['secim']} · %{s['ihtimal'] * 100:.0f}",
+        alt = f"{s.get('secim_metin') or s['secim']} · %{s['ihtimal'] * 100:.0f}"
+        if s.get("spor", "futbol") != "futbol":
+            alt += f" · {s.get('lig', '')}"
+        d.text((x0 + 44 * S, y + 29 * S), alt,
                font=f("SemiBold", 12), fill=renk)
         fs = f("Bold", 20)
         d.text((x1 - 16 * S - d.textlength(s["skor"], font=fs), y + 14 * S), s["skor"],

@@ -14,7 +14,24 @@ def en_dusuk_oran(p):
     return math.ceil(100 / p) / 100
 
 
+def _guven(p):
+    return "GÜÇLÜ" if p >= GUCLU else "ORTA" if p >= ORTA else None
+
+
+def analiz_iki(mac):
+    """Basketbol / hokey / tenis: favori kazanır mı?"""
+    p1, p2 = mac["p"]
+    secim, p = ("MS 1", p1) if p1 >= p2 else ("MS 2", p2)
+    takim = mac["ev"] if secim == "MS 1" else mac["dep"]
+    return {**mac, "secim": secim, "secim_metin": f"{takim} kazanır",
+            "ihtimal": round(float(p), 4), "en_dusuk_oran": en_dusuk_oran(p),
+            "piyasa_oran": mac["en_iyi_oran"].get(secim), "guven": _guven(p),
+            "pazarlar": {"MS 1": round(p1, 4), "MS 2": round(p2, 4)}}
+
+
 def analiz(mac):
+    if mac.get("spor", "futbol") != "futbol":
+        return analiz_iki(mac)
     p1, px, p2 = mac["p"]
     lh, la = gol_beklentisi(p1, px, p2, mac["cizgi"], mac["p_ust"])
     pz = pazarlar(skor_tablosu(lh, la))
@@ -31,7 +48,7 @@ def analiz(mac):
     return {
         **mac,
         "lh": round(lh, 2), "la": round(la, 2),
-        "secim": secim, "ihtimal": round(float(p), 4),
+        "secim": secim, "secim_metin": secim, "ihtimal": round(float(p), 4),
         "en_dusuk_oran": en_dusuk_oran(p),
         "piyasa_oran": mac["en_iyi_oran"].get(secim),
         "guven": guven,

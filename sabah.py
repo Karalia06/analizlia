@@ -17,6 +17,10 @@ KART_BASINA = 12  # bir görselde en fazla kaç maç
 
 def main(gonder=True):
     maclar = veri.gunun_maclari(24)
+    try:
+        maclar += veri.diger_maclar(24)
+    except Exception as e:
+        print("diğer sporlar alınamadı:", e, file=sys.stderr)
     sonuclar = []
     for m in maclar:
         try:
@@ -36,17 +40,21 @@ def main(gonder=True):
     print(f"{len(maclar)} maç, {len(secilen)} seçim ({guclu} güçlü), kalan API hakkı: {veri.kalan_hak}")
     if not gonder:
         return secilen
-    parcalar = [secilen[i:i + KART_BASINA] for i in range(0, len(secilen), KART_BASINA)] or [[]]
-    for i, p in enumerate(parcalar):
-        baslik = "FUTBOL · GÜNÜN SEÇİMLERİ"
-        if len(parcalar) > 1:
-            baslik += f" ({i + 1}/{len(parcalar)})"
-        aciklama = ""
-        if i == len(parcalar) - 1:
-            aciklama = (f"🟢 Güçlü: {guclu}   🟠 Orta: {len(secilen) - guclu}\n"
-                        f"<i>“En düşük oran” altındaki oranlarda oynamaya değmez. "
-                        f"Bahis tavsiyesi değildir.</i>")
-        telegram.gorsel(ciz(p, baslik), aciklama)
+    sporlar = ["futbol", "basketbol", "hokey", "tenis"]
+    gonderilecek = [sp for sp in sporlar if sp == "futbol" or any(x.get("spor") == sp for x in secilen)]
+    for spi, sp in enumerate(gonderilecek):
+        grup = [x for x in secilen if x.get("spor", "futbol") == sp]
+        parcalar = [grup[i:i + KART_BASINA] for i in range(0, len(grup), KART_BASINA)] or [[]]
+        for i, p in enumerate(parcalar):
+            baslik = f"{veri.SPOR_ADI[sp]} · GÜNÜN SEÇİMLERİ"
+            if len(parcalar) > 1:
+                baslik += f" ({i + 1}/{len(parcalar)})"
+            aciklama = ""
+            if spi == len(gonderilecek) - 1 and i == len(parcalar) - 1:
+                aciklama = (f"🟢 Güçlü: {guclu}   🟠 Orta: {len(secilen) - guclu}\n"
+                            f"<i>“En düşük oran” altındaki oranlarda oynamaya değmez. "
+                            f"Bahis tavsiyesi değildir.</i>")
+            telegram.gorsel(ciz(p, baslik), aciklama)
     return secilen
 
 

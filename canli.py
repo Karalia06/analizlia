@@ -107,7 +107,7 @@ def _lig_kodu(ad):
 
 def espn_olayi(m):
     """Maçın ESPN'deki canlı kaydını bul (isim + saat eşleştirme)."""
-    kod = sonuc.ESPN_LIG.get(m.get("lig_kodu"))
+    kod = sonuc.espn_kodu(m.get("lig_kodu"))
     if not kod:
         return None
     bas = zaman(m["baslama"])
@@ -210,7 +210,7 @@ def kontrol(durum, dun_durum=None):
     bildirilen = set(durum["bildirilen_sonuclar"]) | set(dun_durum["bildirilen_sonuclar"])
     for m in takip_edilecek_maclar():
         bas = zaman(m["baslama"])
-        if not (bas - timedelta(minutes=5) <= simd <= bas + timedelta(hours=3)):
+        if not (bas - timedelta(minutes=5) <= simd <= bas + timedelta(hours=4)):
             continue
         o = espn_olayi(m)
         if not o:
@@ -232,16 +232,23 @@ def kontrol(durum, dun_durum=None):
 
         # sabah seçiminin sonucu (maç bitince)
         if ad in BITTI and m.get("sabah_secimi") and m["id"] not in bildirilen:
-            s90 = sonuc._skor_90(o, sonuc.ESPN_LIG.get(m["lig_kodu"]))
+            futbol = m.get("spor", "futbol") == "futbol"
+            if futbol:
+                s90 = sonuc._skor_90(o, sonuc.espn_kodu(m["lig_kodu"]))
+            else:  # basketbol / hokey: uzatmalar dahil
+                s90 = (ev, dep) if o["status"]["type"].get("completed") else None
             if s90:
                 tut = sonuc.tuttu_mu(m["secim"], *s90)
                 isaret = "✅ <b>TUTTU</b>" if tut else "❌ <b>YATTI</b>"
                 telegram.mesaj(f"{isaret} · günün seçimi\n{m['ev']} <b>{s90[0]}-{s90[1]}</b> "
-                               f"{m['dep']}\n{m['secim']} · %{m['ihtimal'] * 100:.0f} {m['guven']}")
+                               f"{m['dep']}\n{m.get('secim_metin') or m['secim']} · "
+                               f"%{m['ihtimal'] * 100:.0f} {m['guven']}")
                 durum["bildirilen_sonuclar"].append(m["id"])
                 degisti = True
 
-        # yeni canlı tahmin
+        # yeni canlı tahmin (şimdilik sadece futbol)
+        if m.get("spor", "futbol") != "futbol":
+            continue
         if ad not in ("STATUS_FIRST_HALF", "STATUS_SECOND_HALF"):
             continue
         for i, (a, b) in enumerate(PENCERELER):
@@ -285,8 +292,13 @@ def komut(metin, durum):
             k = json.load(fh)
         sec = [m for m in k["tum"] if m["id"] in set(k["secilen"])]
         sec.sort(key=lambda s: (s["guven"] != "GÜÇLÜ", s["baslama"]))
-        for i in range(0, max(len(sec), 1), 12):
-            telegram.gorsel(kart.ciz(sec[i:i + 12]))
+        adlar = {"futbol": "FUTBOL", "basketbol": "BASKETBOL", "hokey": "BUZ HOKEYİ", "tenis": "TENİS"}
+        for sp, ad in adlar.items():
+            grup = [x for x in sec if x.get("spor", "futbol") == sp]
+            if not grup and sp != "futbol":
+                continue
+            for i in range(0, max(len(grup), 1), 12):
+                telegram.gorsel(kart.ciz(grup[i:i + 12], f"{ad} · GÜNÜN SEÇİMLERİ"))
     elif k == "/canli":
         simd = simdi()
         satir = []

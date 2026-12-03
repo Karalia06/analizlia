@@ -39,13 +39,15 @@ def degerlendir(gun):
                 satirlar.append(m["_satir"])
             continue
         m["lig_kodu"] = _lig_kodu(m)
-        s = sonuc.sonucu_bul(m)
+        s = sonuc.sonucu_bul(m, odds_api=True)
         if s[0] == "bitti":
             ev, dep = s[1], s[2]
             m["sonuc_durum"] = "bitti"
             m["skor"] = [ev, dep]
             m["tuttu"] = sonuc.tuttu_mu(m["secim"], ev, dep)
             m["_satir"] = {"ev": m["ev"], "dep": m["dep"], "secim": m["secim"],
+                           "secim_metin": m.get("secim_metin"), "spor": m.get("spor", "futbol"),
+                           "lig": m.get("lig"),
                            "guven": m["guven"], "ihtimal": m["ihtimal"],
                            "skor": f"{ev}-{dep}", "tuttu": m["tuttu"]}
             satirlar.append(m["_satir"])
