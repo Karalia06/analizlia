@@ -387,8 +387,9 @@
     "kazanir",
     "ev"
    ],
-   "sonuc": null,
-   "zaman": "2026-12-03T16:00:45.501802+00:00"
+   "sonuc": true,
+   "zaman": "2026-12-03T16:00:45.501802+00:00",
+   "bitis_skor": "2-1"
   },
   {
    "anahtar": "a8ddd8ea1a2ef2bac6ca6bae934e61a9#1",
