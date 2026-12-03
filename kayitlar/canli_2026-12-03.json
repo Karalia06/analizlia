@@ -46,8 +46,9 @@
     "kazanir",
     "ev"
    ],
-   "sonuc": null,
-   "zaman": "2026-12-03T00:59:26.936899+00:00"
+   "sonuc": true,
+   "zaman": "2026-12-03T00:59:26.936899+00:00",
+   "bitis_skor": "4-0"
   },
   {
    "anahtar": "165493c8f1e4f0499e1e4ce2586cdd08#0",
@@ -295,8 +296,9 @@
     "alt",
     4
    ],
-   "sonuc": null,
-   "zaman": "2026-12-03T02:06:13.308852+00:00"
+   "sonuc": true,
+   "zaman": "2026-12-03T02:06:13.308852+00:00",
+   "bitis_skor": "3-0"
   },
   {
    "anahtar": "78e59dc78684b1b59d153bde56710ba3#1",
@@ -327,11 +329,14 @@
     "alt",
     4
    ],
-   "sonuc": null,
-   "zaman": "2026-12-03T02:09:17.254819+00:00"
+   "sonuc": true,
+   "zaman": "2026-12-03T02:09:17.254819+00:00",
+   "bitis_skor": "4-0"
   }
  ],
  "bildirilen_sonuclar": [
-  "b7cfd6b3b43668980874ccc787032ae2"
+  "b7cfd6b3b43668980874ccc787032ae2",
+  "daee481cabfc5ccc30c777d18e2bda08",
+  "f4e844987778d578b937092566e91229"
  ]
 }
