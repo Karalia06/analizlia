@@ -77,8 +77,9 @@
     "alt",
     5
    ],
-   "sonuc": null,
-   "zaman": "2026-12-03T21:22:49.983794+00:00"
+   "sonuc": true,
+   "zaman": "2026-12-03T21:22:49.983794+00:00",
+   "bitis_skor": "5-0"
   },
   {
    "anahtar": "028b7319a04e5cdba2c60b3f2e89a1b2#1",
@@ -93,9 +94,12 @@
     "alt",
     4
    ],
-   "sonuc": null,
-   "zaman": "2026-12-03T21:28:55.326019+00:00"
+   "sonuc": true,
+   "zaman": "2026-12-03T21:28:55.326019+00:00",
+   "bitis_skor": "0-3"
   }
  ],
- "bildirilen_sonuclar": []
+ "bildirilen_sonuclar": [
+  "028b7319a04e5cdba2c60b3f2e89a1b2"
+ ]
 }
