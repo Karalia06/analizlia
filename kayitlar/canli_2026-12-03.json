@@ -440,6 +440,22 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-03T18:26:23.451199+00:00"
+  },
+  {
+   "anahtar": "ee2694d85c3e4d110f15ae68cb0a2c18#0",
+   "mac_id": "ee2694d85c3e4d110f15ae68cb0a2c18",
+   "ev": "Real Ávila",
+   "dep": "Getafe",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.863,
+   "kural": [
+    "gol",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-03T18:29:27.361521+00:00"
   }
  ],
  "bildirilen_sonuclar": [
