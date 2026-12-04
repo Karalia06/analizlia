@@ -151,6 +151,22 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-04T14:09:21.800353+00:00"
+  },
+  {
+   "anahtar": "45622786ca375d98de11e12e76769b21#1",
+   "mac_id": "45622786ca375d98de11e12e76769b21",
+   "ev": "Al-Khaleej",
+   "dep": "Al-Ittihad",
+   "dakika": 70,
+   "skor": "2-1",
+   "metin": "4,5 Alt (en fazla 1 gol daha)",
+   "ihtimal": 0.784,
+   "kural": [
+    "alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-04T14:24:41.531171+00:00"
   }
  ],
  "bildirilen_sonuclar": [
