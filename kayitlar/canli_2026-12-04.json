@@ -203,6 +203,54 @@
    "sonuc": true,
    "zaman": "2026-12-04T17:25:22.072670+00:00",
    "bitis_skor": "2-0"
+  },
+  {
+   "anahtar": "d133fa5b326e55af1529ff6a397b5e76#0",
+   "mac_id": "d133fa5b326e55af1529ff6a397b5e76",
+   "ev": "Al-Nassr",
+   "dep": "Al-Qadsiah",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.933,
+   "kural": [
+    "gol",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-04T17:56:06.012012+00:00"
+  },
+  {
+   "anahtar": "3bb44353fee93ad5c62d53ca33f2967d#0",
+   "mac_id": "3bb44353fee93ad5c62d53ca33f2967d",
+   "ev": "Arminia Bielefeld",
+   "dep": "Dynamo Dresden",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.88,
+   "kural": [
+    "gol",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-04T17:56:06.012012+00:00"
+  },
+  {
+   "anahtar": "786d9976fcd7fbf2b68f66b4e252766d#0",
+   "mac_id": "786d9976fcd7fbf2b68f66b4e252766d",
+   "ev": "FC Energie Cottbus",
+   "dep": "VfL Osnabrück",
+   "dakika": 25,
+   "skor": "0-1",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.876,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-04T17:56:06.012012+00:00"
   }
  ],
  "bildirilen_sonuclar": [
