@@ -26,7 +26,18 @@ def _lig_kodu(m):
 
 
 def degerlendir(gun):
-    yol = os.path.join(KAYIT, f"{gun}.json")
+    """Sabah seçimleri + komutla istenen tahminler (basketbol, hokey, tenis)."""
+    satirlar, bekleyen, var = [], 0, False
+    for ad in (f"{gun}.json", f"komut_{gun}.json"):
+        r = _degerlendir_dosya(os.path.join(KAYIT, ad))
+        if r is not None:
+            var = True
+            satirlar += r[0]
+            bekleyen += r[1]
+    return (satirlar, bekleyen) if var else None
+
+
+def _degerlendir_dosya(yol):
     if not os.path.exists(yol):
         return None
     with open(yol, encoding="utf-8") as fh:
@@ -75,9 +86,20 @@ def istatistik_guncelle(gun, satirlar):
     return toplam, len(ist["gunler"])
 
 
+def gonderildi_mi(gun):
+    try:
+        with open(ISTATISTIK, encoding="utf-8") as fh:
+            return gun in json.load(fh)["gunler"]
+    except FileNotFoundError:
+        return False
+
+
 def main(gonder=True):
     dun = datetime.now(TR).date() - timedelta(days=1)
     gun = dun.isoformat()
+    if gonder and gonderildi_mi(gun):
+        print("dünün karnesi zaten gönderilmiş")
+        return
     r = degerlendir(gun)
     if r is None:
         print("dünün kaydı yok, karne atlanıyor")

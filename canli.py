@@ -45,7 +45,7 @@ def durum_yukle(gun):
     try:
         with open(durum_yolu(gun), encoding="utf-8") as fh:
             return json.load(fh)
-    except FileNotFoundError:
+    except (FileNotFoundError, ValueError):
         return {"tahminler": [], "bildirilen_sonuclar": []}
 
 
@@ -65,7 +65,8 @@ def git_kaydet(mesaj):
             return
         subprocess.run(["git", "commit", "-qm", mesaj], check=True)
         for _ in range(3):
-            subprocess.run(["git", "pull", "-q", "--rebase"], check=False)
+            if subprocess.run(["git", "pull", "-q", "--rebase", "-X", "theirs"]).returncode != 0:
+                subprocess.run(["git", "rebase", "--abort"], check=False)
             if subprocess.run(["git", "push", "-q"]).returncode == 0:
                 return
             time.sleep(5)
@@ -75,21 +76,25 @@ def git_kaydet(mesaj):
 
 # ---------------------------------------------------------------- maçlar
 def takip_edilecek_maclar():
-    """Bugünün ve dünün sabah kayıtlarındaki maçlar (gol beklentileriyle)."""
+    """Bugünün ve dünün kayıtlarındaki maçlar: sabah futbol + komutla istenen sporlar."""
     bugun = datetime.now(TR).date()
     maclar = {}
     for g in (bugun - timedelta(days=1), bugun):
-        yol = os.path.join(KAYIT, f"{g.isoformat()}.json")
-        if not os.path.exists(yol):
-            continue
-        with open(yol, encoding="utf-8") as fh:
-            k = json.load(fh)
-        sec = set(k["secilen"])
-        for m in k["tum"]:
-            m["sabah_secimi"] = m["id"] in sec
-            if not m.get("lig_kodu"):
-                m["lig_kodu"] = _lig_kodu(m["lig"])
-            maclar[m["id"]] = m
+        for ad in (f"{g.isoformat()}.json", f"komut_{g.isoformat()}.json"):
+            yol = os.path.join(KAYIT, ad)
+            if not os.path.exists(yol):
+                continue
+            try:
+                with open(yol, encoding="utf-8") as fh:
+                    k = json.load(fh)
+            except ValueError:
+                continue
+            sec = set(k["secilen"])
+            for m in k["tum"]:
+                m["sabah_secimi"] = m["id"] in sec
+                if not m.get("lig_kodu"):
+                    m["lig_kodu"] = _lig_kodu(m["lig"])
+                maclar[m["id"]] = m
     return list(maclar.values())
 
 
@@ -273,15 +278,76 @@ def kontrol(durum, dun_durum=None):
 
 # ---------------------------------------------------------------- komutlar
 YARDIM = ("🤖 <b>Analizlia komutları</b>\n"
-          "/bugun – günün seçimlerini tekrar gönder\n"
+          "/bugun – günün futbol seçimlerini tekrar gönder\n"
+          "/basketbol – NBA + Euroleague tahminleri (önümüzdeki 24 saat)\n"
+          "/buzhokeyi – NHL tahminleri (uzatmalar dahil)\n"
+          "/tenis – aktif ATP/WTA turnuvalarının tahminleri\n"
           "/canli – şu an takip edilen maçlar ve açık canlı tahminler\n"
           "/yardim – bu liste")
+
+
+SPOR_KOMUT = {"/basketbol": "basketbol", "/buzhokeyi": "hokey", "/hokey": "hokey",
+              "/tenis": "tenis"}
+SPOR_BASLIK = {"basketbol": "BASKETBOL", "hokey": "BUZ HOKEYİ", "tenis": "TENİS"}
+SPOR_AD = {"basketbol": "basketbol", "hokey": "buz hokeyi", "tenis": "tenis"}
+ONBELLEK_SAAT = 2  # aynı spor 2 saat içinde tekrar istenirse oran hakkı harcanmaz
+
+
+def komut_yolu(gun):
+    return os.path.join(KAYIT, f"komut_{gun}.json")
+
+
+def spor_tahmini(spor):
+    """Komutla istenen spor tahminleri: oranları çek, analiz et, kaydet, gönder."""
+    gun = datetime.now(TR).date().isoformat()
+    yol = komut_yolu(gun)
+    try:
+        with open(yol, encoding="utf-8") as fh:
+            k = json.load(fh)
+    except (FileNotFoundError, ValueError):
+        k = {"tum": [], "secilen": [], "cekilis": {}}
+    simd = simdi()
+    son = k["cekilis"].get(spor)
+    if not son or simd - zaman(son) > timedelta(hours=ONBELLEK_SAAT):
+        telegram.mesaj(f"⏳ {SPOR_AD[spor].capitalize()} oranları alınıyor…")
+        os.environ.setdefault("ODDS_API_KEY", "-")
+        import veri
+        from secim import analiz
+        yeni = [analiz(m) for m in veri.diger_maclar(24, spor=spor)]
+        eski = {m["id"]: m for m in k["tum"]}
+        for m in yeni:
+            if eski.get(m["id"], {}).get("sonuc_durum"):
+                continue
+            eski[m["id"]] = m
+        k["tum"] = list(eski.values())
+        k["secilen"] = sorted({m["id"] for m in k["tum"] if m.get("guven")})
+        k["cekilis"][spor] = simd.isoformat()
+        os.makedirs(KAYIT, exist_ok=True)
+        with open(yol, "w", encoding="utf-8") as fh:
+            json.dump(k, fh, ensure_ascii=False, indent=1)
+        git_kaydet(f"Komut tahminleri {gun} ({spor})")
+    sec = [m for m in k["tum"] if m.get("spor") == spor and m.get("guven")
+           and zaman(m["baslama"]) > simd]
+    sec.sort(key=lambda s: (s["guven"] != "GÜÇLÜ", s["baslama"]))
+    if not sec:
+        telegram.mesaj(f"Önümüzdeki 24 saatte {SPOR_AD[spor]} için %60 üstü tahmin yok."
+                       + (" Şu an aktif tenis turnuvası yok." if spor == "tenis" else ""))
+        return
+    guclu = sum(s["guven"] == "GÜÇLÜ" for s in sec)
+    for i in range(0, len(sec), 12):
+        son_parca = i + 12 >= len(sec)
+        telegram.gorsel(kart.ciz(sec[i:i + 12], f"{SPOR_BASLIK[spor]} · TAHMİNLER"),
+                        f"🟢 Güçlü: {guclu}   🟠 Orta: {len(sec) - guclu}\n"
+                        f"<i>Sonuçları sabahki karnede göreceksin. Bahis tavsiyesi değildir.</i>"
+                        if son_parca else "")
 
 
 def komut(metin, durum):
     k = metin.strip().split()[0].lower().split("@")[0]
     if k in ("/start", "/yardim", "/help"):
         telegram.mesaj(YARDIM)
+    elif k in SPOR_KOMUT:
+        spor_tahmini(SPOR_KOMUT[k])
     elif k == "/bugun":
         gun = datetime.now(TR).date().isoformat()
         yol = os.path.join(KAYIT, f"{gun}.json")
@@ -292,7 +358,7 @@ def komut(metin, durum):
             k = json.load(fh)
         sec = [m for m in k["tum"] if m["id"] in set(k["secilen"])]
         sec.sort(key=lambda s: (s["guven"] != "GÜÇLÜ", s["baslama"]))
-        adlar = {"futbol": "FUTBOL", "basketbol": "BASKETBOL", "hokey": "BUZ HOKEYİ", "tenis": "TENİS"}
+        adlar = {"futbol": "FUTBOL"}
         for sp, ad in adlar.items():
             grup = [x for x in sec if x.get("spor", "futbol") == sp]
             if not grup and sp != "futbol":
@@ -344,10 +410,34 @@ def komutlari_dinle(sure, durum, ofset):
     return ofset
 
 
+SABAH_SAAT = (9, 30)
+
+
+def sabah_rutini():
+    """09:30'dan sonra bugünün mesajı gitmediyse: önce dünün karnesi, sonra günün seçimleri."""
+    s = datetime.now(TR)
+    if (s.hour, s.minute) < SABAH_SAAT or not os.environ.get("ODDS_API_KEY"):
+        return
+    import sabah
+    import karne
+    if sabah.bugun_gonderildi_mi():
+        return
+    try:
+        karne.main()
+    except Exception as e:
+        print("karne hatası:", e, file=sys.stderr)
+    sabah.main()
+    git_kaydet(f"Seçimler {s.date().isoformat()}")
+
+
 def main():
     basla = time.time()
     ofset = None
     while time.time() - basla < SURE:
+        try:
+            sabah_rutini()
+        except Exception as e:
+            print("sabah rutini hatası:", e, file=sys.stderr)
         gun = datetime.now(TR).date().isoformat()
         dun = (datetime.now(TR).date() - timedelta(days=1)).isoformat()
         durum, d2 = durum_yukle(gun), durum_yukle(dun)
@@ -360,7 +450,11 @@ def main():
                 git_kaydet(f"Canlı takip {gun}")
         except Exception as e:
             print("kontrol hatası:", e, file=sys.stderr)
-        ofset = komutlari_dinle(ARALIK, durum, ofset)
+        try:
+            ofset = komutlari_dinle(ARALIK, durum, ofset)
+        except Exception as e:
+            print("dinleme hatası:", e, file=sys.stderr)
+            time.sleep(30)
 
 
 if __name__ == "__main__":

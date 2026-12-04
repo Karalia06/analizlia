@@ -2,7 +2,9 @@ name: Sabah mesajı
 
 on:
   schedule:
-    - cron: "30 6 * * *"   # 06:30 UTC = 09:30 Türkiye
+    # Asıl gönderim 09:30'da canlı takip görevinden yapılır.
+    # Bu yedek: 10:41'de çalışır, mesaj zaten gittiyse hiçbir şey yapmaz.
+    - cron: "41 7 * * *"
   workflow_dispatch: {}     # elle çalıştırma düğmesi
   push:
     paths: ["tetikle.txt"]  # bu dosya değişince de çalışır (uzaktan deneme için)
@@ -25,6 +27,7 @@ jobs:
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
         run: python karne.py
       - name: Günün seçimlerini gönder
         env:

@@ -164,12 +164,13 @@ def _tenis_turnuvalari():
     return {x["key"]: (x["title"], "tenis") for x in t}
 
 
-def diger_maclar(saat=24):
+def diger_maclar(saat=24, spor=None):
     """Basketbol, hokey ve tenis maçları (iki sonuçlu: kim kazanır)."""
     simdi = datetime.now(timezone.utc)
     bitis = simdi + timedelta(hours=saat)
-    ligler = dict(DIGER_LIGLER)
-    ligler.update(_tenis_turnuvalari())
+    ligler = {k: v for k, v in DIGER_LIGLER.items() if spor in (None, v[1])}
+    if spor in (None, "tenis"):
+        ligler.update(_tenis_turnuvalari())
     maclar, harcanan = [], 0
     for lig, (lig_adi, spor) in ligler.items():
         if harcanan + 1 > DIGER_BUTCE:

@@ -15,12 +15,17 @@ KAYIT = os.path.join(os.path.dirname(__file__), "kayitlar")
 KART_BASINA = 12  # bir görselde en fazla kaç maç
 
 
+def bugun_gonderildi_mi():
+    gun = datetime.now(TR).strftime("%Y-%m-%d")
+    return os.path.exists(os.path.join(KAYIT, f"{gun}.json"))
+
+
 def main(gonder=True):
+    if gonder and bugun_gonderildi_mi():
+        print("bugünün seçimleri zaten gönderilmiş")
+        return []
+    # Otomatik sadece futbol; diğer sporlar Telegram komutuyla (/basketbol, /buzhokeyi, /tenis)
     maclar = veri.gunun_maclari(24)
-    try:
-        maclar += veri.diger_maclar(24)
-    except Exception as e:
-        print("diğer sporlar alınamadı:", e, file=sys.stderr)
     sonuclar = []
     for m in maclar:
         try:
