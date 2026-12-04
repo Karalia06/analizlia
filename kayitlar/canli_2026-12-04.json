@@ -134,6 +134,22 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-04T13:20:34.359908+00:00"
+  },
+  {
+   "anahtar": "74b65cf63e1898644fa9e4f80b752562#1",
+   "mac_id": "74b65cf63e1898644fa9e4f80b752562",
+   "ev": "Neom",
+   "dep": "Al-Kholood",
+   "dakika": 69,
+   "skor": "1-3",
+   "metin": "Al-Kholood kazanır",
+   "ihtimal": 0.92,
+   "kural": [
+    "kazanir",
+    "dep"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-04T14:09:21.800353+00:00"
   }
  ],
  "bildirilen_sonuclar": [
