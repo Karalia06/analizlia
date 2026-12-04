@@ -43,6 +43,24 @@
     "3,5 Alt": 0.5983,
     "Çifte Şans 1-X": 0.7452,
     "Çifte Şans X-2": 0.4872
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    1,
+    0
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Al-Shabab",
+    "dep": "Al-Ettifaq",
+    "secim": "KG Var",
+    "secim_metin": null,
+    "spor": "futbol",
+    "lig": "Suudi Arabistan Pro Lig",
+    "guven": "ORTA",
+    "ihtimal": 0.626,
+    "skor": "1-0",
+    "tuttu": false
    }
   },
   {
@@ -131,6 +149,24 @@
     "3,5 Alt": 0.4796,
     "Çifte Şans 1-X": 0.9399,
     "Çifte Şans X-2": 0.1793
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    3,
+    0
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Al-Hilal",
+    "dep": "Diriyah Club",
+    "secim": "MS 1",
+    "secim_metin": null,
+    "spor": "futbol",
+    "lig": "Suudi Arabistan Pro Lig",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.8211,
+    "skor": "3-0",
+    "tuttu": true
    }
   },
   {
@@ -175,6 +211,24 @@
     "3,5 Alt": 0.5589,
     "Çifte Şans 1-X": 0.2254,
     "Çifte Şans X-2": 0.922
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    1,
+    8
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Atlético Paso",
+    "dep": "Sevilla",
+    "secim": "MS 2",
+    "secim_metin": null,
+    "spor": "futbol",
+    "lig": "İspanya Kral Kupası",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.7763,
+    "skor": "1-8",
+    "tuttu": true
    }
   },
   {
@@ -219,6 +273,24 @@
     "3,5 Alt": 0.7017,
     "Çifte Şans 1-X": 0.3885,
     "Çifte Şans X-2": 0.84
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    1,
+    0
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Cádiz CF",
+    "dep": "Getafe",
+    "secim": "MS 2",
+    "secim_metin": null,
+    "spor": "futbol",
+    "lig": "İspanya Kral Kupası",
+    "guven": "ORTA",
+    "ihtimal": 0.6091,
+    "skor": "1-0",
+    "tuttu": false
    }
   },
   {
@@ -263,6 +335,24 @@
     "3,5 Alt": 0.7095,
     "Çifte Şans 1-X": 0.381,
     "Çifte Şans X-2": 0.8467
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    1,
+    0
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Real Ávila",
+    "dep": "Getafe",
+    "secim": "MS 2",
+    "secim_metin": null,
+    "spor": "futbol",
+    "lig": "İspanya Kral Kupası",
+    "guven": "ORTA",
+    "ihtimal": 0.6203,
+    "skor": "1-0",
+    "tuttu": false
    }
   },
   {
@@ -395,6 +485,24 @@
     "3,5 Alt": 0.6227,
     "Çifte Şans 1-X": 0.3322,
     "Çifte Şans X-2": 0.8649
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    0,
+    3
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "SD Amorebieta",
+    "dep": "CA Osasuna",
+    "secim": "MS 2",
+    "secim_metin": null,
+    "spor": "futbol",
+    "lig": "İspanya Kral Kupası",
+    "guven": "ORTA",
+    "ihtimal": 0.6684,
+    "skor": "0-3",
+    "tuttu": true
    }
   },
   {
@@ -527,6 +635,24 @@
     "3,5 Alt": 0.6004,
     "Çifte Şans 1-X": 0.9097,
     "Çifte Şans X-2": 0.255
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    2,
+    1
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Juventus",
+    "dep": "Sassuolo",
+    "secim": "MS 1",
+    "secim_metin": null,
+    "spor": "futbol",
+    "lig": "İtalya Kupası",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.7454,
+    "skor": "2-1",
+    "tuttu": true
    }
   }
  ],
