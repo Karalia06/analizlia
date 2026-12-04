@@ -169,6 +169,22 @@
    "sonuc": true,
    "zaman": "2026-12-04T14:24:41.531171+00:00",
    "bitis_skor": "2-2"
+  },
+  {
+   "anahtar": "31960ea09a441400013b9d62ee3d7925#0",
+   "mac_id": "31960ea09a441400013b9d62ee3d7925",
+   "ev": "Al-Ahli",
+   "dep": "Al-Faisaly KSA FC",
+   "dakika": 25,
+   "skor": "2-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.925,
+   "kural": [
+    "gol",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-04T15:40:59.307779+00:00"
   }
  ],
  "bildirilen_sonuclar": [
