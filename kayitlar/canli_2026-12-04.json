@@ -171,20 +171,20 @@
    "bitis_skor": "2-2"
   },
   {
-   "anahtar": "31960ea09a441400013b9d62ee3d7925#0",
+   "anahtar": "31960ea09a441400013b9d62ee3d7925#1",
    "mac_id": "31960ea09a441400013b9d62ee3d7925",
    "ev": "Al-Ahli",
    "dep": "Al-Faisaly KSA FC",
-   "dakika": 25,
+   "dakika": 74,
    "skor": "2-0",
-   "metin": "Kalan sürede gol olur",
-   "ihtimal": 0.925,
+   "metin": "3,5 Alt (en fazla 1 gol daha)",
+   "ihtimal": 0.817,
    "kural": [
-    "gol",
+    "alt",
     3
    ],
    "sonuc": null,
-   "zaman": "2026-12-04T15:40:59.307779+00:00"
+   "zaman": "2026-12-04T16:51:33.775864+00:00"
   }
  ],
  "bildirilen_sonuclar": [
