@@ -286,6 +286,38 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-04T18:57:32.350074+00:00"
+  },
+  {
+   "anahtar": "d133fa5b326e55af1529ff6a397b5e76#1",
+   "mac_id": "d133fa5b326e55af1529ff6a397b5e76",
+   "ev": "Al-Nassr",
+   "dep": "Al-Qadsiah",
+   "dakika": 73,
+   "skor": "1-0",
+   "metin": "2,5 Alt (en fazla 1 gol daha)",
+   "ihtimal": 0.787,
+   "kural": [
+    "alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-04T19:00:39.461374+00:00"
+  },
+  {
+   "anahtar": "786d9976fcd7fbf2b68f66b4e252766d#1",
+   "mac_id": "786d9976fcd7fbf2b68f66b4e252766d",
+   "ev": "FC Energie Cottbus",
+   "dep": "VfL Osnabrück",
+   "dakika": 67,
+   "skor": "2-1",
+   "metin": "4,5 Alt (en fazla 1 gol daha)",
+   "ihtimal": 0.797,
+   "kural": [
+    "alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-04T19:00:39.461374+00:00"
   }
  ],
  "bildirilen_sonuclar": [
