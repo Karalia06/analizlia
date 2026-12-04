@@ -437,6 +437,22 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-04T19:56:16.850988+00:00"
+  },
+  {
+   "anahtar": "718e58b174c7879c387377c058c4e327#0",
+   "mac_id": "718e58b174c7879c387377c058c4e327",
+   "ev": "Wimborne Town FC",
+   "dep": "Bradford City",
+   "dakika": 29,
+   "skor": "0-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.926,
+   "kural": [
+    "gol",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-04T19:59:25.640228+00:00"
   }
  ],
  "bildirilen_sonuclar": [
