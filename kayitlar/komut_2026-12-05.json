@@ -1,0 +1,68 @@
+{
+ "tum": [
+  {
+   "id": "9a5909940102f54ed4492ad19236373b",
+   "ev": "Atlanta Hawks",
+   "dep": "Philadelphia 76ers",
+   "baslama": "2026-12-05T00:10:00Z",
+   "p": [
+    0.49108302996042835,
+    0.5089169700395717
+   ],
+   "pay": 0.00787001777100782,
+   "en_iyi_oran": {
+    "MS 1": 2.02,
+    "MS 2": 1.96
+   },
+   "buro_sayisi": 22,
+   "spor": "basketbol",
+   "lig": "NBA",
+   "lig_kodu": "basketball_nba",
+   "secim": "MS 2",
+   "secim_metin": "Philadelphia 76ers kazanır",
+   "ihtimal": 0.5089,
+   "en_dusuk_oran": 1.97,
+   "piyasa_oran": 1.96,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.4911,
+    "MS 2": 0.5089
+   }
+  },
+  {
+   "id": "efc7c7c4a8de1f77ebb8ecd5d7282038",
+   "ev": "Dallas Mavericks",
+   "dep": "San Antonio Spurs",
+   "baslama": "2026-12-05T02:40:00Z",
+   "p": [
+    0.2512909378798397,
+    0.7487090621201604
+   ],
+   "pay": 0.008289955658376646,
+   "en_iyi_oran": {
+    "MS 1": 3.9,
+    "MS 2": 1.33
+   },
+   "buro_sayisi": 22,
+   "spor": "basketbol",
+   "lig": "NBA",
+   "lig_kodu": "basketball_nba",
+   "secim": "MS 2",
+   "secim_metin": "San Antonio Spurs kazanır",
+   "ihtimal": 0.7487,
+   "en_dusuk_oran": 1.34,
+   "piyasa_oran": 1.33,
+   "guven": "GÜÇLÜ",
+   "pazarlar": {
+    "MS 1": 0.2513,
+    "MS 2": 0.7487
+   }
+  }
+ ],
+ "secilen": [
+  "efc7c7c4a8de1f77ebb8ecd5d7282038"
+ ],
+ "cekilis": {
+  "basketbol": "2026-12-04T22:02:02.666142+00:00"
+ }
+}
