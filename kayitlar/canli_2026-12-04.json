@@ -616,8 +616,9 @@
     "gol",
     2
    ],
-   "sonuc": null,
-   "zaman": "2026-12-04T20:27:26.643154+00:00"
+   "sonuc": true,
+   "zaman": "2026-12-04T20:27:26.643154+00:00",
+   "bitis_skor": "1-1"
   },
   {
    "anahtar": "718e58b174c7879c387377c058c4e327#1",
@@ -634,6 +635,22 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-04T20:42:56.446056+00:00"
+  },
+  {
+   "anahtar": "4535d59d6670cc8342d5e6b40ce76fb4#1",
+   "mac_id": "4535d59d6670cc8342d5e6b40ce76fb4",
+   "ev": "Bayern Munich",
+   "dep": "SC Paderborn",
+   "dakika": 57,
+   "skor": "1-0",
+   "metin": "Bayern Munich kazanır",
+   "ihtimal": 0.912,
+   "kural": [
+    "kazanir",
+    "ev"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-04T20:46:04.234610+00:00"
   }
  ],
  "bildirilen_sonuclar": [
