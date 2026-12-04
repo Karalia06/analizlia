@@ -183,13 +183,15 @@
     "alt",
     3
    ],
-   "sonuc": null,
-   "zaman": "2026-12-04T16:51:33.775864+00:00"
+   "sonuc": true,
+   "zaman": "2026-12-04T16:51:33.775864+00:00",
+   "bitis_skor": "2-1"
   }
  ],
  "bildirilen_sonuclar": [
   "028b7319a04e5cdba2c60b3f2e89a1b2",
   "55c3ffdacebbb1e48ce4100e4251579a",
-  "45622786ca375d98de11e12e76769b21"
+  "45622786ca375d98de11e12e76769b21",
+  "31960ea09a441400013b9d62ee3d7925"
  ]
 }
