@@ -274,24 +274,7 @@
     "Çifte Şans 1-X": 0.3885,
     "Çifte Şans X-2": 0.84
    },
-   "sonuc_durum": "bitti",
-   "skor": [
-    1,
-    0
-   ],
-   "tuttu": false,
-   "_satir": {
-    "ev": "Cádiz CF",
-    "dep": "Getafe",
-    "secim": "MS 2",
-    "secim_metin": null,
-    "spor": "futbol",
-    "lig": "İspanya Kral Kupası",
-    "guven": "ORTA",
-    "ihtimal": 0.6091,
-    "skor": "1-0",
-    "tuttu": false
-   }
+   "sonuc_durum": "iptal"
   },
   {
    "id": "ee2694d85c3e4d110f15ae68cb0a2c18",

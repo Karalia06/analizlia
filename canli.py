@@ -123,7 +123,10 @@ def espn_olayi(m):
         c = o["competitions"][0]["competitors"]
         ev = next(x for x in c if x["homeAway"] == "home")["team"]["displayName"]
         dep = next(x for x in c if x["homeAway"] == "away")["team"]["displayName"]
-        p = sonuc.benzerlik(m["ev"], ev) + sonuc.benzerlik(m["dep"], dep)
+        b1, b2 = sonuc.benzerlik(m["ev"], ev), sonuc.benzerlik(m["dep"], dep)
+        if min(b1, b2) < 0.55:  # iki takımın adı da tutmalı
+            continue
+        p = b1 + b2
         if p > puan:
             en_iyi, puan = o, p
     return en_iyi if puan >= 1.3 else None

@@ -174,7 +174,10 @@ def sonucu_bul(mac, odds_api=False):
         c = o["competitions"][0]["competitors"]
         ev = next(x for x in c if x["homeAway"] == "home")["team"]["displayName"]
         dep = next(x for x in c if x["homeAway"] == "away")["team"]["displayName"]
-        p = benzerlik(mac["ev"], ev) + benzerlik(mac["dep"], dep)
+        b1, b2 = benzerlik(mac["ev"], ev), benzerlik(mac["dep"], dep)
+        if min(b1, b2) < 0.55:  # iki takımın adı da tutmalı
+            continue
+        p = b1 + b2
         if abs((ot - bas).total_seconds()) <= 900:
             p += 0.3
         if p > puan:
