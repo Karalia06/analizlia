@@ -601,6 +601,22 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-04T20:24:17.515807+00:00"
+  },
+  {
+   "anahtar": "ae879dadcd548f1a496b6751b4d85bff#0",
+   "mac_id": "ae879dadcd548f1a496b6751b4d85bff",
+   "ev": "Alavés",
+   "dep": "Espanyol",
+   "dakika": 27,
+   "skor": "1-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.813,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-04T20:27:26.643154+00:00"
   }
  ],
  "bildirilen_sonuclar": [
