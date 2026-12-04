@@ -101,6 +101,22 @@
    "sonuc": true,
    "zaman": "2026-12-03T21:28:55.326019+00:00",
    "bitis_skor": "0-3"
+  },
+  {
+   "anahtar": "74b65cf63e1898644fa9e4f80b752562#0",
+   "mac_id": "74b65cf63e1898644fa9e4f80b752562",
+   "ev": "Neom",
+   "dep": "Al-Kholood",
+   "dakika": 25,
+   "skor": "0-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.881,
+   "kural": [
+    "gol",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-04T13:05:14.899186+00:00"
   }
  ],
  "bildirilen_sonuclar": [
