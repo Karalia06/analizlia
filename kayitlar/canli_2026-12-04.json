@@ -504,6 +504,38 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-04T20:11:48.079843+00:00"
+  },
+  {
+   "anahtar": "97ee81eed3e7940af47b6c7947eeb7fd#1",
+   "mac_id": "97ee81eed3e7940af47b6c7947eeb7fd",
+   "ev": "Boulogne",
+   "dep": "Pau FC",
+   "dakika": 62,
+   "skor": "3-3",
+   "metin": "7,5 Alt (en fazla 1 gol daha)",
+   "ihtimal": 0.799,
+   "kural": [
+    "alt",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-04T20:21:09.829057+00:00"
+  },
+  {
+   "anahtar": "02614cd8dbd1e71c5f039b94114b6c94#1",
+   "mac_id": "02614cd8dbd1e71c5f039b94114b6c94",
+   "ev": "Grenoble",
+   "dep": "Guingamp",
+   "dakika": 62,
+   "skor": "1-2",
+   "metin": "Guingamp kazanır",
+   "ihtimal": 0.789,
+   "kural": [
+    "kazanir",
+    "dep"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-04T20:21:09.829057+00:00"
   }
  ],
  "bildirilen_sonuclar": [
