@@ -118,6 +118,22 @@
    "sonuc": true,
    "zaman": "2026-12-04T13:05:14.899186+00:00",
    "bitis_skor": "0-1"
+  },
+  {
+   "anahtar": "45622786ca375d98de11e12e76769b21#0",
+   "mac_id": "45622786ca375d98de11e12e76769b21",
+   "ev": "Al-Khaleej",
+   "dep": "Al-Ittihad",
+   "dakika": 25,
+   "skor": "1-1",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.912,
+   "kural": [
+    "gol",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-04T13:20:34.359908+00:00"
   }
  ],
  "bildirilen_sonuclar": [
