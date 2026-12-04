@@ -47,8 +47,9 @@
     "alt",
     3
    ],
-   "sonuc": null,
-   "zaman": "2026-12-04T21:26:28.784397+00:00"
+   "sonuc": false,
+   "zaman": "2026-12-04T21:26:28.784397+00:00",
+   "bitis_skor": "2-2"
   }
  ],
  "bildirilen_sonuclar": [
