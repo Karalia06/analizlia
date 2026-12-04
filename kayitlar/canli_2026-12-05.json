@@ -15,6 +15,22 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-04T21:07:50.214800+00:00"
+  },
+  {
+   "anahtar": "f7232202281c37772778e62550f1061e#1",
+   "mac_id": "f7232202281c37772778e62550f1061e",
+   "ev": "Wycombe Wanderers",
+   "dep": "Milton Keynes Dons",
+   "dakika": 71,
+   "skor": "0-1",
+   "metin": "2,5 Alt (en fazla 1 gol daha)",
+   "ihtimal": 0.823,
+   "kural": [
+    "alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-04T21:14:02.551965+00:00"
   }
  ],
  "bildirilen_sonuclar": []
