@@ -166,12 +166,14 @@
     "alt",
     4
    ],
-   "sonuc": null,
-   "zaman": "2026-12-04T14:24:41.531171+00:00"
+   "sonuc": true,
+   "zaman": "2026-12-04T14:24:41.531171+00:00",
+   "bitis_skor": "2-2"
   }
  ],
  "bildirilen_sonuclar": [
   "028b7319a04e5cdba2c60b3f2e89a1b2",
-  "55c3ffdacebbb1e48ce4100e4251579a"
+  "55c3ffdacebbb1e48ce4100e4251579a",
+  "45622786ca375d98de11e12e76769b21"
  ]
 }
