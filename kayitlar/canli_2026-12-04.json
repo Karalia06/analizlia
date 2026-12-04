@@ -403,8 +403,9 @@
     "gol",
     2
    ],
-   "sonuc": null,
-   "zaman": "2026-12-04T19:25:16.697582+00:00"
+   "sonuc": true,
+   "zaman": "2026-12-04T19:25:16.697582+00:00",
+   "bitis_skor": "1-1"
   },
   {
    "anahtar": "38ba3afe4c16b86b34fa75c30e9702df#0",
@@ -453,6 +454,54 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-04T19:59:25.640228+00:00"
+  },
+  {
+   "anahtar": "7a3763ed676aa657abff78f841bb851c#0",
+   "mac_id": "7a3763ed676aa657abff78f841bb851c",
+   "ev": "Bologna",
+   "dep": "AS Roma",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.856,
+   "kural": [
+    "gol",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-04T20:11:48.079843+00:00"
+  },
+  {
+   "anahtar": "2d7a5b011f0c4376e6b5ecf66eb23c38#0",
+   "mac_id": "2d7a5b011f0c4376e6b5ecf66eb23c38",
+   "ev": "Toulouse",
+   "dep": "Paris Saint Germain",
+   "dakika": 26,
+   "skor": "0-1",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.928,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-04T20:11:48.079843+00:00"
+  },
+  {
+   "anahtar": "f7232202281c37772778e62550f1061e#0",
+   "mac_id": "f7232202281c37772778e62550f1061e",
+   "ev": "Wycombe Wanderers",
+   "dep": "Milton Keynes Dons",
+   "dakika": 26,
+   "skor": "0-1",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.888,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-04T20:11:48.079843+00:00"
   }
  ],
  "bildirilen_sonuclar": [
