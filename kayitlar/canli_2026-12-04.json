@@ -538,8 +538,9 @@
     "kazanir",
     "dep"
    ],
-   "sonuc": null,
-   "zaman": "2026-12-04T20:21:09.829057+00:00"
+   "sonuc": true,
+   "zaman": "2026-12-04T20:21:09.829057+00:00",
+   "bitis_skor": "1-2"
   },
   {
    "anahtar": "950dd1c38709b8c75bc4071a376daf2e#1",
@@ -554,8 +555,9 @@
     "kazanir",
     "ev"
    ],
-   "sonuc": null,
-   "zaman": "2026-12-04T20:24:17.515807+00:00"
+   "sonuc": false,
+   "zaman": "2026-12-04T20:24:17.515807+00:00",
+   "bitis_skor": "3-3"
   },
   {
    "anahtar": "38ba3afe4c16b86b34fa75c30e9702df#1",
