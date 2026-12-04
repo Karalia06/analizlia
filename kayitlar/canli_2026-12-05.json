@@ -1,0 +1,21 @@
+{
+ "tahminler": [
+  {
+   "anahtar": "7a3763ed676aa657abff78f841bb851c#1",
+   "mac_id": "7a3763ed676aa657abff78f841bb851c",
+   "ev": "Bologna",
+   "dep": "AS Roma",
+   "dakika": 65,
+   "skor": "1-0",
+   "metin": "2,5 Alt (en fazla 1 gol daha)",
+   "ihtimal": 0.794,
+   "kural": [
+    "alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-04T21:07:50.214800+00:00"
+  }
+ ],
+ "bildirilen_sonuclar": []
+}
