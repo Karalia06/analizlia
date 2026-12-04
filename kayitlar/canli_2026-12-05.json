@@ -31,7 +31,26 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-04T21:14:02.551965+00:00"
+  },
+  {
+   "anahtar": "ae879dadcd548f1a496b6751b4d85bff#1",
+   "mac_id": "ae879dadcd548f1a496b6751b4d85bff",
+   "ev": "Alavés",
+   "dep": "Espanyol",
+   "dakika": 62,
+   "skor": "1-1",
+   "metin": "3,5 Alt (en fazla 1 gol daha)",
+   "ihtimal": 0.804,
+   "kural": [
+    "alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-04T21:26:28.784397+00:00"
   }
  ],
- "bildirilen_sonuclar": []
+ "bildirilen_sonuclar": [
+  "4535d59d6670cc8342d5e6b40ce76fb4",
+  "718e58b174c7879c387377c058c4e327"
+ ]
 }
