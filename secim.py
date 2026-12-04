@@ -37,7 +37,9 @@ def analiz(mac):
     pz = pazarlar(skor_tablosu(lh, la))
     # Maç sonucu ihtimalleri doğrudan piyasadan gelsin (model sadece diğer pazarlar için)
     pz["MS 1"], pz["MS X"], pz["MS 2"] = p1, px, p2
-    secim = max(ADAYLAR, key=lambda k: pz[k])
+    # Alt/üst oranı yoksa gol pazarları güvenilir değil (geçmiş test): sadece maç sonucu
+    adaylar = ADAYLAR if mac.get("cizgi") is not None else ["MS 1", "MS 2"]
+    secim = max(adaylar, key=lambda k: pz[k])
     p = pz[secim]
     if p >= GUCLU:
         guven = "GÜÇLÜ"

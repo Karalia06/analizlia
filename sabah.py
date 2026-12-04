@@ -20,8 +20,8 @@ def bugun_gonderildi_mi():
     return os.path.exists(os.path.join(KAYIT, f"{gun}.json"))
 
 
-def main(gonder=True):
-    if gonder and bugun_gonderildi_mi():
+def main(gonder=True, zorla=False):
+    if gonder and not zorla and bugun_gonderildi_mi():
         print("bugünün seçimleri zaten gönderilmiş")
         return []
     # Otomatik sadece futbol; diğer sporlar Telegram komutuyla (/basketbol, /buzhokeyi, /tenis)
@@ -64,4 +64,4 @@ def main(gonder=True):
 
 
 if __name__ == "__main__":
-    main(gonder="--gonderme" not in sys.argv)
+    main(gonder="--gonderme" not in sys.argv, zorla="--zorla" in sys.argv)

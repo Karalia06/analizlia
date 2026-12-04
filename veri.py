@@ -73,34 +73,70 @@ def _iso(t):
     return t.strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
-def gunun_maclari(saat=24):
-    """Önümüzdeki `saat` içindeki maçları oranlarıyla döndürür."""
+# İlk 9 lig "büyük lig" sayılır ve önce alınır (sıra LIGLER'deki gibi)
+BUYUK_LIG_SAYISI = 9
+KOMUT_PAYI = 3        # günlük, komutlar (/basketbol vb.) için ayrılan hak
+KOTA_GUNU = int(os.environ.get("KOTA_YENILENME_GUNU", "3"))  # ücretsiz hak her ay bu gün yenilenir
+
+
+def gunluk_butce():
+    """Kalan hakkı, kota yenilenene kadar kalan günlere eşit böl."""
+    try:
+        _get("/sports")  # ücretsiz; kalan hakkı öğrenmek için
+        kalan = int(kalan_hak)
+    except Exception:
+        return GUNLUK_BUTCE
+    bugun = datetime.now(timezone.utc).date()
+    yenilenme = bugun.replace(day=min(KOTA_GUNU, 28))
+    if yenilenme <= bugun:
+        yil, ay = (bugun.year + 1, 1) if bugun.month == 12 else (bugun.year, bugun.month + 1)
+        yenilenme = yenilenme.replace(year=yil, month=ay)
+    gun = max(1, (yenilenme - bugun).days)
+    return max(6, min(40, kalan // gun - KOMUT_PAYI))
+
+
+def gunun_maclari(saat=24, butce=None):
+    """Önümüzdeki `saat` içindeki maçları oranlarıyla döndürür.
+
+    Hak tasarrufu: 3+ maçı olan ligde maç sonucu + alt/üst (2 hak), az maçlı ligde
+    sadece maç sonucu (1 hak). Önce büyük ligler, sonra en çok maçı olan ligler."""
     simdi = datetime.now(timezone.utc)
     bitis = simdi + timedelta(hours=saat)
-    maclar = []
-    harcanan = 0
-    for lig, lig_adi in LIGLER.items():
-        if harcanan + 2 > GUNLUK_BUTCE:
-            break
-        # events uç noktası ücretsiz: önce o ligde maç var mı bak
+    butce = butce if butce is not None else gunluk_butce()
+    sayilar = {}
+    for lig in LIGLER:  # events ücretsiz
         try:
-            olaylar = _get(f"/sports/{lig}/events",
-                           commenceTimeFrom=_iso(simdi), commenceTimeTo=_iso(bitis))
+            n = len(_get(f"/sports/{lig}/events",
+                         commenceTimeFrom=_iso(simdi), commenceTimeTo=_iso(bitis)))
         except requests.HTTPError:
             continue
-        if not olaylar:
-            continue
-        veri = _get(f"/sports/{lig}/odds", regions="eu", markets="h2h,totals",
-                    oddsFormat="decimal",
+        if n:
+            sayilar[lig] = n
+    sira = list(LIGLER)
+    buyuk = [l for l in sira[:BUYUK_LIG_SAYISI] if l in sayilar]
+    diger = sorted((l for l in sira[BUYUK_LIG_SAYISI:] if l in sayilar),
+                   key=lambda l: (-sayilar[l], sira.index(l)))
+    maclar, harcanan = [], 0
+    for lig in buyuk + diger:
+        pazar = "h2h,totals" if sayilar[lig] >= 3 else "h2h"
+        maliyet = pazar.count(",") + 1
+        if harcanan + maliyet > butce:
+            if harcanan + 1 <= butce:  # sığmıyorsa sadece maç sonucu
+                pazar, maliyet = "h2h", 1
+            else:
+                break
+        veri = _get(f"/sports/{lig}/odds", regions="eu", markets=pazar, oddsFormat="decimal",
                     commenceTimeFrom=_iso(simdi), commenceTimeTo=_iso(bitis))
-        harcanan += 2
+        harcanan += maliyet
         for m in veri:
             mac = _isle(m)
             if mac:
                 mac["spor"] = "futbol"
-                mac["lig"] = lig_adi
+                mac["lig"] = LIGLER[lig]
                 mac["lig_kodu"] = lig
                 maclar.append(mac)
+    print(f"futbol: {len(sayilar)} ligde {sum(sayilar.values())} maç var, "
+          f"bütçe {butce}, harcanan {harcanan}, alınan {len(maclar)} maç")
     maclar.sort(key=lambda m: m["baslama"])
     return maclar
 
