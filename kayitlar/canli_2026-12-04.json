@@ -186,6 +186,22 @@
    "sonuc": true,
    "zaman": "2026-12-04T16:51:33.775864+00:00",
    "bitis_skor": "2-1"
+  },
+  {
+   "anahtar": "1a0b104e0d1de4302de2ed3be2e8f9af#0",
+   "mac_id": "1a0b104e0d1de4302de2ed3be2e8f9af",
+   "ev": "Galatasaray",
+   "dep": "Çaykur Rizespor",
+   "dakika": 25,
+   "skor": "1-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.938,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-04T17:25:22.072670+00:00"
   }
  ],
  "bildirilen_sonuclar": [
