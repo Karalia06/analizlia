@@ -320,6 +320,86 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-04T19:00:39.461374+00:00"
+  },
+  {
+   "anahtar": "950dd1c38709b8c75bc4071a376daf2e#0",
+   "mac_id": "950dd1c38709b8c75bc4071a376daf2e",
+   "ev": "Annecy FC",
+   "dep": "Stade Lavallois",
+   "dakika": 25,
+   "skor": "0-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.87,
+   "kural": [
+    "gol",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-04T19:25:16.697582+00:00"
+  },
+  {
+   "anahtar": "97ee81eed3e7940af47b6c7947eeb7fd#0",
+   "mac_id": "97ee81eed3e7940af47b6c7947eeb7fd",
+   "ev": "Boulogne",
+   "dep": "Pau FC",
+   "dakika": 25,
+   "skor": "1-2",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.827,
+   "kural": [
+    "gol",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-04T19:25:16.697582+00:00"
+  },
+  {
+   "anahtar": "902e266fedcd47fb454a15f1250d99d8#0",
+   "mac_id": "902e266fedcd47fb454a15f1250d99d8",
+   "ev": "Dijon",
+   "dep": "Sochaux",
+   "dakika": 25,
+   "skor": "0-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.884,
+   "kural": [
+    "gol",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-04T19:25:16.697582+00:00"
+  },
+  {
+   "anahtar": "02614cd8dbd1e71c5f039b94114b6c94#0",
+   "mac_id": "02614cd8dbd1e71c5f039b94114b6c94",
+   "ev": "Grenoble",
+   "dep": "Guingamp",
+   "dakika": 25,
+   "skor": "0-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.859,
+   "kural": [
+    "gol",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-04T19:25:16.697582+00:00"
+  },
+  {
+   "anahtar": "e8477741c8df69e929f02cb30543ef51#0",
+   "mac_id": "e8477741c8df69e929f02cb30543ef51",
+   "ev": "Montpellier",
+   "dep": "Nantes",
+   "dakika": 25,
+   "skor": "0-1",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.862,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-04T19:25:16.697582+00:00"
   }
  ],
  "bildirilen_sonuclar": [
