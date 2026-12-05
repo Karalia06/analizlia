@@ -259,3 +259,17 @@ def _isle_iki(m):
         pay = statistics.median(payi_cikar(x)[1] for x in ikili)
     return {"id": m["id"], "ev": ev, "dep": dep, "baslama": m["commence_time"],
             "p": p, "pay": pay, "en_iyi_oran": en_iyi, "buro_sayisi": len(ikili)}
+
+
+def canli_oranlar(lig):
+    """Bir ligde şu an oynanan maçların canlı oranları (2 hak)."""
+    simdi = datetime.now(timezone.utc)
+    veri = _get(f"/sports/{lig}/odds", regions="eu", markets="h2h,totals", oddsFormat="decimal",
+                commenceTimeFrom=_iso(simdi - timedelta(hours=3)), commenceTimeTo=_iso(simdi))
+    out = []
+    for m in veri:
+        mac = _isle(m)
+        if mac:
+            mac.update(spor="futbol", lig=LIGLER.get(lig, lig), lig_kodu=lig)
+            out.append(mac)
+    return out
