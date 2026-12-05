@@ -1307,9 +1307,10 @@
     "kart_alt",
     6
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-05T20:11:46.716200+00:00",
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "0-1"
   },
   {
    "anahtar": "2d7cee4a6e6a6632dd46f252c9e379f2#0",
