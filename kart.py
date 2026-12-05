@@ -227,3 +227,38 @@ def kuponlar(kuponlar, maclar, tarih=None, durumlar=None):
             yy += satir
         y += h + bosluk
     return img
+
+
+def canli_tahminler(liste):
+    """Şu an oynanan maçlardan en güvenilir canlı tahminler: her tahmin ayrı kutuda."""
+    kutu = 96 * S
+    ust = 78 * S
+    H = ust + len(liste) * (kutu + 12 * S) + 14 * S
+    img = Image.new("RGB", (G, H), ARKA)
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((8 * S, 8 * S, G - 8 * S, H - 8 * S), 16 * S, fill=PANEL)
+    d.text((24 * S, 22 * S), "CANLI · EN GÜVENİLİR TAHMİNLER", font=f("Bold", 19), fill=(255, 255, 255))
+    d.text((24 * S, 48 * S), datetime.now(TR).strftime("%H:%M") + " itibarıyla",
+           font=f("Regular", 13), fill=(170, 176, 188))
+    x0, x1 = 18 * S, G - 18 * S
+    y = ust
+    for t in liste:
+        d.rounded_rectangle((x0, y, x1, y + kutu), 12 * S, fill=KART)
+        d.text((x0 + 16 * S, y + 10 * S), f"{t['dk']}′ · {t['lig']}", font=f("Regular", 12), fill=GRI)
+        isim = f"{t['ev']}  {t['skor']}  {t['dep']}"
+        fi = f("Bold", 15)
+        if d.textlength(isim, font=fi) > 380 * S:
+            while d.textlength(isim + "…", font=fi) > 380 * S and len(isim) > 10:
+                isim = isim[:-1]
+            isim = isim.rstrip() + "…"
+        d.text((x0 + 16 * S, y + 28 * S), isim, font=fi, fill=YAZI)
+        d.text((x0 + 16 * S, y + 50 * S), t["metin"], font=f("SemiBold", 13), fill=YESIL)
+        p = f"%{t['ihtimal'] * 100:.0f}"
+        fp = f("Bold", 22)
+        d.text((x1 - 16 * S - d.textlength(p, font=fp), y + 22 * S), p, font=fp, fill=YESIL)
+        cy = y + 74 * S
+        d.rounded_rectangle((x0 + 16 * S, cy, x1 - 16 * S, cy + 8 * S), 4 * S, fill=(232, 236, 240))
+        dolu = x0 + 16 * S + int((x1 - x0 - 32 * S) * t["ihtimal"])
+        d.rounded_rectangle((x0 + 16 * S, cy, dolu, cy + 8 * S), 4 * S, fill=YESIL)
+        y += kutu + 12 * S
+    return img

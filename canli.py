@@ -170,7 +170,7 @@ def lider_kazanir(lh, la, fark):
     return p
 
 
-def adaylar(m, dk, ev, dep):
+def adaylar(m, dk, ev, dep, alt=None, ust=None):
     r = kalan_oran(dk)
     lh, la = m["lh"] * r, m["la"] * r
     top = ev + dep
@@ -182,7 +182,9 @@ def adaylar(m, dk, ev, dep):
         lider = m["ev"] if ev > dep else m["dep"]
         p = lider_kazanir(lh, la, ev - dep) if ev > dep else lider_kazanir(la, lh, dep - ev)
         c.append((f"{lider} kazanır", p, ("kazanir", "ev" if ev > dep else "dep")))
-    return [x for x in c if ESIK_ALT <= x[1] <= ESIK_UST]
+    alt = ESIK_ALT if alt is None else alt
+    ust = ESIK_UST if ust is None else ust
+    return [x for x in c if alt <= x[1] <= ust]
 
 
 def tahmin_sonucu(t, ad, ev, dep):
@@ -325,6 +327,7 @@ YARDIM = ("🤖 <b>Analizlia komutları</b>\n"
           "/basketbol – NBA + Euroleague tahminleri (önümüzdeki 24 saat)\n"
           "/buzhokeyi – NHL tahminleri (uzatmalar dahil)\n"
           "/tenis – aktif ATP/WTA turnuvalarının tahminleri\n"
+          "/canlitahmin – şu an oynanan maçlardan en güvenilir canlı tahminler\n"
           "/canli – şu an takip edilen maçlar ve açık canlı tahminler\n"
           "/yardim – bu liste")
 
@@ -385,6 +388,59 @@ def spor_tahmini(spor):
                         if son_parca else "")
 
 
+KOMUT_ALT, KOMUT_UST, KOMUT_EN_FAZLA = 0.70, 0.95, 6
+
+
+def canli_tahmin_komutu(durum):
+    """Şu an oynanan maçların her biri için en güvenilir tahmini bul, en iyilerini gönder."""
+    simd = simdi()
+    gun = datetime.now(TR).date().isoformat()
+    sonuc._onbellek.clear()
+    liste = []
+    for m in takip_edilecek_maclar():
+        if m.get("spor", "futbol") != "futbol" or "lh" not in m:
+            continue
+        bas = zaman(m["baslama"])
+        if not (bas <= simd <= bas + timedelta(hours=2, minutes=30)):
+            continue
+        o = espn_olayi(m)
+        if not o:
+            continue
+        ad, dk, ev, dep = canli_durum(o)
+        if ad == "STATUS_HALFTIME":
+            dk = 45
+        elif ad not in ("STATUS_FIRST_HALF", "STATUS_SECOND_HALF") or dk > 85:
+            continue
+        c = adaylar(m, dk, ev, dep, KOMUT_ALT, KOMUT_UST)
+        if c:
+            metin, p, kural = max(c, key=lambda x: x[1])
+            liste.append((p, m, dk, ev, dep, metin, kural))
+    if not liste:
+        telegram.mesaj("Şu an takip edilen maçlarda %70 üstü canlı tahmin yok. "
+                       "(Sadece sabah analiz edilen maçlar takip ediliyor.)")
+        return
+    liste.sort(key=lambda x: -x[0])
+    liste = liste[:KOMUT_EN_FAZLA]
+    yeni = False
+    for p, m, dk, ev, dep, metin, kural in liste:
+        if any(t["mac_id"] == m["id"] and t["metin"] == metin and t.get("sonuc") is None
+               for t in durum["tahminler"]):
+            continue  # aynı tahmin zaten takipte
+        durum["tahminler"].append({
+            "anahtar": f"{m['id']}#k{dk}", "mac_id": m["id"], "ev": m["ev"], "dep": m["dep"],
+            "dakika": dk, "skor": f"{ev}-{dep}", "metin": metin, "ihtimal": round(p, 3),
+            "kural": list(kural), "sonuc": None, "zaman": simd.isoformat(), "kaynak": "komut"})
+        yeni = True
+    telegram.gorsel(kart.canli_tahminler(
+        [{"lig": m["lig"], "ev": m["ev"], "dep": m["dep"], "dk": dk, "skor": f"{ev}-{dep}",
+          "metin": metin, "ihtimal": p} for p, m, dk, ev, dep, metin, _ in liste]),
+        "⚡ Tahminler takibe alındı, tutunca/yatınca haber vereceğim.\n"
+        "<i>Canlı oranlar genelde düşüktür. Bahis tavsiyesi değildir.</i>")
+    if yeni:
+        durum_kaydet(gun, durum)
+        git_kaydet(f"Canlı tahmin komutu {gun}")
+
+
 def komut(metin, durum):
     k = metin.strip().split()[0].lower().split("@")[0]
     if k in ("/start", "/yardim", "/help"):
@@ -421,6 +477,8 @@ def komut(metin, durum):
                 continue
             for i in range(0, max(len(grup), 1), 12):
                 telegram.gorsel(kart.ciz(grup[i:i + 12], f"{ad} · GÜNÜN SEÇİMLERİ"))
+    elif k in ("/canlitahmin", "/canli_tahmin", "/ct"):
+        canli_tahmin_komutu(durum)
     elif k == "/canli":
         simd = simdi()
         satir = []
