@@ -148,3 +148,82 @@ def karne(satirlar, ozet, tarih):
                font=fs, fill=YAZI)
         y += satir + 6 * S
     return img
+
+
+ADLAR = {2: "2'Lİ KUPON", 3: "3'LÜ KUPON", 4: "4'LÜ KUPON", 5: "5'Lİ KUPON"}
+
+
+def kuponlar(kuponlar, maclar, tarih=None, durumlar=None):
+    """Her kupon ayrı kutuda: üstte kupon güveni (yeşil çubuk), altında maçlar ve kendi güvenleri.
+    durumlar: {boyut: 'tuttu'|'yatti'} verilirse kutu köşesine sonuç yazılır."""
+    m = {x["id"]: x for x in maclar}
+    satir = 46 * S
+    bas_h = 92 * S
+    ust = 78 * S
+    bosluk = 14 * S
+    H = ust + sum(bas_h + len(k["idler"]) * satir + 12 * S + bosluk for k in kuponlar) + 14 * S
+    if not kuponlar:
+        H = ust + 70 * S
+    img = Image.new("RGB", (G, H), ARKA)
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((8 * S, 8 * S, G - 8 * S, H - 8 * S), 16 * S, fill=PANEL)
+    d.text((24 * S, 22 * S), "GÜNÜN KUPONLARI", font=f("Bold", 19), fill=(255, 255, 255))
+    d.text((24 * S, 48 * S), f"{tarih or tarih_yazisi()} · kombine", font=f("Regular", 13),
+           fill=(170, 176, 188))
+    if not kuponlar:
+        d.text((24 * S, ust + 16 * S), "Bugün kupon için yeterli seçim yok.",
+               font=f("SemiBold", 15), fill=(220, 220, 220))
+    y = ust
+    x0, x1 = 18 * S, G - 18 * S
+    for k in kuponlar:
+        h = bas_h + len(k["idler"]) * satir + 12 * S
+        d.rounded_rectangle((x0, y, x1, y + h), 12 * S, fill=KART)
+        # başlık + güven
+        d.text((x0 + 16 * S, y + 12 * S), ADLAR.get(k["boyut"], f"{k['boyut']}'li KUPON"),
+               font=f("Bold", 15), fill=YAZI)
+        yuzde = f"%{k['ihtimal'] * 100:.0f}"
+        fy = f("Bold", 22)
+        d.text((x1 - 16 * S - d.textlength(yuzde, font=fy), y + 8 * S), yuzde, font=fy, fill=YESIL)
+        ft = f("Regular", 11)
+        d.text((x1 - 16 * S - d.textlength("kupon güveni", font=ft) - d.textlength(yuzde, font=fy)
+                - 8 * S, y + 17 * S), "kupon güveni", font=ft, fill=GRI)
+        # yeşil güven çubuğu
+        cy = y + 42 * S
+        d.rounded_rectangle((x0 + 16 * S, cy, x1 - 16 * S, cy + 10 * S), 5 * S, fill=(232, 236, 240))
+        dolu = x0 + 16 * S + int((x1 - x0 - 32 * S) * k["ihtimal"])
+        d.rounded_rectangle((x0 + 16 * S, cy, max(dolu, x0 + 26 * S), cy + 10 * S), 5 * S, fill=YESIL)
+        # oran / sonuç
+        alt = f"Asgari toplam oran: {k['asgari_oran']:.2f}".replace(".", ",")
+        d.text((x0 + 16 * S, y + 60 * S), alt, font=f("SemiBold", 12), fill=GRI)
+        if durumlar and k["boyut"] in durumlar:
+            sn = durumlar[k["boyut"]]
+            renk = YESIL if sn == "tuttu" else KIRMIZI
+            t = "TUTTU" if sn == "tuttu" else "YATTI"
+            fs = f("Bold", 13)
+            d.text((x1 - 16 * S - d.textlength(t, font=fs), y + 60 * S), t, font=fs, fill=renk)
+        d.line((x0 + 16 * S, y + bas_h - 8 * S, x1 - 16 * S, y + bas_h - 8 * S),
+               fill=(232, 236, 240), width=S)
+        # maçlar
+        yy = y + bas_h
+        for i in k["idler"]:
+            mc = m.get(i)
+            if not mc:
+                continue
+            saat = datetime.fromisoformat(mc["baslama"].replace("Z", "+00:00")).astimezone(TR)
+            isim = f"{mc['ev']} – {mc['dep']}"
+            fi = f("SemiBold", 13)
+            if d.textlength(isim, font=fi) > 330 * S:
+                while d.textlength(isim + "…", font=fi) > 330 * S and len(isim) > 10:
+                    isim = isim[:-1]
+                isim = isim.rstrip() + "…"
+            d.text((x0 + 16 * S, yy), isim, font=fi, fill=YAZI)
+            renk = YESIL if mc["guven"] == "GÜÇLÜ" else TURUNCU
+            d.text((x0 + 16 * S, yy + 19 * S),
+                   f"{saat:%H:%M} · {mc.get('secim_metin') or mc['secim']}",
+                   font=f("Regular", 12), fill=GRI)
+            p = f"%{mc['ihtimal'] * 100:.0f}"
+            fp = f("Bold", 15)
+            d.text((x1 - 16 * S - d.textlength(p, font=fp), yy + 8 * S), p, font=fp, fill=renk)
+            yy += satir
+        y += h + bosluk
+    return img

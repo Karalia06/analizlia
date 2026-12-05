@@ -252,6 +252,7 @@ def kontrol(durum, dun_durum=None):
                                f"{m['dep']}\n{m.get('secim_metin') or m['secim']} · "
                                f"%{m['ihtimal'] * 100:.0f} {m['guven']}")
                 durum["bildirilen_sonuclar"].append(m["id"])
+                durum.setdefault("mac_sonuc", {})[m["id"]] = tut
                 degisti = True
 
         # yeni canlı tahmin (şimdilik sadece futbol)
@@ -276,12 +277,51 @@ def kontrol(durum, dun_durum=None):
             telegram.mesaj(f"⚡ <b>CANLI</b> · {dk}′ · {m['lig']}\n{baslik(m, dk, ev, dep)}\n"
                            f"Tahmin: <b>{metin}</b> · %{p * 100:.0f}")
             degisti = True
+    if kupon_kontrol(durum, dun_durum):
+        degisti = True
+    return degisti
+
+
+def kupon_kontrol(durum, dun_durum):
+    """Kupon tuttu (bütün maçlar tuttu) ya da yattı (bir maç yattı) olunca haber ver."""
+    import kupon
+    sonuc_map = {**dun_durum.get("mac_sonuc", {}), **durum.get("mac_sonuc", {})}
+    bildirilen = set(durum.get("bildirilen_kuponlar", [])) | set(dun_durum.get("bildirilen_kuponlar", []))
+    degisti = False
+    bugun = datetime.now(TR).date()
+    for g in (bugun - timedelta(days=1), bugun):
+        yol = os.path.join(KAYIT, f"{g.isoformat()}.json")
+        try:
+            with open(yol, encoding="utf-8") as fh:
+                k = json.load(fh)
+        except (FileNotFoundError, ValueError):
+            continue
+        maclar = {m["id"]: m for m in k["tum"]}
+        sahte = [{"id": i, "sonuc_durum": "bitti", "tuttu": t} for i, t in sonuc_map.items()]
+        for kp in k.get("kuponlar", []):
+            anahtar = f"{g.isoformat()}#{kp['boyut']}"
+            if anahtar in bildirilen:
+                continue
+            dd, _ = kupon.durum(kp, sahte)
+            if dd not in ("tuttu", "yatti"):
+                continue
+            satirlar = []
+            for i in kp["idler"]:
+                mc = maclar.get(i, {})
+                t = sonuc_map.get(i)
+                isaret = "✅" if t else "❌" if t is False else "⏳"
+                satirlar.append(f"{isaret} {mc.get('ev')} – {mc.get('dep')}: {mc.get('secim')}")
+            bas = "✅ <b>KUPON TUTTU</b>" if dd == "tuttu" else "❌ <b>KUPON YATTI</b>"
+            telegram.mesaj(f"{bas} · {kupon.ad(kp['boyut'])} (%{kp['ihtimal'] * 100:.0f})\n" + "\n".join(satirlar))
+            durum.setdefault("bildirilen_kuponlar", []).append(anahtar)
+            degisti = True
     return degisti
 
 
 # ---------------------------------------------------------------- komutlar
 YARDIM = ("🤖 <b>Analizlia komutları</b>\n"
           "/bugun – günün futbol seçimlerini tekrar gönder\n"
+          "/kupon – günün kuponları (2-3-4-5 maçlı)\n"
           "/basketbol – NBA + Euroleague tahminleri (önümüzdeki 24 saat)\n"
           "/buzhokeyi – NHL tahminleri (uzatmalar dahil)\n"
           "/tenis – aktif ATP/WTA turnuvalarının tahminleri\n"
@@ -351,6 +391,19 @@ def komut(metin, durum):
         telegram.mesaj(YARDIM)
     elif k in SPOR_KOMUT:
         spor_tahmini(SPOR_KOMUT[k])
+    elif k in ("/kupon", "/kuponlar"):
+        gun = datetime.now(TR).date().isoformat()
+        try:
+            with open(os.path.join(KAYIT, f"{gun}.json"), encoding="utf-8") as fh:
+                kk = json.load(fh)
+        except (FileNotFoundError, ValueError):
+            telegram.mesaj("Bugünün kuponları henüz hazır değil (her sabah 09:30).")
+            return
+        if not kk.get("kuponlar"):
+            telegram.mesaj("Bugün kupon için yeterli seçim yok.")
+            return
+        import sabah
+        telegram.gorsel(kart.kuponlar(kk["kuponlar"], kk["tum"]), sabah.KUPON_NOTU)
     elif k == "/bugun":
         gun = datetime.now(TR).date().isoformat()
         yol = os.path.join(KAYIT, f"{gun}.json")

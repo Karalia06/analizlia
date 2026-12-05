@@ -1313,5 +1313,49 @@
   "550c0c298df8a95f8c64eba817ec8f55",
   "ebe354c9e9e99226e30939d97baeca99",
   "0914c4bf6d6a0d17ddd946b34b4e8912"
+ ],
+ "kuponlar": [
+  {
+   "boyut": 2,
+   "idler": [
+    "2d7cee4a6e6a6632dd46f252c9e379f2",
+    "a6378d2226c38068085412dcfe6ed2c9"
+   ],
+   "ihtimal": 0.65,
+   "asgari_oran": 1.54
+  },
+  {
+   "boyut": 3,
+   "idler": [
+    "11e1b8546651036ec5c70eb8e91bb622",
+    "2d7cee4a6e6a6632dd46f252c9e379f2",
+    "a6378d2226c38068085412dcfe6ed2c9"
+   ],
+   "ihtimal": 0.5046,
+   "asgari_oran": 1.99
+  },
+  {
+   "boyut": 4,
+   "idler": [
+    "a7ef7acc0225e0ff03816f515299f248",
+    "11e1b8546651036ec5c70eb8e91bb622",
+    "2d7cee4a6e6a6632dd46f252c9e379f2",
+    "a6378d2226c38068085412dcfe6ed2c9"
+   ],
+   "ihtimal": 0.3792,
+   "asgari_oran": 2.64
+  },
+  {
+   "boyut": 5,
+   "idler": [
+    "a7ef7acc0225e0ff03816f515299f248",
+    "11e1b8546651036ec5c70eb8e91bb622",
+    "2d7cee4a6e6a6632dd46f252c9e379f2",
+    "162927041eba2297840966c6f7955053",
+    "a6378d2226c38068085412dcfe6ed2c9"
+   ],
+   "ihtimal": 0.2772,
+   "asgari_oran": 3.61
+  }
  ]
 }

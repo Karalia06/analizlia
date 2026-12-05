@@ -118,6 +118,19 @@ def main(gonder=True):
     if bekleyen:
         aciklama += f" · {bekleyen} maçın sonucu henüz yok"
     try:
+        import kupon
+        with open(os.path.join(KAYIT, f"{gun}.json"), encoding="utf-8") as fh:
+            kk = json.load(fh)
+        parca = []
+        for kp in kk.get("kuponlar", []):
+            dd, _ = kupon.durum(kp, kk["tum"])
+            if dd in ("tuttu", "yatti"):
+                parca.append(f"{kupon.ad(kp['boyut'])} {'✅' if dd == 'tuttu' else '❌'}")
+        if parca:
+            aciklama += "\n🎟 Kuponlar: " + " · ".join(parca)
+    except Exception as e:
+        print("kupon karnesi hatası:", e)
+    try:
         with open(os.path.join(KAYIT, f"canli_{gun}.json"), encoding="utf-8") as fh:
             ct = [t for t in json.load(fh)["tahminler"] if t.get("sonuc") is not None]
         if ct:

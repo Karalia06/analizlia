@@ -9,6 +9,8 @@ import veri
 from secim import analiz
 from kart import ciz
 import telegram
+import kupon
+import kart
 
 TR = ZoneInfo("Europe/Istanbul")
 KAYIT = os.path.join(os.path.dirname(__file__), "kayitlar")
@@ -37,9 +39,10 @@ def main(gonder=True, zorla=False):
 
     os.makedirs(KAYIT, exist_ok=True)
     gun = datetime.now(TR).strftime("%Y-%m-%d")
+    kuponlar = kupon.olustur(secilen)
     with open(os.path.join(KAYIT, f"{gun}.json"), "w", encoding="utf-8") as fh:
-        json.dump({"tarih": gun, "tum": sonuclar, "secilen": [s["id"] for s in secilen]},
-                  fh, ensure_ascii=False, indent=1)
+        json.dump({"tarih": gun, "tum": sonuclar, "secilen": [s["id"] for s in secilen],
+                   "kuponlar": kuponlar}, fh, ensure_ascii=False, indent=1)
 
     guclu = sum(s["guven"] == "GÜÇLÜ" for s in secilen)
     print(f"{len(maclar)} maç, {len(secilen)} seçim ({guclu} güçlü), kalan API hakkı: {veri.kalan_hak}")
@@ -60,7 +63,19 @@ def main(gonder=True, zorla=False):
                             f"<i>“En düşük oran” altındaki oranlarda oynamaya değmez. "
                             f"Bahis tavsiyesi değildir.</i>")
             telegram.gorsel(ciz(p, baslik), aciklama)
+    kupon_gonder(kuponlar, sonuclar)
     return secilen
+
+
+def kupon_gonder(kuponlar, maclar):
+    if not kuponlar:
+        return
+    telegram.gorsel(kart.kuponlar(kuponlar, maclar), KUPON_NOTU)
+
+
+KUPON_NOTU = ("🎟 Kupon güveni = maçların ihtimallerinin çarpımı.\n"
+              "<i>“Asgari toplam oran” altındaki kuponda oynamaya değmez. "
+              "Maç sayısı arttıkça büro payı da katlanır. Bahis tavsiyesi değildir.</i>")
 
 
 if __name__ == "__main__":
