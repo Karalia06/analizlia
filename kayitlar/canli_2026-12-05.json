@@ -183,6 +183,22 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-05T14:28:05.168468+00:00"
+  },
+  {
+   "anahtar": "a57d8cacc423d2a63545b240790dcdba#0",
+   "mac_id": "a57d8cacc423d2a63545b240790dcdba",
+   "ev": "Monza",
+   "dep": "Como",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.911,
+   "kural": [
+    "gol",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T14:31:07.983914+00:00"
   }
  ],
  "bildirilen_sonuclar": [
