@@ -663,7 +663,7 @@
     "kart_alt",
     4
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-05T16:54:04.824950+00:00",
    "kaynak": "komut",
    "kupon": true,
@@ -675,7 +675,8 @@
     "lig_kodu": "soccer_epl",
     "baslama": "2026-12-05T15:00:00Z"
    },
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "3-1"
   },
   {
    "anahtar": "188e30796d25595e117480df1cfb19b8#k80",
@@ -847,9 +848,10 @@
     "alt",
     6
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-05T17:51:57.453704+00:00",
-   "kategori": "gol"
+   "kategori": "gol",
+   "bitis_skor": "3-1"
   },
   {
    "anahtar": "dfaf905afe62b3d0dbfe1757da362f21#0",
@@ -970,7 +972,7 @@
     "alt",
     5
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-05T18:16:44.296188+00:00",
    "kaynak": "komut",
    "kupon": true,
@@ -982,7 +984,8 @@
     "lig_kodu": "soccer_epl",
     "baslama": "2026-12-05T15:00:00Z"
    },
-   "kategori": "gol"
+   "kategori": "gol",
+   "bitis_skor": "3-1"
   },
   {
    "anahtar": "41622f9b0fead5306149cf5e68c1ac02#k45",
@@ -1025,9 +1028,10 @@
     "gol",
     6
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-05T18:16:53.375062+00:00",
-   "kategori": "gol"
+   "kategori": "gol",
+   "bitis_skor": "4-2"
   }
  ],
  "bildirilen_sonuclar": [
@@ -1045,7 +1049,8 @@
   "d9b748c2294aa4a1c25edef3545c3dc1",
   "88d35821624d281c227d9e8d6aa4e2b8",
   "4ba4e54c3b1b8f062b018f0269025dd7",
-  "0664eb46841c1e73a465bfca504b9b54"
+  "0664eb46841c1e73a465bfca504b9b54",
+  "fead8c029f933d58e55e0bd36236e87e"
  ],
  "mac_sonuc": {
   "a57d8cacc423d2a63545b240790dcdba": false,
@@ -1055,7 +1060,8 @@
   "d9b748c2294aa4a1c25edef3545c3dc1": true,
   "88d35821624d281c227d9e8d6aa4e2b8": false,
   "4ba4e54c3b1b8f062b018f0269025dd7": true,
-  "0664eb46841c1e73a465bfca504b9b54": false
+  "0664eb46841c1e73a465bfca504b9b54": false,
+  "fead8c029f933d58e55e0bd36236e87e": true
  },
  "canli_kuponlar": [
   {
@@ -1102,7 +1108,8 @@
     "fead8c029f933d58e55e0bd36236e87e#k17",
     "188e30796d25595e117480df1cfb19b8#k80"
    ],
-   "zaman": "2026-12-05T16:54:04.824950+00:00"
+   "zaman": "2026-12-05T16:54:04.824950+00:00",
+   "bildirildi": "tuttu"
   },
   {
    "boyut": 3,
@@ -1113,7 +1120,8 @@
     "188e30796d25595e117480df1cfb19b8#k80",
     "6cbde05289c15c4d196f0654a5a9dbf6#k82"
    ],
-   "zaman": "2026-12-05T16:54:04.824950+00:00"
+   "zaman": "2026-12-05T16:54:04.824950+00:00",
+   "bildirildi": "tuttu"
   },
   {
    "boyut": 4,
@@ -1125,7 +1133,8 @@
     "6cbde05289c15c4d196f0654a5a9dbf6#k82",
     "33cdf804e04f887328f8e562a4c47da6#k36"
    ],
-   "zaman": "2026-12-05T16:54:04.824950+00:00"
+   "zaman": "2026-12-05T16:54:04.824950+00:00",
+   "bildirildi": "tuttu"
   },
   {
    "boyut": 2,
