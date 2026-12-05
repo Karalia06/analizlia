@@ -519,7 +519,7 @@
     "gol",
     1
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-05T16:03:10.148585+00:00",
    "kaynak": "komut",
    "kupon": true,
@@ -532,7 +532,8 @@
     "baslama": "2026-12-05T15:00Z",
     "spor": "futbol"
    },
-   "kategori": "gol"
+   "kategori": "gol",
+   "bitis_skor": "1-0"
   }
  ],
  "bildirilen_sonuclar": [
