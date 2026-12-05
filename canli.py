@@ -355,14 +355,18 @@ def kontrol(durum, dun_durum=None):
             # bu maçta daha önce verilen türü tekrar verme
             onceki = {t.get("kategori") for t in tum_tahminler if t["mac_id"] == m["id"]}
             c = [x for x in c if x[0] not in onceki] or c
-            kategori, metin, p, kural = max(c, key=lambda x: x[2])
+            sec = canli_model.secenekler(c, 3)
+            kategori, metin, p, kural = sec[0]
             durum["tahminler"].append({
                 "anahtar": anahtar, "mac_id": m["id"], "ev": m["ev"], "dep": m["dep"],
                 "dakika": dk, "skor": f"{ev}-{dep}", "metin": metin, "ihtimal": round(p, 3),
                 "kural": list(kural), "sonuc": None, "zaman": simd.isoformat(),
                 "kategori": kategori})
+            diger = "".join(f"\n▫️ {x[1]} · %{x[2] * 100:.0f} · ≈ {oran_yazi(tahmini_oran(x[2]))}"
+                            for x in sec[1:])
             telegram.mesaj(f"⚡ <b>CANLI</b> · {dk}′ · {m['lig']}\n{baslik(m, dk, ev, dep)}\n"
-                           f"Tahmin: <b>{metin}</b> · %{p * 100:.0f} · ≈ oran {oran_yazi(tahmini_oran(p))}")
+                           f"★ <b>{metin}</b> · %{p * 100:.0f} · ≈ {oran_yazi(tahmini_oran(p))}"
+                           f"{diger}\n<i>★ takip ediliyor</i>")
             degisti = True
     if kupon_kontrol(durum, dun_durum):
         degisti = True
@@ -604,6 +608,23 @@ def canli_tahmin_komutu(durum):
             aday_listesi.append((p, c["mac"]["id"], kategori,
                                  {**c, "metin": metin, "p": p, "kural": kural, "kategori": kategori}))
     tahminler = [x[3] for x in canli_model.cesitli_sec(aday_listesi, 4)]
+    # maç başına seçenekler kartı (en iyi 6 maç)
+    mac_sec = {}
+    for p, mid, kat, v in aday_listesi:
+        mac_sec.setdefault(mid, []).append((kat, v["metin"], p, v["kural"], v))
+    satirlar = []
+    for mid, lst in mac_sec.items():
+        sec = canli_model.secenekler(lst, 3)
+        v = sec[0][4]
+        satirlar.append({"lig": v["mac"]["lig"], "dk": v["dk"], "ev": v["mac"]["ev"],
+                         "dep": v["mac"]["dep"], "skor": f"{v['ev']}-{v['dep']}",
+                         "en_iyi": sec[0][2],
+                         "secenekler": [{"metin": x[1], "p": x[2], "oran": tahmini_oran(x[2])}
+                                        for x in sec]})
+    satirlar.sort(key=lambda x: -x["en_iyi"])
+    if satirlar:
+        telegram.gorsel(kart.canli_secenekler(satirlar[:6]),
+                        "📋 Her maç için seçenekler. Aşağıda bunlardan kurulan kuponlar var.")
     if veri.kalan_hak:
         print("kalan hak:", veri.kalan_hak)
     not_ = f"\n<i>{atlanan} maç oran bütçesi/oran olmadığı için atlandı.</i>" if atlanan else ""

@@ -207,3 +207,12 @@ def cesitli_sec(liste, adet):
             maclar.add(x[1])
             turler.add(x[2])
     return secilen
+
+
+def secenekler(aday_listesi, adet=3):
+    """Bir maçın adaylarından her türden (gol, iy, kg, sonuç, korner, kart) en yükseği; en fazla `adet`."""
+    en_iyi = {}
+    for x in aday_listesi:
+        if x[0] not in en_iyi or x[2] > en_iyi[x[0]][2]:
+            en_iyi[x[0]] = x
+    return sorted(en_iyi.values(), key=lambda x: -x[2])[:adet]

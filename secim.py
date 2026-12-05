@@ -32,6 +32,12 @@ def analiz_iki(mac):
 def analiz(mac):
     if mac.get("spor", "futbol") != "futbol":
         return analiz_iki(mac)
+    r = _analiz_futbol(mac)
+    r["secenekler"] = secenekler(r)
+    return r
+
+
+def _analiz_futbol(mac):
     p1, px, p2 = mac["p"]
     lh, la = gol_beklentisi(p1, px, p2, mac["cizgi"], mac["p_ust"])
     pz = pazarlar(skor_tablosu(lh, la))
@@ -56,3 +62,34 @@ def analiz(mac):
         "guven": guven,
         "pazarlar": {k: round(float(v), 4) for k, v in pz.items()},
     }
+
+
+# ---------------------------------------------------------------- maç başına seçenekler
+GRUPLAR = [
+    ("sonuc", ["MS 1", "MS X", "MS 2"]),
+    ("cs", ["Çifte Şans 1-X", "Çifte Şans X-2"]),
+    ("gol", ["1,5 Üst", "2,5 Üst", "2,5 Alt", "3,5 Alt", "3,5 Üst"]),
+    ("kg", ["KG Var", "KG Yok"]),
+]
+SECENEK_ALT, SECENEK_UST = 0.45, 0.85   # çok düşük oranlı (≥%85) ve çok riskli olanlar çıkmasın
+
+
+def secenekler(m, en_fazla=4):
+    """Bir maç için farklı türlerden bahis seçenekleri (her türden en mantıklısı).
+    İlk sırada botun ana seçimi olur."""
+    pz = m.get("pazarlar", {})
+    gol_var = m.get("cizgi") is not None
+    out = []
+    for grup, adlar in GRUPLAR:
+        if grup in ("gol", "kg") and not gol_var:
+            continue
+        ust = 0.80 if grup == "gol" else SECENEK_UST   # 1,5 Üst gibi 1,20 altı oranları alma
+        aday = [(a, pz[a]) for a in adlar if a in pz and SECENEK_ALT <= pz[a] <= ust]
+        if aday:
+            a, p = max(aday, key=lambda x: x[1])
+            out.append({"metin": a, "p": round(float(p), 4), "en_dusuk": en_dusuk_oran(p)})
+    ana = m.get("secim")
+    out.sort(key=lambda x: (x["metin"] != ana, -x["p"]))
+    if ana and not any(x["metin"] == ana for x in out) and ana in pz:
+        out.insert(0, {"metin": ana, "p": pz[ana], "en_dusuk": en_dusuk_oran(pz[ana])})
+    return out[:en_fazla]

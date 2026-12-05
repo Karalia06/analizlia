@@ -14,7 +14,7 @@ import kart
 
 TR = ZoneInfo("Europe/Istanbul")
 KAYIT = os.path.join(os.path.dirname(__file__), "kayitlar")
-KART_BASINA = 12  # bir görselde en fazla kaç maç
+KART_BASINA = 8  # bir görselde en fazla kaç maç (her maçta birkaç seçenek var)
 
 
 def bugun_gonderildi_mi():
