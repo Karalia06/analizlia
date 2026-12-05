@@ -1134,7 +1134,7 @@
     "kazanir",
     "dep"
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-05T19:25:47.795249+00:00",
    "kaynak": "komut",
    "kupon": true,
@@ -1147,7 +1147,8 @@
     "baslama": "2026-12-05T18:00Z",
     "spor": "futbol"
    },
-   "kategori": "sonuc"
+   "kategori": "sonuc",
+   "bitis_skor": "2-2"
   },
   {
    "anahtar": "758f0bf3d26e0f3ac74f0679e41cdfc0#k45",
@@ -1440,7 +1441,8 @@
     "58d8fa7cef8324ecf05ca1999b626968#k45",
     "215201a5d9c8850949b82127fcb6f441#k64"
    ],
-   "zaman": "2026-12-05T19:25:47.795249+00:00"
+   "zaman": "2026-12-05T19:25:47.795249+00:00",
+   "bildirildi": "yatti"
   },
   {
    "boyut": 3,
@@ -1451,7 +1453,8 @@
     "215201a5d9c8850949b82127fcb6f441#k64",
     "758f0bf3d26e0f3ac74f0679e41cdfc0#k45"
    ],
-   "zaman": "2026-12-05T19:25:47.795249+00:00"
+   "zaman": "2026-12-05T19:25:47.795249+00:00",
+   "bildirildi": "yatti"
   },
   {
    "boyut": 2,
