@@ -130,8 +130,9 @@
     "gol",
     2
    ],
-   "sonuc": null,
-   "zaman": "2026-12-05T13:27:21.851600+00:00"
+   "sonuc": true,
+   "zaman": "2026-12-05T13:27:21.851600+00:00",
+   "bitis_skor": "1-1"
   }
  ],
  "bildirilen_sonuclar": [
