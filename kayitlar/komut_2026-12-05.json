@@ -57,12 +57,72 @@
     "MS 1": 0.2513,
     "MS 2": 0.7487
    }
+  },
+  {
+   "id": "660e53501179ad96e6e960f9b259529e",
+   "ev": "Detroit Pistons",
+   "dep": "Boston Celtics",
+   "baslama": "2026-12-06T00:40:00Z",
+   "p": [
+    0.34534509291023635,
+    0.6546549070897635
+   ],
+   "pay": 0.007545086492454889,
+   "en_iyi_oran": {
+    "MS 1": 2.86,
+    "MS 2": 1.52
+   },
+   "buro_sayisi": 23,
+   "spor": "basketbol",
+   "lig": "NBA",
+   "lig_kodu": "basketball_nba",
+   "secim": "MS 2",
+   "secim_metin": "Boston Celtics kazanır",
+   "ihtimal": 0.6547,
+   "en_dusuk_oran": 1.53,
+   "piyasa_oran": 1.52,
+   "guven": "ORTA",
+   "pazarlar": {
+    "MS 1": 0.3453,
+    "MS 2": 0.6547
+   }
+  },
+  {
+   "id": "c831f17ecf92e2899770e70dd077daad",
+   "ev": "Portland Trail Blazers",
+   "dep": "Memphis Grizzlies",
+   "baslama": "2026-12-06T03:10:00Z",
+   "p": [
+    0.6337302974318246,
+    0.3662697025681755
+   ],
+   "pay": 0.007313045529605988,
+   "en_iyi_oran": {
+    "MS 1": 1.57,
+    "MS 2": 2.7
+   },
+   "buro_sayisi": 23,
+   "spor": "basketbol",
+   "lig": "NBA",
+   "lig_kodu": "basketball_nba",
+   "secim": "MS 1",
+   "secim_metin": "Portland Trail Blazers kazanır",
+   "ihtimal": 0.6337,
+   "en_dusuk_oran": 1.58,
+   "piyasa_oran": 1.57,
+   "guven": "ORTA",
+   "pazarlar": {
+    "MS 1": 0.6337,
+    "MS 2": 0.3663
+   }
   }
  ],
  "secilen": [
+  "660e53501179ad96e6e960f9b259529e",
+  "c831f17ecf92e2899770e70dd077daad",
   "efc7c7c4a8de1f77ebb8ecd5d7282038"
  ],
  "cekilis": {
-  "basketbol": "2026-12-04T22:02:02.666142+00:00"
+  "basketbol": "2026-12-05T19:30:11.142294+00:00"
  }
 }
