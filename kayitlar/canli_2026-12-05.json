@@ -813,9 +813,10 @@
     "kart_alt",
     4
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-05T17:26:59.244740+00:00",
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "4-4"
   },
   {
    "anahtar": "0664eb46841c1e73a465bfca504b9b54#1",
@@ -1101,7 +1102,8 @@
   "88d35821624d281c227d9e8d6aa4e2b8",
   "4ba4e54c3b1b8f062b018f0269025dd7",
   "0664eb46841c1e73a465bfca504b9b54",
-  "fead8c029f933d58e55e0bd36236e87e"
+  "fead8c029f933d58e55e0bd36236e87e",
+  "11e1b8546651036ec5c70eb8e91bb622"
  ],
  "mac_sonuc": {
   "a57d8cacc423d2a63545b240790dcdba": false,
@@ -1112,7 +1114,8 @@
   "88d35821624d281c227d9e8d6aa4e2b8": false,
   "4ba4e54c3b1b8f062b018f0269025dd7": true,
   "0664eb46841c1e73a465bfca504b9b54": false,
-  "fead8c029f933d58e55e0bd36236e87e": true
+  "fead8c029f933d58e55e0bd36236e87e": true,
+  "11e1b8546651036ec5c70eb8e91bb622": true
  },
  "canli_kuponlar": [
   {
