@@ -831,6 +831,23 @@
    "zaman": "2026-12-05T17:33:14.549554+00:00",
    "kategori": "korner",
    "bitis_skor": "0-1"
+  },
+  {
+   "anahtar": "fead8c029f933d58e55e0bd36236e87e#1",
+   "mac_id": "fead8c029f933d58e55e0bd36236e87e",
+   "ev": "Manchester United",
+   "dep": "Coventry City",
+   "dakika": 55,
+   "skor": "3-1",
+   "metin": "MS 6,5 Alt",
+   "ihtimal": 0.824,
+   "kural": [
+    "alt",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T17:51:57.453704+00:00",
+   "kategori": "gol"
   }
  ],
  "bildirilen_sonuclar": [
