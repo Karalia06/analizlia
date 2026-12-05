@@ -793,6 +793,23 @@
    "sonuc": null,
    "zaman": "2026-12-05T17:17:41.007721+00:00",
    "kategori": "korner"
+  },
+  {
+   "anahtar": "11e1b8546651036ec5c70eb8e91bb622#0",
+   "mac_id": "11e1b8546651036ec5c70eb8e91bb622",
+   "ev": "Frosinone",
+   "dep": "Inter Milan",
+   "dakika": 25,
+   "skor": "2-1",
+   "metin": "Kart 4,5 Alt (şu an 0)",
+   "ihtimal": 0.897,
+   "kural": [
+    "kart_alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T17:26:59.244740+00:00",
+   "kategori": "kart"
   }
  ],
  "bildirilen_sonuclar": [
