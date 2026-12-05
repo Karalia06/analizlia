@@ -166,8 +166,9 @@
     "alt",
     2
    ],
-   "sonuc": null,
-   "zaman": "2026-12-05T14:25:02.641252+00:00"
+   "sonuc": true,
+   "zaman": "2026-12-05T14:25:02.641252+00:00",
+   "bitis_skor": "1-1"
   },
   {
    "anahtar": "48c892928774ec33befa04f76c52cb4a#1",
@@ -182,8 +183,9 @@
     "alt",
     4
    ],
-   "sonuc": null,
-   "zaman": "2026-12-05T14:28:05.168468+00:00"
+   "sonuc": true,
+   "zaman": "2026-12-05T14:28:05.168468+00:00",
+   "bitis_skor": "1-2"
   },
   {
    "anahtar": "a57d8cacc423d2a63545b240790dcdba#0",
@@ -201,6 +203,54 @@
    "sonuc": true,
    "zaman": "2026-12-05T14:31:07.983914+00:00",
    "bitis_skor": "1-0"
+  },
+  {
+   "anahtar": "a7ef7acc0225e0ff03816f515299f248#0",
+   "mac_id": "a7ef7acc0225e0ff03816f515299f248",
+   "ev": "Bayer Leverkusen",
+   "dep": "Borussia Monchengladbach",
+   "dakika": 25,
+   "skor": "0-1",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.945,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T14:55:22.467996+00:00"
+  },
+  {
+   "anahtar": "cd71180a378c01105112f52d2764b922#0",
+   "mac_id": "cd71180a378c01105112f52d2764b922",
+   "ev": "RB Leipzig",
+   "dep": "FSV Mainz 05",
+   "dakika": 25,
+   "skor": "1-1",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.943,
+   "kural": [
+    "gol",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T14:55:22.467996+00:00"
+  },
+  {
+   "anahtar": "08bc048e18105e5b3e41fae5d67a0500#0",
+   "mac_id": "08bc048e18105e5b3e41fae5d67a0500",
+   "ev": "Union Berlin",
+   "dep": "Hamburger SV",
+   "dakika": 25,
+   "skor": "1-1",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.876,
+   "kural": [
+    "gol",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T14:55:22.467996+00:00"
   }
  ],
  "bildirilen_sonuclar": [
@@ -208,6 +258,8 @@
   "718e58b174c7879c387377c058c4e327",
   "2d7a5b011f0c4376e6b5ecf66eb23c38",
   "efc7c7c4a8de1f77ebb8ecd5d7282038",
-  "04d179c8e39e54b01cb2a4477a92b5f5"
+  "04d179c8e39e54b01cb2a4477a92b5f5",
+  "9db945fb9b6d02d00118e0556979887d",
+  "48c892928774ec33befa04f76c52cb4a"
  ]
 }
