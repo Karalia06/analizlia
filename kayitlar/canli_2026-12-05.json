@@ -1066,6 +1066,23 @@
    "sonuc": null,
    "zaman": "2026-12-05T18:44:53.118609+00:00",
    "kategori": "kg"
+  },
+  {
+   "anahtar": "550c0c298df8a95f8c64eba817ec8f55#1",
+   "mac_id": "550c0c298df8a95f8c64eba817ec8f55",
+   "ev": "Eintracht Frankfurt",
+   "dep": "Werder Bremen",
+   "dakika": 60,
+   "skor": "1-1",
+   "metin": "Korner 13,5 Üst (şu an 11)",
+   "ihtimal": 0.863,
+   "kural": [
+    "korner_ust",
+    14
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T18:51:04.262025+00:00",
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": [
