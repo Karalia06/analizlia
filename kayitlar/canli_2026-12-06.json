@@ -77,13 +77,15 @@
   "7d32e6e9bbd769e7d505467971c4d7ca",
   "2d7cee4a6e6a6632dd46f252c9e379f2",
   "162927041eba2297840966c6f7955053",
-  "ebe354c9e9e99226e30939d97baeca99"
+  "ebe354c9e9e99226e30939d97baeca99",
+  "0914c4bf6d6a0d17ddd946b34b4e8912"
  ],
  "mac_sonuc": {
   "7d32e6e9bbd769e7d505467971c4d7ca": false,
   "2d7cee4a6e6a6632dd46f252c9e379f2": true,
   "162927041eba2297840966c6f7955053": false,
-  "ebe354c9e9e99226e30939d97baeca99": false
+  "ebe354c9e9e99226e30939d97baeca99": false,
+  "0914c4bf6d6a0d17ddd946b34b4e8912": true
  },
  "bildirilen_kuponlar": [
   "2026-12-05#5"
