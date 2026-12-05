@@ -1106,7 +1106,7 @@
     "kart_alt",
     6
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-05T19:25:47.795249+00:00",
    "kaynak": "komut",
    "kupon": true,
@@ -1119,7 +1119,8 @@
     "baslama": "2026-12-05T18:30Z",
     "spor": "futbol"
    },
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "0-1"
   },
   {
    "anahtar": "215201a5d9c8850949b82127fcb6f441#k64",
@@ -1220,7 +1221,7 @@
     "alt",
     3
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-05T19:59:07.540915+00:00",
    "kaynak": "komut",
    "kupon": true,
@@ -1233,7 +1234,8 @@
     "baslama": "2026-12-05T18:30Z",
     "spor": "futbol"
    },
-   "kategori": "gol"
+   "kategori": "gol",
+   "bitis_skor": "0-1"
   },
   {
    "anahtar": "219b1f7a6a968c14cb9777d7b994cdb9#k14",
@@ -1375,6 +1377,23 @@
    "sonuc": null,
    "zaman": "2026-12-05T20:11:46.716200+00:00",
    "kategori": "iy"
+  },
+  {
+   "anahtar": "0914c4bf6d6a0d17ddd946b34b4e8912#0",
+   "mac_id": "0914c4bf6d6a0d17ddd946b34b4e8912",
+   "ev": "Brentford",
+   "dep": "Manchester City",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Kart 3,5 Alt (şu an 0)",
+   "ihtimal": 0.875,
+   "kural": [
+    "kart_alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T20:27:18.887369+00:00",
+   "kategori": "kart"
   }
  ],
  "bildirilen_sonuclar": [
@@ -1552,7 +1571,8 @@
     "2d7cee4a6e6a6632dd46f252c9e379f2#k14",
     "58d8fa7cef8324ecf05ca1999b626968#k70"
    ],
-   "zaman": "2026-12-05T19:59:07.540915+00:00"
+   "zaman": "2026-12-05T19:59:07.540915+00:00",
+   "bildirildi": "tuttu"
   },
   {
    "boyut": 3,
