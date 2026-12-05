@@ -714,7 +714,7 @@
     "korner_alt",
     16
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-05T16:54:04.824950+00:00",
    "kaynak": "komut",
    "kupon": true,
@@ -727,7 +727,8 @@
     "baslama": "2026-12-05T15:15Z",
     "spor": "futbol"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "0-0"
   },
   {
    "anahtar": "33cdf804e04f887328f8e562a4c47da6#k36",
