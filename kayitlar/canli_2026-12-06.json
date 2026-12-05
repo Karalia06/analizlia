@@ -13,9 +13,10 @@
     "alt",
     4
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-05T21:01:24.224043+00:00",
-   "kategori": "gol"
+   "kategori": "gol",
+   "bitis_skor": "2-1"
   },
   {
    "anahtar": "ebe354c9e9e99226e30939d97baeca99#1",
@@ -72,9 +73,18 @@
   }
  ],
  "bildirilen_sonuclar": [
-  "7d32e6e9bbd769e7d505467971c4d7ca"
+  "7d32e6e9bbd769e7d505467971c4d7ca",
+  "2d7cee4a6e6a6632dd46f252c9e379f2",
+  "162927041eba2297840966c6f7955053",
+  "ebe354c9e9e99226e30939d97baeca99"
  ],
  "mac_sonuc": {
-  "7d32e6e9bbd769e7d505467971c4d7ca": false
- }
+  "7d32e6e9bbd769e7d505467971c4d7ca": false,
+  "2d7cee4a6e6a6632dd46f252c9e379f2": true,
+  "162927041eba2297840966c6f7955053": false,
+  "ebe354c9e9e99226e30939d97baeca99": false
+ },
+ "bildirilen_kuponlar": [
+  "2026-12-05#5"
+ ]
 }

@@ -1325,9 +1325,10 @@
     "kart_alt",
     3
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-05T20:11:46.716200+00:00",
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "2-1"
   },
   {
    "anahtar": "162927041eba2297840966c6f7955053#0",
@@ -1360,9 +1361,10 @@
     "gol",
     1
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-05T20:11:46.716200+00:00",
-   "kategori": "gol"
+   "kategori": "gol",
+   "bitis_skor": "0-0"
   },
   {
    "anahtar": "219b1f7a6a968c14cb9777d7b994cdb9#0",
