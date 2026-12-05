@@ -900,6 +900,115 @@
    "sonuc": null,
    "zaman": "2026-12-05T17:55:05.485041+00:00",
    "kategori": "kart"
+  },
+  {
+   "anahtar": "11e1b8546651036ec5c70eb8e91bb622#k56",
+   "mac_id": "11e1b8546651036ec5c70eb8e91bb622",
+   "ev": "Frosinone",
+   "dep": "Inter Milan",
+   "dakika": 56,
+   "skor": "4-1",
+   "metin": "Korner 7,5 Üst (şu an 6)",
+   "ihtimal": 0.893,
+   "kural": [
+    "korner_ust",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T18:16:44.296188+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "11e1b8546651036ec5c70eb8e91bb622",
+    "ev": "Frosinone",
+    "dep": "Inter Milan",
+    "lig": "İtalya Serie A",
+    "lig_kodu": "soccer_italy_serie_a",
+    "baslama": "2026-12-05T17:00:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "dfaf905afe62b3d0dbfe1757da362f21#k45",
+   "mac_id": "dfaf905afe62b3d0dbfe1757da362f21",
+   "ev": "Nottingham Forest",
+   "dep": "Brighton and Hove Albion",
+   "dakika": 45,
+   "skor": "0-0",
+   "metin": "Kart 2,5 Alt (şu an 0)",
+   "ihtimal": 0.892,
+   "kural": [
+    "kart_alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T18:16:44.296188+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "dfaf905afe62b3d0dbfe1757da362f21",
+    "ev": "Nottingham Forest",
+    "dep": "Brighton and Hove Albion",
+    "lig": "İngiltere Premier Lig",
+    "lig_kodu": "soccer_epl",
+    "baslama": "2026-12-05T17:30:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "fead8c029f933d58e55e0bd36236e87e#k79",
+   "mac_id": "fead8c029f933d58e55e0bd36236e87e",
+   "ev": "Manchester United",
+   "dep": "Coventry City",
+   "dakika": 79,
+   "skor": "3-1",
+   "metin": "MS 5,5 Alt",
+   "ihtimal": 0.886,
+   "kural": [
+    "alt",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T18:16:44.296188+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "fead8c029f933d58e55e0bd36236e87e",
+    "ev": "Manchester United",
+    "dep": "Coventry City",
+    "lig": "İngiltere Premier Lig",
+    "lig_kodu": "soccer_epl",
+    "baslama": "2026-12-05T15:00:00Z"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "41622f9b0fead5306149cf5e68c1ac02#k45",
+   "mac_id": "41622f9b0fead5306149cf5e68c1ac02",
+   "ev": "FC Andorra",
+   "dep": "Real Oviedo",
+   "dakika": 45,
+   "skor": "1-0",
+   "metin": "FC Andorra kazanır",
+   "ihtimal": 0.739,
+   "kural": [
+    "kazanir",
+    "ev"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T18:16:44.296188+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "41622f9b0fead5306149cf5e68c1ac02",
+    "ev": "FC Andorra",
+    "dep": "Real Oviedo",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-05T17:30Z",
+    "spor": "futbol"
+   },
+   "kategori": "sonuc"
   }
  ],
  "bildirilen_sonuclar": [
@@ -998,6 +1107,39 @@
     "33cdf804e04f887328f8e562a4c47da6#k36"
    ],
    "zaman": "2026-12-05T16:54:04.824950+00:00"
+  },
+  {
+   "boyut": 2,
+   "ihtimal": 0.7967,
+   "asgari_oran": 1.26,
+   "bacaklar": [
+    "11e1b8546651036ec5c70eb8e91bb622#k56",
+    "dfaf905afe62b3d0dbfe1757da362f21#k45"
+   ],
+   "zaman": "2026-12-05T18:16:44.296188+00:00"
+  },
+  {
+   "boyut": 3,
+   "ihtimal": 0.7058,
+   "asgari_oran": 1.42,
+   "bacaklar": [
+    "11e1b8546651036ec5c70eb8e91bb622#k56",
+    "dfaf905afe62b3d0dbfe1757da362f21#k45",
+    "fead8c029f933d58e55e0bd36236e87e#k79"
+   ],
+   "zaman": "2026-12-05T18:16:44.296188+00:00"
+  },
+  {
+   "boyut": 4,
+   "ihtimal": 0.5214,
+   "asgari_oran": 1.92,
+   "bacaklar": [
+    "11e1b8546651036ec5c70eb8e91bb622#k56",
+    "dfaf905afe62b3d0dbfe1757da362f21#k45",
+    "fead8c029f933d58e55e0bd36236e87e#k79",
+    "41622f9b0fead5306149cf5e68c1ac02#k45"
+   ],
+   "zaman": "2026-12-05T18:16:44.296188+00:00"
   }
  ]
 }
