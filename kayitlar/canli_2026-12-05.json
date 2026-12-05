@@ -148,8 +148,9 @@
     "alt",
     2
    ],
-   "sonuc": null,
-   "zaman": "2026-12-05T14:00:43.616198+00:00"
+   "sonuc": false,
+   "zaman": "2026-12-05T14:00:43.616198+00:00",
+   "bitis_skor": "3-0"
   }
  ],
  "bildirilen_sonuclar": [
