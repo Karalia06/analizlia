@@ -133,6 +133,22 @@
    "sonuc": true,
    "zaman": "2026-12-05T13:27:21.851600+00:00",
    "bitis_skor": "1-1"
+  },
+  {
+   "anahtar": "04d179c8e39e54b01cb2a4477a92b5f5#1",
+   "mac_id": "04d179c8e39e54b01cb2a4477a92b5f5",
+   "ev": "Chelsea",
+   "dep": "Liverpool",
+   "dakika": 70,
+   "skor": "1-0",
+   "metin": "2,5 Alt (en fazla 1 gol daha)",
+   "ihtimal": 0.781,
+   "kural": [
+    "alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T14:00:43.616198+00:00"
   }
  ],
  "bildirilen_sonuclar": [
