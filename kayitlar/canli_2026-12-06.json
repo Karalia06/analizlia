@@ -33,6 +33,23 @@
    "sonuc": null,
    "zaman": "2026-12-05T21:01:24.224043+00:00",
    "kategori": "kart"
+  },
+  {
+   "anahtar": "0914c4bf6d6a0d17ddd946b34b4e8912#1",
+   "mac_id": "0914c4bf6d6a0d17ddd946b34b4e8912",
+   "ev": "Brentford",
+   "dep": "Manchester City",
+   "dakika": 56,
+   "skor": "0-1",
+   "metin": "Korner 10,5 Üst (şu an 8)",
+   "ihtimal": 0.847,
+   "kural": [
+    "korner_ust",
+    11
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T21:13:53.723991+00:00",
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": []
