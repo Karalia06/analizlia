@@ -50,6 +50,22 @@
    "sonuc": false,
    "zaman": "2026-12-04T21:26:28.784397+00:00",
    "bitis_skor": "2-2"
+  },
+  {
+   "anahtar": "56c8e2a62c106a6753d1216205dfe5c9#0",
+   "mac_id": "56c8e2a62c106a6753d1216205dfe5c9",
+   "ev": "Torku Konyaspor",
+   "dep": "Gazişehir Gaziantep",
+   "dakika": 25,
+   "skor": "0-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.871,
+   "kural": [
+    "gol",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T10:56:00.357156+00:00"
   }
  ],
  "bildirilen_sonuclar": [
