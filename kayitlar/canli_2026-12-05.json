@@ -776,6 +776,23 @@
    "sonuc": null,
    "zaman": "2026-12-05T17:02:08.645953+00:00",
    "kategori": "korner"
+  },
+  {
+   "anahtar": "4ba4e54c3b1b8f062b018f0269025dd7#1",
+   "mac_id": "4ba4e54c3b1b8f062b018f0269025dd7",
+   "ev": "Basaksehir",
+   "dep": "Fenerbahce",
+   "dakika": 55,
+   "skor": "1-0",
+   "metin": "Korner 11,5 Üst (şu an 9)",
+   "ihtimal": 0.885,
+   "kural": [
+    "korner_ust",
+    12
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T17:17:41.007721+00:00",
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": [
