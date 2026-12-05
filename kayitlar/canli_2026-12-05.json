@@ -468,7 +468,7 @@
     "kart_alt",
     4
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-05T16:03:10.148585+00:00",
    "kaynak": "komut",
    "kupon": true,
@@ -480,7 +480,8 @@
     "lig_kodu": "soccer_epl",
     "baslama": "2026-12-05T15:00:00Z"
    },
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "1-1"
   },
   {
    "anahtar": "e7325acc7ac44d61344459f9eabd24d4#k46",
@@ -672,7 +673,8 @@
     "3b10815af0b27dcbff9406abab23e683#k45",
     "d9b748c2294aa4a1c25edef3545c3dc1#k45"
    ],
-   "zaman": "2026-12-05T16:03:10.148585+00:00"
+   "zaman": "2026-12-05T16:03:10.148585+00:00",
+   "bildirildi": "yatti"
   },
   {
    "boyut": 3,
@@ -683,7 +685,8 @@
     "d9b748c2294aa4a1c25edef3545c3dc1#k45",
     "e7325acc7ac44d61344459f9eabd24d4#k46"
    ],
-   "zaman": "2026-12-05T16:03:10.148585+00:00"
+   "zaman": "2026-12-05T16:03:10.148585+00:00",
+   "bildirildi": "yatti"
   },
   {
    "boyut": 4,
@@ -695,7 +698,8 @@
     "e7325acc7ac44d61344459f9eabd24d4#k46",
     "90b74c6fad8fa1ff1db65faf1a82a7e4#k46"
    ],
-   "zaman": "2026-12-05T16:03:10.148585+00:00"
+   "zaman": "2026-12-05T16:03:10.148585+00:00",
+   "bildirildi": "yatti"
   }
  ]
 }
