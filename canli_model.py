@@ -180,6 +180,15 @@ def sonuc_kontrol(kural, ad_bitti, ilk_yari_bitti, ev, dep, ist):
         if tur == "iy_alt" and top > deger:
             return False
         return None
+    if tur == "toplam_ust":   # basketbol toplam sayı
+        return True if top > deger else (False if ad_bitti else None)
+    if tur == "toplam_alt":
+        return False if top > deger else (True if ad_bitti else None)
+    if tur == "handikap":     # deger = [taraf, çizgi]: taraf farkı > çizgi
+        if not ad_bitti:
+            return None
+        fark = ev - dep if deger[0] == "ev" else dep - ev
+        return fark > deger[1]
     for s in ("korner", "kart"):
         if tur in (f"{s}_ust", f"{s}_alt"):
             n = (ist or {}).get(s)

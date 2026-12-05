@@ -305,8 +305,10 @@ def kontrol(durum, dun_durum=None):
             if ad == "STATUS_HALFTIME" and ist is not None:
                 ist.setdefault("iy", (ev, dep))
         for t in acik:
-            s = canli_model.sonuc_kontrol(t["kural"], ad in BITTI,
-                                          ad in ILK_YARI_BITTI or ad in BITTI, ev, dep, ist)
+            bitti = (bool(o["status"]["type"].get("completed"))
+                     if m.get("spor", "futbol") != "futbol" else ad in BITTI)
+            s = canli_model.sonuc_kontrol(t["kural"], bitti,
+                                          ad in ILK_YARI_BITTI or bitti, ev, dep, ist)
             if s is not None:
                 t["sonuc"] = s
                 t["bitis_skor"] = f"{ev}-{dep}"
@@ -314,8 +316,8 @@ def kontrol(durum, dun_durum=None):
                 if t.get("kupon"):
                     continue  # kupon bacağı: sonucu kupon mesajında bildirilir
                 isaret = "✅ <b>TUTTU</b>" if s else "❌ <b>YATTI</b>"
-                telegram.mesaj(f"{isaret} · canlı\n{baslik(m, dk, ev, dep)}"
-                               f"{'' if ad in BITTI else f'  ({dk}′)'}\n{t['metin']}")
+                dk_yazi = "" if (bitti or m.get("spor", "futbol") != "futbol") else f"  ({dk}′)"
+                telegram.mesaj(f"{isaret} · canlı\n{baslik(m, dk, ev, dep)}{dk_yazi}\n{t['metin']}")
 
         # sabah seçiminin sonucu (maç bitince)
         if ad in BITTI and m.get("sabah_secimi") and m["id"] not in bildirilen:
@@ -443,6 +445,7 @@ def kupon_kontrol(durum, dun_durum):
 YARDIM = ("🤖 <b>Analizlia komutları</b>\n"
           "/bugun – günün futbol seçimlerini tekrar gönder\n"
           "/kupon – günün kuponları (2-3-4-5 maçlı)\n"
+          "/canlibasketbol – oynanan basketbol maçlarından canlı seçenekler ve kuponlar\n"
           "/basketbol – NBA + Euroleague tahminleri (önümüzdeki 24 saat)\n"
           "/buzhokeyi – NHL tahminleri (uzatmalar dahil)\n"
           "/tenis – aktif ATP/WTA turnuvalarının tahminleri\n"
@@ -478,7 +481,11 @@ def spor_tahmini(spor):
         os.environ.setdefault("ODDS_API_KEY", "-")
         import veri
         from secim import analiz
-        yeni = [analiz(m) for m in veri.diger_maclar(24, spor=spor)]
+        if spor == "basketbol":
+            import basketbol
+            yeni = basketbol.on_mac_analiz()
+        else:
+            yeni = [analiz(m) for m in veri.diger_maclar(24, spor=spor)]
         eski = {m["id"]: m for m in k["tum"]}
         for m in yeni:
             if eski.get(m["id"], {}).get("sonuc_durum"):
@@ -491,11 +498,11 @@ def spor_tahmini(spor):
         with open(yol, "w", encoding="utf-8") as fh:
             json.dump(k, fh, ensure_ascii=False, indent=1)
         git_kaydet(f"Komut tahminleri {gun} ({spor})")
-    sec = [m for m in k["tum"] if m.get("spor") == spor and m.get("guven")
-           and zaman(m["baslama"]) > simd]
+    sec = [m for m in k["tum"] if m.get("spor") == spor
+           and (m.get("guven") or m.get("secenekler")) and zaman(m["baslama"]) > simd]
     sec.sort(key=lambda s: (s["guven"] != "GÜÇLÜ", s["baslama"]))
     if not sec:
-        telegram.mesaj(f"Önümüzdeki 24 saatte {SPOR_AD[spor]} için %60 üstü tahmin yok."
+        telegram.mesaj(f"Önümüzdeki 24 saatte {SPOR_AD[spor]} için uygun tahmin yok."
                        + (" Şu an aktif tenis turnuvası yok." if spor == "tenis" else ""))
         return
     guclu = sum(s["guven"] == "GÜÇLÜ" for s in sec)
@@ -685,6 +692,158 @@ def canli_tahmin_komutu(durum):
     git_kaydet(f"Canlı tahmin komutu {gun}")
 
 
+_bk_onbellek = {}
+
+
+def _bk_al(anahtar, sure_dk, f):
+    simd = time.time()
+    if anahtar in _bk_onbellek and simd - _bk_onbellek[anahtar][0] < sure_dk * 60:
+        return _bk_onbellek[anahtar][1]
+    v = f()
+    _bk_onbellek[anahtar] = (simd, v)
+    return v
+
+
+def _odds_skorlari(lig):
+    """Euroleague gibi ESPN'de olmayan liglerde canlı skor (2 hak, 5 dk önbellek)."""
+    import veri
+    r = veri._get(f"/sports/{lig}/scores", daysFrom=1)
+    out = {}
+    for e in r:
+        if e.get("scores") and not e.get("completed"):
+            sk = {x["name"]: x["score"] for x in e["scores"]}
+            try:
+                out[e["id"]] = (int(float(sk[e["home_team"]])), int(float(sk[e["away_team"]])))
+            except (KeyError, ValueError):
+                pass
+    return out
+
+
+def canli_basketbol_komutu(durum):
+    """/canlibasketbol: oynanan NBA ve Euroleague maçları; canlı oranlardan kazanır, handikap,
+    toplam sayı seçenekleri (en az ~1,50 oran) ve 2-3-4'lü canlı kuponlar."""
+    import basketbol
+    gun = datetime.now(TR).date().isoformat()
+    telegram.mesaj("⏳ Oynanan basketbol maçları taranıyor…")
+    simd = simdi()
+    satirlar, aday_listesi = [], []
+    for lig, (lig_ad, sd_f, sd_t, dakika, _) in basketbol.LIG.items():
+        try:
+            canlilar = _bk_al(("oran", lig), 5, lambda: basketbol.oranlar(lig, canli=True))
+        except Exception as e:
+            print("canlı basketbol oran hatası:", lig, e, file=sys.stderr)
+            continue
+        if not canlilar:
+            continue
+        espn = {}
+        skorlar = {}
+        if lig in basketbol.ESPN_KOD:
+            for o in sonuc.espn_maclari(basketbol.ESPN_KOD[lig], simd):
+                espn[o["id"]] = o
+        else:
+            try:
+                skorlar = _bk_al(("skor", lig), 5, lambda: _odds_skorlari(lig))
+            except Exception:
+                skorlar = {}
+        for m0 in canlilar:
+            m = dict(m0)
+            olay, ev, dep, zaman_yazi = None, None, None, ""
+            if espn:
+                for o in espn.values():
+                    c = o["competitions"][0]["competitors"]
+                    e_ad = next(x for x in c if x["homeAway"] == "home")["team"]["displayName"]
+                    d_ad = next(x for x in c if x["homeAway"] == "away")["team"]["displayName"]
+                    if min(sonuc.benzerlik(m["ev"], e_ad), sonuc.benzerlik(m["dep"], d_ad)) >= 0.55:
+                        olay = o
+                        break
+                if not olay or olay["status"]["type"]["name"] in ("STATUS_SCHEDULED",) \
+                        or olay["status"]["type"].get("completed"):
+                    continue
+                c = olay["competitions"][0]["competitors"]
+                ev = int(next(x for x in c if x["homeAway"] == "home").get("score") or 0)
+                dep = int(next(x for x in c if x["homeAway"] == "away").get("score") or 0)
+                donem = olay["status"].get("period") or 0
+                zaman_yazi = (f"{donem}. çeyrek {olay['status'].get('displayClock', '')}"
+                              if donem <= 4 else f"Uzatma {olay['status'].get('displayClock', '')}")
+            else:
+                if m["id"] not in skorlar:
+                    continue
+                ev, dep = skorlar[m["id"]]
+                zaman_yazi = "canlı"
+            kesir = basketbol.kalan_kesir(lig, olay, m["baslama"])
+            if kesir < 0.05:
+                continue
+            sdf, sdt = sd_f * kesir ** 0.5, sd_t * kesir ** 0.5
+            basketbol.ortalamalar(m, sdf, sdt)
+            sec = basketbol.secenekler(m, sdf, sdt, hedef=0.57, alt=OTO_ALT, ust=OTO_UST,
+                                       mevcut=(ev, dep))
+            if not sec:
+                continue
+            mac = {"id": m["id"], "ev": m["ev"], "dep": m["dep"], "lig": lig_ad, "lig_kodu": lig,
+                   "baslama": m["baslama"], "spor": "basketbol"}
+            en_iyi = {}
+            for x in sec:
+                k = x[0]
+                if k not in en_iyi or abs(x[2] - 0.57) < abs(en_iyi[k][2] - 0.57):
+                    en_iyi[k] = x
+            sec = sorted(en_iyi.values(), key=lambda x: -x[2])[:3]
+            satirlar.append({"lig": lig_ad, "zaman": zaman_yazi, "ev": m["ev"], "dep": m["dep"],
+                             "skor": f"{ev}-{dep}", "en_iyi": sec[0][2],
+                             "secenekler": [{"metin": x[1], "p": x[2], "oran": tahmini_oran(x[2])}
+                                            for x in sec]})
+            for kat, metin, p, kural in sec:
+                aday_listesi.append((p, m["id"], kat if kat not in ("toplam_ust", "toplam_alt") else "toplam",
+                                     {"mac": mac, "metin": metin, "p": p, "kural": kural, "kategori": kat,
+                                      "ev": ev, "dep": dep, "zaman": zaman_yazi,
+                                      "takip": lig in basketbol.ESPN_KOD}))
+    if not satirlar:
+        telegram.mesaj("Şu an oynanan ve canlı oranı olan basketbol maçında 1,50 ve üstü uygun seçenek yok.")
+        return
+    satirlar.sort(key=lambda x: -x["en_iyi"])
+    telegram.gorsel(kart.canli_secenekler(satirlar[:6], "CANLI BASKETBOL · SEÇENEKLER"),
+                    "📋 Her maç için seçenekler. Aşağıda bunlardan kurulan kuponlar var.")
+    bacaklar = [x[3] for x in canli_model.cesitli_sec(aday_listesi, 4)]
+    if len(bacaklar) < 2:
+        return
+    kuponlar, takip_var = [], False
+    for k in (2, 3, 4):
+        if len(bacaklar) < k:
+            break
+        secim = bacaklar[:k]
+        p = math.prod(x["p"] for x in secim)
+        takipli = all(x["takip"] for x in secim)
+        kp = {"boyut": k, "ihtimal": round(p, 4), "asgari_oran": math.ceil(100 / p) / 100,
+              "tahmini_oran": math.prod(tahmini_oran(x["p"]) for x in secim),
+              "bacaklar": [f"{x['mac']['id']}#b{simd:%H%M}{x['kategori']}" for x in secim],
+              "zaman": simd.isoformat(),
+              "gorunum": [{"baslik": f"{x['mac']['ev']}  {x['ev']}-{x['dep']}  {x['mac']['dep']}",
+                           "alt": f"{x['zaman']} · {x['metin']} · ≈ {oran_yazi(tahmini_oran(x['p']))}",
+                           "ihtimal": x["p"]} for x in secim]}
+        kuponlar.append(kp)
+        if takipli:
+            takip_var = True
+            durum.setdefault("canli_kuponlar", []).append(
+                {a: b for a, b in kp.items() if a != "gorunum"})
+    if takip_var:
+        for x in bacaklar:
+            if not x["takip"]:
+                continue
+            anahtar = f"{x['mac']['id']}#b{simd:%H%M}{x['kategori']}"
+            if not any(t["anahtar"] == anahtar for t in durum["tahminler"]):
+                durum["tahminler"].append({
+                    "anahtar": anahtar, "mac_id": x["mac"]["id"], "ev": x["mac"]["ev"],
+                    "dep": x["mac"]["dep"], "dakika": 0, "skor": f"{x['ev']}-{x['dep']}",
+                    "metin": x["metin"], "ihtimal": round(x["p"], 3), "kural": list(x["kural"]),
+                    "sonuc": None, "zaman": simd.isoformat(), "kaynak": "komut", "kupon": True,
+                    "mac": x["mac"], "kategori": x["kategori"]})
+        durum_kaydet(gun, durum)
+        git_kaydet(f"Canlı basketbol {gun}")
+    not_ = ("\n<i>Euroleague maçlı kuponların sonucu otomatik takip edilmiyor.</i>"
+            if any(not x["takip"] for x in bacaklar) else "")
+    telegram.gorsel(kart.canli_kuponlar(kuponlar, "CANLI BASKETBOL KUPONLARI"),
+                    "<i>Oranlar tahminidir (iddaa payı düşülerek). Bahis tavsiyesi değildir.</i>" + not_)
+
+
 def komut(metin, durum):
     k = metin.strip().split()[0].lower().split("@")[0]
     if k in ("/start", "/yardim", "/help"):
@@ -721,6 +880,8 @@ def komut(metin, durum):
                 continue
             for i in range(0, max(len(grup), 1), 12):
                 telegram.gorsel(kart.ciz(grup[i:i + 12], f"{ad} · GÜNÜN SEÇİMLERİ"))
+    elif k in ("/canlibasketbol", "/canli_basketbol", "/cb"):
+        canli_basketbol_komutu(durum)
     elif k in ("/canlitahmin", "/canli_tahmin", "/ct"):
         canli_tahmin_komutu(durum)
     elif k == "/canli":

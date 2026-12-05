@@ -270,7 +270,7 @@ def canli_tahminler(liste):
     return img
 
 
-def canli_kuponlar(kuponlar):
+def canli_kuponlar(kuponlar, baslik="CANLI KUPONLAR"):
     """Canlı kuponlar: her kupon ayrı kutuda, üstte kupon güveni (yeşil çubuk), altta bacaklar."""
     satir = 46 * S
     bas_h = 92 * S
@@ -280,7 +280,7 @@ def canli_kuponlar(kuponlar):
     img = Image.new("RGB", (G, H), ARKA)
     d = ImageDraw.Draw(img)
     d.rounded_rectangle((8 * S, 8 * S, G - 8 * S, H - 8 * S), 16 * S, fill=PANEL)
-    d.text((24 * S, 22 * S), "CANLI KUPONLAR", font=f("Bold", 19), fill=(255, 255, 255))
+    d.text((24 * S, 22 * S), baslik, font=f("Bold", 19), fill=(255, 255, 255))
     d.text((24 * S, 48 * S), datetime.now(TR).strftime("%H:%M") + " itibarıyla · kombine",
            font=f("Regular", 13), fill=(170, 176, 188))
     x0, x1 = 18 * S, G - 18 * S
@@ -324,7 +324,7 @@ def canli_kuponlar(kuponlar):
     return img
 
 
-def canli_secenekler(maclar):
+def canli_secenekler(maclar, baslik="CANLI · MAÇ SEÇENEKLERİ"):
     """Canlı: her maç ayrı kutuda, altında farklı bahis seçenekleri (yüzde + tahmini oran)."""
     bas_h, opt_h, bosluk = 58 * S, 30 * S, 10 * S
     ust = 78 * S
@@ -332,7 +332,7 @@ def canli_secenekler(maclar):
     img = Image.new("RGB", (G, H), ARKA)
     d = ImageDraw.Draw(img)
     d.rounded_rectangle((8 * S, 8 * S, G - 8 * S, H - 8 * S), 16 * S, fill=PANEL)
-    d.text((24 * S, 22 * S), "CANLI · MAÇ SEÇENEKLERİ", font=f("Bold", 19), fill=(255, 255, 255))
+    d.text((24 * S, 22 * S), baslik, font=f("Bold", 19), fill=(255, 255, 255))
     d.text((24 * S, 48 * S), datetime.now(TR).strftime("%H:%M") + " itibarıyla · istediğini seç",
            font=f("Regular", 13), fill=(170, 176, 188))
     x0, x1 = 18 * S, G - 18 * S
@@ -341,7 +341,8 @@ def canli_secenekler(maclar):
         h = bas_h + len(m["secenekler"]) * opt_h + 10 * S
         d.rounded_rectangle((x0, y, x1, y + h), 10 * S, fill=KART)
         d.rounded_rectangle((x0, y, x0 + 5 * S, y + h), 3 * S, fill=YESIL)
-        d.text((x0 + 16 * S, y + 9 * S), f"{m['dk']}′ · {m['lig']}", font=f("Regular", 12), fill=GRI)
+        zaman = m.get("zaman") or f"{m['dk']}′"
+        d.text((x0 + 16 * S, y + 9 * S), f"{zaman} · {m['lig']}", font=f("Regular", 12), fill=GRI)
         isim = f"{m['ev']}  {m['skor']}  {m['dep']}"
         fi = f("Bold", 16)
         if d.textlength(isim, font=fi) > 480 * S:

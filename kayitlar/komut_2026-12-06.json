@@ -1,0 +1,144 @@
+{
+ "tum": [
+  {
+   "id": "660e53501179ad96e6e960f9b259529e",
+   "ev": "Detroit Pistons",
+   "dep": "Boston Celtics",
+   "baslama": "2026-12-06T00:40:00Z",
+   "p_ev": 0.35128283744432537,
+   "fark_ort": -5.5,
+   "toplam_ort": 206.5,
+   "toplam_cizgi": 206.5,
+   "lig_kodu": "basketball_nba",
+   "lig": "NBA",
+   "spor": "basketbol",
+   "secim": "MS 2",
+   "secim_metin": "Boston Celtics kazanır",
+   "ihtimal": 0.67,
+   "en_dusuk_oran": 1.5,
+   "guven": "ORTA",
+   "pazarlar": {
+    "MS 1": 0.33,
+    "MS 2": 0.67
+   },
+   "secenekler": [
+    {
+     "metin": "Boston Celtics kazanır",
+     "p": 0.67,
+     "en_dusuk": 1.5
+    },
+    {
+     "metin": "Handikap: Detroit Pistons +12,5",
+     "p": 0.7123,
+     "en_dusuk": 1.41
+    },
+    {
+     "metin": "Toplam 197,5 Üst",
+     "p": 0.7017,
+     "en_dusuk": 1.43
+    },
+    {
+     "metin": "Toplam 215,5 Alt",
+     "p": 0.7017,
+     "en_dusuk": 1.43
+    }
+   ]
+  },
+  {
+   "id": "c831f17ecf92e2899770e70dd077daad",
+   "ev": "Portland Trail Blazers",
+   "dep": "Memphis Grizzlies",
+   "baslama": "2026-12-06T03:10:00Z",
+   "p_ev": 0.6033124791373603,
+   "fark_ort": 4.0,
+   "toplam_ort": 223.5,
+   "toplam_cizgi": 223.5,
+   "lig_kodu": "basketball_nba",
+   "lig": "NBA",
+   "spor": "basketbol",
+   "secim": "MS 1",
+   "secim_metin": "Portland Trail Blazers kazanır",
+   "ihtimal": 0.6255,
+   "en_dusuk_oran": 1.6,
+   "guven": "ORTA",
+   "pazarlar": {
+    "MS 1": 0.6255,
+    "MS 2": 0.3745
+   },
+   "secenekler": [
+    {
+     "metin": "Portland Trail Blazers kazanır",
+     "p": 0.6255,
+     "en_dusuk": 1.6
+    },
+    {
+     "metin": "Toplam 214,5 Üst",
+     "p": 0.7017,
+     "en_dusuk": 1.43
+    },
+    {
+     "metin": "Toplam 232,5 Alt",
+     "p": 0.7017,
+     "en_dusuk": 1.43
+    },
+    {
+     "metin": "Handikap: Memphis Grizzlies +10,5",
+     "p": 0.6985,
+     "en_dusuk": 1.44
+    }
+   ]
+  },
+  {
+   "id": "028e5ee425462599c489905e1781f155",
+   "ev": "Houston Rockets",
+   "dep": "Phoenix Suns",
+   "baslama": "2026-12-06T20:40:00Z",
+   "p_ev": 0.7842644828345899,
+   "fark_ort": 9.814296341732327,
+   "toplam_ort": 220.5,
+   "toplam_cizgi": 220.5,
+   "lig_kodu": "basketball_nba",
+   "lig": "NBA",
+   "spor": "basketbol",
+   "secim": "MS 1",
+   "secim_metin": "Houston Rockets kazanır",
+   "ihtimal": 0.7838,
+   "en_dusuk_oran": 1.28,
+   "guven": "GÜÇLÜ",
+   "pazarlar": {
+    "MS 1": 0.7838,
+    "MS 2": 0.2162
+   },
+   "secenekler": [
+    {
+     "metin": "Houston Rockets kazanır",
+     "p": 0.7838,
+     "en_dusuk": 1.28
+    },
+    {
+     "metin": "Handikap: Phoenix Suns +16,5",
+     "p": 0.7036,
+     "en_dusuk": 1.43
+    },
+    {
+     "metin": "Toplam 211,5 Üst",
+     "p": 0.7017,
+     "en_dusuk": 1.43
+    },
+    {
+     "metin": "Toplam 229,5 Alt",
+     "p": 0.7017,
+     "en_dusuk": 1.43
+    }
+   ]
+  }
+ ],
+ "secilen": [
+  "028e5ee425462599c489905e1781f155",
+  "660e53501179ad96e6e960f9b259529e",
+  "c831f17ecf92e2899770e70dd077daad"
+ ],
+ "cekilis": {
+  "basketbol": "2026-12-05T22:07:05.792293+00:00"
+ }
+}
