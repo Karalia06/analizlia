@@ -1191,7 +1191,7 @@
     "kg",
     true
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-05T19:59:07.540915+00:00",
    "kaynak": "komut",
    "kupon": true,
@@ -1203,7 +1203,8 @@
     "lig_kodu": "soccer_france_ligue_one",
     "baslama": "2026-12-05T19:45:00Z"
    },
-   "kategori": "kg"
+   "kategori": "kg",
+   "bitis_skor": "1-1"
   },
   {
    "anahtar": "58d8fa7cef8324ecf05ca1999b626968#k70",
@@ -1287,6 +1288,91 @@
     "spor": "futbol"
    },
    "kategori": "korner"
+  },
+  {
+   "anahtar": "7d32e6e9bbd769e7d505467971c4d7ca#0",
+   "mac_id": "7d32e6e9bbd769e7d505467971c4d7ca",
+   "ev": "Napoli",
+   "dep": "Lecce",
+   "dakika": 26,
+   "skor": "0-1",
+   "metin": "Kart 6,5 Alt (şu an 1)",
+   "ihtimal": 0.873,
+   "kural": [
+    "kart_alt",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T20:11:46.716200+00:00",
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "2d7cee4a6e6a6632dd46f252c9e379f2#0",
+   "mac_id": "2d7cee4a6e6a6632dd46f252c9e379f2",
+   "ev": "AS Monaco",
+   "dep": "Angers",
+   "dakika": 27,
+   "skor": "1-1",
+   "metin": "Kart 3,5 Alt (şu an 0)",
+   "ihtimal": 0.875,
+   "kural": [
+    "kart_alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T20:11:46.716200+00:00",
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "162927041eba2297840966c6f7955053#0",
+   "mac_id": "162927041eba2297840966c6f7955053",
+   "ev": "RC Lens",
+   "dep": "Le Havre",
+   "dakika": 27,
+   "skor": "0-1",
+   "metin": "Kart 1,5 Üst (şu an 1)",
+   "ihtimal": 0.9,
+   "kural": [
+    "kart_ust",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T20:11:46.716200+00:00",
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "ebe354c9e9e99226e30939d97baeca99#0",
+   "mac_id": "ebe354c9e9e99226e30939d97baeca99",
+   "ev": "Paris FC",
+   "dep": "Le Mans FC",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "MS 0,5 Üst",
+   "ihtimal": 0.9,
+   "kural": [
+    "gol",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T20:11:46.716200+00:00",
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "219b1f7a6a968c14cb9777d7b994cdb9#0",
+   "mac_id": "219b1f7a6a968c14cb9777d7b994cdb9",
+   "ev": "Strasbourg",
+   "dep": "Lorient",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "İY 1,5 Alt",
+   "ihtimal": 0.894,
+   "kural": [
+    "iy_alt",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T20:11:46.716200+00:00",
+   "kategori": "iy"
   }
  ],
  "bildirilen_sonuclar": [
