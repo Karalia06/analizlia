@@ -67,9 +67,10 @@
     "kart_alt",
     3
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-05T21:23:14.804993+00:00",
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "3-0"
   }
  ],
  "bildirilen_sonuclar": [
