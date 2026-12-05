@@ -1176,6 +1176,116 @@
     "spor": "futbol"
    },
    "kategori": "korner"
+  },
+  {
+   "anahtar": "2d7cee4a6e6a6632dd46f252c9e379f2#k14",
+   "mac_id": "2d7cee4a6e6a6632dd46f252c9e379f2",
+   "ev": "AS Monaco",
+   "dep": "Angers",
+   "dakika": 14,
+   "skor": "0-1",
+   "metin": "KG Var",
+   "ihtimal": 0.898,
+   "kural": [
+    "kg",
+    true
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T19:59:07.540915+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "2d7cee4a6e6a6632dd46f252c9e379f2",
+    "ev": "AS Monaco",
+    "dep": "Angers",
+    "lig": "Fransa Ligue 1",
+    "lig_kodu": "soccer_france_ligue_one",
+    "baslama": "2026-12-05T19:45:00Z"
+   },
+   "kategori": "kg"
+  },
+  {
+   "anahtar": "58d8fa7cef8324ecf05ca1999b626968#k70",
+   "mac_id": "58d8fa7cef8324ecf05ca1999b626968",
+   "ev": "Rapid Vienna",
+   "dep": "LASK Linz",
+   "dakika": 70,
+   "skor": "0-1",
+   "metin": "MS 3,5 Alt",
+   "ihtimal": 0.896,
+   "kural": [
+    "alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T19:59:07.540915+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "58d8fa7cef8324ecf05ca1999b626968",
+    "ev": "Rapid Vienna",
+    "dep": "LASK Linz",
+    "lig": "Avusturya Bundesliga",
+    "lig_kodu": "soccer_austria_bundesliga",
+    "baslama": "2026-12-05T18:30Z",
+    "spor": "futbol"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "219b1f7a6a968c14cb9777d7b994cdb9#k14",
+   "mac_id": "219b1f7a6a968c14cb9777d7b994cdb9",
+   "ev": "Strasbourg",
+   "dep": "Lorient",
+   "dakika": 14,
+   "skor": "0-0",
+   "metin": "Kart 0,5 Üst (şu an 0)",
+   "ihtimal": 0.885,
+   "kural": [
+    "kart_ust",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T19:59:07.540915+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "219b1f7a6a968c14cb9777d7b994cdb9",
+    "ev": "Strasbourg",
+    "dep": "Lorient",
+    "lig": "Fransa Ligue 1",
+    "lig_kodu": "soccer_france_ligue_one",
+    "baslama": "2026-12-05T19:45:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "758f0bf3d26e0f3ac74f0679e41cdfc0#k65",
+   "mac_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+   "ev": "Juve Stabia",
+   "dep": "Benevento",
+   "dakika": 65,
+   "skor": "0-1",
+   "metin": "Korner 8,5 Alt (şu an 4)",
+   "ihtimal": 0.885,
+   "kural": [
+    "korner_alt",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T19:59:07.540915+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+    "ev": "Juve Stabia",
+    "dep": "Benevento",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-05T18:30Z",
+    "spor": "futbol"
+   },
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": [
@@ -1342,6 +1452,39 @@
     "758f0bf3d26e0f3ac74f0679e41cdfc0#k45"
    ],
    "zaman": "2026-12-05T19:25:47.795249+00:00"
+  },
+  {
+   "boyut": 2,
+   "ihtimal": 0.8049,
+   "asgari_oran": 1.25,
+   "bacaklar": [
+    "2d7cee4a6e6a6632dd46f252c9e379f2#k14",
+    "58d8fa7cef8324ecf05ca1999b626968#k70"
+   ],
+   "zaman": "2026-12-05T19:59:07.540915+00:00"
+  },
+  {
+   "boyut": 3,
+   "ihtimal": 0.7124,
+   "asgari_oran": 1.41,
+   "bacaklar": [
+    "2d7cee4a6e6a6632dd46f252c9e379f2#k14",
+    "58d8fa7cef8324ecf05ca1999b626968#k70",
+    "219b1f7a6a968c14cb9777d7b994cdb9#k14"
+   ],
+   "zaman": "2026-12-05T19:59:07.540915+00:00"
+  },
+  {
+   "boyut": 4,
+   "ihtimal": 0.6304,
+   "asgari_oran": 1.59,
+   "bacaklar": [
+    "2d7cee4a6e6a6632dd46f252c9e379f2#k14",
+    "58d8fa7cef8324ecf05ca1999b626968#k70",
+    "219b1f7a6a968c14cb9777d7b994cdb9#k14",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0#k65"
+   ],
+   "zaman": "2026-12-05T19:59:07.540915+00:00"
   }
  ]
 }
