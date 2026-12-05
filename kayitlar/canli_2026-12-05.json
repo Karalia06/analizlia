@@ -1277,7 +1277,7 @@
     "korner_alt",
     8
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-05T19:59:07.540915+00:00",
    "kaynak": "komut",
    "kupon": true,
@@ -1290,7 +1290,8 @@
     "baslama": "2026-12-05T18:30Z",
     "spor": "futbol"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "2-1"
   },
   {
    "anahtar": "7d32e6e9bbd769e7d505467971c4d7ca#0",
@@ -1394,6 +1395,23 @@
    "sonuc": null,
    "zaman": "2026-12-05T20:27:18.887369+00:00",
    "kategori": "kart"
+  },
+  {
+   "anahtar": "a6378d2226c38068085412dcfe6ed2c9#0",
+   "mac_id": "a6378d2226c38068085412dcfe6ed2c9",
+   "ev": "Barcelona",
+   "dep": "Celta Vigo",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "Korner 3,5 Üst (şu an 1)",
+   "ihtimal": 0.891,
+   "kural": [
+    "korner_ust",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T20:30:27.353318+00:00",
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": [
