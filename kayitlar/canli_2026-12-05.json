@@ -397,9 +397,10 @@
     "korner_alt",
     3
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-05T15:59:33.184090+00:00",
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "1-1"
   },
   {
    "anahtar": "2d1c66b6eb335336d2dd0739e090ed37#1",
@@ -414,9 +415,10 @@
     "korner_alt",
     6
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-05T15:59:33.184090+00:00",
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "1-1"
   }
  ],
  "bildirilen_sonuclar": [
