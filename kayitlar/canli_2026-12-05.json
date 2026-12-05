@@ -626,9 +626,10 @@
     "alt",
     4
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-05T16:33:56.260720+00:00",
-   "kategori": "gol"
+   "kategori": "gol",
+   "bitis_skor": "2-1"
   },
   {
    "anahtar": "0664eb46841c1e73a465bfca504b9b54#0",
@@ -687,7 +688,7 @@
     "kazanir",
     "ev"
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-05T16:54:04.824950+00:00",
    "kaynak": "komut",
    "kupon": true,
@@ -699,7 +700,8 @@
     "lig_kodu": "soccer_spain_la_liga",
     "baslama": "2026-12-05T15:15:00Z"
    },
-   "kategori": "sonuc"
+   "kategori": "sonuc",
+   "bitis_skor": "2-1"
   },
   {
    "anahtar": "6cbde05289c15c4d196f0654a5a9dbf6#k82",
