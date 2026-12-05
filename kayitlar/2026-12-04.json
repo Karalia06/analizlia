@@ -91,6 +91,24 @@
     "3,5 Alt": 0.5953,
     "Çifte Şans 1-X": 0.4125,
     "Çifte Şans X-2": 0.804
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    2,
+    2
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Al-Khaleej",
+    "dep": "Al-Ittihad",
+    "secim": "2,5 Üst",
+    "secim_metin": "2,5 Üst",
+    "spor": "futbol",
+    "lig": "Suudi Arabistan Pro Lig",
+    "guven": "ORTA",
+    "ihtimal": 0.6269,
+    "skor": "2-2",
+    "tuttu": true
    }
   },
   {
@@ -137,6 +155,24 @@
     "3,5 Alt": 0.5507,
     "Çifte Şans 1-X": 0.9313,
     "Çifte Şans X-2": 0.2069
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    2,
+    1
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Al-Ahli",
+    "dep": "Al-Faisaly KSA FC",
+    "secim": "MS 1",
+    "secim_metin": "MS 1",
+    "spor": "futbol",
+    "lig": "Suudi Arabistan Pro Lig",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.7937,
+    "skor": "2-1",
+    "tuttu": true
    }
   },
   {
@@ -183,6 +219,24 @@
     "3,5 Alt": 0.4922,
     "Çifte Şans 1-X": 0.864,
     "Çifte Şans X-2": 0.3082
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    3,
+    2
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Galatasaray",
+    "dep": "Çaykur Rizespor",
+    "secim": "MS 1",
+    "secim_metin": "MS 1",
+    "spor": "futbol",
+    "lig": "Türkiye Süper Lig",
+    "guven": "ORTA",
+    "ihtimal": 0.6918,
+    "skor": "3-2",
+    "tuttu": true
    }
   },
   {
@@ -229,6 +283,24 @@
     "3,5 Alt": 0.5061,
     "Çifte Şans 1-X": 0.6367,
     "Çifte Şans X-2": 0.5896
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    1,
+    0
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Al-Nassr",
+    "dep": "Al-Qadsiah",
+    "secim": "KG Var",
+    "secim_metin": "KG Var",
+    "spor": "futbol",
+    "lig": "Suudi Arabistan Pro Lig",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.7064,
+    "skor": "1-0",
+    "tuttu": false
    }
   },
   {
@@ -643,6 +715,24 @@
     "3,5 Alt": 0.3394,
     "Çifte Şans 1-X": 0.9512,
     "Çifte Şans X-2": 0.139
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    1,
+    0
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Bayern Munich",
+    "dep": "SC Paderborn",
+    "secim": "MS 1",
+    "secim_metin": "MS 1",
+    "spor": "futbol",
+    "lig": "Almanya Bundesliga",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.861,
+    "skor": "1-0",
+    "tuttu": true
    }
   },
   {
@@ -689,6 +779,24 @@
     "3,5 Alt": 0.4996,
     "Çifte Şans 1-X": 0.2095,
     "Çifte Şans X-2": 0.9253
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    0,
+    2
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Wimborne Town FC",
+    "dep": "Bradford City",
+    "secim": "MS 2",
+    "secim_metin": "MS 2",
+    "spor": "futbol",
+    "lig": "İngiltere FA Cup",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.7905,
+    "skor": "0-2",
+    "tuttu": true
    }
   },
   {
@@ -781,6 +889,24 @@
     "3,5 Alt": 0.5253,
     "Çifte Şans 1-X": 0.3069,
     "Çifte Şans X-2": 0.8688
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    0,
+    2
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Toulouse",
+    "dep": "Paris Saint Germain",
+    "secim": "MS 2",
+    "secim_metin": "MS 2",
+    "spor": "futbol",
+    "lig": "Fransa Ligue 1",
+    "guven": "ORTA",
+    "ihtimal": 0.6931,
+    "skor": "0-2",
+    "tuttu": true
    }
   },
   {
