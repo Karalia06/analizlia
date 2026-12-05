@@ -756,6 +756,23 @@
     "spor": "futbol"
    },
    "kategori": "gol"
+  },
+  {
+   "anahtar": "fead8c029f933d58e55e0bd36236e87e#0",
+   "mac_id": "fead8c029f933d58e55e0bd36236e87e",
+   "ev": "Manchester United",
+   "dep": "Coventry City",
+   "dakika": 25,
+   "skor": "2-0",
+   "metin": "Korner 2,5 Üst (şu an 0)",
+   "ihtimal": 0.844,
+   "kural": [
+    "korner_ust",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T17:02:08.645953+00:00",
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": [
