@@ -589,9 +589,10 @@
     "korner_alt",
     8
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-05T16:15:11.609272+00:00",
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "2-1"
   },
   {
    "anahtar": "4ba4e54c3b1b8f062b018f0269025dd7#0",
@@ -766,13 +767,15 @@
   "a57d8cacc423d2a63545b240790dcdba",
   "a7ef7acc0225e0ff03816f515299f248",
   "cd71180a378c01105112f52d2764b922",
-  "2d1c66b6eb335336d2dd0739e090ed37"
+  "2d1c66b6eb335336d2dd0739e090ed37",
+  "d9b748c2294aa4a1c25edef3545c3dc1"
  ],
  "mac_sonuc": {
   "a57d8cacc423d2a63545b240790dcdba": false,
   "a7ef7acc0225e0ff03816f515299f248": true,
   "cd71180a378c01105112f52d2764b922": true,
-  "2d1c66b6eb335336d2dd0739e090ed37": false
+  "2d1c66b6eb335336d2dd0739e090ed37": false,
+  "d9b748c2294aa4a1c25edef3545c3dc1": true
  },
  "canli_kuponlar": [
   {
