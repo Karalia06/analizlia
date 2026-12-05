@@ -31,6 +31,8 @@ jobs:
           echo "Depo gizli mi: $OZEL"
       - uses: actions/checkout@v4
         if: steps.kontrol.outputs.ozel == 'false'
+        with:
+          ref: main   # sırada beklerken gelen son kodu kullan
       - uses: actions/setup-python@v5
         if: steps.kontrol.outputs.ozel == 'false'
         with:
