@@ -51,6 +51,23 @@
    "sonuc": null,
    "zaman": "2026-12-05T21:13:53.723991+00:00",
    "kategori": "korner"
+  },
+  {
+   "anahtar": "a6378d2226c38068085412dcfe6ed2c9#1",
+   "mac_id": "a6378d2226c38068085412dcfe6ed2c9",
+   "ev": "Barcelona",
+   "dep": "Celta Vigo",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Kart 3,5 Alt (şu an 1)",
+   "ihtimal": 0.833,
+   "kural": [
+    "kart_alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T21:23:14.804993+00:00",
+   "kategori": "kart"
   }
  ],
  "bildirilen_sonuclar": []
