@@ -1049,6 +1049,23 @@
    "sonuc": null,
    "zaman": "2026-12-05T18:41:45.177451+00:00",
    "kategori": "korner"
+  },
+  {
+   "anahtar": "dfaf905afe62b3d0dbfe1757da362f21#1",
+   "mac_id": "dfaf905afe62b3d0dbfe1757da362f21",
+   "ev": "Nottingham Forest",
+   "dep": "Brighton and Hove Albion",
+   "dakika": 57,
+   "skor": "0-0",
+   "metin": "KG Yok",
+   "ihtimal": 0.826,
+   "kural": [
+    "kg",
+    false
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T18:44:53.118609+00:00",
+   "kategori": "kg"
   }
  ],
  "bildirilen_sonuclar": [
