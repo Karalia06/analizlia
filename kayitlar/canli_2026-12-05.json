@@ -334,6 +334,22 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-05T15:25:50.016503+00:00"
+  },
+  {
+   "anahtar": "188e30796d25595e117480df1cfb19b8#0",
+   "mac_id": "188e30796d25595e117480df1cfb19b8",
+   "ev": "Rayo Vallecano",
+   "dep": "Levante",
+   "dakika": 25,
+   "skor": "1-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.891,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T15:41:00.376353+00:00"
   }
  ],
  "bildirilen_sonuclar": [
