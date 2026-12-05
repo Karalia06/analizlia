@@ -336,8 +336,9 @@
     "gol",
     2
    ],
-   "sonuc": null,
-   "zaman": "2026-12-05T15:25:50.016503+00:00"
+   "sonuc": true,
+   "zaman": "2026-12-05T15:25:50.016503+00:00",
+   "bitis_skor": "1-1"
   },
   {
    "anahtar": "188e30796d25595e117480df1cfb19b8#0",
@@ -352,8 +353,9 @@
     "gol",
     2
    ],
-   "sonuc": null,
-   "zaman": "2026-12-05T15:41:00.376353+00:00"
+   "sonuc": true,
+   "zaman": "2026-12-05T15:41:00.376353+00:00",
+   "bitis_skor": "2-0"
   },
   {
    "anahtar": "a7ef7acc0225e0ff03816f515299f248#1",
@@ -551,9 +553,10 @@
     "kart_alt",
     3
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-05T16:15:11.609272+00:00",
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "0-3"
   },
   {
    "anahtar": "88d35821624d281c227d9e8d6aa4e2b8#1",
@@ -605,6 +608,23 @@
    "sonuc": null,
    "zaman": "2026-12-05T16:27:38.786838+00:00",
    "kategori": "kart"
+  },
+  {
+   "anahtar": "188e30796d25595e117480df1cfb19b8#1",
+   "mac_id": "188e30796d25595e117480df1cfb19b8",
+   "ev": "Rayo Vallecano",
+   "dep": "Levante",
+   "dakika": 60,
+   "skor": "2-0",
+   "metin": "MS 4,5 Alt",
+   "ihtimal": 0.899,
+   "kural": [
+    "alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T16:33:56.260720+00:00",
+   "kategori": "gol"
   }
  ],
  "bildirilen_sonuclar": [
