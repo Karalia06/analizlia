@@ -902,9 +902,10 @@
     "kart_ust",
     4
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-05T17:55:05.485041+00:00",
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "2-1"
   },
   {
    "anahtar": "11e1b8546651036ec5c70eb8e91bb622#k56",
