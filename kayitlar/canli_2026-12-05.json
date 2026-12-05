@@ -151,6 +151,22 @@
    "sonuc": false,
    "zaman": "2026-12-05T14:00:43.616198+00:00",
    "bitis_skor": "3-0"
+  },
+  {
+   "anahtar": "9db945fb9b6d02d00118e0556979887d#1",
+   "mac_id": "9db945fb9b6d02d00118e0556979887d",
+   "ev": "Amed SK",
+   "dep": "Alanyaspor",
+   "dakika": 67,
+   "skor": "0-1",
+   "metin": "2,5 Alt (en fazla 1 gol daha)",
+   "ihtimal": 0.789,
+   "kural": [
+    "alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T14:25:02.641252+00:00"
   }
  ],
  "bildirilen_sonuclar": [
