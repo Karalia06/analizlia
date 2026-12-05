@@ -848,6 +848,57 @@
    "sonuc": null,
    "zaman": "2026-12-05T17:51:57.453704+00:00",
    "kategori": "gol"
+  },
+  {
+   "anahtar": "dfaf905afe62b3d0dbfe1757da362f21#0",
+   "mac_id": "dfaf905afe62b3d0dbfe1757da362f21",
+   "ev": "Nottingham Forest",
+   "dep": "Brighton and Hove Albion",
+   "dakika": 25,
+   "skor": "0-0",
+   "metin": "Korner 5,5 Üst (şu an 2)",
+   "ihtimal": 0.892,
+   "kural": [
+    "korner_ust",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T17:55:05.485041+00:00",
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "378d4432ce400c83859123281c1189de#0",
+   "mac_id": "378d4432ce400c83859123281c1189de",
+   "ev": "Villarreal",
+   "dep": "Real Sociedad",
+   "dakika": 25,
+   "skor": "0-0",
+   "metin": "Kart 6,5 Alt (şu an 1)",
+   "ihtimal": 0.84,
+   "kural": [
+    "kart_alt",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T17:55:05.485041+00:00",
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "550c0c298df8a95f8c64eba817ec8f55#0",
+   "mac_id": "550c0c298df8a95f8c64eba817ec8f55",
+   "ev": "Eintracht Frankfurt",
+   "dep": "Werder Bremen",
+   "dakika": 25,
+   "skor": "0-1",
+   "metin": "Kart 3,5 Üst (şu an 2)",
+   "ihtimal": 0.866,
+   "kural": [
+    "kart_ust",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T17:55:05.485041+00:00",
+   "kategori": "kart"
   }
  ],
  "bildirilen_sonuclar": [
