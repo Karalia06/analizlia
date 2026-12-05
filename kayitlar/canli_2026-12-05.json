@@ -419,6 +419,117 @@
    "zaman": "2026-12-05T15:59:33.184090+00:00",
    "kategori": "korner",
    "bitis_skor": "1-1"
+  },
+  {
+   "anahtar": "3b10815af0b27dcbff9406abab23e683#k45",
+   "mac_id": "3b10815af0b27dcbff9406abab23e683",
+   "ev": "Portsmouth",
+   "dep": "West Bromwich Albion",
+   "dakika": 45,
+   "skor": "0-1",
+   "metin": "Çifte Şans: West Bromwich Albion kaybetmez",
+   "ihtimal": 0.898,
+   "kural": [
+    "cs",
+    "dep"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T16:03:10.148585+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "3b10815af0b27dcbff9406abab23e683",
+    "ev": "Portsmouth",
+    "dep": "West Bromwich Albion",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-05T15:00Z",
+    "spor": "futbol"
+   },
+   "kategori": "sonuc"
+  },
+  {
+   "anahtar": "d9b748c2294aa4a1c25edef3545c3dc1#k45",
+   "mac_id": "d9b748c2294aa4a1c25edef3545c3dc1",
+   "ev": "Leeds United",
+   "dep": "Ipswich Town",
+   "dakika": 45,
+   "skor": "1-0",
+   "metin": "Kart 4,5 Alt (şu an 1)",
+   "ihtimal": 0.898,
+   "kural": [
+    "kart_alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T16:03:10.148585+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "d9b748c2294aa4a1c25edef3545c3dc1",
+    "ev": "Leeds United",
+    "dep": "Ipswich Town",
+    "lig": "İngiltere Premier Lig",
+    "lig_kodu": "soccer_epl",
+    "baslama": "2026-12-05T15:00:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "e7325acc7ac44d61344459f9eabd24d4#k46",
+   "mac_id": "e7325acc7ac44d61344459f9eabd24d4",
+   "ev": "Wigan Athletic",
+   "dep": "Barnsley",
+   "dakika": 46,
+   "skor": "2-0",
+   "metin": "Korner 0,5 Üst (şu an 0)",
+   "ihtimal": 0.898,
+   "kural": [
+    "korner_ust",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T16:03:10.148585+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "e7325acc7ac44d61344459f9eabd24d4",
+    "ev": "Wigan Athletic",
+    "dep": "Barnsley",
+    "lig": "İngiltere FA Cup",
+    "lig_kodu": "soccer_fa_cup",
+    "baslama": "2026-12-05T15:00Z",
+    "spor": "futbol"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "90b74c6fad8fa1ff1db65faf1a82a7e4#k46",
+   "mac_id": "90b74c6fad8fa1ff1db65faf1a82a7e4",
+   "ev": "Celtic",
+   "dep": "St Johnstone",
+   "dakika": 46,
+   "skor": "0-0",
+   "metin": "MS 0,5 Üst",
+   "ihtimal": 0.887,
+   "kural": [
+    "gol",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T16:03:10.148585+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "90b74c6fad8fa1ff1db65faf1a82a7e4",
+    "ev": "Celtic",
+    "dep": "St Johnstone",
+    "lig": "İskoçya Premiership",
+    "lig_kodu": "soccer_spl",
+    "baslama": "2026-12-05T15:00Z",
+    "spor": "futbol"
+   },
+   "kategori": "gol"
   }
  ],
  "bildirilen_sonuclar": [
@@ -433,5 +544,40 @@
  ],
  "mac_sonuc": {
   "a57d8cacc423d2a63545b240790dcdba": false
- }
+ },
+ "canli_kuponlar": [
+  {
+   "boyut": 2,
+   "ihtimal": 0.8061,
+   "asgari_oran": 1.25,
+   "bacaklar": [
+    "3b10815af0b27dcbff9406abab23e683#k45",
+    "d9b748c2294aa4a1c25edef3545c3dc1#k45"
+   ],
+   "zaman": "2026-12-05T16:03:10.148585+00:00"
+  },
+  {
+   "boyut": 3,
+   "ihtimal": 0.7236,
+   "asgari_oran": 1.39,
+   "bacaklar": [
+    "3b10815af0b27dcbff9406abab23e683#k45",
+    "d9b748c2294aa4a1c25edef3545c3dc1#k45",
+    "e7325acc7ac44d61344459f9eabd24d4#k46"
+   ],
+   "zaman": "2026-12-05T16:03:10.148585+00:00"
+  },
+  {
+   "boyut": 4,
+   "ihtimal": 0.6418,
+   "asgari_oran": 1.56,
+   "bacaklar": [
+    "3b10815af0b27dcbff9406abab23e683#k45",
+    "d9b748c2294aa4a1c25edef3545c3dc1#k45",
+    "e7325acc7ac44d61344459f9eabd24d4#k46",
+    "90b74c6fad8fa1ff1db65faf1a82a7e4#k46"
+   ],
+   "zaman": "2026-12-05T16:03:10.148585+00:00"
+  }
+ ]
 }
