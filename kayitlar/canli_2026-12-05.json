@@ -625,6 +625,23 @@
    "sonuc": null,
    "zaman": "2026-12-05T16:33:56.260720+00:00",
    "kategori": "gol"
+  },
+  {
+   "anahtar": "0664eb46841c1e73a465bfca504b9b54#0",
+   "mac_id": "0664eb46841c1e73a465bfca504b9b54",
+   "ev": "Lille",
+   "dep": "Auxerre",
+   "dakika": 25,
+   "skor": "0-1",
+   "metin": "MS 1,5 Üst",
+   "ihtimal": 0.879,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T16:40:10.417658+00:00",
+   "kategori": "gol"
   }
  ],
  "bildirilen_sonuclar": [
