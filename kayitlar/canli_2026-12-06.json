@@ -30,9 +30,10 @@
     "kart_alt",
     3
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-05T21:01:24.224043+00:00",
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "0-0"
   },
   {
    "anahtar": "0914c4bf6d6a0d17ddd946b34b4e8912#1",
