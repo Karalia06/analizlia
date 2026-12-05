@@ -915,7 +915,7 @@
     "korner_ust",
     8
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-05T18:16:44.296188+00:00",
    "kaynak": "komut",
    "kupon": true,
@@ -927,7 +927,8 @@
     "lig_kodu": "soccer_italy_serie_a",
     "baslama": "2026-12-05T17:00:00Z"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "4-1"
   },
   {
    "anahtar": "dfaf905afe62b3d0dbfe1757da362f21#k45",
