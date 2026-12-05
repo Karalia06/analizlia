@@ -747,7 +747,7 @@
     "gol",
     2
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-05T16:54:04.824950+00:00",
    "kaynak": "komut",
    "kupon": true,
@@ -760,7 +760,8 @@
     "baslama": "2026-12-05T16:15Z",
     "spor": "futbol"
    },
-   "kategori": "gol"
+   "kategori": "gol",
+   "bitis_skor": "1-1"
   },
   {
    "anahtar": "fead8c029f933d58e55e0bd36236e87e#0",
@@ -1009,6 +1010,23 @@
     "spor": "futbol"
    },
    "kategori": "sonuc"
+  },
+  {
+   "anahtar": "11e1b8546651036ec5c70eb8e91bb622#1",
+   "mac_id": "11e1b8546651036ec5c70eb8e91bb622",
+   "ev": "Frosinone",
+   "dep": "Inter Milan",
+   "dakika": 56,
+   "skor": "4-1",
+   "metin": "MS 5,5 Üst",
+   "ihtimal": 0.821,
+   "kural": [
+    "gol",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T18:16:53.375062+00:00",
+   "kategori": "gol"
   }
  ],
  "bildirilen_sonuclar": [
