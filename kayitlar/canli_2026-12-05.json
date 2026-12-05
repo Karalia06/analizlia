@@ -350,6 +350,38 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-05T15:41:00.376353+00:00"
+  },
+  {
+   "anahtar": "a7ef7acc0225e0ff03816f515299f248#1",
+   "mac_id": "a7ef7acc0225e0ff03816f515299f248",
+   "ev": "Bayer Leverkusen",
+   "dep": "Borussia Monchengladbach",
+   "dakika": 56,
+   "skor": "0-1",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.801,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T15:44:03.754229+00:00"
+  },
+  {
+   "anahtar": "cd71180a378c01105112f52d2764b922#1",
+   "mac_id": "cd71180a378c01105112f52d2764b922",
+   "ev": "RB Leipzig",
+   "dep": "FSV Mainz 05",
+   "dakika": 55,
+   "skor": "1-1",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.805,
+   "kural": [
+    "gol",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T15:44:03.754229+00:00"
   }
  ],
  "bildirilen_sonuclar": [
