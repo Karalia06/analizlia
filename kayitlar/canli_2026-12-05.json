@@ -251,6 +251,22 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-05T14:55:22.467996+00:00"
+  },
+  {
+   "anahtar": "2d1c66b6eb335336d2dd0739e090ed37#0",
+   "mac_id": "2d1c66b6eb335336d2dd0739e090ed37",
+   "ev": "SC Freiburg",
+   "dep": "TSG Hoffenheim",
+   "dakika": 28,
+   "skor": "1-0",
+   "metin": "Kalan sürede gol olur",
+   "ihtimal": 0.908,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T14:58:27.260318+00:00"
   }
  ],
  "bildirilen_sonuclar": [
