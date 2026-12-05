@@ -234,8 +234,9 @@
     "gol",
     3
    ],
-   "sonuc": null,
-   "zaman": "2026-12-05T14:55:22.467996+00:00"
+   "sonuc": true,
+   "zaman": "2026-12-05T14:55:22.467996+00:00",
+   "bitis_skor": "1-2"
   },
   {
    "anahtar": "08bc048e18105e5b3e41fae5d67a0500#0",
@@ -383,8 +384,9 @@
     "gol",
     3
    ],
-   "sonuc": null,
-   "zaman": "2026-12-05T15:44:03.754229+00:00"
+   "sonuc": true,
+   "zaman": "2026-12-05T15:44:03.754229+00:00",
+   "bitis_skor": "1-2"
   },
   {
    "anahtar": "08bc048e18105e5b3e41fae5d67a0500#1",
@@ -534,6 +536,57 @@
    },
    "kategori": "gol",
    "bitis_skor": "1-0"
+  },
+  {
+   "anahtar": "c1b32a69a95876364c09e6c6fbae8a18#1",
+   "mac_id": "c1b32a69a95876364c09e6c6fbae8a18",
+   "ev": "Aston Villa",
+   "dep": "Crystal Palace",
+   "dakika": 56,
+   "skor": "0-3",
+   "metin": "Kart 3,5 Alt (şu an 1)",
+   "ihtimal": 0.878,
+   "kural": [
+    "kart_alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T16:15:11.609272+00:00",
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "88d35821624d281c227d9e8d6aa4e2b8#1",
+   "mac_id": "88d35821624d281c227d9e8d6aa4e2b8",
+   "ev": "Bournemouth",
+   "dep": "Hull City",
+   "dakika": 56,
+   "skor": "0-1",
+   "metin": "Kart 3,5 Alt (şu an 1)",
+   "ihtimal": 0.878,
+   "kural": [
+    "kart_alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T16:15:11.609272+00:00",
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "d9b748c2294aa4a1c25edef3545c3dc1#1",
+   "mac_id": "d9b748c2294aa4a1c25edef3545c3dc1",
+   "ev": "Leeds United",
+   "dep": "Ipswich Town",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Korner 8,5 Alt (şu an 3)",
+   "ihtimal": 0.886,
+   "kural": [
+    "korner_alt",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T16:15:11.609272+00:00",
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": [
