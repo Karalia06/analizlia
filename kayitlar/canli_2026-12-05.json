@@ -885,9 +885,10 @@
     "kart_alt",
     6
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-05T17:55:05.485041+00:00",
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "3-1"
   },
   {
    "anahtar": "550c0c298df8a95f8c64eba817ec8f55#0",
@@ -1004,7 +1005,7 @@
     "kazanir",
     "ev"
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-05T18:16:44.296188+00:00",
    "kaynak": "komut",
    "kupon": true,
@@ -1017,7 +1018,8 @@
     "baslama": "2026-12-05T17:30Z",
     "spor": "futbol"
    },
-   "kategori": "sonuc"
+   "kategori": "sonuc",
+   "bitis_skor": "1-0"
   },
   {
    "anahtar": "11e1b8546651036ec5c70eb8e91bb622#1",
@@ -1050,9 +1052,10 @@
     "korner_ust",
     14
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-05T18:41:45.177451+00:00",
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "3-1"
   },
   {
    "anahtar": "dfaf905afe62b3d0dbfe1757da362f21#1",
@@ -1108,7 +1111,8 @@
   "4ba4e54c3b1b8f062b018f0269025dd7",
   "0664eb46841c1e73a465bfca504b9b54",
   "fead8c029f933d58e55e0bd36236e87e",
-  "11e1b8546651036ec5c70eb8e91bb622"
+  "11e1b8546651036ec5c70eb8e91bb622",
+  "378d4432ce400c83859123281c1189de"
  ],
  "mac_sonuc": {
   "a57d8cacc423d2a63545b240790dcdba": false,
@@ -1120,7 +1124,8 @@
   "4ba4e54c3b1b8f062b018f0269025dd7": true,
   "0664eb46841c1e73a465bfca504b9b54": false,
   "fead8c029f933d58e55e0bd36236e87e": true,
-  "11e1b8546651036ec5c70eb8e91bb622": true
+  "11e1b8546651036ec5c70eb8e91bb622": true,
+  "378d4432ce400c83859123281c1189de": true
  },
  "canli_kuponlar": [
   {
@@ -1228,7 +1233,8 @@
     "fead8c029f933d58e55e0bd36236e87e#k79",
     "41622f9b0fead5306149cf5e68c1ac02#k45"
    ],
-   "zaman": "2026-12-05T18:16:44.296188+00:00"
+   "zaman": "2026-12-05T18:16:44.296188+00:00",
+   "bildirildi": "tuttu"
   }
  ]
 }
