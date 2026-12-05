@@ -81,8 +81,9 @@
     "kazanir",
     "ev"
    ],
-   "sonuc": null,
-   "zaman": "2026-12-05T11:44:21.808712+00:00"
+   "sonuc": true,
+   "zaman": "2026-12-05T11:44:21.808712+00:00",
+   "bitis_skor": "2-0"
   }
  ],
  "bildirilen_sonuclar": [
