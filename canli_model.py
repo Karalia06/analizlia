@@ -41,3 +41,169 @@ def kalan_beklenti(p1, px, p2, ev, dep, cizgi=None, p_ust=None):
         e = e + 2 * (_ust(_T, cizgi, ev + dep) - p_ust) ** 2
     n = int(np.argmin(e))
     return float(_MH[n]), float(_MA[n])
+
+
+# ======================================================================
+# Canlı pazarlar: gol, ilk yarı, KG, sonuç, korner, kart
+# ======================================================================
+from scipy.stats import nbinom, poisson
+
+# Lig ortalamaları (maç başı toplam). Kartlar: sarı + kırmızı.
+KORNER_ORT = {"soccer_epl": 10.3, "soccer_germany_bundesliga": 9.5, "soccer_efl_champ": 10.4}
+KART_ORT = {"soccer_turkey_super_league": 5.0, "soccer_spain_la_liga": 5.0,
+            "soccer_spain_segunda_division": 5.2, "soccer_italy_serie_a": 4.6,
+            "soccer_italy_serie_b": 4.8, "soccer_epl": 3.8, "soccer_efl_champ": 4.0,
+            "soccer_germany_bundesliga": 4.0, "soccer_germany_bundesliga2": 4.2,
+            "soccer_france_ligue_one": 3.8, "soccer_france_ligue_two": 3.9,
+            "soccer_portugal_primeira_liga": 5.0, "soccer_netherlands_eredivisie": 3.6,
+            "soccer_argentina_primera_division": 5.5, "soccer_brazil_campeonato": 5.0,
+            "soccer_greece_super_league": 5.0, "soccer_uefa_champs_league": 3.8}
+DAGILIM = {"korner": 1.25, "kart": 1.35}   # sayılar Poisson'dan daha oynak (varyans/ortalama)
+ONSEL_DK = 45                              # lig ortalaması kaç dakikalık gözlem değerinde
+
+
+def _virgul(x):
+    return f"{x:.1f}".replace(".", ",")
+
+
+def kalan_sayim(tur, lig, simdiki, dk):
+    """Korner/kart: kalan süredeki beklenen sayı (lig ortalaması + maçın kendi temposu)."""
+    ort = (KORNER_ORT if tur == "korner" else KART_ORT).get(lig, 9.8 if tur == "korner" else 4.3)
+    l0 = ort / 93
+    gecen = max(1, dk)
+    tempo = (l0 * ONSEL_DK + simdiki) / (ONSEL_DK + gecen)
+    return tempo * max(0, 95 - dk)
+
+
+def en_az(tur, mu, k):
+    """Kalan sürede en az k olay (korner/kart: negatif binom, gol: Poisson)."""
+    if k <= 0:
+        return 1.0
+    if mu <= 0:
+        return 0.0
+    if tur in DAGILIM:
+        phi = DAGILIM[tur]
+        n, p = mu / (phi - 1), 1 / phi
+        return float(nbinom.sf(k - 1, n, p))
+    return float(poisson.sf(k - 1, mu))
+
+
+def adaylar(lh, la, ev, dep, ev_ad, dep_ad, dk, ilk_yari, lig, ist=None, alt=0.60, ust=0.90):
+    """Bütün canlı aday tahminler: (kategori, metin, ihtimal, kural)."""
+    c = []
+    top = ev + dep
+    mu = lh + la
+    # MS gol çizgileri
+    for ek in (1, 2, 3):
+        cizgi = top + ek - 0.5
+        p_ust = en_az("gol", mu, ek)
+        c.append(("gol", f"MS {_virgul(cizgi)} Üst", p_ust, ("gol", top + ek)))
+        c.append(("gol", f"MS {_virgul(cizgi)} Alt", 1 - p_ust, ("alt", top + ek - 1)))
+    # İlk yarı
+    if ilk_yari and dk < 44:
+        oran = max(0, 47 - dk) / max(1, 95 - dk)
+        mu_iy = mu * oran
+        for ek in (1, 2):
+            cizgi = top + ek - 0.5
+            p = en_az("gol", mu_iy, ek)
+            c.append(("iy", f"İY {_virgul(cizgi)} Üst", p, ("iy_ust", top + ek)))
+            c.append(("iy", f"İY {_virgul(cizgi)} Alt", 1 - p, ("iy_alt", top + ek - 1)))
+    # Karşılıklı gol
+    if ev == 0 or dep == 0:
+        p_kg = (1 - math.exp(-lh) if ev == 0 else 1) * (1 - math.exp(-la) if dep == 0 else 1)
+        c.append(("kg", "KG Var", p_kg, ("kg", True)))
+        c.append(("kg", "KG Yok", 1 - p_kg, ("kg", False)))
+    # Sonuç
+    if ev != dep:
+        on_ev = ev > dep
+        lider = ev_ad if on_ev else dep_ad
+        fark = abs(ev - dep)
+        a, b = (lh, la) if on_ev else (la, lh)
+        pa = poisson.pmf(np.arange(12), a)
+        pb = poisson.pmf(np.arange(12), b)
+        tab = np.outer(pa, pb)
+        i, j = np.indices(tab.shape)
+        kaz = tab[(fark + i - j) > 0].sum()
+        kaybetmez = tab[(fark + i - j) >= 0].sum()
+        c.append(("sonuc", f"{lider} kazanır", float(kaz), ("kazanir", "ev" if on_ev else "dep")))
+        c.append(("sonuc", f"Çifte Şans: {lider} kaybetmez", float(kaybetmez),
+                  ("cs", "ev" if on_ev else "dep")))
+    # Korner ve kart
+    if ist:
+        for tur, ad in (("korner", "Korner"), ("kart", "Kart")):
+            simdiki = ist.get(tur)
+            if simdiki is None:
+                continue
+            mu_s = kalan_sayim(tur, lig, simdiki, dk)
+            beklenen = simdiki + mu_s
+            for cizgi in np.arange(math.floor(beklenen) - 2.5, math.floor(beklenen) + 3.5, 1.0):
+                if cizgi <= simdiki:
+                    continue
+                gerek = int(cizgi - simdiki + 0.5)
+                p = en_az(tur, mu_s, gerek)
+                bilgi = f" (şu an {simdiki})"
+                c.append((tur, f"{ad} {_virgul(cizgi)} Üst{bilgi}", p, (f"{tur}_ust", int(cizgi + 0.5))))
+                c.append((tur, f"{ad} {_virgul(cizgi)} Alt{bilgi}", 1 - p, (f"{tur}_alt", int(cizgi - 0.5))))
+    return [x for x in c if alt <= x[2] <= ust]
+
+
+def sonuc_kontrol(kural, ad_bitti, ilk_yari_bitti, ev, dep, ist):
+    """Bir canlı tahminin sonucu: True tuttu, False yattı, None devam ediyor."""
+    tur, deger = kural
+    top = ev + dep
+    if tur == "gol":
+        return True if top >= deger else (False if ad_bitti else None)
+    if tur == "alt":
+        return False if top > deger else (True if ad_bitti else None)
+    if tur == "kazanir":
+        if not ad_bitti:
+            return None
+        return ev > dep if deger == "ev" else dep > ev
+    if tur == "cs":
+        if not ad_bitti:
+            return None
+        return ev >= dep if deger == "ev" else dep >= ev
+    if tur == "kg":
+        ikisi = ev > 0 and dep > 0
+        if deger:
+            return True if ikisi else (False if ad_bitti else None)
+        return False if ikisi else (True if ad_bitti else None)
+    if tur in ("iy_ust", "iy_alt"):
+        iy = (ist or {}).get("iy")
+        if ilk_yari_bitti:
+            if iy is None:
+                return None
+            t = iy[0] + iy[1]
+            return t >= deger if tur == "iy_ust" else t <= deger
+        if tur == "iy_ust" and top >= deger:
+            return True
+        if tur == "iy_alt" and top > deger:
+            return False
+        return None
+    for s in ("korner", "kart"):
+        if tur in (f"{s}_ust", f"{s}_alt"):
+            n = (ist or {}).get(s)
+            if n is None:
+                return None
+            if tur.endswith("_ust"):
+                return True if n >= deger else (False if ad_bitti else None)
+            return False if n > deger else (True if ad_bitti else None)
+    return None
+
+
+def cesitli_sec(liste, adet):
+    """Her maçtan en fazla bir tahmin; aynı türden (gol, korner, kart...) tekrar etmeden en
+    yüksek ihtimallileri seç. Türler biterse tekrara izin ver.
+    liste: [(ihtimal, mac_anahtari, kategori, veri)]"""
+    sirali = sorted(liste, key=lambda x: -x[0])
+    secilen, maclar, turler = [], set(), set()
+    for tekrar in (False, True):
+        for x in sirali:
+            if len(secilen) >= adet:
+                return secilen
+            if x[1] in maclar or (not tekrar and x[2] in turler):
+                continue
+            secilen.append(x)
+            maclar.add(x[1])
+            turler.add(x[2])
+    return secilen
