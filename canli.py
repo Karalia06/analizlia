@@ -261,7 +261,18 @@ def istatistik(o, lig_kodu):
 
 
 ILK_YARI_BITTI = {"STATUS_HALFTIME", "STATUS_SECOND_HALF"}
-OTO_ALT, OTO_UST = 0.65, 0.90
+# En az ~1,50 oran: iddaa payı (~%10) düşülünce ihtimal en fazla %60 olmalı
+IDDAA_PAYI = 0.90          # tahmini iddaa oranı = 0,90 / ihtimal
+EN_DUSUK_ORAN = 1.50
+OTO_ALT, OTO_UST = 0.40, IDDAA_PAYI / EN_DUSUK_ORAN
+
+
+def tahmini_oran(p):
+    return IDDAA_PAYI / p
+
+
+def oran_yazi(o):
+    return f"{o:.2f}".replace(".", ",")
 
 
 def kontrol(durum, dun_durum=None):
@@ -351,7 +362,7 @@ def kontrol(durum, dun_durum=None):
                 "kural": list(kural), "sonuc": None, "zaman": simd.isoformat(),
                 "kategori": kategori})
             telegram.mesaj(f"⚡ <b>CANLI</b> · {dk}′ · {m['lig']}\n{baslik(m, dk, ev, dep)}\n"
-                           f"Tahmin: <b>{metin}</b> · %{p * 100:.0f}")
+                           f"Tahmin: <b>{metin}</b> · %{p * 100:.0f} · ≈ oran {oran_yazi(tahmini_oran(p))}")
             degisti = True
     if kupon_kontrol(durum, dun_durum):
         degisti = True
@@ -492,7 +503,7 @@ def spor_tahmini(spor):
                         if son_parca else "")
 
 
-KOMUT_ALT, KOMUT_UST = 0.60, 0.90
+KOMUT_ALT, KOMUT_UST = OTO_ALT, OTO_UST
 KOMUT_ORAN_BUTCE = 6          # bir /canlitahmin komutunda en fazla harcanacak hak (3 lig)
 CANLI_ORAN_ONBELLEK_DK = 10   # aynı ligin canlı oranları 10 dk boyunca tekrar alınmaz
 _canli_oran = {}
@@ -597,7 +608,7 @@ def canli_tahmin_komutu(durum):
         print("kalan hak:", veri.kalan_hak)
     not_ = f"\n<i>{atlanan} maç oran bütçesi/oran olmadığı için atlandı.</i>" if atlanan else ""
     if not tahminler:
-        telegram.mesaj(f"Şu an oynanan {len(oynanan)} maçta %60–90 arası canlı tahmin yok.{not_}")
+        telegram.mesaj(f"Şu an oynanan {len(oynanan)} maçta 1,50 ve üstü oranlı uygun canlı tahmin yok.{not_}")
         return
 
     simd = simdi()
@@ -636,16 +647,18 @@ def canli_tahmin_komutu(durum):
             p = math.prod(x["p"] for x in secim)
             kuponlar.append({"boyut": k, "ihtimal": round(p, 4),
                              "asgari_oran": math.ceil(100 / p) / 100,
+                             "tahmini_oran": math.prod(tahmini_oran(x["p"]) for x in secim),
                              "bacaklar": [bacak_anahtar[x["mac"]["id"]] for x in secim],
                              "zaman": simd.isoformat(),
                              "gorunum": [{"baslik": f"{x['mac']['ev']}  {x['ev']}-{x['dep']}  {x['mac']['dep']}",
-                                          "alt": f"{x['dk']}′ · {x['metin']}", "ihtimal": x["p"]}
+                                          "alt": f"{x['dk']}′ · {x['metin']} · ≈ {oran_yazi(tahmini_oran(x['p']))}",
+                                          "ihtimal": x["p"]}
                                          for x in secim]})
         durum.setdefault("canli_kuponlar", []).extend(
             {k: v for k, v in kp.items() if k != "gorunum"} for kp in kuponlar)
         telegram.gorsel(kart.canli_kuponlar(kuponlar),
                         f"⚡ {len(oynanan)} canlı maç tarandı. Kupon tutunca/yatınca haber vereceğim.\n"
-                        "<i>“Asgari toplam oran” altındaki kuponda oynamaya değmez. "
+                        "<i>Oranlar tahminidir (iddaa payı düşülerek); iddaa'daki gerçek oran farklı olabilir. "
                         "Bahis tavsiyesi değildir.</i>" + not_)
     durum_kaydet(gun, durum)
     git_kaydet(f"Canlı tahmin komutu {gun}")

@@ -294,9 +294,10 @@ def canli_kuponlar(kuponlar):
         d.rounded_rectangle((x0 + 16 * S, cy, x1 - 16 * S, cy + 10 * S), 5 * S, fill=(232, 236, 240))
         dolu = x0 + 16 * S + int((x1 - x0 - 32 * S) * k["ihtimal"])
         d.rounded_rectangle((x0 + 16 * S, cy, max(dolu, x0 + 26 * S), cy + 10 * S), 5 * S, fill=YESIL)
-        d.text((x0 + 16 * S, y + 60 * S),
-               f"Asgari toplam oran: {k['asgari_oran']:.2f}".replace(".", ","),
-               font=f("SemiBold", 12), fill=GRI)
+        yazi = f"Asgari toplam oran: {k['asgari_oran']:.2f}".replace(".", ",")
+        if k.get("tahmini_oran"):
+            yazi = f"Tahmini toplam oran ≈ {k['tahmini_oran']:.2f}".replace(".", ",")
+        d.text((x0 + 16 * S, y + 60 * S), yazi, font=f("SemiBold", 12), fill=GRI)
         d.line((x0 + 16 * S, y + bas_h - 8 * S, x1 - 16 * S, y + bas_h - 8 * S),
                fill=(232, 236, 240), width=S)
         yy = y + bas_h
