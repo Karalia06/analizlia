@@ -268,6 +268,22 @@
    "sonuc": true,
    "zaman": "2026-12-05T14:58:27.260318+00:00",
    "bitis_skor": "1-1"
+  },
+  {
+   "anahtar": "a57d8cacc423d2a63545b240790dcdba#1",
+   "mac_id": "a57d8cacc423d2a63545b240790dcdba",
+   "ev": "Monza",
+   "dep": "Como",
+   "dakika": 58,
+   "skor": "2-0",
+   "metin": "Monza kazanır",
+   "ihtimal": 0.819,
+   "kural": [
+    "kazanir",
+    "ev"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T15:19:44.263430+00:00"
   }
  ],
  "bildirilen_sonuclar": [
