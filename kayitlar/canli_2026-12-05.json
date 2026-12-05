@@ -167,12 +167,29 @@
    ],
    "sonuc": null,
    "zaman": "2026-12-05T14:25:02.641252+00:00"
+  },
+  {
+   "anahtar": "48c892928774ec33befa04f76c52cb4a#1",
+   "mac_id": "48c892928774ec33befa04f76c52cb4a",
+   "ev": "Real Racing Club de Santander",
+   "dep": "Deportivo La Coruña",
+   "dakika": 70,
+   "skor": "1-2",
+   "metin": "4,5 Alt (en fazla 1 gol daha)",
+   "ihtimal": 0.788,
+   "kural": [
+    "alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T14:28:05.168468+00:00"
   }
  ],
  "bildirilen_sonuclar": [
   "4535d59d6670cc8342d5e6b40ce76fb4",
   "718e58b174c7879c387377c058c4e327",
   "2d7a5b011f0c4376e6b5ecf66eb23c38",
-  "efc7c7c4a8de1f77ebb8ecd5d7282038"
+  "efc7c7c4a8de1f77ebb8ecd5d7282038",
+  "04d179c8e39e54b01cb2a4477a92b5f5"
  ]
 }
