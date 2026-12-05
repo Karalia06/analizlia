@@ -1444,9 +1444,10 @@
     "korner_ust",
     7
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-05T20:58:18.675568+00:00",
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "0-1"
   },
   {
    "anahtar": "219b1f7a6a968c14cb9777d7b994cdb9#1",
