@@ -1032,6 +1032,23 @@
    "zaman": "2026-12-05T18:16:53.375062+00:00",
    "kategori": "gol",
    "bitis_skor": "4-2"
+  },
+  {
+   "anahtar": "378d4432ce400c83859123281c1189de#1",
+   "mac_id": "378d4432ce400c83859123281c1189de",
+   "ev": "Villarreal",
+   "dep": "Real Sociedad",
+   "dakika": 55,
+   "skor": "0-0",
+   "metin": "Korner 13,5 Üst (şu an 10)",
+   "ihtimal": 0.808,
+   "kural": [
+    "korner_ust",
+    14
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-05T18:41:45.177451+00:00",
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": [
