@@ -125,6 +125,23 @@
    "zaman": "2026-12-06T11:57:14.453798+00:00",
    "kategori": "iy",
    "bitis_skor": "1-1"
+  },
+  {
+   "anahtar": "388c70bbc3bc49af4a2245b4caebd730#1",
+   "mac_id": "388c70bbc3bc49af4a2245b4caebd730",
+   "ev": "Genoa",
+   "dep": "Torino",
+   "dakika": 56,
+   "skor": "1-1",
+   "metin": "Korner 5,5 Üst (şu an 3)",
+   "ihtimal": 0.55,
+   "kural": [
+    "korner_ust",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T12:45:33.284673+00:00",
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": [
