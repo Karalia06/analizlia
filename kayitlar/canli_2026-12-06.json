@@ -758,6 +758,23 @@
    "sonuc": null,
    "zaman": "2026-12-06T17:14:37.628160+00:00",
    "kategori": "kg"
+  },
+  {
+   "anahtar": "7c5bfc26c8bcf7406d9ef8aa7dda19f1#0",
+   "mac_id": "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
+   "ev": "Juventus",
+   "dep": "Udinese",
+   "dakika": 26,
+   "skor": "1-0",
+   "metin": "Korner 6,5 Üst (şu an 2)",
+   "ihtimal": 0.75,
+   "kural": [
+    "korner_ust",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T17:26:56.101103+00:00",
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": [
