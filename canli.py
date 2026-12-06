@@ -944,10 +944,29 @@ def sabah_rutini():
     git_kaydet(f"Seçimler {s.date().isoformat()}")
 
 
+def kod_guncellendi_mi():
+    """Depoya yeni kod geldiyse True: görev kapanır, sıradaki görev yeni kodla hemen başlar."""
+    if not os.environ.get("GITHUB_ACTIONS"):
+        return False
+    try:
+        subprocess.run(["git", "fetch", "-q", "origin", "main"], check=True, timeout=60)
+        r = subprocess.run(["git", "diff", "--name-only", "HEAD", "origin/main", "--", "*.py",
+                            "requirements.txt", "fonts/"], capture_output=True, text=True)
+        return bool(r.stdout.strip())
+    except Exception:
+        return False
+
+
 def main():
     basla = time.time()
     ofset = None
+    son_kod_kontrol = time.time()
     while time.time() - basla < SURE:
+        if time.time() - son_kod_kontrol > 600:  # 10 dakikada bir yeni kod var mı bak
+            son_kod_kontrol = time.time()
+            if kod_guncellendi_mi():
+                print("yeni kod bulundu, yeniden başlatılıyor")
+                return
         try:
             sabah_rutini()
         except Exception as e:
