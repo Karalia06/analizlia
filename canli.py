@@ -152,8 +152,8 @@ OYNANIYOR = {"STATUS_FIRST_HALF", "STATUS_SECOND_HALF", "STATUS_IN_PROGRESS", "S
 
 # ---------------------------------------------------------------- canlı model
 def kalan_oran(dk):
-    """Kalan sürede atılacak gol payı (uzatmalar dahil ~95 dk)."""
-    return max(0.0, 95 - dk) / 93
+    """Kalan sürede atılacak gol payı (zamanla artan gol yoğunluğuyla)."""
+    return canli_model.kalan_pay(dk)
 
 
 def poisson_en_az(lmb, k):
@@ -249,6 +249,19 @@ def istatistik(o, lig_kodu):
             return t
         ist["korner"] = topla("wonCorners")
         ist["kart"] = topla("yellowCards", "redCards")
+
+        def takim(ad_):
+            v = {}
+            for sira, tk in enumerate(takimlar):
+                taraf = tk.get("homeAway") or ("home" if sira == 0 else "away")
+                d = {s["name"]: s.get("displayValue") for s in tk.get("statistics", [])}
+                try:
+                    v[taraf] = int(float(d.get(ad_)))
+                except (TypeError, ValueError):
+                    return None
+            return (v.get("home", 0), v.get("away", 0)) if len(v) == 2 else None
+        ist["kirmizi"] = takim("redCards")
+        ist["isabetli"] = takim("shotsOnTarget")
     try:
         c = r["header"]["competitions"][0]["competitors"]
         ev = next(x for x in c if x["homeAway"] == "home")["linescores"]
@@ -351,7 +364,8 @@ def kontrol(durum, dun_durum=None):
                 continue
             r = kalan_oran(dk)
             ist = istatistik(o, m.get("lig_kodu"))
-            tum_c = canli_model.adaylar(m["lh"] * r, m["la"] * r, ev, dep, m["ev"], m["dep"], dk,
+            lh_k, la_k = canli_model.ayarla(m["lh"] * r, m["la"] * r, m["lh"], m["la"], dk, ist)
+            tum_c = canli_model.adaylar(lh_k, la_k, ev, dep, m["ev"], m["dep"], dk,
                                         ad == "STATUS_FIRST_HALF", m.get("lig_kodu"), ist,
                                         YUKSEK_ALT, OTO_UST)
             c = [x for x in tum_c if x[2] >= OTO_ALT]
@@ -458,7 +472,10 @@ YARDIM = ("🤖 <b>Analizlia komutları</b>\n"
           "/tenis – aktif ATP/WTA turnuvalarının tahminleri\n"
           "/canlitahmin – şu an oynanan maçlardan en güvenilir canlı tahminler\n"
           "/canli – şu an takip edilen maçlar ve açık canlı tahminler\n"
-          "/yardim – bu liste")
+          "/ev 1.85 62 – iddaa oranı + bot yüzdesi → değerli mi? (kombine: /ev 1.50 70 1.60 65)\n"
+          "/yardim – bu liste\n\n"
+          "🔞 Sadece 18+ ve yasal iddaa. Bahis gelir kaynağı değildir; kaybetmeyi göze aldığın "
+          "küçük miktarlarla oyna. Destek: YEDAM 115 (Yeşilay, 7/24, ücretsiz)")
 
 
 SPOR_KOMUT = {"/basketbol": "basketbol", "/buzhokeyi": "hokey", "/hokey": "hokey",
@@ -577,6 +594,7 @@ def canli_tahmin_komutu(durum):
         if eslesen:
             r = kalan_oran(c["dk"])
             c["mu"] = (eslesen["lh"] * r, eslesen["la"] * r)
+            c["mac_lambda"] = (eslesen["lh"], eslesen["la"])
             c["mac"] = {k: eslesen[k] for k in ("id", "ev", "dep", "lig", "lig_kodu", "baslama")}
             c["kaynak"] = "sabah analizi"
             havuz.append(c)
@@ -615,6 +633,8 @@ def canli_tahmin_komutu(durum):
     guvenli_liste, yuksek_liste, satirlar = [], [], []
     for c in havuz:
         ist = istatistik(c["olay"], c["lig_kodu"])
+        if c.get("mac_lambda"):  # canlı oranlı maçlarda piyasa bunları zaten fiyatlıyor
+            c["mu"] = canli_model.ayarla(*c["mu"], *c["mac_lambda"], c["dk"], ist)
         a = canli_model.adaylar(*c["mu"], c["ev"], c["dep"], c["mac"]["ev"], c["mac"]["dep"],
                                 c["dk"], c["olay"]["status"]["type"]["name"] == "STATUS_FIRST_HALF",
                                 c["lig_kodu"], ist, YUKSEK_ALT, KOMUT_UST)
@@ -653,8 +673,10 @@ def canli_tahmin_komutu(durum):
         if len(bacaklar) < 2:
             continue
         kuponlar = kupon_seti_kur(durum, bacaklar, simd, etiket)
+        import deger
         telegram.gorsel(kart.canli_kuponlar(kuponlar, baslik_),
                         ("⚡ Kupon tutunca/yatınca haber vereceğim.\n" if etiket == "g" else "") +
+                        deger.kupon_notu([kp["boyut"] for kp in kuponlar]) + "\n" +
                         "<i>Oranlar tahminidir (iddaa payı düşülerek); iddaa'daki gerçek oran "
                         "farklı olabilir. Bahis tavsiyesi değildir.</i>")
     durum_kaydet(gun, durum)
@@ -875,6 +897,26 @@ def komut(metin, durum):
                 continue
             for i in range(0, max(len(grup), 1), 12):
                 telegram.gorsel(kart.ciz(grup[i:i + 12], f"{ad} · GÜNÜN SEÇİMLERİ"))
+    elif k == "/ev":
+        import deger
+        parcalar = metin.replace(",", ".").split()[1:]
+        try:
+            sayilar = [float(x.replace("%", "")) for x in parcalar]
+            if not sayilar or len(sayilar) % 2:
+                raise ValueError
+            ayaklar = []
+            for i in range(0, len(sayilar), 2):
+                o, p = sayilar[i], sayilar[i + 1]
+                p = p / 100 if p > 1 else p
+                if o <= 1 or not 0 < p < 1:
+                    raise ValueError
+                ayaklar.append((o, p))
+        except ValueError:
+            telegram.mesaj("Kullanım: <code>/ev ORAN YÜZDE</code>\nÖrnek: <code>/ev 1.85 62</code> "
+                           "(iddaa oranı 1,85, bot %62 diyor)\nKombine: <code>/ev 1.50 70 1.60 65</code>")
+            return
+        telegram.mesaj("💰 <b>Değer analizi</b>\n" + deger.ev_metni(ayaklar) +
+                       "<i>Değerli = iddaa oranı adil oranın üstünde. Takım değil fiyat seçilir.</i>")
     elif k in ("/canlibasketbol", "/canli_basketbol", "/cb"):
         canli_basketbol_komutu(durum)
     elif k in ("/canlitahmin", "/canli_tahmin", "/ct"):

@@ -79,6 +79,7 @@ def istatistik_guncelle(gun, satirlar):
         ist = {"gunler": {}}
     ist["gunler"][gun] = {g: [sum(s["tuttu"] for s in satirlar if s["guven"] == g),
                               sum(s["guven"] == g for s in satirlar)] for g in ("GÜÇLÜ", "ORTA")}
+    ist["gunler"][gun]["beklenen"] = round(sum(s["ihtimal"] for s in satirlar), 3)
     with open(ISTATISTIK, "w", encoding="utf-8") as fh:
         json.dump(ist, fh, ensure_ascii=False, indent=1)
     toplam = {g: [sum(v[g][0] for v in ist["gunler"].values()),
@@ -136,6 +137,17 @@ def main(gonder=True):
         if ct:
             aciklama += f"\n⚡ Canlı tahminler: <b>{sum(t['sonuc'] for t in ct)}/{len(ct)}</b> tuttu"
     except FileNotFoundError:
+        pass
+    try:
+        with open(ISTATISTIK, encoding="utf-8") as fh:
+            gg = json.load(fh)["gunler"].values()
+        n = sum(v["GÜÇLÜ"][1] + v["ORTA"][1] for v in gg if "beklenen" in v)
+        if n:
+            t_ = sum(v["GÜÇLÜ"][0] + v["ORTA"][0] for v in gg if "beklenen" in v)
+            b_ = sum(v["beklenen"] for v in gg if "beklenen" in v)
+            aciklama += (f"\n🎯 Kalibrasyon: bot ortalama %{100 * b_ / n:.0f} dedi, "
+                         f"%{100 * t_ / n:.0f} tuttu (n={n})")
+    except Exception:
         pass
     yz = lambda a: f"%{100 * a[0] / a[1]:.0f} ({a[0]}/{a[1]})" if a[1] else "–"
     aciklama += (f"\n📊 Başlangıçtan beri ({gun_sayisi} gün): "

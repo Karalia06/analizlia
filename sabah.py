@@ -70,7 +70,9 @@ def main(gonder=True, zorla=False):
 def kupon_gonder(kuponlar, maclar):
     if not kuponlar:
         return
-    telegram.gorsel(kart.kuponlar(kuponlar, maclar), KUPON_NOTU)
+    import deger
+    telegram.gorsel(kart.kuponlar(kuponlar, maclar),
+                    KUPON_NOTU + "\n" + deger.kupon_notu([k["boyut"] for k in kuponlar]))
 
 
 KUPON_NOTU = ("🎟 Kupon güveni = maçların ihtimallerinin çarpımı.\n"

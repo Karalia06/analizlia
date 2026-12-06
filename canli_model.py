@@ -228,3 +228,45 @@ def secenekler(aday_listesi, adet=3, hedef=GUVENLI_HEDEF):
         if x[0] not in en_iyi or abs(x[2] - hedef) < abs(en_iyi[x[0]][2] - hedef):
             en_iyi[x[0]] = x
     return sorted(en_iyi.values(), key=lambda x: abs(x[2] - hedef))[:adet]
+
+
+# ======================================================================
+# Rehberden: zamanla artan gol yoğunluğu, kırmızı kart ve isabetli şut düzeltmesi
+# ======================================================================
+def _w_integral(a, b):
+    """Gol yoğunluğu w(t) = 0,85 + 0,30·t/95 (maç ilerledikçe artar) için ∫ₐᵇ w(t) dt."""
+    f = lambda t: 0.85 * t + 0.15 * t * t / 95
+    return f(b) - f(a)
+
+
+def kalan_pay(dk):
+    """Maçın toplam gol beklentisinin kalan süreye düşen payı (uzatmalar dahil ~95 dk).
+    Düz hesap son dakikalardaki golleri düşük bulduğu için yoğunluk zamanla artırıldı."""
+    dk = max(0, min(95, dk))
+    return _w_integral(dk, 95) / _w_integral(0, 95)
+
+
+KIRMIZI_CEZA, KIRMIZI_ODUL = 0.70, 1.25   # kırmızı gören takımın gol beklentisi ↓, rakibinki ↑
+SUT_GOL = 3.0                              # ortalama ~3 isabetli şut = 1 gol
+SUT_SINIR = 0.15                           # isabetli şut düzeltmesi en fazla ±%15
+
+
+def ayarla(lh_kalan, la_kalan, lh_mac, la_mac, dk, ist):
+    """Canlı istatistiklerle kalan gol beklentisini güncelle (sabah modeli için)."""
+    if not ist:
+        return lh_kalan, la_kalan
+    kh, ka = ist.get("kirmizi") or (0, 0)
+    lh_kalan *= KIRMIZI_CEZA ** kh * KIRMIZI_ODUL ** ka
+    la_kalan *= KIRMIZI_CEZA ** ka * KIRMIZI_ODUL ** kh
+    isabet = ist.get("isabetli")
+    if isabet and dk >= 20:
+        gecen = 1 - kalan_pay(dk)
+        for i, lm in enumerate((lh_mac, la_mac)):
+            beklenen = lm * SUT_GOL * gecen
+            oran = (isabet[i] + 3) / (beklenen + 3)          # küçük örneklem: ortalamaya çek
+            oran = max(1 - SUT_SINIR, min(1 + SUT_SINIR, oran))
+            if i == 0:
+                lh_kalan *= oran
+            else:
+                la_kalan *= oran
+    return lh_kalan, la_kalan
