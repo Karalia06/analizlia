@@ -297,9 +297,10 @@
     "iy_alt",
     2
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-06T14:28:21.672431+00:00",
-   "kategori": "iy"
+   "kategori": "iy",
+   "bitis_skor": "1-1"
   },
   {
    "anahtar": "7b643abf36a551631acaae1f1a8e01f6#0",
