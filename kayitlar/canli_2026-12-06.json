@@ -135,7 +135,8 @@
   "0914c4bf6d6a0d17ddd946b34b4e8912",
   "a6378d2226c38068085412dcfe6ed2c9",
   "660e53501179ad96e6e960f9b259529e",
-  "c831f17ecf92e2899770e70dd077daad"
+  "c831f17ecf92e2899770e70dd077daad",
+  "238dc538071aa9842fa51ade280e27f7"
  ],
  "mac_sonuc": {
   "7d32e6e9bbd769e7d505467971c4d7ca": false,
@@ -145,7 +146,8 @@
   "0914c4bf6d6a0d17ddd946b34b4e8912": true,
   "a6378d2226c38068085412dcfe6ed2c9": true,
   "660e53501179ad96e6e960f9b259529e": true,
-  "c831f17ecf92e2899770e70dd077daad": false
+  "c831f17ecf92e2899770e70dd077daad": false,
+  "238dc538071aa9842fa51ade280e27f7": false
  },
  "bildirilen_kuponlar": [
   "2026-12-05#5",
