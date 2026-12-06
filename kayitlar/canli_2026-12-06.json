@@ -853,9 +853,10 @@
     "kg",
     false
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-06T18:13:19.788965+00:00",
-   "kategori": "kg"
+   "kategori": "kg",
+   "bitis_skor": "4-0"
   },
   {
    "anahtar": "65e3e0b887e4d44cd4a1eb7bbaa3c722#k1827gkorner",
@@ -1066,7 +1067,7 @@
     "kart_ust",
     3
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-06T18:27:04.679902+00:00",
    "kaynak": "komut",
    "kupon": true,
@@ -1078,7 +1079,8 @@
     "lig_kodu": "soccer_italy_serie_a",
     "baslama": "2026-12-06T17:00:00Z"
    },
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "4-0"
   },
   {
    "anahtar": "93deed2cc6f80d75270abbb13437c51c#1",
@@ -1093,9 +1095,10 @@
     "kart_alt",
     1
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-06T18:47:14.707214+00:00",
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "0-0"
   }
  ],
  "bildirilen_sonuclar": [
@@ -1113,7 +1116,8 @@
   "7b643abf36a551631acaae1f1a8e01f6",
   "cd4d6b19f7f06ffc538fbbb6984fb4c4",
   "59e9722830fbf906910c1526eddf110c",
-  "0dc487aae976fbb79c150de91847dfad"
+  "0dc487aae976fbb79c150de91847dfad",
+  "7c5bfc26c8bcf7406d9ef8aa7dda19f1"
  ],
  "mac_sonuc": {
   "7d32e6e9bbd769e7d505467971c4d7ca": false,
@@ -1130,7 +1134,8 @@
   "7b643abf36a551631acaae1f1a8e01f6": true,
   "cd4d6b19f7f06ffc538fbbb6984fb4c4": true,
   "59e9722830fbf906910c1526eddf110c": false,
-  "0dc487aae976fbb79c150de91847dfad": true
+  "0dc487aae976fbb79c150de91847dfad": true,
+  "7c5bfc26c8bcf7406d9ef8aa7dda19f1": true
  },
  "bildirilen_kuponlar": [
   "2026-12-05#5",
@@ -1289,7 +1294,8 @@
     "d373d60fe72e51ecaa6790c5a0581a61#k1827ykorner",
     "7c5bfc26c8bcf7406d9ef8aa7dda19f1#k1827ykart"
    ],
-   "zaman": "2026-12-06T18:27:04.679902+00:00"
+   "zaman": "2026-12-06T18:27:04.679902+00:00",
+   "bildirildi": "yatti"
   }
  ]
 }
