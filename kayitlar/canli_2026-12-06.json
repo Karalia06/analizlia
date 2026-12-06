@@ -157,9 +157,10 @@
     "kg",
     false
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-06T13:24:44.841594+00:00",
-   "kategori": "kg"
+   "kategori": "kg",
+   "bitis_skor": "1-1"
   },
   {
    "anahtar": "53c7c293706d99a7332c13f186ace321#0",
@@ -228,6 +229,23 @@
    "sonuc": null,
    "zaman": "2026-12-06T14:13:08.007464+00:00",
    "kategori": "korner"
+  },
+  {
+   "anahtar": "7c0f33a075ab9653f2e16b8d5fb42c8a#1",
+   "mac_id": "7c0f33a075ab9653f2e16b8d5fb42c8a",
+   "ev": "Besiktas JK",
+   "dep": "Samsunspor",
+   "dakika": 57,
+   "skor": "1-1",
+   "metin": "MS 3,5 Alt",
+   "ihtimal": 0.581,
+   "kural": [
+    "alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T14:16:11.019204+00:00",
+   "kategori": "gol"
   }
  ],
  "bildirilen_sonuclar": [
