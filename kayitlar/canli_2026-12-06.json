@@ -836,9 +836,10 @@
     "korner_ust",
     9
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-06T17:57:56.302049+00:00",
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "0-3"
   },
   {
    "anahtar": "7c5bfc26c8bcf7406d9ef8aa7dda19f1#1",
@@ -871,7 +872,7 @@
     "korner_ust",
     7
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-06T18:27:04.679902+00:00",
    "kaynak": "komut",
    "kupon": true,
@@ -884,7 +885,8 @@
     "baslama": "2026-12-06T18:00Z",
     "spor": "futbol"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "0-0"
   },
   {
    "anahtar": "33d9b7130a77cff449f37c5b9251d37c#k1827gkg",
@@ -1042,7 +1044,7 @@
     "korner_alt",
     10
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-06T18:27:04.679902+00:00",
    "kaynak": "komut",
    "kupon": true,
@@ -1055,7 +1057,8 @@
     "baslama": "2026-12-06T17:30Z",
     "spor": "futbol"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "2-0"
   },
   {
    "anahtar": "7c5bfc26c8bcf7406d9ef8aa7dda19f1#k1827ykart",
@@ -1120,7 +1123,8 @@
   "cd4d6b19f7f06ffc538fbbb6984fb4c4",
   "59e9722830fbf906910c1526eddf110c",
   "0dc487aae976fbb79c150de91847dfad",
-  "7c5bfc26c8bcf7406d9ef8aa7dda19f1"
+  "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
+  "93deed2cc6f80d75270abbb13437c51c"
  ],
  "mac_sonuc": {
   "7d32e6e9bbd769e7d505467971c4d7ca": false,
@@ -1138,7 +1142,8 @@
   "cd4d6b19f7f06ffc538fbbb6984fb4c4": true,
   "59e9722830fbf906910c1526eddf110c": false,
   "0dc487aae976fbb79c150de91847dfad": true,
-  "7c5bfc26c8bcf7406d9ef8aa7dda19f1": true
+  "7c5bfc26c8bcf7406d9ef8aa7dda19f1": true,
+  "93deed2cc6f80d75270abbb13437c51c": false
  },
  "bildirilen_kuponlar": [
   "2026-12-05#5",
@@ -1236,7 +1241,8 @@
     "65e3e0b887e4d44cd4a1eb7bbaa3c722#k1827gkorner",
     "33d9b7130a77cff449f37c5b9251d37c#k1827gkg"
    ],
-   "zaman": "2026-12-06T18:27:04.679902+00:00"
+   "zaman": "2026-12-06T18:27:04.679902+00:00",
+   "bildirildi": "tuttu"
   },
   {
    "boyut": 3,
@@ -1248,7 +1254,8 @@
     "33d9b7130a77cff449f37c5b9251d37c#k1827gkg",
     "12aa2cd1113967f2437ae258f8bf5700#k1827gkart"
    ],
-   "zaman": "2026-12-06T18:27:04.679902+00:00"
+   "zaman": "2026-12-06T18:27:04.679902+00:00",
+   "bildirildi": "tuttu"
   },
   {
    "boyut": 4,
