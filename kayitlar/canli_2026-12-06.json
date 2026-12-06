@@ -814,9 +814,10 @@
     "gol",
     4
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-06T17:48:33.573539+00:00",
-   "kategori": "gol"
+   "kategori": "gol",
+   "bitis_skor": "4-1"
   },
   {
    "anahtar": "93deed2cc6f80d75270abbb13437c51c#0",
