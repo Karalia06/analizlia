@@ -371,6 +371,23 @@
    "sonuc": null,
    "zaman": "2026-12-06T15:13:59.509829+00:00",
    "kategori": "gol"
+  },
+  {
+   "anahtar": "f518a80f5839eb0ed1dbb7a3a786b5ce#1",
+   "mac_id": "f518a80f5839eb0ed1dbb7a3a786b5ce",
+   "ev": "Troyes",
+   "dep": "Lyon",
+   "dakika": 57,
+   "skor": "0-2",
+   "metin": "Korner 4,5 Alt (şu an 1)",
+   "ihtimal": 0.815,
+   "kural": [
+    "korner_alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T15:17:24.373563+00:00",
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": [
