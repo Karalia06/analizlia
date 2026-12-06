@@ -387,9 +387,10 @@
     "korner_alt",
     4
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-06T15:17:24.373563+00:00",
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "1-2"
   },
   {
    "anahtar": "e6ead961d2200d2a81bb31c2e3e4b09b#1",
@@ -408,6 +409,23 @@
    "zaman": "2026-12-06T15:20:30.489459+00:00",
    "kategori": "korner",
    "bitis_skor": "0-1"
+  },
+  {
+   "anahtar": "59e9722830fbf906910c1526eddf110c#0",
+   "mac_id": "59e9722830fbf906910c1526eddf110c",
+   "ev": "Athletic Bilbao",
+   "dep": "Real Madrid",
+   "dakika": 25,
+   "skor": "0-0",
+   "metin": "Korner 8,5 Üst (şu an 3)",
+   "ihtimal": 0.753,
+   "kural": [
+    "korner_ust",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T15:42:04.858234+00:00",
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": [
