@@ -1288,9 +1288,11 @@
     "kg",
     false
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-06T20:14:12.958921+00:00",
-   "kategori": "kg"
+   "kategori": "kg",
+   "bitis_skor": "1-0",
+   "bildirildi": true
   },
   {
    "anahtar": "2c07c0c3ca22cd045e140f4054b91323#0",
@@ -1339,9 +1341,11 @@
     "kart_alt",
     1
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-06T20:57:33.870138+00:00",
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "1-0",
+   "bildirildi": true
   },
   {
    "anahtar": "2c07c0c3ca22cd045e140f4054b91323#1",

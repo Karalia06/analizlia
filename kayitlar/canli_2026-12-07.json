@@ -70,5 +70,14 @@
    "kategori": "kart"
   }
  ],
- "bildirilen_sonuclar": []
+ "bildirilen_sonuclar": [
+  "c392b1fa1b32963c5daf3a415a0dfc2a"
+ ],
+ "mac_sonuc": {
+  "c392b1fa1b32963c5daf3a415a0dfc2a": true
+ },
+ "bildirilen_kuponlar": [
+  "2026-12-06#2",
+  "2026-12-06#3"
+ ]
 }
