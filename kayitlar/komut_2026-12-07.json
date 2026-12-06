@@ -1,7 +1,277 @@
 {
- "tum": [],
- "secilen": [],
+ "tum": [
+  {
+   "id": "98ce6561f79a35dda6053e2004aa78fc",
+   "ev": "Utah Jazz",
+   "dep": "Milwaukee Bucks",
+   "baslama": "2026-12-06T22:11:00Z",
+   "p_ev": 0.5491253143207536,
+   "fark_ort": 2.5,
+   "toplam_ort": 229.65228056451423,
+   "toplam_cizgi": 229.5,
+   "lig_kodu": "basketball_nba",
+   "lig": "NBA",
+   "spor": "basketbol",
+   "secim": "MS 1",
+   "secim_metin": "Utah Jazz kazanır",
+   "ihtimal": 0.5793,
+   "en_dusuk_oran": 1.73,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.5793,
+    "MS 2": 0.4207
+   },
+   "secenekler": [
+    {
+     "metin": "Utah Jazz kazanır",
+     "p": 0.5793,
+     "en_dusuk": 1.73
+    },
+    {
+     "metin": "Handikap: Milwaukee Bucks +9,5",
+     "p": 0.7123,
+     "en_dusuk": 1.41
+    },
+    {
+     "metin": "Toplam 220,5 Üst",
+     "p": 0.7048,
+     "en_dusuk": 1.42
+    },
+    {
+     "metin": "Toplam 238,5 Alt",
+     "p": 0.6986,
+     "en_dusuk": 1.44
+    }
+   ]
+  },
+  {
+   "id": "a0f9e8fe2bf16915a30b5f5033b2a519",
+   "ev": "Cleveland Cavaliers",
+   "dep": "Orlando Magic",
+   "baslama": "2026-12-06T23:10:00Z",
+   "p_ev": 0.5177479988253834,
+   "fark_ort": 0.7164381230890795,
+   "toplam_ort": 221.5,
+   "toplam_cizgi": 221.5,
+   "lig_kodu": "basketball_nba",
+   "lig": "NBA",
+   "spor": "basketbol",
+   "secim": "MS 1",
+   "secim_metin": "Cleveland Cavaliers kazanır",
+   "ihtimal": 0.5229,
+   "en_dusuk_oran": 1.92,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.5229,
+    "MS 2": 0.4771
+   },
+   "secenekler": [
+    {
+     "metin": "Cleveland Cavaliers kazanır",
+     "p": 0.5229,
+     "en_dusuk": 1.92
+    },
+    {
+     "metin": "Handikap: Orlando Magic +7,5",
+     "p": 0.7063,
+     "en_dusuk": 1.42
+    },
+    {
+     "metin": "Toplam 212,5 Üst",
+     "p": 0.7017,
+     "en_dusuk": 1.43
+    },
+    {
+     "metin": "Toplam 230,5 Alt",
+     "p": 0.7017,
+     "en_dusuk": 1.43
+    }
+   ]
+  },
+  {
+   "id": "882987ed4060bb57d0b0e2304d93d5fd",
+   "ev": "New York Knicks",
+   "dep": "Washington Wizards",
+   "baslama": "2026-12-06T23:10:00Z",
+   "p_ev": 0.7723263963572383,
+   "fark_ort": 9.307639955808803,
+   "toplam_ort": 216.5,
+   "toplam_cizgi": 216.5,
+   "lig_kodu": "basketball_nba",
+   "lig": "NBA",
+   "spor": "basketbol",
+   "secim": "MS 1",
+   "secim_metin": "New York Knicks kazanır",
+   "ihtimal": 0.7717,
+   "en_dusuk_oran": 1.3,
+   "guven": "GÜÇLÜ",
+   "pazarlar": {
+    "MS 1": 0.7717,
+    "MS 2": 0.2283
+   },
+   "secenekler": [
+    {
+     "metin": "New York Knicks kazanır",
+     "p": 0.7717,
+     "en_dusuk": 1.3
+    },
+    {
+     "metin": "Handikap: New York Knicks -2,5",
+     "p": 0.707,
+     "en_dusuk": 1.42
+    },
+    {
+     "metin": "Toplam 207,5 Üst",
+     "p": 0.7017,
+     "en_dusuk": 1.43
+    },
+    {
+     "metin": "Toplam 225,5 Alt",
+     "p": 0.7017,
+     "en_dusuk": 1.43
+    }
+   ]
+  },
+  {
+   "id": "2f5dbee524f4b57f556d1f8f755f9fb5",
+   "ev": "Minnesota Timberwolves",
+   "dep": "Los Angeles Clippers",
+   "baslama": "2026-12-07T00:10:00Z",
+   "p_ev": 0.7205315293706036,
+   "fark_ort": 7.5,
+   "toplam_ort": 216.5,
+   "toplam_cizgi": 216.5,
+   "lig_kodu": "basketball_nba",
+   "lig": "NBA",
+   "spor": "basketbol",
+   "secim": "MS 1",
+   "secim_metin": "Minnesota Timberwolves kazanır",
+   "ihtimal": 0.7257,
+   "en_dusuk_oran": 1.38,
+   "guven": "GÜÇLÜ",
+   "pazarlar": {
+    "MS 1": 0.7257,
+    "MS 2": 0.2743
+   },
+   "secenekler": [
+    {
+     "metin": "Minnesota Timberwolves kazanır",
+     "p": 0.7257,
+     "en_dusuk": 1.38
+    },
+    {
+     "metin": "Handikap: Minnesota Timberwolves -0,5",
+     "p": 0.7123,
+     "en_dusuk": 1.41
+    },
+    {
+     "metin": "Handikap: Los Angeles Clippers +14,5",
+     "p": 0.7123,
+     "en_dusuk": 1.41
+    },
+    {
+     "metin": "Toplam 207,5 Üst",
+     "p": 0.7017,
+     "en_dusuk": 1.43
+    }
+   ]
+  },
+  {
+   "id": "4e4abcf8e47129e452d8e536f709a7bb",
+   "ev": "Oklahoma City Thunder",
+   "dep": "Los Angeles Lakers",
+   "baslama": "2026-12-07T00:10:00Z",
+   "p_ev": 0.5214368790703896,
+   "fark_ort": 1.5,
+   "toplam_ort": 223.5,
+   "toplam_cizgi": 223.5,
+   "lig_kodu": "basketball_nba",
+   "lig": "NBA",
+   "spor": "basketbol",
+   "secim": "MS 1",
+   "secim_metin": "Oklahoma City Thunder kazanır",
+   "ihtimal": 0.5478,
+   "en_dusuk_oran": 1.83,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.5478,
+    "MS 2": 0.4522
+   },
+   "secenekler": [
+    {
+     "metin": "Oklahoma City Thunder kazanır",
+     "p": 0.5478,
+     "en_dusuk": 1.83
+    },
+    {
+     "metin": "Handikap: Los Angeles Lakers +8,5",
+     "p": 0.7123,
+     "en_dusuk": 1.41
+    },
+    {
+     "metin": "Toplam 214,5 Üst",
+     "p": 0.7017,
+     "en_dusuk": 1.43
+    },
+    {
+     "metin": "Toplam 232,5 Alt",
+     "p": 0.7017,
+     "en_dusuk": 1.43
+    }
+   ]
+  },
+  {
+   "id": "c7bd9abc529347daa96b4268f0fa8c77",
+   "ev": "Denver Nuggets",
+   "dep": "Sacramento Kings",
+   "baslama": "2026-12-07T02:10:00Z",
+   "p_ev": 0.8810286772028184,
+   "fark_ort": 14.5,
+   "toplam_ort": 230.5,
+   "toplam_cizgi": 230.5,
+   "lig_kodu": "basketball_nba",
+   "lig": "NBA",
+   "spor": "basketbol",
+   "secim": "MS 1",
+   "secim_metin": "Denver Nuggets kazanır",
+   "ihtimal": 0.877,
+   "en_dusuk_oran": 1.15,
+   "guven": "GÜÇLÜ",
+   "pazarlar": {
+    "MS 1": 0.877,
+    "MS 2": 0.123
+   },
+   "secenekler": [
+    {
+     "metin": "Denver Nuggets kazanır",
+     "p": 0.877,
+     "en_dusuk": 1.15
+    },
+    {
+     "metin": "Handikap: Denver Nuggets -7,5",
+     "p": 0.7123,
+     "en_dusuk": 1.41
+    },
+    {
+     "metin": "Handikap: Sacramento Kings +21,5",
+     "p": 0.7123,
+     "en_dusuk": 1.41
+    },
+    {
+     "metin": "Toplam 221,5 Üst",
+     "p": 0.7017,
+     "en_dusuk": 1.43
+    }
+   ]
+  }
+ ],
+ "secilen": [
+  "2f5dbee524f4b57f556d1f8f755f9fb5",
+  "882987ed4060bb57d0b0e2304d93d5fd",
+  "c7bd9abc529347daa96b4268f0fa8c77"
+ ],
  "cekilis": {
-  "tenis": "2026-12-06T22:06:14.960314+00:00"
+  "tenis": "2026-12-06T22:06:14.960314+00:00",
+  "basketbol": "2026-12-06T22:06:34.200869+00:00"
  }
 }
