@@ -337,6 +337,40 @@
    "sonuc": null,
    "zaman": "2026-12-06T14:55:49.109117+00:00",
    "kategori": "korner"
+  },
+  {
+   "anahtar": "b8725d38e30dcd0b3f19e689a65387d9#1",
+   "mac_id": "b8725d38e30dcd0b3f19e689a65387d9",
+   "ev": "Everton",
+   "dep": "Fulham",
+   "dakika": 55,
+   "skor": "1-1",
+   "metin": "Kart 3,5 Alt (şu an 2)",
+   "ihtimal": 0.573,
+   "kural": [
+    "kart_alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T15:13:59.509829+00:00",
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "7b643abf36a551631acaae1f1a8e01f6#1",
+   "mac_id": "7b643abf36a551631acaae1f1a8e01f6",
+   "ev": "Lazio",
+   "dep": "Atalanta BC",
+   "dakika": 56,
+   "skor": "2-2",
+   "metin": "MS 5,5 Alt",
+   "ihtimal": 0.593,
+   "kural": [
+    "alt",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T15:13:59.509829+00:00",
+   "kategori": "gol"
   }
  ],
  "bildirilen_sonuclar": [
