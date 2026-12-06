@@ -241,7 +241,7 @@
     "korner_alt",
     17
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-06T21:42:20.993859+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -253,7 +253,9 @@
     "baslama": "2026-12-06T20:00Z",
     "spor": "futbol"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "2-0",
+   "bildirildi": true
   },
   {
    "anahtar": "8d1d5f61668e6dc81c86d25d541c77e4#s2142gol10",
@@ -268,7 +270,7 @@
     "alt",
     1
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-06T21:42:20.993895+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -280,7 +282,9 @@
     "baslama": "2026-12-06T20:00Z",
     "spor": "futbol"
    },
-   "kategori": "gol"
+   "kategori": "gol",
+   "bitis_skor": "2-0",
+   "bildirildi": true
   },
   {
    "anahtar": "8d1d5f61668e6dc81c86d25d541c77e4#s2142kart11",
@@ -295,7 +299,7 @@
     "kart_alt",
     5
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-06T21:42:20.993909+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -307,7 +311,9 @@
     "baslama": "2026-12-06T20:00Z",
     "spor": "futbol"
    },
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "2-0",
+   "bildirildi": true
   },
   {
    "anahtar": "59e9722830fbf906910c1526eddf110c#k2142ykorner",
