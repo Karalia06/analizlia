@@ -210,3 +210,29 @@ def tuttu_mu(secim, ev, dep):
         "Çifte Şans 1-X": ev >= dep, "Çifte Şans X-2": ev <= dep,
     }
     return kurallar[secim]
+
+
+def secenek_tuttu(metin, ev, dep, ev_ad, dep_ad):
+    """Kartta gösterilen herhangi bir seçeneğin sonucu (futbol ve basketbol). Bilinmiyorsa None."""
+    import re
+    m = metin.replace("★ ", "").strip()
+    try:
+        return tuttu_mu(m, ev, dep)
+    except KeyError:
+        pass
+    if m.endswith(" kazanır"):
+        takim = m[:-len(" kazanır")]
+        if takim == ev_ad:
+            return ev > dep
+        if takim == dep_ad:
+            return dep > ev
+    h = re.match(r"Handikap: (.+) ([+-]\d+,\d)$", m)
+    if h:
+        takim, cizgi = h.group(1), float(h.group(2).replace(",", "."))
+        fark = ev - dep if takim == ev_ad else dep - ev
+        return fark + cizgi > 0
+    t = re.match(r"Toplam (\d+,\d) (Üst|Alt)$", m)
+    if t:
+        c = float(t.group(1).replace(",", "."))
+        return (ev + dep > c) if t.group(2) == "Üst" else (ev + dep < c)
+    return None

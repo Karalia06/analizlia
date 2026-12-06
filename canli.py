@@ -328,11 +328,23 @@ def kontrol(durum, dun_durum=None):
                 t["sonuc"] = s
                 t["bitis_skor"] = f"{ev}-{dep}"
                 degisti = True
-                if t.get("kupon"):
-                    continue  # kupon bacağı: sonucu kupon mesajında bildirilir
-                isaret = "✅ <b>TUTTU</b>" if s else "❌ <b>YATTI</b>"
-                dk_yazi = "" if (bitti or m.get("spor", "futbol") != "futbol") else f"  ({dk}′)"
-                telegram.mesaj(f"{isaret} · canlı\n{baslik(m, dk, ev, dep)}{dk_yazi}\n{t['metin']}")
+        # maç başına tek mesaj: bu maçın bütün canlı tahminleri sonuçlanınca
+        mac_t = [t for t in tum_tahminler if t["mac_id"] == m["id"]]
+        bekleyen = [t for t in mac_t if t.get("sonuc") is None]
+        yeni_sonuc = [t for t in mac_t if t.get("sonuc") is not None and not t.get("bildirildi")]
+        if yeni_sonuc and not bekleyen:
+            gorulen, satir = set(), []
+            for t in sorted(yeni_sonuc, key=lambda x: x.get("dakika", 0)):
+                t["bildirildi"] = True
+                if t["metin"] in gorulen:
+                    continue
+                gorulen.add(t["metin"])
+                satir.append(f"{'✅' if t['sonuc'] else '❌'} {t['metin']}"
+                             f" <i>({t.get('dakika', 0)}′ · %{t['ihtimal'] * 100:.0f})</i>")
+            tut = sum(1 for x in satir if x.startswith("✅"))
+            telegram.mesaj(f"⚡ <b>CANLI SONUÇLAR</b> · {tut}/{len(satir)} tuttu\n"
+                           f"{m['ev']} <b>{ev}-{dep}</b> {m['dep']}\n" + "\n".join(satir))
+            degisti = True
 
         # sabah seçiminin sonucu (maç bitince)
         if ad in BITTI and m.get("sabah_secimi") and m["id"] not in bildirilen:
@@ -343,10 +355,17 @@ def kontrol(durum, dun_durum=None):
                 s90 = (ev, dep) if o["status"]["type"].get("completed") else None
             if s90:
                 tut = sonuc.tuttu_mu(m["secim"], *s90)
-                isaret = "✅ <b>TUTTU</b>" if tut else "❌ <b>YATTI</b>"
-                telegram.mesaj(f"{isaret} · günün seçimi\n{m['ev']} <b>{s90[0]}-{s90[1]}</b> "
-                               f"{m['dep']}\n{m.get('secim_metin') or m['secim']} · "
-                               f"%{m['ihtimal'] * 100:.0f} {m['guven']}")
+                secs = m.get("secenekler") or [{"metin": m.get("secim_metin") or m["secim"],
+                                                 "p": m["ihtimal"]}]
+                satir = []
+                for i, x in enumerate(secs):
+                    r = tut if i == 0 else sonuc.secenek_tuttu(x["metin"], *s90, m["ev"], m["dep"])
+                    if r is None:
+                        continue
+                    satir.append(f"{'✅' if r else '❌'} {'★ ' if i == 0 else ''}{x['metin']}"
+                                 f" <i>(%{x['p'] * 100:.0f}{' · 1,50+' if x.get('yuksek') else ''})</i>")
+                telegram.mesaj(f"📋 <b>MAÇ SONUCU</b> · günün seçimleri\n{m['ev']} <b>{s90[0]}-{s90[1]}</b> "
+                               f"{m['dep']}\n" + "\n".join(satir))
                 durum["bildirilen_sonuclar"].append(m["id"])
                 durum.setdefault("mac_sonuc", {})[m["id"]] = tut
                 degisti = True
@@ -382,6 +401,9 @@ def kontrol(durum, dun_durum=None):
                 "dakika": dk, "skor": f"{ev}-{dep}", "metin": metin, "ihtimal": round(p, 3),
                 "kural": list(kural), "sonuc": None, "zaman": simd.isoformat(),
                 "kategori": kategori})
+            mac_bilgi = {k_: m[k_] for k_ in ("id", "ev", "dep", "lig", "lig_kodu", "baslama") if k_ in m}
+            for x in sec[1:] + ([yuksek] if yuksek else []):
+                takibe_al(durum, mac_bilgi, dk, ev, dep, x[0], x[1], x[2], x[3], simd, "a")
             diger = "".join(f"\n▫️ {x[1]} · %{x[2] * 100:.0f} · ≈ {oran_yazi(tahmini_oran(x[2]))}"
                             for x in sec[1:])
             if yuksek:
@@ -389,13 +411,11 @@ def kontrol(durum, dun_durum=None):
                           f"≈ {oran_yazi(tahmini_oran(yuksek[2]))} (1,50+)")
             telegram.mesaj(f"⚡ <b>CANLI</b> · {dk}′ · {m['lig']}\n{baslik(m, dk, ev, dep)}\n"
                            f"★ <b>{metin}</b> · %{p * 100:.0f} · ≈ {oran_yazi(tahmini_oran(p))}"
-                           f"{diger}\n<i>★ takip ediliyor</i>")
+                           f"{diger}\n<i>Hepsi takipte; maç bitince sonuçları tek mesajda gelir.</i>")
             degisti = True
     if kupon_kontrol(durum, dun_durum):
         degisti = True
-    for d in (durum, dun_durum):
-        if canli_kupon_kontrol(d, tum_tahminler):
-            degisti = True
+    # canlı kuponlar için ayrı bildirim yok: sonuçlar maç başına geliyor
     return degisti
 
 
@@ -649,8 +669,10 @@ def canli_tahmin_komutu(durum):
             # 1,50+ kuponlar için: hedefe (≈1,58 oran) en yakın olanlar önce
             yuksek_liste.append((1 - abs(p - YUKSEK_HEDEF), c["mac"]["id"], kategori,
                                  {**c, "metin": metin, "p": p, "kural": kural, "kategori": kategori}))
-        sec = [{"metin": x[1], "p": x[2], "oran": tahmini_oran(x[2])}
-               for x in canli_model.secenekler(guvenli, 2)]
+        g2 = canli_model.secenekler(guvenli, 2)
+        for x in g2 + ([yk] if yk else []):
+            takibe_al(durum, c["mac"], c["dk"], c["ev"], c["dep"], x[0], x[1], x[2], x[3], simdi())
+        sec = [{"metin": x[1], "p": x[2], "oran": tahmini_oran(x[2])} for x in g2]
         if yk:
             sec.append({"metin": yk[1], "p": yk[2], "oran": tahmini_oran(yk[2]), "yuksek": True})
         satirlar.append({"lig": c["mac"]["lig"], "dk": c["dk"], "ev": c["mac"]["ev"],
@@ -664,7 +686,7 @@ def canli_tahmin_komutu(durum):
         telegram.mesaj(f"Şu an oynanan {len(oynanan)} maçta uygun canlı tahmin yok.{not_}")
         return
     telegram.gorsel(kart.canli_secenekler(satirlar[:8]),
-                    "📋 Her maç için seçenekler. Turuncu olanlar 1,50+ oranlı.\n"
+                    "📋 Her maç için seçenekler (hepsi takipte). Turuncu olanlar 1,50+ oranlı.\n"
                     "Aşağıda bunlardan kurulan güvenli ve 1,50+ kuponlar var." + not_)
     simd = simdi()
     for liste, etiket, baslik_ in ((guvenli_liste, "g", "CANLI KUPONLAR · GÜVENLİ"),
@@ -675,12 +697,25 @@ def canli_tahmin_komutu(durum):
         kuponlar = kupon_seti_kur(durum, bacaklar, simd, etiket)
         import deger
         telegram.gorsel(kart.canli_kuponlar(kuponlar, baslik_),
-                        ("⚡ Kupon tutunca/yatınca haber vereceğim.\n" if etiket == "g" else "") +
+                        ("⚡ Tahminlerin sonucu maç bitince maç başına gelir.\n" if etiket == "g" else "") +
                         deger.kupon_notu([kp["boyut"] for kp in kuponlar]) + "\n" +
                         "<i>Oranlar tahminidir (iddaa payı düşülerek); iddaa'daki gerçek oran "
                         "farklı olabilir. Bahis tavsiyesi değildir.</i>")
     durum_kaydet(gun, durum)
     git_kaydet(f"Canlı tahmin komutu {gun}")
+
+
+def takibe_al(durum, mac, dk, ev, dep, kategori, metin, p, kural, simd, ek=""):
+    """Bir canlı seçeneği takibe al (aynı maçta aynı açık tahmin varsa tekrar ekleme)."""
+    if any(x["mac_id"] == mac["id"] and x["metin"] == metin and x.get("sonuc") is None
+           for x in durum["tahminler"]):
+        return
+    durum["tahminler"].append({
+        "anahtar": f"{mac['id']}#s{simd:%H%M}{ek}{kategori}{len(durum['tahminler'])}",
+        "mac_id": mac["id"], "ev": mac["ev"], "dep": mac["dep"], "dakika": dk,
+        "skor": f"{ev}-{dep}", "metin": metin, "ihtimal": round(p, 3), "kural": list(kural),
+        "sonuc": None, "zaman": simd.isoformat(), "kaynak": "secenek", "mac": mac,
+        "kategori": kategori})
 
 
 def yuksek_sec(adaylar_, haric=()):
@@ -761,6 +796,7 @@ def canli_basketbol_komutu(durum):
     telegram.mesaj("⏳ Oynanan basketbol maçları taranıyor…")
     simd = simdi()
     satirlar, aday_listesi, yuksek_liste = [], [], []
+    bk_takip = False
     for lig, (lig_ad, sd_f, sd_t, dakika, _) in basketbol.LIG.items():
         try:
             canlilar = _bk_al(("oran", lig), 5, lambda: basketbol.oranlar(lig, canli=True))
@@ -822,6 +858,10 @@ def canli_basketbol_komutu(durum):
             sec = [{"metin": x[1], "p": x[2], "oran": tahmini_oran(x[2])} for x in g2]
             if yk:
                 sec.append({"metin": yk[1], "p": yk[2], "oran": tahmini_oran(yk[2]), "yuksek": True})
+            if lig in basketbol.ESPN_KOD:
+                for x in g2 + ([yk] if yk else []):
+                    takibe_al(durum, mac, 0, ev, dep, x[0], x[1], x[2], x[3], simd, "b")
+                bk_takip = True
             satirlar.append({"lig": lig_ad, "zaman": zaman_yazi, "ev": m["ev"], "dep": m["dep"],
                              "skor": f"{ev}-{dep}", "en_iyi": max(x["p"] for x in sec),
                              "secenekler": sec})
@@ -856,7 +896,7 @@ def canli_basketbol_komutu(durum):
             not_ = "\n<i>Euroleague maçlı kuponların sonucu otomatik takip edilmiyor.</i>"
         telegram.gorsel(kart.canli_kuponlar(kuponlar, baslik_),
                         "<i>Oranlar tahminidir (iddaa payı düşülerek). Bahis tavsiyesi değildir.</i>" + not_)
-    if takipli_kupon:
+    if takipli_kupon or bk_takip:
         durum_kaydet(gun, durum)
         git_kaydet(f"Canlı basketbol {gun}")
 
@@ -1030,6 +1070,14 @@ def main():
     basla = time.time()
     ofset = None
     son_kod_kontrol = time.time()
+    # bu sürümden önce sonuçlanıp bildirilmiş tahminleri tekrar bildirme
+    for g_ in ((datetime.now(TR).date() - timedelta(days=1)).isoformat(), datetime.now(TR).date().isoformat()):
+        d_ = durum_yukle(g_)
+        if any(t.get("sonuc") is not None and "bildirildi" not in t for t in d_["tahminler"]):
+            for t in d_["tahminler"]:
+                if t.get("sonuc") is not None:
+                    t.setdefault("bildirildi", True)
+            durum_kaydet(g_, d_)
     while time.time() - basla < SURE:
         if time.time() - son_kod_kontrol > 600:  # 10 dakikada bir yeni kod var mı bak
             son_kod_kontrol = time.time()
