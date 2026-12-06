@@ -359,9 +359,13 @@ def canli_secenekler(maclar, baslik="CANLI · MAÇ SEÇENEKLERİ"):
             while d.textlength(etiket, font=fe) > 300 * S and len(etiket) > 8:
                 etiket = etiket[:-2]
             w = d.textlength(etiket, font=fe)
-            d.rounded_rectangle((x0 + 16 * S, yy, x0 + 28 * S + w, yy + 23 * S), 5 * S, fill=YESIL_A)
-            d.text((x0 + 22 * S, yy + 3 * S), etiket, font=fe, fill=YESIL)
-            d.text((x0 + 40 * S + w, yy + 4 * S), f"%{o['p'] * 100:.0f}", font=f("SemiBold", 13), fill=GRI)
+            yk = o.get("yuksek")
+            d.rounded_rectangle((x0 + 16 * S, yy, x0 + 28 * S + w, yy + 23 * S), 5 * S,
+                                fill=TURUNCU_A if yk else YESIL_A)
+            d.text((x0 + 22 * S, yy + 3 * S), etiket, font=fe, fill=TURUNCU if yk else YESIL)
+            d.text((x0 + 40 * S + w, yy + 4 * S),
+                   f"%{o['p'] * 100:.0f}" + ("  · 1,50+" if yk else ""),
+                   font=f("SemiBold", 13), fill=TURUNCU if yk else GRI)
             fo = f("Bold", 14)
             ot = f"{o['oran']:.2f}".replace(".", ",")
             d.text((x1 - 16 * S - d.textlength(ot, font=fo), yy + 3 * S), ot, font=fo, fill=YAZI)

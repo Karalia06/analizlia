@@ -71,7 +71,8 @@ GRUPLAR = [
     ("gol", ["1,5 Üst", "2,5 Üst", "2,5 Alt", "3,5 Alt", "3,5 Üst"]),
     ("kg", ["KG Var", "KG Yok"]),
 ]
-SECENEK_ALT, SECENEK_UST = 0.45, 0.85   # çok düşük oranlı (≥%85) ve çok riskli olanlar çıkmasın
+SECENEK_ALT, SECENEK_UST = 0.45, 0.85
+YUKSEK_ALT, YUKSEK_UST = 0.42, 0.60   # 1,50+ oranlı seçenek   # çok düşük oranlı (≥%85) ve çok riskli olanlar çıkmasın
 
 
 def secenekler(m, en_fazla=4):
@@ -92,4 +93,18 @@ def secenekler(m, en_fazla=4):
     out.sort(key=lambda x: (x["metin"] != ana, -x["p"]))
     if ana and not any(x["metin"] == ana for x in out) and ana in pz:
         out.insert(0, {"metin": ana, "p": pz[ana], "en_dusuk": en_dusuk_oran(pz[ana])})
-    return out[:en_fazla]
+    out = out[:en_fazla]
+    # her maçta bir de 1,50+ oranlı seçenek olsun (ihtimal ≤ %60 → iddaa'da ~1,50 ve üstü)
+    yk = [x for x in out if x["p"] <= YUKSEK_UST]
+    if yk:
+        yk[0]["yuksek"] = True
+    else:
+        kullanilan = {x["metin"] for x in out}
+        aday = [(a, p) for grup, adlar in GRUPLAR for a in adlar
+                if a in pz and a not in kullanilan and YUKSEK_ALT <= pz[a] <= YUKSEK_UST
+                and (gol_var or grup not in ("gol", "kg"))]
+        if aday:
+            a, p = min(aday, key=lambda x: abs(x[1] - 0.57))
+            out.append({"metin": a, "p": round(float(p), 4), "en_dusuk": en_dusuk_oran(p),
+                        "yuksek": True})
+    return out

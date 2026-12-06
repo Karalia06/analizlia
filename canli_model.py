@@ -218,10 +218,13 @@ def cesitli_sec(liste, adet):
     return secilen
 
 
-def secenekler(aday_listesi, adet=3):
-    """Bir maçın adaylarından her türden (gol, iy, kg, sonuç, korner, kart) en yükseği; en fazla `adet`."""
+GUVENLI_HEDEF = 0.75   # güvenli seçenekte hedef ihtimal (≈1,20 oran); 1,02 gibi anlamsız oranlar çıkmasın
+
+
+def secenekler(aday_listesi, adet=3, hedef=GUVENLI_HEDEF):
+    """Bir maçın adaylarından her türden (gol, iy, kg, sonuç, korner, kart) hedefe en yakını."""
     en_iyi = {}
     for x in aday_listesi:
-        if x[0] not in en_iyi or x[2] > en_iyi[x[0]][2]:
+        if x[0] not in en_iyi or abs(x[2] - hedef) < abs(en_iyi[x[0]][2] - hedef):
             en_iyi[x[0]] = x
-    return sorted(en_iyi.values(), key=lambda x: -x[2])[:adet]
+    return sorted(en_iyi.values(), key=lambda x: abs(x[2] - hedef))[:adet]
