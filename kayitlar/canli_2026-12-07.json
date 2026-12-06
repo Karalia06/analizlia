@@ -68,6 +68,273 @@
     "baslama": "2026-12-06T20:00:00Z"
    },
    "kategori": "kart"
+  },
+  {
+   "anahtar": "59e9722830fbf906910c1526eddf110c#s2142korner3",
+   "mac_id": "59e9722830fbf906910c1526eddf110c",
+   "ev": "Athletic Bilbao",
+   "dep": "Real Madrid",
+   "dakika": 79,
+   "skor": "4-4",
+   "metin": "Korner 7,5 Üst (şu an 7)",
+   "ihtimal": 0.741,
+   "kural": [
+    "korner_ust",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T21:42:20.725107+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "59e9722830fbf906910c1526eddf110c",
+    "ev": "Athletic Bilbao",
+    "dep": "Real Madrid",
+    "lig": "İspanya La Liga",
+    "lig_kodu": "soccer_spain_la_liga",
+    "baslama": "2026-12-06T15:15:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "59e9722830fbf906910c1526eddf110c#s2142kart4",
+   "mac_id": "59e9722830fbf906910c1526eddf110c",
+   "ev": "Athletic Bilbao",
+   "dep": "Real Madrid",
+   "dakika": 79,
+   "skor": "4-4",
+   "metin": "Kart 0,5 Alt (şu an 0)",
+   "ihtimal": 0.772,
+   "kural": [
+    "kart_alt",
+    0
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T21:42:20.725145+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "59e9722830fbf906910c1526eddf110c",
+    "ev": "Athletic Bilbao",
+    "dep": "Real Madrid",
+    "lig": "İspanya La Liga",
+    "lig_kodu": "soccer_spain_la_liga",
+    "baslama": "2026-12-06T15:15:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "59e9722830fbf906910c1526eddf110c#s2142gol5",
+   "mac_id": "59e9722830fbf906910c1526eddf110c",
+   "ev": "Athletic Bilbao",
+   "dep": "Real Madrid",
+   "dakika": 79,
+   "skor": "4-4",
+   "metin": "MS 8,5 Üst",
+   "ihtimal": 0.519,
+   "kural": [
+    "gol",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T21:42:20.725160+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "59e9722830fbf906910c1526eddf110c",
+    "ev": "Athletic Bilbao",
+    "dep": "Real Madrid",
+    "lig": "İspanya La Liga",
+    "lig_kodu": "soccer_spain_la_liga",
+    "baslama": "2026-12-06T15:15:00Z"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "68818e5f8db8ba9590e7afd67bf92cf5#s2142korner6",
+   "mac_id": "68818e5f8db8ba9590e7afd67bf92cf5",
+   "ev": "FC Famalicao",
+   "dep": "Académico de Viseu",
+   "dakika": 52,
+   "skor": "1-0",
+   "metin": "Korner 7,5 Alt (şu an 3)",
+   "ihtimal": 0.728,
+   "kural": [
+    "korner_alt",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T21:42:20.866417+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "68818e5f8db8ba9590e7afd67bf92cf5",
+    "ev": "FC Famalicao",
+    "dep": "Académico de Viseu",
+    "lig": "Portekiz Primeira Liga",
+    "lig_kodu": "soccer_portugal_primeira_liga",
+    "baslama": "2026-12-06T20:30Z",
+    "spor": "futbol"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "68818e5f8db8ba9590e7afd67bf92cf5#s2142sonuc7",
+   "mac_id": "68818e5f8db8ba9590e7afd67bf92cf5",
+   "ev": "FC Famalicao",
+   "dep": "Académico de Viseu",
+   "dakika": 52,
+   "skor": "1-0",
+   "metin": "FC Famalicao kazanır",
+   "ihtimal": 0.714,
+   "kural": [
+    "kazanir",
+    "ev"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T21:42:20.866453+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "68818e5f8db8ba9590e7afd67bf92cf5",
+    "ev": "FC Famalicao",
+    "dep": "Académico de Viseu",
+    "lig": "Portekiz Primeira Liga",
+    "lig_kodu": "soccer_portugal_primeira_liga",
+    "baslama": "2026-12-06T20:30Z",
+    "spor": "futbol"
+   },
+   "kategori": "sonuc"
+  },
+  {
+   "anahtar": "68818e5f8db8ba9590e7afd67bf92cf5#s2142kg8",
+   "mac_id": "68818e5f8db8ba9590e7afd67bf92cf5",
+   "ev": "FC Famalicao",
+   "dep": "Académico de Viseu",
+   "dakika": 52,
+   "skor": "1-0",
+   "metin": "KG Yok",
+   "ihtimal": 0.56,
+   "kural": [
+    "kg",
+    false
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T21:42:20.866466+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "68818e5f8db8ba9590e7afd67bf92cf5",
+    "ev": "FC Famalicao",
+    "dep": "Académico de Viseu",
+    "lig": "Portekiz Primeira Liga",
+    "lig_kodu": "soccer_portugal_primeira_liga",
+    "baslama": "2026-12-06T20:30Z",
+    "spor": "futbol"
+   },
+   "kategori": "kg"
+  },
+  {
+   "anahtar": "8d1d5f61668e6dc81c86d25d541c77e4#s2142korner9",
+   "mac_id": "8d1d5f61668e6dc81c86d25d541c77e4",
+   "ev": "Girona",
+   "dep": "Real Valladolid",
+   "dakika": 85,
+   "skor": "1-0",
+   "metin": "Korner 17,5 Alt (şu an 15)",
+   "ihtimal": 0.757,
+   "kural": [
+    "korner_alt",
+    17
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T21:42:20.993859+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "8d1d5f61668e6dc81c86d25d541c77e4",
+    "ev": "Girona",
+    "dep": "Real Valladolid",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-06T20:00Z",
+    "spor": "futbol"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "8d1d5f61668e6dc81c86d25d541c77e4#s2142gol10",
+   "mac_id": "8d1d5f61668e6dc81c86d25d541c77e4",
+   "ev": "Girona",
+   "dep": "Real Valladolid",
+   "dakika": 85,
+   "skor": "1-0",
+   "metin": "MS 1,5 Alt",
+   "ihtimal": 0.726,
+   "kural": [
+    "alt",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T21:42:20.993895+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "8d1d5f61668e6dc81c86d25d541c77e4",
+    "ev": "Girona",
+    "dep": "Real Valladolid",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-06T20:00Z",
+    "spor": "futbol"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "8d1d5f61668e6dc81c86d25d541c77e4#s2142kart11",
+   "mac_id": "8d1d5f61668e6dc81c86d25d541c77e4",
+   "ev": "Girona",
+   "dep": "Real Valladolid",
+   "dakika": 85,
+   "skor": "1-0",
+   "metin": "Kart 5,5 Alt (şu an 5)",
+   "ihtimal": 0.53,
+   "kural": [
+    "kart_alt",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T21:42:20.993909+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "8d1d5f61668e6dc81c86d25d541c77e4",
+    "ev": "Girona",
+    "dep": "Real Valladolid",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-06T20:00Z",
+    "spor": "futbol"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "59e9722830fbf906910c1526eddf110c#k2142ykorner",
+   "mac_id": "59e9722830fbf906910c1526eddf110c",
+   "ev": "Athletic Bilbao",
+   "dep": "Real Madrid",
+   "dakika": 79,
+   "skor": "4-4",
+   "metin": "Korner 8,5 Alt (şu an 7)",
+   "ihtimal": 0.572,
+   "kural": [
+    "korner_alt",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T21:42:21.810881+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "59e9722830fbf906910c1526eddf110c",
+    "ev": "Athletic Bilbao",
+    "dep": "Real Madrid",
+    "lig": "İspanya La Liga",
+    "lig_kodu": "soccer_spain_la_liga",
+    "baslama": "2026-12-06T15:15:00Z"
+   },
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": [
@@ -79,5 +346,53 @@
  "bildirilen_kuponlar": [
   "2026-12-06#2",
   "2026-12-06#3"
+ ],
+ "canli_kuponlar": [
+  {
+   "boyut": 2,
+   "ihtimal": 0.5843,
+   "asgari_oran": 1.72,
+   "tahmini_oran": 1.3863254917195447,
+   "bacaklar": [
+    "8d1d5f61668e6dc81c86d25d541c77e4#s2142korner9",
+    "59e9722830fbf906910c1526eddf110c#s2142kart4"
+   ],
+   "zaman": "2026-12-06T21:42:21.810881+00:00"
+  },
+  {
+   "boyut": 3,
+   "ihtimal": 0.4172,
+   "asgari_oran": 2.4,
+   "tahmini_oran": 1.7472850676558473,
+   "bacaklar": [
+    "8d1d5f61668e6dc81c86d25d541c77e4#s2142korner9",
+    "59e9722830fbf906910c1526eddf110c#s2142kart4",
+    "68818e5f8db8ba9590e7afd67bf92cf5#s2142sonuc7"
+   ],
+   "zaman": "2026-12-06T21:42:21.810881+00:00"
+  },
+  {
+   "boyut": 2,
+   "ihtimal": 0.3203,
+   "asgari_oran": 3.13,
+   "tahmini_oran": 2.5286328097943946,
+   "bacaklar": [
+    "59e9722830fbf906910c1526eddf110c#k2142ykorner",
+    "68818e5f8db8ba9590e7afd67bf92cf5#s2142kg8"
+   ],
+   "zaman": "2026-12-06T21:42:21.810881+00:00"
+  },
+  {
+   "boyut": 3,
+   "ihtimal": 0.1697,
+   "asgari_oran": 5.9,
+   "tahmini_oran": 4.295233627753527,
+   "bacaklar": [
+    "59e9722830fbf906910c1526eddf110c#k2142ykorner",
+    "68818e5f8db8ba9590e7afd67bf92cf5#s2142kg8",
+    "8d1d5f61668e6dc81c86d25d541c77e4#s2142kart11"
+   ],
+   "zaman": "2026-12-06T21:42:21.810881+00:00"
+  }
  ]
 }
