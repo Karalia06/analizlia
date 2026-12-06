@@ -835,6 +835,23 @@
    "sonuc": null,
    "zaman": "2026-12-06T17:57:56.302049+00:00",
    "kategori": "korner"
+  },
+  {
+   "anahtar": "7c5bfc26c8bcf7406d9ef8aa7dda19f1#1",
+   "mac_id": "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
+   "ev": "Juventus",
+   "dep": "Udinese",
+   "dakika": 56,
+   "skor": "2-0",
+   "metin": "KG Yok",
+   "ihtimal": 0.752,
+   "kural": [
+    "kg",
+    false
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T18:13:19.788965+00:00",
+   "kategori": "kg"
   }
  ],
  "bildirilen_sonuclar": [
