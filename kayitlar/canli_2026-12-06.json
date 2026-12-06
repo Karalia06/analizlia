@@ -1330,9 +1330,11 @@
     "korner_ust",
     12
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-06T20:29:45.075440+00:00",
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "5-6",
+   "bildirildi": true
   },
   {
    "anahtar": "c392b1fa1b32963c5daf3a415a0dfc2a#1",

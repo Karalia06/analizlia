@@ -13,9 +13,11 @@
     "gol",
     7
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-06T21:18:52.600350+00:00",
-   "kategori": "gol"
+   "kategori": "gol",
+   "bitis_skor": "5-6",
+   "bildirildi": true
   },
   {
    "anahtar": "24d5861f7f820bd4e070deaaa063fac9#s2118akart1",
@@ -30,7 +32,7 @@
     "kart_alt",
     1
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-06T21:18:52.600350+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -41,7 +43,9 @@
     "lig_kodu": "soccer_spain_la_liga",
     "baslama": "2026-12-06T20:00:00Z"
    },
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "5-6",
+   "bildirildi": true
   },
   {
    "anahtar": "24d5861f7f820bd4e070deaaa063fac9#s2118akart2",
@@ -56,7 +60,7 @@
     "kart_ust",
     1
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-06T21:18:52.600350+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -67,7 +71,9 @@
     "lig_kodu": "soccer_spain_la_liga",
     "baslama": "2026-12-06T20:00:00Z"
    },
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "5-6",
+   "bildirildi": true
   },
   {
    "anahtar": "59e9722830fbf906910c1526eddf110c#s2142korner3",
@@ -344,10 +350,12 @@
   }
  ],
  "bildirilen_sonuclar": [
-  "c392b1fa1b32963c5daf3a415a0dfc2a"
+  "c392b1fa1b32963c5daf3a415a0dfc2a",
+  "24d5861f7f820bd4e070deaaa063fac9"
  ],
  "mac_sonuc": {
-  "c392b1fa1b32963c5daf3a415a0dfc2a": true
+  "c392b1fa1b32963c5daf3a415a0dfc2a": true,
+  "24d5861f7f820bd4e070deaaa063fac9": false
  },
  "bildirilen_kuponlar": [
   "2026-12-06#2",
