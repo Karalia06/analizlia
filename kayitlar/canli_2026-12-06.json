@@ -700,9 +700,10 @@
     "gol",
     2
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-06T16:34:25.626681+00:00",
-   "kategori": "gol"
+   "kategori": "gol",
+   "bitis_skor": "1-1"
   }
  ],
  "bildirilen_sonuclar": [
