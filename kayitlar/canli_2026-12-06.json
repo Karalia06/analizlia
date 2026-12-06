@@ -793,6 +793,23 @@
    "sonuc": null,
    "zaman": "2026-12-06T17:45:28.119103+00:00",
    "kategori": "kart"
+  },
+  {
+   "anahtar": "a1b1684ab8d51cc6692d6337106459ce#1",
+   "mac_id": "a1b1684ab8d51cc6692d6337106459ce",
+   "ev": "Elversberg",
+   "dep": "VfB Stuttgart",
+   "dakika": 56,
+   "skor": "3-0",
+   "metin": "MS 3,5 Üst",
+   "ihtimal": 0.778,
+   "kural": [
+    "gol",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T17:48:33.573539+00:00",
+   "kategori": "gol"
   }
  ],
  "bildirilen_sonuclar": [
