@@ -50,14 +50,15 @@ from scipy.stats import nbinom, poisson
 
 # Lig ortalamaları (maç başı toplam). Kartlar: sarı + kırmızı.
 KORNER_ORT = {"soccer_epl": 10.3, "soccer_germany_bundesliga": 9.5, "soccer_efl_champ": 10.4}
-KART_ORT = {"soccer_turkey_super_league": 5.0, "soccer_spain_la_liga": 5.0,
-            "soccer_spain_segunda_division": 5.2, "soccer_italy_serie_a": 4.6,
-            "soccer_italy_serie_b": 4.8, "soccer_epl": 3.8, "soccer_efl_champ": 4.0,
-            "soccer_germany_bundesliga": 4.0, "soccer_germany_bundesliga2": 4.2,
-            "soccer_france_ligue_one": 3.8, "soccer_france_ligue_two": 3.9,
-            "soccer_portugal_primeira_liga": 5.0, "soccer_netherlands_eredivisie": 3.6,
-            "soccer_argentina_primera_division": 5.5, "soccer_brazil_campeonato": 5.0,
-            "soccer_greece_super_league": 5.0, "soccer_uefa_champs_league": 3.8}
+# iddaa sayımı (sarı 1, kırmızı 2). Süper Lig 2025-26: 4,63 sarı + 0,22 kırmızı ≈ 5,1
+KART_ORT = {"soccer_turkey_super_league": 5.1, "soccer_spain_la_liga": 5.2,
+            "soccer_spain_segunda_division": 5.4, "soccer_italy_serie_a": 4.8,
+            "soccer_italy_serie_b": 5.0, "soccer_epl": 4.0, "soccer_efl_champ": 4.2,
+            "soccer_germany_bundesliga": 4.2, "soccer_germany_bundesliga2": 4.4,
+            "soccer_france_ligue_one": 4.0, "soccer_france_ligue_two": 4.1,
+            "soccer_portugal_primeira_liga": 5.2, "soccer_netherlands_eredivisie": 3.8,
+            "soccer_argentina_primera_division": 5.7, "soccer_brazil_campeonato": 5.2,
+            "soccer_greece_super_league": 5.2, "soccer_uefa_champs_league": 4.0}
 DAGILIM = {"korner": 1.25, "kart": 1.35}   # sayılar Poisson'dan daha oynak (varyans/ortalama)
 ONSEL_DK = 45                              # lig ortalaması kaç dakikalık gözlem değerinde
 
@@ -66,13 +67,13 @@ def _virgul(x):
     return f"{x:.1f}".replace(".", ",")
 
 
-def kalan_sayim(tur, lig, simdiki, dk):
+def kalan_sayim(tur, lig, simdiki, dk, carpan=1.0):
     """Korner/kart: kalan süredeki beklenen sayı (lig ortalaması + maçın kendi temposu)."""
-    ort = (KORNER_ORT if tur == "korner" else KART_ORT).get(lig, 9.8 if tur == "korner" else 4.3)
+    ort = (KORNER_ORT if tur == "korner" else KART_ORT).get(lig, 9.8 if tur == "korner" else 4.5)
     l0 = ort / 93
     gecen = max(1, dk)
     tempo = (l0 * ONSEL_DK + simdiki) / (ONSEL_DK + gecen)
-    return tempo * max(0, 95 - dk)
+    return tempo * max(0, 95 - dk) * carpan
 
 
 def en_az(tur, mu, k):
@@ -88,7 +89,8 @@ def en_az(tur, mu, k):
     return float(poisson.sf(k - 1, mu))
 
 
-def adaylar(lh, la, ev, dep, ev_ad, dep_ad, dk, ilk_yari, lig, ist=None, alt=0.60, ust=0.90):
+def adaylar(lh, la, ev, dep, ev_ad, dep_ad, dk, ilk_yari, lig, ist=None, alt=0.60, ust=0.90,
+            kart_c=1.0, korner_c=1.0):
     """Bütün canlı aday tahminler: (kategori, metin, ihtimal, kural)."""
     c = []
     top = ev + dep
@@ -134,7 +136,7 @@ def adaylar(lh, la, ev, dep, ev_ad, dep_ad, dk, ilk_yari, lig, ist=None, alt=0.6
             simdiki = ist.get(tur)
             if simdiki is None:
                 continue
-            mu_s = kalan_sayim(tur, lig, simdiki, dk)
+            mu_s = kalan_sayim(tur, lig, simdiki, dk, kart_c if tur == "kart" else korner_c)
             beklenen = simdiki + mu_s
             for cizgi in np.arange(math.floor(beklenen) - 2.5, math.floor(beklenen) + 3.5, 1.0):
                 if cizgi <= simdiki:

@@ -78,6 +78,8 @@ def kupon_gonder(kuponlar, maclar):
 
 
 KUPON_NOTU = ("🎟 Kupon güveni = maçların ihtimallerinin çarpımı.\n"
+              "✔️ En sağlamı 2-3 maçlık kısa kombine; 4-5'li eğlence/piyango kategorisidir.\n"
+              "👕 İlk 11'ler maçtan ~1 saat önce açıklanır: kaleci/golcü eksikse o maçı çıkar.\n"
               "<i>“Asgari toplam oran” altındaki kuponda oynamaya değmez. "
               "Maç sayısı arttıkça büro payı da katlanır. Bahis tavsiyesi değildir.</i>")
 

@@ -19,6 +19,7 @@ import requests
 import kart
 import kupon
 import canli_model
+import baglam
 import sonuc
 import telegram
 
@@ -265,7 +266,26 @@ def istatistik(o, lig_kodu):
         ist["korner_t"] = takim("wonCorners")
         sari = takim("yellowCards")
         if sari and ist["kirmizi"]:
-            ist["kart_t"] = (sari[0] + ist["kirmizi"][0], sari[1] + ist["kirmizi"][1])
+            # iddaa kart sayımı: sarı 1, kırmızı 2 (Oyun Planı)
+            ist["kart_t"] = (sari[0] + 2 * ist["kirmizi"][0], sari[1] + 2 * ist["kirmizi"][1])
+            ist["kart"] = sum(ist["kart_t"])
+        faul = takim("foulsCommitted")
+        ist["faul"] = sum(faul) if faul else None
+    try:  # olaylar: gol, kırmızı kart, penaltı, oyuncu değişikliği (dakika ve taraf)
+        c = r["header"]["competitions"][0]["competitors"]
+        ev_ad = next(x for x in c if x["homeAway"] == "home")["team"]["displayName"]
+        olaylar = []
+        for k in r.get("keyEvents", []):
+            tip = (k.get("type") or {}).get("text", "").lower()
+            tur = ("kirmizi" if "red" in tip else "penalti" if "penalty" in tip and "miss" not in tip
+                   else "gol" if "goal" in tip else "degisiklik" if "substitution" in tip else None)
+            if not tur:
+                continue
+            taraf = "ev" if (k.get("team") or {}).get("displayName") == ev_ad else "dep"
+            olaylar.append((tur, int((k.get("clock") or {}).get("value") or 0), taraf))
+        ist["olaylar"] = olaylar
+    except Exception:
+        pass
     try:
         c = r["header"]["competitions"][0]["competitors"]
         ev = next(x for x in c if x["homeAway"] == "home")["linescores"]
@@ -284,6 +304,7 @@ EN_DUSUK_ORAN = 1.50
 YUKSEK_ALT, YUKSEK_UST = 0.40, IDDAA_PAYI / EN_DUSUK_ORAN   # 1,50+ oranlı seçenekler
 YUKSEK_HEDEF = 0.57
 OTO_ALT, OTO_UST = 0.65, 0.90          # otomatik canlı tahmin (güvenli, takip edilen)
+GUNLUK_OTO_LIMIT = 25                  # günde en fazla otomatik canlı tahmin (Rehber 2 A10)
 
 
 def tahmini_oran(p):
@@ -316,10 +337,15 @@ def kontrol(durum, dun_durum=None):
             continue
         ad, dk, ev, dep = canli_durum(o)
 
+        # canlı futbol maçlarında her turda istatistik al (son 15 dk geçmişi için)
+        ist_canli = None
+        if m.get("spor", "futbol") == "futbol" and ad in OYNANIYOR:
+            ist_canli = istatistik(o, m.get("lig_kodu"))
+            baglam.kaydet(m["id"], dk, ist_canli)
         # açık canlı tahminleri sonuçlandır
         acik = [t for t in tum_tahminler if t["mac_id"] == m["id"] and t.get("sonuc") is None]
-        ist = None
-        if any(t["kural"][0] in STAT_GEREKEN for t in acik):
+        ist = ist_canli
+        if ist is None and any(t["kural"][0] in STAT_GEREKEN for t in acik):
             ist = istatistik(o, m.get("lig_kodu"))
             if ad == "STATUS_HALFTIME" and ist is not None:
                 ist.setdefault("iy", (ev, dep))
@@ -385,12 +411,19 @@ def kontrol(durum, dun_durum=None):
             anahtar = f"{m['id']}#{i}"
             if any(t["anahtar"] == anahtar for t in tum_tahminler):
                 continue
+            gunluk = sum(1 for t in durum["tahminler"] if not t.get("kaynak"))
+            if gunluk >= GUNLUK_OTO_LIMIT:
+                continue  # Rehber 2 A10: günlük canlı sinyal limiti
             r = kalan_oran(dk)
-            ist = istatistik(o, m.get("lig_kodu"))
-            lh_k, la_k = canli_model.ayarla(m["lh"] * r, m["la"] * r, m["lh"], m["la"], dk, ist)
-            tum_c = canli_model.adaylar(lh_k, la_k, ev, dep, m["ev"], m["dep"], dk,
+            ist = ist_canli or istatistik(o, m.get("lig_kodu"))
+            bg = baglam.degerlendir(m["id"], m["ev"], m["dep"], dk, ev, dep, ist)
+            if bg.engel:
+                continue
+            lh_k, la_k = canli_model.ayarla(m["lh"] * r, m["la"] * r, m["lh"], m["la"], dk, bg.ist)
+            tum_c = canli_model.adaylar(lh_k * bg.lh, la_k * bg.la, ev, dep, m["ev"], m["dep"], dk,
                                         ad == "STATUS_FIRST_HALF", m.get("lig_kodu"), ist,
-                                        YUKSEK_ALT, OTO_UST)
+                                        YUKSEK_ALT, OTO_UST, kart_c=bg.kart, korner_c=bg.korner)
+            tum_c = baglam.uygula(tum_c, bg)
             c = [x for x in tum_c if x[2] >= OTO_ALT]
             yuksek = yuksek_sec(tum_c)
             if not c:
@@ -415,7 +448,8 @@ def kontrol(durum, dun_durum=None):
                           f"≈ {oran_yazi(tahmini_oran(yuksek[2]))} (1,50+)")
             telegram.mesaj(f"⚡ <b>CANLI</b> · {dk}′ · {m['lig']}\n{baslik(m, dk, ev, dep)}\n"
                            f"★ <b>{metin}</b> · %{p * 100:.0f} · ≈ {oran_yazi(tahmini_oran(p))}"
-                           f"{diger}\n<i>Hepsi takipte; maç bitince sonuçları tek mesajda gelir.</i>",
+                           f"{diger}\n📝 <i>{bg.metin()}</i>"
+                           f"\n<i>Hepsi takipte; maç bitince sonuçları tek mesajda gelir. 18+ · YEDAM 115</i>",
                            butonlar=[("📊 Canlı durum: skor, korner, kart", f"d:{m['id']}")])
             degisti = True
     if kupon_kontrol(durum, dun_durum):
@@ -656,13 +690,24 @@ def canli_tahmin_komutu(durum):
             havuz.append(c)
 
     guvenli_liste, yuksek_liste, satirlar = [], [], []
+    engellenen = 0
     for c in havuz:
         ist = istatistik(c["olay"], c["lig_kodu"])
+        baglam.kaydet(c["mac"]["id"], c["dk"], ist)
+        bg = baglam.degerlendir(c["mac"]["id"], c["mac"]["ev"], c["mac"]["dep"], c["dk"],
+                                c["ev"], c["dep"], ist, oran_tabanli=not c.get("mac_lambda"))
+        if bg.engel:
+            engellenen += 1
+            continue
         if c.get("mac_lambda"):  # canlı oranlı maçlarda piyasa bunları zaten fiyatlıyor
-            c["mu"] = canli_model.ayarla(*c["mu"], *c["mac_lambda"], c["dk"], ist)
+            c["mu"] = canli_model.ayarla(*c["mu"], *c["mac_lambda"], c["dk"], bg.ist)
+            c["mu"] = (c["mu"][0] * bg.lh, c["mu"][1] * bg.la)
         a = canli_model.adaylar(*c["mu"], c["ev"], c["dep"], c["mac"]["ev"], c["mac"]["dep"],
                                 c["dk"], c["olay"]["status"]["type"]["name"] == "STATUS_FIRST_HALF",
-                                c["lig_kodu"], ist, YUKSEK_ALT, KOMUT_UST)
+                                c["lig_kodu"], ist, YUKSEK_ALT, KOMUT_UST,
+                                kart_c=bg.kart, korner_c=bg.korner)
+        a = baglam.uygula(a, bg)
+        c["gerekce"] = bg.metin()
         if not a:
             continue
         guvenli = [x for x in a if x[2] >= KOMUT_ALT]
@@ -680,13 +725,16 @@ def canli_tahmin_komutu(durum):
         sec = [{"metin": x[1], "p": x[2], "oran": tahmini_oran(x[2])} for x in g2]
         if yk:
             sec.append({"metin": yk[1], "p": yk[2], "oran": tahmini_oran(yk[2]), "yuksek": True})
-        satirlar.append({"id": c["mac"]["id"], "lig": c["mac"]["lig"], "dk": c["dk"], "ev": c["mac"]["ev"],
+        satirlar.append({"id": c["mac"]["id"], "gerekce": c.get("gerekce"),
+                         "lig": c["mac"]["lig"], "dk": c["dk"], "ev": c["mac"]["ev"],
                          "dep": c["mac"]["dep"], "skor": f"{c['ev']}-{c['dep']}",
                          "en_iyi": max(x["p"] for x in sec), "secenekler": sec})
     satirlar.sort(key=lambda x: -x["en_iyi"])
     if veri.kalan_hak:
         print("kalan hak:", veri.kalan_hak)
     not_ = f"\n<i>{atlanan} maç oran bütçesi/oran olmadığı için atlandı.</i>" if atlanan else ""
+    if engellenen:
+        not_ += f"\n<i>{engellenen} maçta az önce gol/kırmızı oldu; veri oturana kadar bekleniyor.</i>"
     if not satirlar:
         telegram.mesaj(f"Şu an oynanan {len(oynanan)} maçta uygun canlı tahmin yok.{not_}")
         return
@@ -856,6 +904,10 @@ def canli_basketbol_komutu(durum):
                                            mevcut=(ev, dep))
             riskli = basketbol.secenekler(m, sdf, sdt, hedef=YUKSEK_HEDEF, alt=YUKSEK_ALT,
                                           ust=YUKSEK_UST, mevcut=(ev, dep))
+            donem_ = (olay["status"].get("period") or 0) if olay else 0
+            yasak_ = baglam.basketbol_engel(donem_, ev, dep)  # Rehber 2 A12: garbage time
+            guvenli = [x for x in guvenli if x[0] not in yasak_]
+            riskli = [x for x in riskli if x[0] not in yasak_]
             if not guvenli and not riskli:
                 continue
             mac = {"id": m["id"], "ev": m["ev"], "dep": m["dep"], "lig": lig_ad, "lig_kodu": lig,
@@ -1135,8 +1187,12 @@ def mac_durum_metni(mac_id):
             bilgi.append(f"İsabetli şut {ist['isabetli'][0]}-{ist['isabetli'][1]}")
         if ist.get("kirmizi") and sum(ist["kirmizi"]):
             bilgi.append(f"🟥 {ist['kirmizi'][0]}-{ist['kirmizi'][1]}")
+        if ist.get("faul") is not None:
+            bilgi.append(f"Faul {ist['faul']}")
         if bilgi:
             satir.append(" · ".join(bilgi))
+        if not bitti and ad in OYNANIYOR:
+            satir.append("📝 " + baglam.degerlendir(m["id"], m["ev"], m["dep"], dk, ev, dep, ist).metin())
     iy_bitti = ad in ILK_YARI_BITTI or bitti
     tahminler = mac_tahminleri(mac_id)
     if tahminler:

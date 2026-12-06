@@ -156,7 +156,7 @@ def karne(satirlar, ozet, tarih):
     return img
 
 
-ADLAR = {2: "2'Lİ KUPON", 3: "3'LÜ KUPON", 4: "4'LÜ KUPON", 5: "5'Lİ KUPON"}
+ADLAR = {2: "2'Lİ KUPON", 3: "3'LÜ KUPON", 4: "4'LÜ KUPON · EĞLENCE", 5: "5'Lİ KUPON · EĞLENCE"}
 
 
 def kuponlar(kuponlar, maclar, tarih=None, durumlar=None):
@@ -328,7 +328,8 @@ def canli_secenekler(maclar, baslik="CANLI · MAÇ SEÇENEKLERİ"):
     """Canlı: her maç ayrı kutuda, altında farklı bahis seçenekleri (yüzde + tahmini oran)."""
     bas_h, opt_h, bosluk = 58 * S, 30 * S, 10 * S
     ust = 78 * S
-    H = ust + sum(bas_h + len(m["secenekler"]) * opt_h + 10 * S + bosluk for m in maclar) + 24 * S
+    ek_h = lambda m: 18 * S if m.get("gerekce") else 0
+    H = ust + sum(bas_h + ek_h(m) + len(m["secenekler"]) * opt_h + 10 * S + bosluk for m in maclar) + 24 * S
     img = Image.new("RGB", (G, H), ARKA)
     d = ImageDraw.Draw(img)
     d.rounded_rectangle((8 * S, 8 * S, G - 8 * S, H - 8 * S), 16 * S, fill=PANEL)
@@ -338,7 +339,7 @@ def canli_secenekler(maclar, baslik="CANLI · MAÇ SEÇENEKLERİ"):
     x0, x1 = 18 * S, G - 18 * S
     y = ust
     for m in maclar:
-        h = bas_h + len(m["secenekler"]) * opt_h + 10 * S
+        h = bas_h + ek_h(m) + len(m["secenekler"]) * opt_h + 10 * S
         d.rounded_rectangle((x0, y, x1, y + h), 10 * S, fill=KART)
         d.rounded_rectangle((x0, y, x0 + 5 * S, y + h), 3 * S, fill=YESIL)
         zaman = m.get("zaman") or f"{m['dk']}′"
@@ -353,6 +354,13 @@ def canli_secenekler(maclar, baslik="CANLI · MAÇ SEÇENEKLERİ"):
         ft = f("Regular", 10)
         d.text((x1 - 16 * S - d.textlength("≈ oran", font=ft), y + 12 * S), "≈ oran", font=ft, fill=GRI)
         yy = y + bas_h
+        if m.get("gerekce"):
+            g_ = m["gerekce"]
+            fg = f("Regular", 11)
+            while d.textlength(g_, font=fg) > (x1 - x0 - 32 * S) and len(g_) > 10:
+                g_ = g_[:-2]
+            d.text((x0 + 16 * S, yy - 6 * S), g_, font=fg, fill=GRI)
+            yy += ek_h(m)
         for o in m["secenekler"]:
             fe = f("SemiBold", 13)
             etiket = o["metin"]

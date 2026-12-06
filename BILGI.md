@@ -36,3 +36,36 @@ Bu dosya, bota öğretilen kuralların ve bilerek yapılmayanların özetidir.
 - Korner/kart modelleri oran verisiyle değil lig ortalamasıyla çalışır, geçmiş testi yok.
 - 8 sezonluk test: bot kalibre ama ortalama büro oranıyla hafif zararda (Güçlü −%1,3).
 - Bu bot bilgilendirme amaçlıdır; kazanç garantisi yoktur.
+
+---
+
+# Rehber 2: Canlı bahiste oran dışı tahmin ve kombine kupon seçimi
+
+Kaynak: kullanıcının paylaştığı ikinci PDF (Aralık 2026). Rehber 1'in tüm kuralları geçerlidir;
+bu katman oran/Poisson ihtimallerinin üstüne maçın "durumunu" ekler (`baglam.py`).
+
+## Canlı bağlam kuralları (botta)
+| Rehber | Botta |
+|---|---|
+| A1/A2 gol yoğunluğu maç ilerledikçe artar; 76-90 en gollü dilim | `canli_model.kalan_pay` (Rehber 1 ile ortak) |
+| A2 0-15 dk en golsüz dilim | 15′ öncesi İY üst girişleri verilmez |
+| A3 kırmızı kart: ~%30 gol düşüşü, ev/dep farklı, 80′+ etkisiz, 2. kırmızı küçük | Ev kırmızısı λ×0,68 / rakip ×1,25; dep ×0,75 / ×1,20; 80′+ yok; 2. kırmızı ×0,92 |
+| A3/A9 VAR ve olay sonrası 60-90 sn veri gecikmesi | Gol/kırmızı/penaltıdan sonraki 2 dk yeni tahmin yok |
+| A6 momentum/topa sahip olma/tehlikeli atak sinyal değil; isabetli şut daha iyi | Sadece son 15 dk isabetli şut kullanılır (≥2 ve skor yansıtmıyorsa λ×1,10; ikisi de 0 ise ×0,93) |
+| A7 hakem, A8 derbi, A11 kart: yakın skor + 60′+, faul temposu, ilk 30 dk hakem çizgisi | Kart temposu çarpanı (0,75-1,30); 30′'da kart yoksa kart üst verilmez |
+| A7 iddaa kart sayımı: sarı 1, kırmızı 2, sadece normal süre | Kart sayısı sarı + 2×kırmızı; lig ortalamaları buna göre |
+| A11 korner: geride olan takım baskısı, fark açılınca düşer | Korner temposu çarpanı (0,85-1,20) |
+| A11/A13 son dakika: 75′+ fark ≤1 değilse gol üst yok | 75′+ fark ≥2: gol üst verilmez, λ×0,90 |
+| A12 basketbol garbage time | 4. çeyrek fark ≥20: handikap/kazanır verilmez |
+| A10 günlük sinyal limiti, gerekçe, sorumlu oyun | Günde en fazla 25 otomatik canlı tahmin; her tahminde "📝 gerekçe"; 18+ · YEDAM 115 |
+
+## Kombine (Bölüm B, botta)
+- Kombine bacakları yalnızca takip edilen ana liglerden (`kupon.KUPON_LIGLERI`); egzotik ligler yok.
+- 4'lü ve 5'li kuponlar "EĞLENCE" etiketli; not: en sağlamı 2-3 maç.
+- Kupon notunda ilk 11 kontrolü hatırlatması (kaleci/golcü eksikse maçı çıkar).
+- Aynı maçtan iki seçim kombineye girmez.
+
+## Veri yok (yapılamayanlar)
+- Hakem adı ve kart profili (ESPN vermiyor) — rehberdeki Süper Lig hakem tablosu bu yüzden kullanılamıyor.
+- Canlı xG / büyük şans, uzatma süresi tabelası, değişikliğin hücum/savunma tipi, PPDA, field tilt.
+- İlk 11 ve sakat listesi otomatik kontrolü.

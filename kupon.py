@@ -3,6 +3,12 @@ import math
 from datetime import datetime, timezone
 
 BOYUTLAR = (2, 3, 4, 5)
+KUPON_LIGLERI = {
+    "soccer_turkey_super_league", "soccer_uefa_champs_league", "soccer_uefa_europa_league",
+    "soccer_uefa_europa_conference_league", "soccer_epl", "soccer_spain_la_liga",
+    "soccer_italy_serie_a", "soccer_germany_bundesliga", "soccer_france_ligue_one",
+    "soccer_netherlands_eredivisie", "soccer_portugal_primeira_liga", "soccer_efl_champ",
+}
 
 
 def olustur(secilen, boyutlar=BOYUTLAR):
@@ -11,7 +17,9 @@ def olustur(secilen, boyutlar=BOYUTLAR):
     Kuponun tutma ihtimali = maç ihtimallerinin çarpımı (maçlar birbirinden bağımsız).
     Asgari toplam oran = bu ihtimalde zarar etmemek için gereken en düşük toplam oran."""
     simdi = datetime.now(timezone.utc)
+    # Rehber 2 B2/B8: kombineye sadece düzenli takip edilen (veri ve kadro haberi bol) liglerden maç
     sirali = [m for m in secilen if m.get("spor", "futbol") == "futbol"
+              and (not m.get("lig_kodu") or m["lig_kodu"] in KUPON_LIGLERI)
               and datetime.fromisoformat(m["baslama"].replace("Z", "+00:00")) > simdi]
     sirali.sort(key=lambda m: -m["ihtimal"])
     kuponlar = []
