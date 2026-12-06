@@ -143,6 +143,40 @@
    "zaman": "2026-12-06T12:45:33.284673+00:00",
    "kategori": "korner",
    "bitis_skor": "2-1"
+  },
+  {
+   "anahtar": "7c0f33a075ab9653f2e16b8d5fb42c8a#0",
+   "mac_id": "7c0f33a075ab9653f2e16b8d5fb42c8a",
+   "ev": "Besiktas JK",
+   "dep": "Samsunspor",
+   "dakika": 25,
+   "skor": "1-0",
+   "metin": "KG Yok",
+   "ihtimal": 0.586,
+   "kural": [
+    "kg",
+    false
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T13:24:44.841594+00:00",
+   "kategori": "kg"
+  },
+  {
+   "anahtar": "53c7c293706d99a7332c13f186ace321#0",
+   "mac_id": "53c7c293706d99a7332c13f186ace321",
+   "ev": "Genclerbirligi SK",
+   "dep": "Eyüpspor",
+   "dakika": 25,
+   "skor": "0-0",
+   "metin": "Kart 2,5 Alt (şu an 0)",
+   "ihtimal": 0.582,
+   "kural": [
+    "kart_alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T13:24:44.841594+00:00",
+   "kategori": "kart"
   }
  ],
  "bildirilen_sonuclar": [
