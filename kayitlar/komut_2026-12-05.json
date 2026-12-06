@@ -56,6 +56,24 @@
    "pazarlar": {
     "MS 1": 0.2513,
     "MS 2": 0.7487
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    122,
+    129
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Dallas Mavericks",
+    "dep": "San Antonio Spurs",
+    "secim": "MS 2",
+    "secim_metin": "San Antonio Spurs kazanır",
+    "spor": "basketbol",
+    "lig": "NBA",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.7487,
+    "skor": "122-129",
+    "tuttu": true
    }
   },
   {
@@ -85,6 +103,24 @@
    "pazarlar": {
     "MS 1": 0.3453,
     "MS 2": 0.6547
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    103,
+    117
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Detroit Pistons",
+    "dep": "Boston Celtics",
+    "secim": "MS 2",
+    "secim_metin": "Boston Celtics kazanır",
+    "spor": "basketbol",
+    "lig": "NBA",
+    "guven": "ORTA",
+    "ihtimal": 0.6547,
+    "skor": "103-117",
+    "tuttu": true
    }
   },
   {
@@ -114,6 +150,24 @@
    "pazarlar": {
     "MS 1": 0.6337,
     "MS 2": 0.3663
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    88,
+    102
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Portland Trail Blazers",
+    "dep": "Memphis Grizzlies",
+    "secim": "MS 1",
+    "secim_metin": "Portland Trail Blazers kazanır",
+    "spor": "basketbol",
+    "lig": "NBA",
+    "guven": "ORTA",
+    "ihtimal": 0.6337,
+    "skor": "88-102",
+    "tuttu": false
    }
   }
  ],
