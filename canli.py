@@ -1264,8 +1264,12 @@ def main():
         if time.time() - son_kod_kontrol > 600:  # 10 dakikada bir yeni kod var mı bak
             son_kod_kontrol = time.time()
             if kod_guncellendi_mi():
+                # Aynı görev içinde yeni kodla yeniden başla (sıradaki görevi beklemeden)
                 print("yeni kod bulundu, yeniden başlatılıyor")
-                return
+                subprocess.run(["git", "pull", "-q", "--rebase", "-X", "theirs"], check=False)
+                kalan = max(0.1, (SURE - (time.time() - basla)) / 3600)
+                env = dict(os.environ, CALISMA_SURESI_SAAT=f"{kalan:.3f}")
+                os.execve(sys.executable, [sys.executable, os.path.abspath(__file__)], env)
         try:
             sabah_rutini()
         except Exception as e:
