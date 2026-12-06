@@ -105,6 +105,23 @@
    "sonuc": null,
    "zaman": "2026-12-06T11:45:10.935800+00:00",
    "kategori": "korner"
+  },
+  {
+   "anahtar": "388c70bbc3bc49af4a2245b4caebd730#0",
+   "mac_id": "388c70bbc3bc49af4a2245b4caebd730",
+   "ev": "Genoa",
+   "dep": "Torino",
+   "dakika": 26,
+   "skor": "0-1",
+   "metin": "İY 1,5 Alt",
+   "ihtimal": 0.594,
+   "kural": [
+    "iy_alt",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T11:57:14.453798+00:00",
+   "kategori": "iy"
   }
  ],
  "bildirilen_sonuclar": [
