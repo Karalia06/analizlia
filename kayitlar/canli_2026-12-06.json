@@ -427,9 +427,10 @@
     "korner_ust",
     9
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-06T15:42:04.858234+00:00",
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "1-1"
   },
   {
    "anahtar": "cd4d6b19f7f06ffc538fbbb6984fb4c4#1",
@@ -545,7 +546,7 @@
     "iy_alt",
     1
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-06T16:24:36.863873+00:00",
    "kaynak": "komut",
    "kupon": true,
@@ -558,7 +559,8 @@
     "baslama": "2026-12-06T16:00Z",
     "spor": "futbol"
    },
-   "kategori": "iy"
+   "kategori": "iy",
+   "bitis_skor": "0-0"
   },
   {
    "anahtar": "4f7801968ae1ff460541c4d7293063d7#k1624ykorner",
