@@ -194,6 +194,40 @@
    "sonuc": null,
    "zaman": "2026-12-06T13:27:47.640268+00:00",
    "kategori": "kart"
+  },
+  {
+   "anahtar": "53c7c293706d99a7332c13f186ace321#1",
+   "mac_id": "53c7c293706d99a7332c13f186ace321",
+   "ev": "Genclerbirligi SK",
+   "dep": "Eyüpspor",
+   "dakika": 57,
+   "skor": "0-0",
+   "metin": "Korner 15,5 Alt (şu an 10)",
+   "ihtimal": 0.54,
+   "kural": [
+    "korner_alt",
+    15
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T14:13:08.007464+00:00",
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "b3ecf4f05571a5c613459857c9b3f7b0#1",
+   "mac_id": "b3ecf4f05571a5c613459857c9b3f7b0",
+   "ev": "CA Osasuna",
+   "dep": "Elche CF",
+   "dakika": 55,
+   "skor": "2-0",
+   "metin": "Korner 7,5 Alt (şu an 4)",
+   "ihtimal": 0.55,
+   "kural": [
+    "korner_alt",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T14:13:08.007464+00:00",
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": [
