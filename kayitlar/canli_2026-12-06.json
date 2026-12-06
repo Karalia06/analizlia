@@ -728,9 +728,10 @@
     "korner_alt",
     10
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-06T16:56:06.331169+00:00",
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "1-1"
   },
   {
    "anahtar": "a1b1684ab8d51cc6692d6337106459ce#0",
@@ -781,9 +782,10 @@
     "korner_ust",
     7
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-06T17:26:56.101103+00:00",
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "2-0"
   },
   {
    "anahtar": "cd691e8b28d5b604d02299341205b52c#1",
@@ -798,9 +800,10 @@
     "kart_alt",
     5
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-06T17:45:28.119103+00:00",
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "1-1"
   },
   {
    "anahtar": "a1b1684ab8d51cc6692d6337106459ce#1",
