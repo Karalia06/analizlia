@@ -426,6 +426,23 @@
    "sonuc": null,
    "zaman": "2026-12-06T15:42:04.858234+00:00",
    "kategori": "korner"
+  },
+  {
+   "anahtar": "cd4d6b19f7f06ffc538fbbb6984fb4c4#1",
+   "mac_id": "cd4d6b19f7f06ffc538fbbb6984fb4c4",
+   "ev": "FC Schalke 04",
+   "dep": "Borussia Dortmund",
+   "dakika": 56,
+   "skor": "0-1",
+   "metin": "MS 1,5 Üst",
+   "ihtimal": 0.729,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T15:45:11.552312+00:00",
+   "kategori": "gol"
   }
  ],
  "bildirilen_sonuclar": [
