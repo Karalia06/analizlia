@@ -177,6 +177,23 @@
    "sonuc": null,
    "zaman": "2026-12-06T13:24:44.841594+00:00",
    "kategori": "kart"
+  },
+  {
+   "anahtar": "b3ecf4f05571a5c613459857c9b3f7b0#0",
+   "mac_id": "b3ecf4f05571a5c613459857c9b3f7b0",
+   "ev": "CA Osasuna",
+   "dep": "Elche CF",
+   "dakika": 26,
+   "skor": "1-0",
+   "metin": "Kart 4,5 Alt (şu an 1)",
+   "ihtimal": 0.587,
+   "kural": [
+    "kart_alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T13:27:47.640268+00:00",
+   "kategori": "kart"
   }
  ],
  "bildirilen_sonuclar": [
