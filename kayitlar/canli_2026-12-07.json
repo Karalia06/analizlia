@@ -1,0 +1,74 @@
+{
+ "tahminler": [
+  {
+   "anahtar": "24d5861f7f820bd4e070deaaa063fac9#1",
+   "mac_id": "24d5861f7f820bd4e070deaaa063fac9",
+   "ev": "Atlético Madrid",
+   "dep": "Real Betis",
+   "dakika": 56,
+   "skor": "2-4",
+   "metin": "MS 6,5 Üst",
+   "ihtimal": 0.753,
+   "kural": [
+    "gol",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T21:18:52.600350+00:00",
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "24d5861f7f820bd4e070deaaa063fac9#s2118akart1",
+   "mac_id": "24d5861f7f820bd4e070deaaa063fac9",
+   "ev": "Atlético Madrid",
+   "dep": "Real Betis",
+   "dakika": 56,
+   "skor": "2-4",
+   "metin": "Kart 1,5 Alt (şu an 0)",
+   "ihtimal": 0.759,
+   "kural": [
+    "kart_alt",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T21:18:52.600350+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "24d5861f7f820bd4e070deaaa063fac9",
+    "ev": "Atlético Madrid",
+    "dep": "Real Betis",
+    "lig": "İspanya La Liga",
+    "lig_kodu": "soccer_spain_la_liga",
+    "baslama": "2026-12-06T20:00:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "24d5861f7f820bd4e070deaaa063fac9#s2118akart2",
+   "mac_id": "24d5861f7f820bd4e070deaaa063fac9",
+   "ev": "Atlético Madrid",
+   "dep": "Real Betis",
+   "dakika": 56,
+   "skor": "2-4",
+   "metin": "Kart 0,5 Üst (şu an 0)",
+   "ihtimal": 0.551,
+   "kural": [
+    "kart_ust",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T21:18:52.600350+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "24d5861f7f820bd4e070deaaa063fac9",
+    "ev": "Atlético Madrid",
+    "dep": "Real Betis",
+    "lig": "İspanya La Liga",
+    "lig_kodu": "soccer_spain_la_liga",
+    "baslama": "2026-12-06T20:00:00Z"
+   },
+   "kategori": "kart"
+  }
+ ],
+ "bildirilen_sonuclar": []
+}

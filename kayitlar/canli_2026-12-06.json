@@ -16,7 +16,8 @@
    "sonuc": true,
    "zaman": "2026-12-05T21:01:24.224043+00:00",
    "kategori": "gol",
-   "bitis_skor": "2-1"
+   "bitis_skor": "2-1",
+   "bildirildi": true
   },
   {
    "anahtar": "ebe354c9e9e99226e30939d97baeca99#1",
@@ -34,7 +35,8 @@
    "sonuc": false,
    "zaman": "2026-12-05T21:01:24.224043+00:00",
    "kategori": "kart",
-   "bitis_skor": "0-0"
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "0914c4bf6d6a0d17ddd946b34b4e8912#1",
@@ -52,7 +54,8 @@
    "sonuc": true,
    "zaman": "2026-12-05T21:13:53.723991+00:00",
    "kategori": "korner",
-   "bitis_skor": "0-1"
+   "bitis_skor": "0-1",
+   "bildirildi": true
   },
   {
    "anahtar": "a6378d2226c38068085412dcfe6ed2c9#1",
@@ -70,7 +73,8 @@
    "sonuc": false,
    "zaman": "2026-12-05T21:23:14.804993+00:00",
    "kategori": "kart",
-   "bitis_skor": "3-0"
+   "bitis_skor": "3-0",
+   "bildirildi": true
   },
   {
    "anahtar": "238dc538071aa9842fa51ade280e27f7#0",
@@ -88,7 +92,8 @@
    "sonuc": false,
    "zaman": "2026-12-06T10:57:04.172399+00:00",
    "kategori": "kart",
-   "bitis_skor": "0-1"
+   "bitis_skor": "0-1",
+   "bildirildi": true
   },
   {
    "anahtar": "238dc538071aa9842fa51ade280e27f7#1",
@@ -106,7 +111,8 @@
    "sonuc": true,
    "zaman": "2026-12-06T11:45:10.935800+00:00",
    "kategori": "korner",
-   "bitis_skor": "0-1"
+   "bitis_skor": "0-1",
+   "bildirildi": true
   },
   {
    "anahtar": "388c70bbc3bc49af4a2245b4caebd730#0",
@@ -124,7 +130,8 @@
    "sonuc": false,
    "zaman": "2026-12-06T11:57:14.453798+00:00",
    "kategori": "iy",
-   "bitis_skor": "1-1"
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "388c70bbc3bc49af4a2245b4caebd730#1",
@@ -142,7 +149,8 @@
    "sonuc": true,
    "zaman": "2026-12-06T12:45:33.284673+00:00",
    "kategori": "korner",
-   "bitis_skor": "2-1"
+   "bitis_skor": "2-1",
+   "bildirildi": true
   },
   {
    "anahtar": "7c0f33a075ab9653f2e16b8d5fb42c8a#0",
@@ -160,7 +168,8 @@
    "sonuc": false,
    "zaman": "2026-12-06T13:24:44.841594+00:00",
    "kategori": "kg",
-   "bitis_skor": "1-1"
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "53c7c293706d99a7332c13f186ace321#0",
@@ -178,7 +187,8 @@
    "sonuc": false,
    "zaman": "2026-12-06T13:24:44.841594+00:00",
    "kategori": "kart",
-   "bitis_skor": "0-0"
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "b3ecf4f05571a5c613459857c9b3f7b0#0",
@@ -196,7 +206,8 @@
    "sonuc": true,
    "zaman": "2026-12-06T13:27:47.640268+00:00",
    "kategori": "kart",
-   "bitis_skor": "2-0"
+   "bitis_skor": "2-0",
+   "bildirildi": true
   },
   {
    "anahtar": "53c7c293706d99a7332c13f186ace321#1",
@@ -214,7 +225,8 @@
    "sonuc": true,
    "zaman": "2026-12-06T14:13:08.007464+00:00",
    "kategori": "korner",
-   "bitis_skor": "0-0"
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "b3ecf4f05571a5c613459857c9b3f7b0#1",
@@ -232,7 +244,8 @@
    "sonuc": false,
    "zaman": "2026-12-06T14:13:08.007464+00:00",
    "kategori": "korner",
-   "bitis_skor": "2-0"
+   "bitis_skor": "2-0",
+   "bildirildi": true
   },
   {
    "anahtar": "7c0f33a075ab9653f2e16b8d5fb42c8a#1",
@@ -250,7 +263,8 @@
    "sonuc": false,
    "zaman": "2026-12-06T14:16:11.019204+00:00",
    "kategori": "gol",
-   "bitis_skor": "3-1"
+   "bitis_skor": "3-1",
+   "bildirildi": true
   },
   {
    "anahtar": "e6ead961d2200d2a81bb31c2e3e4b09b#0",
@@ -268,7 +282,8 @@
    "sonuc": false,
    "zaman": "2026-12-06T14:25:18.525923+00:00",
    "kategori": "gol",
-   "bitis_skor": "0-1"
+   "bitis_skor": "0-1",
+   "bildirildi": true
   },
   {
    "anahtar": "f518a80f5839eb0ed1dbb7a3a786b5ce#0",
@@ -286,7 +301,8 @@
    "sonuc": true,
    "zaman": "2026-12-06T14:25:18.525923+00:00",
    "kategori": "gol",
-   "bitis_skor": "1-2"
+   "bitis_skor": "1-2",
+   "bildirildi": true
   },
   {
    "anahtar": "b8725d38e30dcd0b3f19e689a65387d9#0",
@@ -304,7 +320,8 @@
    "sonuc": true,
    "zaman": "2026-12-06T14:28:21.672431+00:00",
    "kategori": "iy",
-   "bitis_skor": "1-1"
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "7b643abf36a551631acaae1f1a8e01f6#0",
@@ -322,7 +339,8 @@
    "sonuc": true,
    "zaman": "2026-12-06T14:28:21.672431+00:00",
    "kategori": "korner",
-   "bitis_skor": "2-2"
+   "bitis_skor": "2-2",
+   "bildirildi": true
   },
   {
    "anahtar": "cd4d6b19f7f06ffc538fbbb6984fb4c4#0",
@@ -340,7 +358,8 @@
    "sonuc": false,
    "zaman": "2026-12-06T14:55:49.109117+00:00",
    "kategori": "korner",
-   "bitis_skor": "0-1"
+   "bitis_skor": "0-1",
+   "bildirildi": true
   },
   {
    "anahtar": "b8725d38e30dcd0b3f19e689a65387d9#1",
@@ -358,7 +377,8 @@
    "sonuc": true,
    "zaman": "2026-12-06T15:13:59.509829+00:00",
    "kategori": "kart",
-   "bitis_skor": "2-2"
+   "bitis_skor": "2-2",
+   "bildirildi": true
   },
   {
    "anahtar": "7b643abf36a551631acaae1f1a8e01f6#1",
@@ -376,7 +396,8 @@
    "sonuc": true,
    "zaman": "2026-12-06T15:13:59.509829+00:00",
    "kategori": "gol",
-   "bitis_skor": "2-2"
+   "bitis_skor": "2-2",
+   "bildirildi": true
   },
   {
    "anahtar": "f518a80f5839eb0ed1dbb7a3a786b5ce#1",
@@ -394,7 +415,8 @@
    "sonuc": false,
    "zaman": "2026-12-06T15:17:24.373563+00:00",
    "kategori": "korner",
-   "bitis_skor": "1-2"
+   "bitis_skor": "1-2",
+   "bildirildi": true
   },
   {
    "anahtar": "e6ead961d2200d2a81bb31c2e3e4b09b#1",
@@ -412,7 +434,8 @@
    "sonuc": false,
    "zaman": "2026-12-06T15:20:30.489459+00:00",
    "kategori": "korner",
-   "bitis_skor": "0-1"
+   "bitis_skor": "0-1",
+   "bildirildi": true
   },
   {
    "anahtar": "59e9722830fbf906910c1526eddf110c#0",
@@ -430,7 +453,8 @@
    "sonuc": true,
    "zaman": "2026-12-06T15:42:04.858234+00:00",
    "kategori": "korner",
-   "bitis_skor": "1-1"
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "cd4d6b19f7f06ffc538fbbb6984fb4c4#1",
@@ -448,7 +472,8 @@
    "sonuc": false,
    "zaman": "2026-12-06T15:45:11.552312+00:00",
    "kategori": "gol",
-   "bitis_skor": "0-1"
+   "bitis_skor": "0-1",
+   "bildirildi": true
   },
   {
    "anahtar": "0dc487aae976fbb79c150de91847dfad#k1624ggol",
@@ -476,7 +501,8 @@
     "baslama": "2026-12-06T16:00:00Z"
    },
    "kategori": "gol",
-   "bitis_skor": "3-0"
+   "bitis_skor": "3-0",
+   "bildirildi": true
   },
   {
    "anahtar": "59e9722830fbf906910c1526eddf110c#k1624gkorner",
@@ -504,7 +530,8 @@
     "baslama": "2026-12-06T15:15:00Z"
    },
    "kategori": "korner",
-   "bitis_skor": "1-1"
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "2bcdea3670e949357be6ba594749d0b9#k1624gkart",
@@ -533,7 +560,8 @@
     "spor": "futbol"
    },
    "kategori": "kart",
-   "bitis_skor": "2-0"
+   "bitis_skor": "2-0",
+   "bildirildi": true
   },
   {
    "anahtar": "4f7801968ae1ff460541c4d7293063d7#k1624giy",
@@ -562,7 +590,8 @@
     "spor": "futbol"
    },
    "kategori": "iy",
-   "bitis_skor": "0-0"
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "4f7801968ae1ff460541c4d7293063d7#k1624ykorner",
@@ -591,7 +620,8 @@
     "spor": "futbol"
    },
    "kategori": "korner",
-   "bitis_skor": "1-0"
+   "bitis_skor": "1-0",
+   "bildirildi": true
   },
   {
    "anahtar": "0dc487aae976fbb79c150de91847dfad#k1624ykart",
@@ -619,7 +649,8 @@
     "baslama": "2026-12-06T16:00:00Z"
    },
    "kategori": "kart",
-   "bitis_skor": "3-0"
+   "bitis_skor": "3-0",
+   "bildirildi": true
   },
   {
    "anahtar": "f97add4216333b3819fff33a78c8f938#k1624ysonuc",
@@ -648,7 +679,8 @@
     "spor": "futbol"
    },
    "kategori": "sonuc",
-   "bitis_skor": "1-0"
+   "bitis_skor": "1-0",
+   "bildirildi": true
   },
   {
    "anahtar": "2bcdea3670e949357be6ba594749d0b9#k1624ygol",
@@ -677,7 +709,8 @@
     "spor": "futbol"
    },
    "kategori": "gol",
-   "bitis_skor": "2-0"
+   "bitis_skor": "2-0",
+   "bildirildi": true
   },
   {
    "anahtar": "0dc487aae976fbb79c150de91847dfad#0",
@@ -695,7 +728,8 @@
    "sonuc": true,
    "zaman": "2026-12-06T16:25:09.892648+00:00",
    "kategori": "korner",
-   "bitis_skor": "3-0"
+   "bitis_skor": "3-0",
+   "bildirildi": true
   },
   {
    "anahtar": "59e9722830fbf906910c1526eddf110c#1",
@@ -713,7 +747,8 @@
    "sonuc": true,
    "zaman": "2026-12-06T16:34:25.626681+00:00",
    "kategori": "gol",
-   "bitis_skor": "1-1"
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "cd691e8b28d5b604d02299341205b52c#0",
@@ -731,7 +766,8 @@
    "sonuc": true,
    "zaman": "2026-12-06T16:56:06.331169+00:00",
    "kategori": "korner",
-   "bitis_skor": "1-1"
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "a1b1684ab8d51cc6692d6337106459ce#0",
@@ -749,7 +785,8 @@
    "sonuc": false,
    "zaman": "2026-12-06T16:56:06.331169+00:00",
    "kategori": "korner",
-   "bitis_skor": "5-2"
+   "bitis_skor": "5-2",
+   "bildirildi": true
   },
   {
    "anahtar": "0dc487aae976fbb79c150de91847dfad#1",
@@ -767,7 +804,8 @@
    "sonuc": true,
    "zaman": "2026-12-06T17:14:37.628160+00:00",
    "kategori": "kg",
-   "bitis_skor": "3-0"
+   "bitis_skor": "3-0",
+   "bildirildi": true
   },
   {
    "anahtar": "7c5bfc26c8bcf7406d9ef8aa7dda19f1#0",
@@ -785,7 +823,8 @@
    "sonuc": true,
    "zaman": "2026-12-06T17:26:56.101103+00:00",
    "kategori": "korner",
-   "bitis_skor": "2-0"
+   "bitis_skor": "2-0",
+   "bildirildi": true
   },
   {
    "anahtar": "cd691e8b28d5b604d02299341205b52c#1",
@@ -803,7 +842,8 @@
    "sonuc": true,
    "zaman": "2026-12-06T17:45:28.119103+00:00",
    "kategori": "kart",
-   "bitis_skor": "1-1"
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "a1b1684ab8d51cc6692d6337106459ce#1",
@@ -821,7 +861,8 @@
    "sonuc": true,
    "zaman": "2026-12-06T17:48:33.573539+00:00",
    "kategori": "gol",
-   "bitis_skor": "4-1"
+   "bitis_skor": "4-1",
+   "bildirildi": true
   },
   {
    "anahtar": "93deed2cc6f80d75270abbb13437c51c#0",
@@ -839,7 +880,8 @@
    "sonuc": false,
    "zaman": "2026-12-06T17:57:56.302049+00:00",
    "kategori": "korner",
-   "bitis_skor": "0-3"
+   "bitis_skor": "0-3",
+   "bildirildi": true
   },
   {
    "anahtar": "7c5bfc26c8bcf7406d9ef8aa7dda19f1#1",
@@ -857,7 +899,8 @@
    "sonuc": true,
    "zaman": "2026-12-06T18:13:19.788965+00:00",
    "kategori": "kg",
-   "bitis_skor": "4-0"
+   "bitis_skor": "4-0",
+   "bildirildi": true
   },
   {
    "anahtar": "65e3e0b887e4d44cd4a1eb7bbaa3c722#k1827gkorner",
@@ -886,7 +929,8 @@
     "spor": "futbol"
    },
    "kategori": "korner",
-   "bitis_skor": "0-0"
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "33d9b7130a77cff449f37c5b9251d37c#k1827gkg",
@@ -915,7 +959,8 @@
     "spor": "futbol"
    },
    "kategori": "kg",
-   "bitis_skor": "0-0"
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "12aa2cd1113967f2437ae258f8bf5700#k1827gkart",
@@ -944,7 +989,8 @@
     "spor": "futbol"
    },
    "kategori": "kart",
-   "bitis_skor": "0-0"
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "e8eee144c0fab753ed4f0f29d23587c1#k1827ggol",
@@ -973,7 +1019,8 @@
     "spor": "futbol"
    },
    "kategori": "gol",
-   "bitis_skor": "0-0"
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "12aa2cd1113967f2437ae258f8bf5700#k1827ygol",
@@ -1002,7 +1049,8 @@
     "spor": "futbol"
    },
    "kategori": "gol",
-   "bitis_skor": "0-0"
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "65e3e0b887e4d44cd4a1eb7bbaa3c722#k1827ykg",
@@ -1031,7 +1079,8 @@
     "spor": "futbol"
    },
    "kategori": "kg",
-   "bitis_skor": "0-0"
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "d373d60fe72e51ecaa6790c5a0581a61#k1827ykorner",
@@ -1060,7 +1109,8 @@
     "spor": "futbol"
    },
    "kategori": "korner",
-   "bitis_skor": "2-0"
+   "bitis_skor": "2-0",
+   "bildirildi": true
   },
   {
    "anahtar": "7c5bfc26c8bcf7406d9ef8aa7dda19f1#k1827ykart",
@@ -1088,7 +1138,8 @@
     "baslama": "2026-12-06T17:00:00Z"
    },
    "kategori": "kart",
-   "bitis_skor": "4-0"
+   "bitis_skor": "4-0",
+   "bildirildi": true
   },
   {
    "anahtar": "93deed2cc6f80d75270abbb13437c51c#1",
@@ -1106,7 +1157,8 @@
    "sonuc": false,
    "zaman": "2026-12-06T18:47:14.707214+00:00",
    "kategori": "kart",
-   "bitis_skor": "0-0"
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "2c07c0c3ca22cd045e140f4054b91323#k1946ggol",
@@ -1163,7 +1215,8 @@
    },
    "kategori": "korner",
    "bitis_skor": "1-1",
-   "duzeltme": "ESPN son korner 8"
+   "duzeltme": "ESPN son korner 8",
+   "bildirildi": true
   },
   {
    "anahtar": "03d119647051bfa655eff995fd196ac2#k1946ykorner",
@@ -1192,7 +1245,8 @@
     "spor": "futbol"
    },
    "kategori": "korner",
-   "bitis_skor": "1-1"
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "2c07c0c3ca22cd045e140f4054b91323#k1946ykg",
