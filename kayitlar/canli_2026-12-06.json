@@ -1079,6 +1079,23 @@
     "baslama": "2026-12-06T17:00:00Z"
    },
    "kategori": "kart"
+  },
+  {
+   "anahtar": "93deed2cc6f80d75270abbb13437c51c#1",
+   "mac_id": "93deed2cc6f80d75270abbb13437c51c",
+   "ev": "Getafe",
+   "dep": "Valencia",
+   "dakika": 58,
+   "skor": "0-0",
+   "metin": "Kart 1,5 Alt (şu an 0)",
+   "ihtimal": 0.78,
+   "kural": [
+    "kart_alt",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T18:47:14.707214+00:00",
+   "kategori": "kart"
   }
  ],
  "bildirilen_sonuclar": [
