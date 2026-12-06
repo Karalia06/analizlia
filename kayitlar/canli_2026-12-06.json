@@ -247,6 +247,40 @@
    "sonuc": null,
    "zaman": "2026-12-06T14:16:11.019204+00:00",
    "kategori": "gol"
+  },
+  {
+   "anahtar": "e6ead961d2200d2a81bb31c2e3e4b09b#0",
+   "mac_id": "e6ead961d2200d2a81bb31c2e3e4b09b",
+   "ev": "Newcastle United",
+   "dep": "Sunderland",
+   "dakika": 25,
+   "skor": "0-0",
+   "metin": "MS 1,5 Üst",
+   "ihtimal": 0.597,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T14:25:18.525923+00:00",
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "f518a80f5839eb0ed1dbb7a3a786b5ce#0",
+   "mac_id": "f518a80f5839eb0ed1dbb7a3a786b5ce",
+   "ev": "Troyes",
+   "dep": "Lyon",
+   "dakika": 25,
+   "skor": "0-1",
+   "metin": "MS 2,5 Üst",
+   "ihtimal": 0.59,
+   "kural": [
+    "gol",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T14:25:18.525923+00:00",
+   "kategori": "gol"
   }
  ],
  "bildirilen_sonuclar": [
