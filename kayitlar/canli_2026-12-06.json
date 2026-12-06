@@ -281,6 +281,40 @@
    "sonuc": null,
    "zaman": "2026-12-06T14:25:18.525923+00:00",
    "kategori": "gol"
+  },
+  {
+   "anahtar": "b8725d38e30dcd0b3f19e689a65387d9#0",
+   "mac_id": "b8725d38e30dcd0b3f19e689a65387d9",
+   "ev": "Everton",
+   "dep": "Fulham",
+   "dakika": 28,
+   "skor": "1-1",
+   "metin": "İY 2,5 Alt",
+   "ihtimal": 0.588,
+   "kural": [
+    "iy_alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T14:28:21.672431+00:00",
+   "kategori": "iy"
+  },
+  {
+   "anahtar": "7b643abf36a551631acaae1f1a8e01f6#0",
+   "mac_id": "7b643abf36a551631acaae1f1a8e01f6",
+   "ev": "Lazio",
+   "dep": "Atalanta BC",
+   "dakika": 27,
+   "skor": "0-1",
+   "metin": "Korner 7,5 Üst (şu an 2)",
+   "ihtimal": 0.589,
+   "kural": [
+    "korner_ust",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T14:28:21.672431+00:00",
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": [
