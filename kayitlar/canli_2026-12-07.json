@@ -166,7 +166,7 @@
     "korner_alt",
     7
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-06T21:42:20.866417+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -178,7 +178,9 @@
     "baslama": "2026-12-06T20:30Z",
     "spor": "futbol"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "3-1",
+   "bildirildi": true
   },
   {
    "anahtar": "68818e5f8db8ba9590e7afd67bf92cf5#s2142sonuc7",
@@ -193,7 +195,7 @@
     "kazanir",
     "ev"
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-06T21:42:20.866453+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -205,7 +207,9 @@
     "baslama": "2026-12-06T20:30Z",
     "spor": "futbol"
    },
-   "kategori": "sonuc"
+   "kategori": "sonuc",
+   "bitis_skor": "3-1",
+   "bildirildi": true
   },
   {
    "anahtar": "68818e5f8db8ba9590e7afd67bf92cf5#s2142kg8",
@@ -220,7 +224,7 @@
     "kg",
     false
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-06T21:42:20.866466+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -232,7 +236,9 @@
     "baslama": "2026-12-06T20:30Z",
     "spor": "futbol"
    },
-   "kategori": "kg"
+   "kategori": "kg",
+   "bitis_skor": "3-1",
+   "bildirildi": true
   },
   {
    "anahtar": "8d1d5f61668e6dc81c86d25d541c77e4#s2142korner9",
