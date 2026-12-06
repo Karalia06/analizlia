@@ -71,6 +71,23 @@
    "zaman": "2026-12-05T21:23:14.804993+00:00",
    "kategori": "kart",
    "bitis_skor": "3-0"
+  },
+  {
+   "anahtar": "238dc538071aa9842fa51ade280e27f7#0",
+   "mac_id": "238dc538071aa9842fa51ade280e27f7",
+   "ev": "Erzurum BB",
+   "dep": "Kocaelispor",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "Kart 2,5 Alt (şu an 0)",
+   "ihtimal": 0.597,
+   "kural": [
+    "kart_alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T10:57:04.172399+00:00",
+   "kategori": "kart"
   }
  ],
  "bildirilen_sonuclar": [
