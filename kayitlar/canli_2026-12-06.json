@@ -745,9 +745,10 @@
     "korner_alt",
     12
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-06T16:56:06.331169+00:00",
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "5-2"
   },
   {
    "anahtar": "0dc487aae976fbb79c150de91847dfad#1",
