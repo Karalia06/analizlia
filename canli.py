@@ -944,13 +944,16 @@ def sabah_rutini():
     git_kaydet(f"Seçimler {s.date().isoformat()}")
 
 
+BASLANGIC_KODU = None
+
+
 def kod_guncellendi_mi():
     """Depoya yeni kod geldiyse True: görev kapanır, sıradaki görev yeni kodla hemen başlar."""
     if not os.environ.get("GITHUB_ACTIONS"):
         return False
     try:
         subprocess.run(["git", "fetch", "-q", "origin", "main"], check=True, timeout=60)
-        r = subprocess.run(["git", "diff", "--name-only", "HEAD", "origin/main", "--", "*.py",
+        r = subprocess.run(["git", "diff", "--name-only", BASLANGIC_KODU or "HEAD", "origin/main", "--", "*.py",
                             "requirements.txt", "fonts/"], capture_output=True, text=True)
         return bool(r.stdout.strip())
     except Exception:
@@ -958,6 +961,12 @@ def kod_guncellendi_mi():
 
 
 def main():
+    global BASLANGIC_KODU
+    try:
+        BASLANGIC_KODU = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True,
+                                        text=True).stdout.strip() or None
+    except Exception:
+        pass
     basla = time.time()
     ofset = None
     son_kod_kontrol = time.time()
