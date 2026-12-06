@@ -1253,6 +1253,23 @@
    "sonuc": null,
    "zaman": "2026-12-06T20:14:12.958921+00:00",
    "kategori": "kart"
+  },
+  {
+   "anahtar": "24d5861f7f820bd4e070deaaa063fac9#0",
+   "mac_id": "24d5861f7f820bd4e070deaaa063fac9",
+   "ev": "Atlético Madrid",
+   "dep": "Real Betis",
+   "dakika": 28,
+   "skor": "1-0",
+   "metin": "Korner 11,5 Üst (şu an 5)",
+   "ihtimal": 0.757,
+   "kural": [
+    "korner_ust",
+    12
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T20:29:45.075440+00:00",
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": [
