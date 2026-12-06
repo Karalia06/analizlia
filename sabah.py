@@ -62,7 +62,9 @@ def main(gonder=True, zorla=False):
                 aciklama = (f"🟢 Güçlü: {guclu}   🟠 Orta: {len(secilen) - guclu}\n"
                             f"<i>“En düşük oran” altındaki oranlarda oynamaya değmez. "
                             f"Bahis tavsiyesi değildir.</i>")
-            telegram.gorsel(ciz(p, baslik), aciklama)
+            if aciklama:
+                aciklama += "\n📊 Maç başlayınca canlı skor/korner/kart için düğmeye bas."
+            telegram.gorsel(ciz(p, baslik), aciklama, butonlar=telegram.mac_dugmeleri(p))
     kupon_gonder(kuponlar, sonuclar)
     return secilen
 

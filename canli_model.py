@@ -148,8 +148,15 @@ def adaylar(lh, la, ev, dep, ev_ad, dep_ad, dk, ilk_yari, lig, ist=None, alt=0.6
 
 
 def sonuc_kontrol(kural, ad_bitti, ilk_yari_bitti, ev, dep, ist):
-    """Bir canlı tahminin sonucu: True tuttu, False yattı, None devam ediyor."""
+    """Bir canlı tahminin sonucu: True tuttu, False yattı, None devam ediyor.
+    Canlı veriler (korner, kart, iptal edilen goller) sonradan düzeltilebildiği için
+    tahminler maç sonunda, ilk yarı tahminleri devre bitince kesinleşir."""
     tur, deger = kural
+    if tur in ("iy_ust", "iy_alt"):
+        if not ilk_yari_bitti:
+            return None
+    elif not ad_bitti:
+        return None
     top = ev + dep
     if tur == "gol":
         return True if top >= deger else (False if ad_bitti else None)

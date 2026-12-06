@@ -1148,7 +1148,7 @@
     "korner_alt",
     8
    ],
-   "sonuc": false,
+   "sonuc": true,
    "zaman": "2026-12-06T19:46:42.393923+00:00",
    "kaynak": "komut",
    "kupon": true,
@@ -1162,7 +1162,8 @@
     "spor": "futbol"
    },
    "kategori": "korner",
-   "bitis_skor": "1-1"
+   "bitis_skor": "1-1",
+   "duzeltme": "ESPN son korner 8"
   },
   {
    "anahtar": "03d119647051bfa655eff995fd196ac2#k1946ykorner",
