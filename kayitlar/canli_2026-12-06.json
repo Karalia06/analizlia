@@ -1217,6 +1217,40 @@
     "baslama": "2026-12-06T19:45:00Z"
    },
    "kategori": "kg"
+  },
+  {
+   "anahtar": "c392b1fa1b32963c5daf3a415a0dfc2a#0",
+   "mac_id": "c392b1fa1b32963c5daf3a415a0dfc2a",
+   "ev": "AC Milan",
+   "dep": "Parma",
+   "dakika": 28,
+   "skor": "0-0",
+   "metin": "KG Yok",
+   "ihtimal": 0.746,
+   "kural": [
+    "kg",
+    false
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T20:14:12.958921+00:00",
+   "kategori": "kg"
+  },
+  {
+   "anahtar": "2c07c0c3ca22cd045e140f4054b91323#0",
+   "mac_id": "2c07c0c3ca22cd045e140f4054b91323",
+   "ev": "Marseille",
+   "dep": "Nice",
+   "dakika": 29,
+   "skor": "0-0",
+   "metin": "Kart 0,5 Üst (şu an 0)",
+   "ihtimal": 0.755,
+   "kural": [
+    "kart_ust",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T20:14:12.958921+00:00",
+   "kategori": "kart"
   }
  ],
  "bildirilen_sonuclar": [
