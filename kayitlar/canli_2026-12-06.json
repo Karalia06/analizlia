@@ -927,7 +927,7 @@
     "kart_ust",
     5
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-06T18:27:04.679902+00:00",
    "kaynak": "komut",
    "kupon": true,
@@ -940,7 +940,8 @@
     "baslama": "2026-12-06T17:30Z",
     "spor": "futbol"
    },
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "0-0"
   },
   {
    "anahtar": "e8eee144c0fab753ed4f0f29d23587c1#k1827ggol",
