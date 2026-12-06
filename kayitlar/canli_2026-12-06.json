@@ -856,6 +856,229 @@
    "sonuc": null,
    "zaman": "2026-12-06T18:13:19.788965+00:00",
    "kategori": "kg"
+  },
+  {
+   "anahtar": "65e3e0b887e4d44cd4a1eb7bbaa3c722#k1827gkorner",
+   "mac_id": "65e3e0b887e4d44cd4a1eb7bbaa3c722",
+   "ev": "Estoril",
+   "dep": "Vitória de Guimaraes",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "Korner 6,5 Üst (şu an 2)",
+   "ihtimal": 0.75,
+   "kural": [
+    "korner_ust",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T18:27:04.679902+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "65e3e0b887e4d44cd4a1eb7bbaa3c722",
+    "ev": "Estoril",
+    "dep": "Vitória de Guimaraes",
+    "lig": "Portekiz Primeira Liga",
+    "lig_kodu": "soccer_portugal_primeira_liga",
+    "baslama": "2026-12-06T18:00Z",
+    "spor": "futbol"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "33d9b7130a77cff449f37c5b9251d37c#k1827gkg",
+   "mac_id": "33d9b7130a77cff449f37c5b9251d37c",
+   "ev": "Plymouth Parkway",
+   "dep": "Barnet",
+   "dakika": 45,
+   "skor": "0-0",
+   "metin": "KG Yok",
+   "ihtimal": 0.745,
+   "kural": [
+    "kg",
+    false
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T18:27:04.679902+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "33d9b7130a77cff449f37c5b9251d37c",
+    "ev": "Plymouth Parkway",
+    "dep": "Barnet",
+    "lig": "İngiltere FA Cup",
+    "lig_kodu": "soccer_fa_cup",
+    "baslama": "2026-12-06T17:30Z",
+    "spor": "futbol"
+   },
+   "kategori": "kg"
+  },
+  {
+   "anahtar": "12aa2cd1113967f2437ae258f8bf5700#k1827gkart",
+   "mac_id": "12aa2cd1113967f2437ae258f8bf5700",
+   "ev": "Ceuta",
+   "dep": "Albacete",
+   "dakika": 45,
+   "skor": "0-0",
+   "metin": "Kart 4,5 Üst (şu an 3)",
+   "ihtimal": 0.764,
+   "kural": [
+    "kart_ust",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T18:27:04.679902+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "12aa2cd1113967f2437ae258f8bf5700",
+    "ev": "Ceuta",
+    "dep": "Albacete",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-06T17:30Z",
+    "spor": "futbol"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "e8eee144c0fab753ed4f0f29d23587c1#k1827ggol",
+   "mac_id": "e8eee144c0fab753ed4f0f29d23587c1",
+   "ev": "Sporting Gijón",
+   "dep": "Granada",
+   "dakika": 45,
+   "skor": "0-0",
+   "metin": "MS 0,5 Üst",
+   "ihtimal": 0.733,
+   "kural": [
+    "gol",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T18:27:04.679902+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "e8eee144c0fab753ed4f0f29d23587c1",
+    "ev": "Sporting Gijón",
+    "dep": "Granada",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-06T17:30Z",
+    "spor": "futbol"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "12aa2cd1113967f2437ae258f8bf5700#k1827ygol",
+   "mac_id": "12aa2cd1113967f2437ae258f8bf5700",
+   "ev": "Ceuta",
+   "dep": "Albacete",
+   "dakika": 45,
+   "skor": "0-0",
+   "metin": "MS 1,5 Alt",
+   "ihtimal": 0.571,
+   "kural": [
+    "alt",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T18:27:04.679902+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "12aa2cd1113967f2437ae258f8bf5700",
+    "ev": "Ceuta",
+    "dep": "Albacete",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-06T17:30Z",
+    "spor": "futbol"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "65e3e0b887e4d44cd4a1eb7bbaa3c722#k1827ykg",
+   "mac_id": "65e3e0b887e4d44cd4a1eb7bbaa3c722",
+   "ev": "Estoril",
+   "dep": "Vitória de Guimaraes",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "KG Yok",
+   "ihtimal": 0.564,
+   "kural": [
+    "kg",
+    false
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T18:27:04.679902+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "65e3e0b887e4d44cd4a1eb7bbaa3c722",
+    "ev": "Estoril",
+    "dep": "Vitória de Guimaraes",
+    "lig": "Portekiz Primeira Liga",
+    "lig_kodu": "soccer_portugal_primeira_liga",
+    "baslama": "2026-12-06T18:00Z",
+    "spor": "futbol"
+   },
+   "kategori": "kg"
+  },
+  {
+   "anahtar": "d373d60fe72e51ecaa6790c5a0581a61#k1827ykorner",
+   "mac_id": "d373d60fe72e51ecaa6790c5a0581a61",
+   "ev": "PAOK",
+   "dep": "Volos NFC",
+   "dakika": 45,
+   "skor": "1-0",
+   "metin": "Korner 10,5 Alt (şu an 5)",
+   "ihtimal": 0.552,
+   "kural": [
+    "korner_alt",
+    10
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T18:27:04.679902+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "d373d60fe72e51ecaa6790c5a0581a61",
+    "ev": "PAOK",
+    "dep": "Volos NFC",
+    "lig": "Yunanistan Süper Lig",
+    "lig_kodu": "soccer_greece_super_league",
+    "baslama": "2026-12-06T17:30Z",
+    "spor": "futbol"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "7c5bfc26c8bcf7406d9ef8aa7dda19f1#k1827ykart",
+   "mac_id": "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
+   "ev": "Juventus",
+   "dep": "Udinese",
+   "dakika": 70,
+   "skor": "2-0",
+   "metin": "Kart 2,5 Üst (şu an 2)",
+   "ihtimal": 0.545,
+   "kural": [
+    "kart_ust",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T18:27:04.679902+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
+    "ev": "Juventus",
+    "dep": "Udinese",
+    "lig": "İtalya Serie A",
+    "lig_kodu": "soccer_italy_serie_a",
+    "baslama": "2026-12-06T17:00:00Z"
+   },
+   "kategori": "kart"
   }
  ],
  "bildirilen_sonuclar": [
@@ -978,6 +1201,78 @@
    ],
    "zaman": "2026-12-06T16:24:36.863873+00:00",
    "bildirildi": "yatti"
+  },
+  {
+   "boyut": 2,
+   "ihtimal": 0.5594,
+   "asgari_oran": 1.79,
+   "tahmini_oran": 1.4480559787289828,
+   "bacaklar": [
+    "65e3e0b887e4d44cd4a1eb7bbaa3c722#k1827gkorner",
+    "33d9b7130a77cff449f37c5b9251d37c#k1827gkg"
+   ],
+   "zaman": "2026-12-06T18:27:04.679902+00:00"
+  },
+  {
+   "boyut": 3,
+   "ihtimal": 0.4272,
+   "asgari_oran": 2.35,
+   "tahmini_oran": 1.7063911068569322,
+   "bacaklar": [
+    "65e3e0b887e4d44cd4a1eb7bbaa3c722#k1827gkorner",
+    "33d9b7130a77cff449f37c5b9251d37c#k1827gkg",
+    "12aa2cd1113967f2437ae258f8bf5700#k1827gkart"
+   ],
+   "zaman": "2026-12-06T18:27:04.679902+00:00"
+  },
+  {
+   "boyut": 4,
+   "ihtimal": 0.3131,
+   "asgari_oran": 3.2,
+   "tahmini_oran": 2.0955464225398894,
+   "bacaklar": [
+    "65e3e0b887e4d44cd4a1eb7bbaa3c722#k1827gkorner",
+    "33d9b7130a77cff449f37c5b9251d37c#k1827gkg",
+    "12aa2cd1113967f2437ae258f8bf5700#k1827gkart",
+    "e8eee144c0fab753ed4f0f29d23587c1#k1827ggol"
+   ],
+   "zaman": "2026-12-06T18:27:04.679902+00:00"
+  },
+  {
+   "boyut": 2,
+   "ihtimal": 0.3224,
+   "asgari_oran": 3.11,
+   "tahmini_oran": 2.5120347994481245,
+   "bacaklar": [
+    "12aa2cd1113967f2437ae258f8bf5700#k1827ygol",
+    "65e3e0b887e4d44cd4a1eb7bbaa3c722#k1827ykg"
+   ],
+   "zaman": "2026-12-06T18:27:04.679902+00:00"
+  },
+  {
+   "boyut": 3,
+   "ihtimal": 0.1781,
+   "asgari_oran": 5.62,
+   "tahmini_oran": 4.0939916101155704,
+   "bacaklar": [
+    "12aa2cd1113967f2437ae258f8bf5700#k1827ygol",
+    "65e3e0b887e4d44cd4a1eb7bbaa3c722#k1827ykg",
+    "d373d60fe72e51ecaa6790c5a0581a61#k1827ykorner"
+   ],
+   "zaman": "2026-12-06T18:27:04.679902+00:00"
+  },
+  {
+   "boyut": 4,
+   "ihtimal": 0.0971,
+   "asgari_oran": 10.31,
+   "tahmini_oran": 6.759399644036225,
+   "bacaklar": [
+    "12aa2cd1113967f2437ae258f8bf5700#k1827ygol",
+    "65e3e0b887e4d44cd4a1eb7bbaa3c722#k1827ykg",
+    "d373d60fe72e51ecaa6790c5a0581a61#k1827ykorner",
+    "7c5bfc26c8bcf7406d9ef8aa7dda19f1#k1827ykart"
+   ],
+   "zaman": "2026-12-06T18:27:04.679902+00:00"
   }
  ]
 }
