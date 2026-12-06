@@ -899,7 +899,7 @@
     "kg",
     false
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-06T18:27:04.679902+00:00",
    "kaynak": "komut",
    "kupon": true,
@@ -912,7 +912,8 @@
     "baslama": "2026-12-06T17:30Z",
     "spor": "futbol"
    },
-   "kategori": "kg"
+   "kategori": "kg",
+   "bitis_skor": "0-0"
   },
   {
    "anahtar": "12aa2cd1113967f2437ae258f8bf5700#k1827gkart",
@@ -984,7 +985,7 @@
     "alt",
     1
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-06T18:27:04.679902+00:00",
    "kaynak": "komut",
    "kupon": true,
@@ -997,7 +998,8 @@
     "baslama": "2026-12-06T17:30Z",
     "spor": "futbol"
    },
-   "kategori": "gol"
+   "kategori": "gol",
+   "bitis_skor": "0-0"
   },
   {
    "anahtar": "65e3e0b887e4d44cd4a1eb7bbaa3c722#k1827ykg",
