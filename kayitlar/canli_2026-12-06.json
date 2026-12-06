@@ -959,7 +959,7 @@
     "gol",
     1
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-06T18:27:04.679902+00:00",
    "kaynak": "komut",
    "kupon": true,
@@ -972,7 +972,8 @@
     "baslama": "2026-12-06T17:30Z",
     "spor": "futbol"
    },
-   "kategori": "gol"
+   "kategori": "gol",
+   "bitis_skor": "0-0"
   },
   {
    "anahtar": "12aa2cd1113967f2437ae258f8bf5700#k1827ygol",
@@ -1268,7 +1269,8 @@
     "12aa2cd1113967f2437ae258f8bf5700#k1827gkart",
     "e8eee144c0fab753ed4f0f29d23587c1#k1827ggol"
    ],
-   "zaman": "2026-12-06T18:27:04.679902+00:00"
+   "zaman": "2026-12-06T18:27:04.679902+00:00",
+   "bildirildi": "yatti"
   },
   {
    "boyut": 2,
