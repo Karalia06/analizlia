@@ -489,7 +489,7 @@
     "korner_ust",
     6
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-06T16:24:36.863873+00:00",
    "kaynak": "komut",
    "kupon": true,
@@ -501,7 +501,8 @@
     "lig_kodu": "soccer_spain_la_liga",
     "baslama": "2026-12-06T15:15:00Z"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "1-1"
   },
   {
    "anahtar": "2bcdea3670e949357be6ba594749d0b9#k1624gkart",
