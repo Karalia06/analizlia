@@ -989,6 +989,24 @@ def sabah_rutini():
 BASLANGIC_KODU = None
 
 
+def ice_aktar(gun, durum):
+    """kayitlar/canli_ek_<gün>.json varsa (elle/dışarıdan eklenen canlı tahminler):
+    içindekileri bugünün durumuna ekle ve dosyayı sil."""
+    yol = os.path.join(KAYIT, f"canli_ek_{gun}.json")
+    if not os.path.exists(yol):
+        return False
+    with open(yol, encoding="utf-8") as fh:
+        ek = json.load(fh)
+    var = {t["anahtar"] for t in durum["tahminler"]}
+    durum["tahminler"] += [t for t in ek.get("tahminler", []) if t["anahtar"] not in var]
+    durum.setdefault("canli_kuponlar", []).extend(ek.get("canli_kuponlar", []))
+    durum_kaydet(gun, durum)
+    os.remove(yol)
+    if os.environ.get("GITHUB_ACTIONS"):
+        subprocess.run(["git", "rm", "-q", "--cached", "--ignore-unmatch", yol], check=False)
+    return True
+
+
 def kod_guncellendi_mi():
     """Depoya yeni kod geldiyse True: görev kapanır, sıradaki görev yeni kodla hemen başlar."""
     if not os.environ.get("GITHUB_ACTIONS"):
@@ -1025,6 +1043,11 @@ def main():
         gun = datetime.now(TR).date().isoformat()
         dun = (datetime.now(TR).date() - timedelta(days=1)).isoformat()
         durum, d2 = durum_yukle(gun), durum_yukle(dun)
+        try:
+            if ice_aktar(gun, durum):
+                git_kaydet(f"Dışarıdan eklenen canlı tahminler {gun}")
+        except Exception as e:
+            print("içe aktarma hatası:", e, file=sys.stderr)
         try:
             sonuc._onbellek.clear()  # canlı skor için önbelleği temizle
             if kontrol(durum, d2):
