@@ -337,9 +337,10 @@
     "korner_ust",
     8
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-06T14:55:49.109117+00:00",
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "0-1"
   },
   {
    "anahtar": "b8725d38e30dcd0b3f19e689a65387d9#1",
@@ -443,9 +444,10 @@
     "gol",
     2
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-06T15:45:11.552312+00:00",
-   "kategori": "gol"
+   "kategori": "gol",
+   "bitis_skor": "0-1"
   },
   {
    "anahtar": "0dc487aae976fbb79c150de91847dfad#k1624ggol",
@@ -667,6 +669,23 @@
     "spor": "futbol"
    },
    "kategori": "gol"
+  },
+  {
+   "anahtar": "0dc487aae976fbb79c150de91847dfad#0",
+   "mac_id": "0dc487aae976fbb79c150de91847dfad",
+   "ev": "Trabzonspor",
+   "dep": "Çorum FK",
+   "dakika": 25,
+   "skor": "2-0",
+   "metin": "Korner 6,5 Alt (şu an 0)",
+   "ihtimal": 0.781,
+   "kural": [
+    "korner_alt",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T16:25:09.892648+00:00",
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": [
@@ -681,7 +700,8 @@
   "238dc538071aa9842fa51ade280e27f7",
   "7c0f33a075ab9653f2e16b8d5fb42c8a",
   "53c7c293706d99a7332c13f186ace321",
-  "7b643abf36a551631acaae1f1a8e01f6"
+  "7b643abf36a551631acaae1f1a8e01f6",
+  "cd4d6b19f7f06ffc538fbbb6984fb4c4"
  ],
  "mac_sonuc": {
   "7d32e6e9bbd769e7d505467971c4d7ca": false,
@@ -695,7 +715,8 @@
   "238dc538071aa9842fa51ade280e27f7": false,
   "7c0f33a075ab9653f2e16b8d5fb42c8a": true,
   "53c7c293706d99a7332c13f186ace321": false,
-  "7b643abf36a551631acaae1f1a8e01f6": true
+  "7b643abf36a551631acaae1f1a8e01f6": true,
+  "cd4d6b19f7f06ffc538fbbb6984fb4c4": true
  },
  "bildirilen_kuponlar": [
   "2026-12-05#5",
