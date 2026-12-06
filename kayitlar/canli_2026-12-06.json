@@ -193,9 +193,10 @@
     "kart_alt",
     4
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-06T13:27:47.640268+00:00",
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "2-0"
   },
   {
    "anahtar": "53c7c293706d99a7332c13f186ace321#1",
@@ -210,9 +211,10 @@
     "korner_alt",
     15
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-06T14:13:08.007464+00:00",
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "0-0"
   },
   {
    "anahtar": "b3ecf4f05571a5c613459857c9b3f7b0#1",
@@ -318,6 +320,23 @@
    "sonuc": null,
    "zaman": "2026-12-06T14:28:21.672431+00:00",
    "kategori": "korner"
+  },
+  {
+   "anahtar": "cd4d6b19f7f06ffc538fbbb6984fb4c4#0",
+   "mac_id": "cd4d6b19f7f06ffc538fbbb6984fb4c4",
+   "ev": "FC Schalke 04",
+   "dep": "Borussia Dortmund",
+   "dakika": 26,
+   "skor": "0-1",
+   "metin": "Korner 7,5 Üst (şu an 2)",
+   "ihtimal": 0.595,
+   "kural": [
+    "korner_ust",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T14:55:49.109117+00:00",
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": [
@@ -330,7 +349,8 @@
   "660e53501179ad96e6e960f9b259529e",
   "c831f17ecf92e2899770e70dd077daad",
   "238dc538071aa9842fa51ade280e27f7",
-  "7c0f33a075ab9653f2e16b8d5fb42c8a"
+  "7c0f33a075ab9653f2e16b8d5fb42c8a",
+  "53c7c293706d99a7332c13f186ace321"
  ],
  "mac_sonuc": {
   "7d32e6e9bbd769e7d505467971c4d7ca": false,
@@ -342,12 +362,15 @@
   "660e53501179ad96e6e960f9b259529e": true,
   "c831f17ecf92e2899770e70dd077daad": false,
   "238dc538071aa9842fa51ade280e27f7": false,
-  "7c0f33a075ab9653f2e16b8d5fb42c8a": true
+  "7c0f33a075ab9653f2e16b8d5fb42c8a": true,
+  "53c7c293706d99a7332c13f186ace321": false
  },
  "bildirilen_kuponlar": [
   "2026-12-05#5",
   "2026-12-05#2",
   "2026-12-05#3",
-  "2026-12-05#4"
+  "2026-12-05#4",
+  "2026-12-06#4",
+  "2026-12-06#5"
  ]
 }
