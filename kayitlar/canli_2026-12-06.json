@@ -817,6 +817,23 @@
    "sonuc": null,
    "zaman": "2026-12-06T17:48:33.573539+00:00",
    "kategori": "gol"
+  },
+  {
+   "anahtar": "93deed2cc6f80d75270abbb13437c51c#0",
+   "mac_id": "93deed2cc6f80d75270abbb13437c51c",
+   "ev": "Getafe",
+   "dep": "Valencia",
+   "dakika": 25,
+   "skor": "0-0",
+   "metin": "Korner 8,5 Üst (şu an 3)",
+   "ihtimal": 0.753,
+   "kural": [
+    "korner_ust",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T17:57:56.302049+00:00",
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": [
