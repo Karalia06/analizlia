@@ -1148,7 +1148,7 @@
     "korner_alt",
     8
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-06T19:46:42.393923+00:00",
    "kaynak": "komut",
    "kupon": true,
@@ -1161,7 +1161,8 @@
     "baslama": "2026-12-06T18:30Z",
     "spor": "futbol"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "1-1"
   },
   {
    "anahtar": "03d119647051bfa655eff995fd196ac2#k1946ykorner",
@@ -1466,7 +1467,8 @@
     "2c07c0c3ca22cd045e140f4054b91323#k1946ggol",
     "03d119647051bfa655eff995fd196ac2#k1946gkorner"
    ],
-   "zaman": "2026-12-06T19:46:42.393923+00:00"
+   "zaman": "2026-12-06T19:46:42.393923+00:00",
+   "bildirildi": "yatti"
   },
   {
    "boyut": 2,
