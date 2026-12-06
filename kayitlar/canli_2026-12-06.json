@@ -139,9 +139,10 @@
     "korner_ust",
     6
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-06T12:45:33.284673+00:00",
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "2-1"
   }
  ],
  "bildirilen_sonuclar": [
