@@ -776,6 +776,23 @@
    "sonuc": null,
    "zaman": "2026-12-06T17:26:56.101103+00:00",
    "kategori": "korner"
+  },
+  {
+   "anahtar": "cd691e8b28d5b604d02299341205b52c#1",
+   "mac_id": "cd691e8b28d5b604d02299341205b52c",
+   "ev": "Tottenham Hotspur",
+   "dep": "Arsenal",
+   "dakika": 58,
+   "skor": "1-0",
+   "metin": "Kart 5,5 Alt (şu an 3)",
+   "ihtimal": 0.74,
+   "kural": [
+    "kart_alt",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T17:45:28.119103+00:00",
+   "kategori": "kart"
   }
  ],
  "bildirilen_sonuclar": [
