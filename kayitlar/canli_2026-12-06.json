@@ -707,6 +707,40 @@
    "zaman": "2026-12-06T16:34:25.626681+00:00",
    "kategori": "gol",
    "bitis_skor": "1-1"
+  },
+  {
+   "anahtar": "cd691e8b28d5b604d02299341205b52c#0",
+   "mac_id": "cd691e8b28d5b604d02299341205b52c",
+   "ev": "Tottenham Hotspur",
+   "dep": "Arsenal",
+   "dakika": 25,
+   "skor": "0-0",
+   "metin": "Korner 10,5 Alt (şu an 2)",
+   "ihtimal": 0.718,
+   "kural": [
+    "korner_alt",
+    10
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T16:56:06.331169+00:00",
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "a1b1684ab8d51cc6692d6337106459ce#0",
+   "mac_id": "a1b1684ab8d51cc6692d6337106459ce",
+   "ev": "Elversberg",
+   "dep": "VfB Stuttgart",
+   "dakika": 25,
+   "skor": "2-0",
+   "metin": "Korner 12,5 Alt (şu an 3)",
+   "ihtimal": 0.748,
+   "kural": [
+    "korner_alt",
+    12
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T16:56:06.331169+00:00",
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": [
