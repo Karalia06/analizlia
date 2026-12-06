@@ -630,7 +630,7 @@
     "kazanir",
     "ev"
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-06T16:24:36.863873+00:00",
    "kaynak": "komut",
    "kupon": true,
@@ -643,7 +643,8 @@
     "baslama": "2026-12-06T15:30Z",
     "spor": "futbol"
    },
-   "kategori": "sonuc"
+   "kategori": "sonuc",
+   "bitis_skor": "1-0"
   },
   {
    "anahtar": "2bcdea3670e949357be6ba594749d0b9#k1624ygol",
