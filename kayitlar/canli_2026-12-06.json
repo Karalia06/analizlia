@@ -446,6 +446,227 @@
    "sonuc": null,
    "zaman": "2026-12-06T15:45:11.552312+00:00",
    "kategori": "gol"
+  },
+  {
+   "anahtar": "0dc487aae976fbb79c150de91847dfad#k1624ggol",
+   "mac_id": "0dc487aae976fbb79c150de91847dfad",
+   "ev": "Trabzonspor",
+   "dep": "Çorum FK",
+   "dakika": 24,
+   "skor": "1-0",
+   "metin": "MS 2,5 Üst",
+   "ihtimal": 0.749,
+   "kural": [
+    "gol",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T16:24:36.863873+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "0dc487aae976fbb79c150de91847dfad",
+    "ev": "Trabzonspor",
+    "dep": "Çorum FK",
+    "lig": "Türkiye Süper Lig",
+    "lig_kodu": "soccer_turkey_super_league",
+    "baslama": "2026-12-06T16:00:00Z"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "59e9722830fbf906910c1526eddf110c#k1624gkorner",
+   "mac_id": "59e9722830fbf906910c1526eddf110c",
+   "ev": "Athletic Bilbao",
+   "dep": "Real Madrid",
+   "dakika": 46,
+   "skor": "0-0",
+   "metin": "Korner 5,5 Üst (şu an 3)",
+   "ihtimal": 0.752,
+   "kural": [
+    "korner_ust",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T16:24:36.863873+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "59e9722830fbf906910c1526eddf110c",
+    "ev": "Athletic Bilbao",
+    "dep": "Real Madrid",
+    "lig": "İspanya La Liga",
+    "lig_kodu": "soccer_spain_la_liga",
+    "baslama": "2026-12-06T15:15:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "2bcdea3670e949357be6ba594749d0b9#k1624gkart",
+   "mac_id": "2bcdea3670e949357be6ba594749d0b9",
+   "ev": "OFI Crete",
+   "dep": "Iraklis",
+   "dakika": 24,
+   "skor": "1-0",
+   "metin": "Kart 3,5 Alt (şu an 0)",
+   "ihtimal": 0.747,
+   "kural": [
+    "kart_alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T16:24:36.863873+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "2bcdea3670e949357be6ba594749d0b9",
+    "ev": "OFI Crete",
+    "dep": "Iraklis",
+    "lig": "Yunanistan Süper Lig",
+    "lig_kodu": "soccer_greece_super_league",
+    "baslama": "2026-12-06T16:00Z",
+    "spor": "futbol"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "4f7801968ae1ff460541c4d7293063d7#k1624giy",
+   "mac_id": "4f7801968ae1ff460541c4d7293063d7",
+   "ev": "SK Sturm Graz",
+   "dep": "Austria Vienna",
+   "dakika": 22,
+   "skor": "0-0",
+   "metin": "İY 1,5 Alt",
+   "ihtimal": 0.803,
+   "kural": [
+    "iy_alt",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T16:24:36.863873+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "4f7801968ae1ff460541c4d7293063d7",
+    "ev": "SK Sturm Graz",
+    "dep": "Austria Vienna",
+    "lig": "Avusturya Bundesliga",
+    "lig_kodu": "soccer_austria_bundesliga",
+    "baslama": "2026-12-06T16:00Z",
+    "spor": "futbol"
+   },
+   "kategori": "iy"
+  },
+  {
+   "anahtar": "4f7801968ae1ff460541c4d7293063d7#k1624ykorner",
+   "mac_id": "4f7801968ae1ff460541c4d7293063d7",
+   "ev": "SK Sturm Graz",
+   "dep": "Austria Vienna",
+   "dakika": 22,
+   "skor": "0-0",
+   "metin": "Korner 4,5 Üst (şu an 0)",
+   "ihtimal": 0.566,
+   "kural": [
+    "korner_ust",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T16:24:36.863873+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "4f7801968ae1ff460541c4d7293063d7",
+    "ev": "SK Sturm Graz",
+    "dep": "Austria Vienna",
+    "lig": "Avusturya Bundesliga",
+    "lig_kodu": "soccer_austria_bundesliga",
+    "baslama": "2026-12-06T16:00Z",
+    "spor": "futbol"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "0dc487aae976fbb79c150de91847dfad#k1624ykart",
+   "mac_id": "0dc487aae976fbb79c150de91847dfad",
+   "ev": "Trabzonspor",
+   "dep": "Çorum FK",
+   "dakika": 24,
+   "skor": "1-0",
+   "metin": "Kart 2,5 Alt (şu an 0)",
+   "ihtimal": 0.566,
+   "kural": [
+    "kart_alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T16:24:36.863873+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "0dc487aae976fbb79c150de91847dfad",
+    "ev": "Trabzonspor",
+    "dep": "Çorum FK",
+    "lig": "Türkiye Süper Lig",
+    "lig_kodu": "soccer_turkey_super_league",
+    "baslama": "2026-12-06T16:00:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "f97add4216333b3819fff33a78c8f938#k1624ysonuc",
+   "mac_id": "f97add4216333b3819fff33a78c8f938",
+   "ev": "Estrela",
+   "dep": "Gil Vicente",
+   "dakika": 45,
+   "skor": "1-0",
+   "metin": "Estrela kazanır",
+   "ihtimal": 0.561,
+   "kural": [
+    "kazanir",
+    "ev"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T16:24:36.863873+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "f97add4216333b3819fff33a78c8f938",
+    "ev": "Estrela",
+    "dep": "Gil Vicente",
+    "lig": "Portekiz Primeira Liga",
+    "lig_kodu": "soccer_portugal_primeira_liga",
+    "baslama": "2026-12-06T15:30Z",
+    "spor": "futbol"
+   },
+   "kategori": "sonuc"
+  },
+  {
+   "anahtar": "2bcdea3670e949357be6ba594749d0b9#k1624ygol",
+   "mac_id": "2bcdea3670e949357be6ba594749d0b9",
+   "ev": "OFI Crete",
+   "dep": "Iraklis",
+   "dakika": 24,
+   "skor": "1-0",
+   "metin": "MS 2,5 Üst",
+   "ihtimal": 0.555,
+   "kural": [
+    "gol",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-06T16:24:36.863873+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "2bcdea3670e949357be6ba594749d0b9",
+    "ev": "OFI Crete",
+    "dep": "Iraklis",
+    "lig": "Yunanistan Süper Lig",
+    "lig_kodu": "soccer_greece_super_league",
+    "baslama": "2026-12-06T16:00Z",
+    "spor": "futbol"
+   },
+   "kategori": "gol"
   }
  ],
  "bildirilen_sonuclar": [
@@ -483,5 +704,79 @@
   "2026-12-05#4",
   "2026-12-06#4",
   "2026-12-06#5"
+ ],
+ "canli_kuponlar": [
+  {
+   "boyut": 2,
+   "ihtimal": 0.5635,
+   "asgari_oran": 1.78,
+   "tahmini_oran": 1.4374193456137503,
+   "bacaklar": [
+    "0dc487aae976fbb79c150de91847dfad#k1624ggol",
+    "59e9722830fbf906910c1526eddf110c#k1624gkorner"
+   ],
+   "zaman": "2026-12-06T16:24:36.863873+00:00"
+  },
+  {
+   "boyut": 3,
+   "ihtimal": 0.4207,
+   "asgari_oran": 2.38,
+   "tahmini_oran": 1.7329666703816446,
+   "bacaklar": [
+    "0dc487aae976fbb79c150de91847dfad#k1624ggol",
+    "59e9722830fbf906910c1526eddf110c#k1624gkorner",
+    "2bcdea3670e949357be6ba594749d0b9#k1624gkart"
+   ],
+   "zaman": "2026-12-06T16:24:36.863873+00:00"
+  },
+  {
+   "boyut": 4,
+   "ihtimal": 0.3379,
+   "asgari_oran": 2.96,
+   "tahmini_oran": 1.9414197813030194,
+   "bacaklar": [
+    "0dc487aae976fbb79c150de91847dfad#k1624ggol",
+    "59e9722830fbf906910c1526eddf110c#k1624gkorner",
+    "2bcdea3670e949357be6ba594749d0b9#k1624gkart",
+    "4f7801968ae1ff460541c4d7293063d7#k1624giy"
+   ],
+   "zaman": "2026-12-06T16:24:36.863873+00:00"
+  },
+  {
+   "boyut": 2,
+   "ihtimal": 0.3205,
+   "asgari_oran": 3.12,
+   "tahmini_oran": 2.5271567583366195,
+   "bacaklar": [
+    "4f7801968ae1ff460541c4d7293063d7#k1624ykorner",
+    "0dc487aae976fbb79c150de91847dfad#k1624ykart"
+   ],
+   "zaman": "2026-12-06T16:24:36.863873+00:00"
+  },
+  {
+   "boyut": 3,
+   "ihtimal": 0.1797,
+   "asgari_oran": 5.57,
+   "tahmini_oran": 4.057290079547853,
+   "bacaklar": [
+    "4f7801968ae1ff460541c4d7293063d7#k1624ykorner",
+    "0dc487aae976fbb79c150de91847dfad#k1624ykart",
+    "f97add4216333b3819fff33a78c8f938#k1624ysonuc"
+   ],
+   "zaman": "2026-12-06T16:24:36.863873+00:00"
+  },
+  {
+   "boyut": 4,
+   "ihtimal": 0.0997,
+   "asgari_oran": 10.04,
+   "tahmini_oran": 6.582042567443878,
+   "bacaklar": [
+    "4f7801968ae1ff460541c4d7293063d7#k1624ykorner",
+    "0dc487aae976fbb79c150de91847dfad#k1624ykart",
+    "f97add4216333b3819fff33a78c8f938#k1624ysonuc",
+    "2bcdea3670e949357be6ba594749d0b9#k1624ygol"
+   ],
+   "zaman": "2026-12-06T16:24:36.863873+00:00"
+  }
  ]
 }
