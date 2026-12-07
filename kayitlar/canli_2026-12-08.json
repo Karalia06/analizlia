@@ -447,6 +447,58 @@
    },
    "kategori": "kart",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "dce7c3c907eb304c1884dc9f87ecda2f#s2142korner18",
+   "mac_id": "dce7c3c907eb304c1884dc9f87ecda2f",
+   "ev": "Sevilla",
+   "dep": "Málaga",
+   "dakika": 81,
+   "skor": "4-1",
+   "metin": "Korner 8,5 Alt (şu an 7)",
+   "ihtimal": 0.689,
+   "kural": [
+    "korner_alt",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T21:42:28.649572+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "dce7c3c907eb304c1884dc9f87ecda2f",
+    "ev": "Sevilla",
+    "dep": "Málaga",
+    "lig": "İspanya La Liga",
+    "lig_kodu": "soccer_spain_la_liga",
+    "baslama": "2026-12-07T20:00:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "9035077cf66552dd82691284970bad78#s2142gol19",
+   "mac_id": "9035077cf66552dd82691284970bad78",
+   "ev": "Hibernian",
+   "dep": "Rangers",
+   "dakika": 82,
+   "skor": "0-2",
+   "metin": "MS 2,5 Alt",
+   "ihtimal": 0.739,
+   "kural": [
+    "alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T21:42:29.211249+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "9035077cf66552dd82691284970bad78",
+    "ev": "Hibernian",
+    "dep": "Rangers",
+    "lig": "İskoçya Premiership",
+    "lig_kodu": "soccer_spl",
+    "baslama": "2026-12-07T20:00:00Z"
+   },
+   "kategori": "gol"
   }
  ],
  "bildirilen_sonuclar": [
