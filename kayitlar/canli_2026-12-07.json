@@ -1865,7 +1865,7 @@
     "iy_ust",
     3
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-07T19:54:43.097416+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1876,7 +1876,8 @@
     "lig_kodu": "soccer_fa_cup",
     "baslama": "2026-12-07T19:30:00Z"
    },
-   "kategori": "iy"
+   "kategori": "iy",
+   "bitis_skor": "0-3"
   },
   {
    "anahtar": "65dc4828cb292f311e5252ec86277cf3#s1954aiy71",
@@ -1891,7 +1892,7 @@
     "iy_alt",
     2
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-07T19:54:43.097416+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1902,7 +1903,8 @@
     "lig_kodu": "soccer_fa_cup",
     "baslama": "2026-12-07T19:30:00Z"
    },
-   "kategori": "iy"
+   "kategori": "iy",
+   "bitis_skor": "0-3"
   },
   {
    "anahtar": "65dc4828cb292f311e5252ec86277cf3#s1954aiy72",
@@ -1917,7 +1919,7 @@
     "iy_ust",
     4
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-07T19:54:43.097416+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1928,7 +1930,8 @@
     "lig_kodu": "soccer_fa_cup",
     "baslama": "2026-12-07T19:30:00Z"
    },
-   "kategori": "iy"
+   "kategori": "iy",
+   "bitis_skor": "0-3"
   },
   {
    "anahtar": "e14f8c52d44db0f33abb0c108145fb09#0",
