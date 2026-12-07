@@ -498,6 +498,136 @@
    "kategori": "korner",
    "bitis_skor": "1-1",
    "bildirildi": true
+  },
+  {
+   "anahtar": "102c3c9356ec9be6892ac45b6bf1dd84#s1540korner18",
+   "mac_id": "102c3c9356ec9be6892ac45b6bf1dd84",
+   "ev": "Burgos CF",
+   "dep": "Cádiz CF",
+   "dakika": 25,
+   "skor": "0-1",
+   "metin": "Korner 10,5 Alt (şu an 2)",
+   "ihtimal": 0.746,
+   "kural": [
+    "korner_alt",
+    10
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T15:40:07.168565+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "102c3c9356ec9be6892ac45b6bf1dd84",
+    "ev": "Burgos CF",
+    "dep": "Cádiz CF",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-07T15:15:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "102c3c9356ec9be6892ac45b6bf1dd84#s1540kart19",
+   "mac_id": "102c3c9356ec9be6892ac45b6bf1dd84",
+   "ev": "Burgos CF",
+   "dep": "Cádiz CF",
+   "dakika": 25,
+   "skor": "0-1",
+   "metin": "Kart 3,5 Alt (şu an 0)",
+   "ihtimal": 0.723,
+   "kural": [
+    "kart_alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T15:40:07.168608+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "102c3c9356ec9be6892ac45b6bf1dd84",
+    "ev": "Burgos CF",
+    "dep": "Cádiz CF",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-07T15:15:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "102c3c9356ec9be6892ac45b6bf1dd84#s1540sonuc20",
+   "mac_id": "102c3c9356ec9be6892ac45b6bf1dd84",
+   "ev": "Burgos CF",
+   "dep": "Cádiz CF",
+   "dakika": 25,
+   "skor": "0-1",
+   "metin": "Cádiz CF kazanır",
+   "ihtimal": 0.57,
+   "kural": [
+    "kazanir",
+    "dep"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T15:40:07.168624+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "102c3c9356ec9be6892ac45b6bf1dd84",
+    "ev": "Burgos CF",
+    "dep": "Cádiz CF",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-07T15:15:00Z"
+   },
+   "kategori": "sonuc"
+  },
+  {
+   "anahtar": "102c3c9356ec9be6892ac45b6bf1dd84#s1540iy21",
+   "mac_id": "102c3c9356ec9be6892ac45b6bf1dd84",
+   "ev": "Burgos CF",
+   "dep": "Cádiz CF",
+   "dakika": 25,
+   "skor": "0-1",
+   "metin": "İY 1,5 Üst",
+   "ihtimal": 0.443,
+   "kural": [
+    "iy_ust",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T15:40:07.168636+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "102c3c9356ec9be6892ac45b6bf1dd84",
+    "ev": "Burgos CF",
+    "dep": "Cádiz CF",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-07T15:15:00Z"
+   },
+   "kategori": "iy"
+  },
+  {
+   "anahtar": "102c3c9356ec9be6892ac45b6bf1dd84#s1540korner22",
+   "mac_id": "102c3c9356ec9be6892ac45b6bf1dd84",
+   "ev": "Burgos CF",
+   "dep": "Cádiz CF",
+   "dakika": 25,
+   "skor": "0-1",
+   "metin": "Korner 6,5 Alt (şu an 2)",
+   "ihtimal": 0.23,
+   "kural": [
+    "korner_alt",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T15:40:07.168646+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "102c3c9356ec9be6892ac45b6bf1dd84",
+    "ev": "Burgos CF",
+    "dep": "Cádiz CF",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-07T15:15:00Z"
+   },
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": [
