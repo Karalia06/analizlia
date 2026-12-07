@@ -353,6 +353,141 @@
     "baslama": "2026-12-06T15:15:00Z"
    },
    "kategori": "korner"
+  },
+  {
+   "anahtar": "d84bf17ca31482b6b20feaa5aa30a394#s1412korner13",
+   "mac_id": "d84bf17ca31482b6b20feaa5aa30a394",
+   "ev": "Abha",
+   "dep": "Al Kholood",
+   "dakika": 32,
+   "skor": "0-0",
+   "metin": "Korner 5,5 Üst (şu an 2)",
+   "ihtimal": 0.768,
+   "kural": [
+    "korner_ust",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T14:12:05.070058+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "d84bf17ca31482b6b20feaa5aa30a394",
+    "ev": "Abha",
+    "dep": "Al Kholood",
+    "lig": "Suudi Arabistan Pro Lig",
+    "lig_kodu": "soccer_saudi_arabia_pro_league",
+    "baslama": "2026-12-07T13:40Z",
+    "spor": "futbol"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "d84bf17ca31482b6b20feaa5aa30a394#s1412kart14",
+   "mac_id": "d84bf17ca31482b6b20feaa5aa30a394",
+   "ev": "Abha",
+   "dep": "Al Kholood",
+   "dakika": 32,
+   "skor": "0-0",
+   "metin": "Kart 2,5 Alt (şu an 0)",
+   "ihtimal": 0.779,
+   "kural": [
+    "kart_alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T14:12:05.070098+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "d84bf17ca31482b6b20feaa5aa30a394",
+    "ev": "Abha",
+    "dep": "Al Kholood",
+    "lig": "Suudi Arabistan Pro Lig",
+    "lig_kodu": "soccer_saudi_arabia_pro_league",
+    "baslama": "2026-12-07T13:40Z",
+    "spor": "futbol"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "d84bf17ca31482b6b20feaa5aa30a394#s1412gol15",
+   "mac_id": "d84bf17ca31482b6b20feaa5aa30a394",
+   "ev": "Abha",
+   "dep": "Al Kholood",
+   "dakika": 32,
+   "skor": "0-0",
+   "metin": "MS 1,5 Üst",
+   "ihtimal": 0.578,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T14:12:05.070113+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "d84bf17ca31482b6b20feaa5aa30a394",
+    "ev": "Abha",
+    "dep": "Al Kholood",
+    "lig": "Suudi Arabistan Pro Lig",
+    "lig_kodu": "soccer_saudi_arabia_pro_league",
+    "baslama": "2026-12-07T13:40Z",
+    "spor": "futbol"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "d84bf17ca31482b6b20feaa5aa30a394#s1412gol16",
+   "mac_id": "d84bf17ca31482b6b20feaa5aa30a394",
+   "ev": "Abha",
+   "dep": "Al Kholood",
+   "dakika": 32,
+   "skor": "0-0",
+   "metin": "MS 1,5 Alt",
+   "ihtimal": 0.422,
+   "kural": [
+    "alt",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T14:12:05.070125+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "d84bf17ca31482b6b20feaa5aa30a394",
+    "ev": "Abha",
+    "dep": "Al Kholood",
+    "lig": "Suudi Arabistan Pro Lig",
+    "lig_kodu": "soccer_saudi_arabia_pro_league",
+    "baslama": "2026-12-07T13:40Z",
+    "spor": "futbol"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "d84bf17ca31482b6b20feaa5aa30a394#s1412korner17",
+   "mac_id": "d84bf17ca31482b6b20feaa5aa30a394",
+   "ev": "Abha",
+   "dep": "Al Kholood",
+   "dakika": 32,
+   "skor": "0-0",
+   "metin": "Korner 9,5 Üst (şu an 2)",
+   "ihtimal": 0.212,
+   "kural": [
+    "korner_ust",
+    10
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T14:12:05.070135+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "d84bf17ca31482b6b20feaa5aa30a394",
+    "ev": "Abha",
+    "dep": "Al Kholood",
+    "lig": "Suudi Arabistan Pro Lig",
+    "lig_kodu": "soccer_saudi_arabia_pro_league",
+    "baslama": "2026-12-07T13:40Z",
+    "spor": "futbol"
+   },
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": [
