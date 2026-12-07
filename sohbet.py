@@ -183,10 +183,15 @@ class Dinleyici:
     def _dongu(self):
         try:
             from websockets.sync.client import connect
-        except ImportError:
-            self.son_hata = "websockets paketi yok"
-            print("sohbet:", self.son_hata, file=sys.stderr)
-            return
+        except ImportError:  # çalışan görev yeni kodu çekti ama paket yüklü değil: kendin yükle
+            import subprocess
+            subprocess.run([sys.executable, "-m", "pip", "install", "-q", "websockets>=13"], check=False)
+            try:
+                from websockets.sync.client import connect
+            except ImportError:
+                self.son_hata = "websockets paketi yüklenemedi"
+                print("sohbet:", self.son_hata, file=sys.stderr)
+                return
         adaylar = [self.sunucu] + [f"s{s}.chatango.com" for s, _ in _TSW if f"s{s}.chatango.com" != self.sunucu]
         bekle, sira = 5, 0
         while self._calis:
