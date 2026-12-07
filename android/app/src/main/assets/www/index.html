@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Analizlia</title>
+<style>
+@font-face{font-family:Inter;src:url(Inter-Regular.otf);font-weight:400}
+@font-face{font-family:Inter;src:url(Inter-SemiBold.otf);font-weight:600}
+@font-face{font-family:Inter;src:url(Inter-Bold.otf);font-weight:700}
+:root{
+  --zemin:#0E1512;--kart:#16201B;--kart2:#1C2922;--cizgi:#26352D;
+  --yazi:#E8F0EB;--soluk:#8FA398;--yesil:#22C55E;--yesil2:#86EFAC;--yesilk:#14532D;
+  --kirmizi:#EF4444;--sari:#F59E0B;--mavi:#38BDF8;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--zemin);color:var(--yazi);font-family:Inter,system-ui,sans-serif;font-size:15px}
+body{padding-bottom:72px}
+header{position:sticky;top:0;z-index:5;background:var(--zemin);padding:12px 14px 8px;border-bottom:1px solid var(--cizgi)}
+.ust{display:flex;align-items:center;gap:10px}
+.logo{font-weight:700;font-size:20px;letter-spacing:.2px;flex:1}
+.logo b{color:var(--yesil)}
+.ikonbtn{background:var(--kart);border:1px solid var(--cizgi);color:var(--yazi);border-radius:10px;width:38px;height:38px;font-size:17px;display:grid;place-items:center}
+.gunnav{display:flex;align-items:center;justify-content:space-between;margin-top:10px}
+.gunnav button{background:none;border:none;color:var(--yesil);font-size:22px;width:44px;height:32px}
+.gunnav button:disabled{color:var(--cizgi)}
+.gunad{font-weight:600}
+.guncel{font-size:11px;color:var(--soluk);text-align:center}
+main{padding:12px 12px 20px}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.8px;color:var(--soluk);margin:18px 4px 8px;font-weight:600}
+.kart{background:var(--kart);border:1px solid var(--cizgi);border-radius:14px;padding:12px 14px;margin-bottom:10px}
+.satir{display:flex;align-items:center;gap:8px}
+.ara{flex:1}
+.kucuk{font-size:12px;color:var(--soluk)}
+.takim{font-weight:600;font-size:15px;margin:4px 0 8px}
+.secim{display:flex;align-items:baseline;gap:8px}
+.secim .m{flex:1;font-weight:600;color:var(--yesil2)}
+.yuzde{font-weight:700;font-size:18px}
+.cubuk{height:6px;border-radius:4px;background:var(--kart2);overflow:hidden;margin-top:6px}
+.cubuk i{display:block;height:100%;background:var(--yesil);border-radius:4px}
+.cubuk.ince{height:4px}
+.rozet{font-size:10.5px;font-weight:700;padding:3px 7px;border-radius:6px;letter-spacing:.4px}
+.r-guclu{background:var(--yesil);color:#052e16}
+.r-orta{background:#3F3A12;color:#FDE68A}
+.r-tuttu{background:#14532D;color:#86EFAC}
+.r-yatti{background:#4C1414;color:#FCA5A5}
+.r-bekle{background:var(--kart2);color:var(--soluk)}
+.detay{display:none;margin-top:10px;border-top:1px dashed var(--cizgi);padding-top:8px}
+.acik .detay{display:block}
+.secenek{display:flex;justify-content:space-between;font-size:13px;padding:4px 0;color:var(--soluk)}
+.secenek b{color:var(--yazi);font-weight:600}
+.btn{background:var(--yesil);color:#052e16;border:none;border-radius:10px;padding:10px 14px;font-weight:700;font-size:14px;font-family:inherit}
+.btn.ikincil{background:var(--kart2);color:var(--yazi);border:1px solid var(--cizgi)}
+.bos{text-align:center;color:var(--soluk);padding:40px 16px;line-height:1.5}
+.ozet{display:flex;gap:8px;margin-bottom:6px}
+.ozet div{flex:1;background:var(--kart);border:1px solid var(--cizgi);border-radius:12px;padding:10px;text-align:center}
+.ozet b{display:block;font-size:20px}
+.ozet span{font-size:11px;color:var(--soluk)}
+/* kupon kutucuğu */
+.kupon{background:var(--kart);border:1px solid var(--cizgi);border-radius:16px;margin-bottom:14px;overflow:hidden}
+.kupon .bas{padding:12px 14px 10px;background:linear-gradient(180deg,#183223,#16201B)}
+.kupon .guven{display:flex;align-items:baseline;gap:8px}
+.kupon .guven .ad{flex:1;font-weight:700;font-size:16px}
+.kupon .guven .y{font-size:22px;font-weight:700;color:var(--yesil)}
+.kupon .gcubuk{height:9px;border-radius:6px;background:#0b1a11;overflow:hidden;margin-top:8px}
+.kupon .gcubuk i{display:block;height:100%;background:linear-gradient(90deg,#16A34A,#22C55E,#4ADE80)}
+.ayak{padding:10px 14px;border-top:1px solid var(--cizgi)}
+.ayak .ust2{display:flex;gap:8px;align-items:center}
+.ayak .t{flex:1;font-size:13.5px;font-weight:600}
+.ayak .y{font-weight:700}
+.ayak .m{font-size:13px;color:var(--yesil2);margin-top:2px}
+.kupon .alt{padding:9px 14px;border-top:1px solid var(--cizgi);font-size:12px;color:var(--soluk);display:flex;gap:8px;align-items:center}
+/* tablo */
+table{width:100%;border-collapse:collapse;font-size:13px}
+td,th{padding:8px 6px;border-bottom:1px solid var(--cizgi);text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{color:var(--soluk);font-weight:600;font-size:11.5px}
+/* değer */
+.girdi{display:flex;gap:8px;margin-bottom:8px;align-items:center}
+.girdi input{flex:1;min-width:0;background:var(--kart2);border:1px solid var(--cizgi);color:var(--yazi);border-radius:10px;padding:11px;font-size:16px;font-family:inherit}
+.girdi .no{width:22px;color:var(--soluk);font-size:13px}
+.girdi .sil{background:none;border:none;color:var(--soluk);font-size:18px;width:30px}
+.karar{border-radius:14px;padding:14px;margin-top:12px;line-height:1.55;font-size:14px}
+.k-iyi{background:#0f2a1a;border:1px solid #166534}
+.k-sinir{background:#2a2410;border:1px solid #854d0e}
+.k-kotu{background:#2a1111;border:1px solid #7f1d1d}
+.karar .baslik{font-size:18px;font-weight:700;margin-bottom:6px}
+.anahtar{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--cizgi)}
+.anahtar .ara div:last-child{font-size:12px;color:var(--soluk)}
+.sw{position:relative;width:46px;height:26px;flex:none}
+.sw input{display:none}
+.sw span{position:absolute;inset:0;background:var(--kart2);border:1px solid var(--cizgi);border-radius:20px;transition:.2s}
+.sw span:after{content:"";position:absolute;width:20px;height:20px;left:2px;top:2px;background:#9CA3AF;border-radius:50%;transition:.2s}
+.sw input:checked+span{background:var(--yesilk);border-color:var(--yesil)}
+.sw input:checked+span:after{left:22px;background:var(--yesil)}
+nav{position:fixed;bottom:0;left:0;right:0;background:#0B110E;border-top:1px solid var(--cizgi);display:flex;padding:6px 4px calc(6px + env(safe-area-inset-bottom));z-index:6}
+nav button{flex:1;background:none;border:none;color:var(--soluk);font-family:inherit;font-size:11px;padding:4px 0;display:flex;flex-direction:column;align-items:center;gap:2px}
+nav button .i{font-size:19px;filter:grayscale(1);opacity:.7}
+nav button.secili{color:var(--yesil)}
+nav button.secili .i{filter:none;opacity:1}
+#ayarlar{position:fixed;inset:0;background:var(--zemin);z-index:10;overflow:auto;padding:16px;display:none}
+#ayarlar.goster{display:block}
+.not{font-size:11.5px;color:var(--soluk);text-align:center;margin:22px 8px 6px;line-height:1.5}
+.yukleniyor{opacity:.55;transition:opacity .2s}
+details summary{list-style:none;cursor:pointer}
+details summary::-webkit-details-marker{display:none}
+.katla{background:var(--kart);border:1px solid var(--cizgi);border-radius:12px;padding:12px 14px;color:var(--soluk);font-weight:600;font-size:13px;margin-bottom:10px}
+</style>
+</head>
+<body>
+<header>
+  <div class="ust">
+    <div class="logo">Analiz<b>lia</b></div>
+    <button class="ikonbtn" onclick="yenile()" aria-label="Yenile">⟳</button>
+    <button class="ikonbtn" onclick="ayarlarAc()" aria-label="Ayarlar">⚙︎</button>
+  </div>
+  <div class="gunnav" id="gunnav">
+    <button onclick="gunKaydir(-1)" aria-label="Önceki gün">‹</button>
+    <div><div class="gunad" id="gunad"></div><div class="guncel" id="guncel"></div></div>
+    <button id="ileri" onclick="gunKaydir(1)" aria-label="Sonraki gün">›</button>
+  </div>
+</header>
+
+<main id="icerik"></main>
+
+<nav id="nav">
+  <button data-s="bugun" onclick="sekmeAc('bugun')"><span class="i">📋</span>Tahminler</button>
+  <button data-s="kupon" onclick="sekmeAc('kupon')"><span class="i">🎟️</span>Kuponlar</button>
+  <button data-s="canli" onclick="sekmeAc('canli')"><span class="i">⚡</span>Canlı</button>
+  <button data-s="karne" onclick="sekmeAc('karne')"><span class="i">📊</span>Karne</button>
+  <button data-s="deger" onclick="sekmeAc('deger')"><span class="i">💰</span>Değer</button>
+</nav>
+
+<div id="ayarlar"></div>
+
+<script>
+const KAYNAK = "https://raw.githubusercontent.com/Karalia06/analizlia/main/kayitlar/";
+const TZ = "Europe/Istanbul";
+const A = window.Android || null;
+
+const durum = {
+  gun: bugunTR(), sekme: "bugun", veri: {}, ist: null, son: null, yukleniyor: false,
+  ayaklar: [{o: "", p: ""}], canliEsik: false, tutar: ""
+};
+
+// ---------- yardımcılar
+function bugunTR(d) {
+  return new Intl.DateTimeFormat("en-CA", {timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit"}).format(d || new Date());
+}
+function gunEkle(g, n) {
+  const d = new Date(g + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
+}
+function gunAdi(g) {
+  const b = bugunTR();
+  const ad = new Date(g + "T12:00:00Z").toLocaleDateString("tr-TR", {day: "numeric", month: "long", weekday: "long", timeZone: "UTC"});
+  if (g === b) return "Bugün · " + ad;
+  if (g === gunEkle(b, -1)) return "Dün · " + ad;
+  return ad;
+}
+function saat(iso) {
+  if (!iso) return "";
+  return new Date(iso).toLocaleTimeString("tr-TR", {hour: "2-digit", minute: "2-digit", timeZone: TZ});
+}
+const yz = p => (p == null || isNaN(p)) ? "–" : "%" + Math.round(p * 100);
+const sayi = (x, n = 2) => (x == null || isNaN(x)) ? "–" : Number(x).toFixed(n).replace(".", ",");
+const kac = n => n + "'" + ({2: "li", 3: "lü", 4: "lü", 5: "li", 6: "lı"}[n] || "li");
+function h(s) { return String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c])); }
+function cubuk(p, ince) { return `<div class="cubuk${ince ? " ince" : ""}"><i style="width:${Math.max(2, Math.min(100, (p || 0) * 100))}%"></i></div>`; }
+function rozetGuven(g) {
+  if (g === "GÜÇLÜ") return `<span class="rozet r-guclu">GÜÇLÜ</span>`;
+  if (g === "ORTA") return `<span class="rozet r-orta">ORTA</span>`;
+  return "";
+}
+function rozetSonuc(t, skor) {
+  const s = skor ? (Array.isArray(skor) ? skor.join("-") : skor) : "";
+  if (t === true) return `<span class="rozet r-tuttu">✓ TUTTU${s ? " · " + h(s) : ""}</span>`;
+  if (t === false) return `<span class="rozet r-yatti">✗ YATTI${s ? " · " + h(s) : ""}</span>`;
+  return `<span class="rozet r-bekle">BEKLİYOR</span>`;
+}
+
+async function al(ad) {
+  try {
+    const r = await fetch(KAYNAK + ad + "?t=" + Math.floor(Date.now() / 60000), {cache: "no-store"});
+    if (!r.ok) return null;
+    return await r.json();
+  } catch (e) { return undefined; }  // undefined = bağlantı hatası
+}
+
+// ---------- veri
+async function yenile(sessiz) {
+  if (durum.yukleniyor) return;
+  durum.yukleniyor = true;
+  if (!sessiz) document.getElementById("icerik").classList.add("yukleniyor");
+  const g = durum.gun;
+  const [gunluk, komut, canli, ist] = await Promise.all([
+    al(g + ".json"), al("komut_" + g + ".json"), al("canli_" + g + ".json"), al("istatistik.json")
+  ]);
+  durum.hata = [gunluk, komut, canli, ist].every(x => x === undefined);
+  if (!durum.hata) {
+    durum.veri[g] = {gunluk, komut, canli};
+    if (ist) durum.ist = ist;
+    durum.son = new Date();
+  }
+  durum.yukleniyor = false;
+  document.getElementById("icerik").classList.remove("yukleniyor");
+  ciz();
+}
+
+function gunKaydir(n) {
+  const yeni = gunEkle(durum.gun, n);
+  if (yeni > bugunTR()) return;
+  durum.gun = yeni;
+  ciz(); yenile();
+}
+
+function sekmeAc(s) {
+  durum.sekme = s || "bugun";
+  document.querySelectorAll("nav button").forEach(b => b.classList.toggle("secili", b.dataset.s === durum.sekme));
+  document.getElementById("gunnav").style.display = durum.sekme === "deger" ? "none" : "";
+  ciz();
+  window.scrollTo(0, 0);
+}
+
+function geri() {
+  if (document.getElementById("ayarlar").classList.contains("goster")) { ayarlarKapat(); return true; }
+  if (durum.sekme !== "bugun") { sekmeAc("bugun"); return true; }
+  return false;
+}
+
+// ---------- çizim
+function ciz() {
+  document.getElementById("gunad").textContent = gunAdi(durum.gun);
+  document.getElementById("ileri").disabled = durum.gun >= bugunTR();
+  document.getElementById("guncel").textContent = durum.hata ? "Bağlantı yok – internetini kontrol et" :
+    durum.son ? "Güncellendi " + durum.son.toLocaleTimeString("tr-TR", {hour: "2-digit", minute: "2-digit"}) : "Yükleniyor…";
+  const v = durum.veri[durum.gun];
+  const el = document.getElementById("icerik");
+  let html = "";
+  if (durum.sekme === "deger") html = cizDeger();
+  else if (!v) html = `<div class="bos">Yükleniyor…</div>`;
+  else if (durum.sekme === "bugun") html = cizBugun(v);
+  else if (durum.sekme === "kupon") html = cizKupon(v);
+  else if (durum.sekme === "canli") html = cizCanli(v);
+  else if (durum.sekme === "karne") html = cizKarne(v);
+  el.innerHTML = html + `<div class="not">🔞 18+ · Bilgilendirme amaçlıdır, kazanç garantisi yoktur.<br>Kaybetmeyi göze aldığın küçük miktarlarla oyna · YEDAM 115</div>`;
+  if (durum.sekme === "deger") degerHesapla();
+}
+
+function macKarti(m, i) {
+  const sonucVar = m.tuttu === true || m.tuttu === false;
+  const sec = (m.secenekler || []).map(s =>
+    `<div class="secenek"><span>${h(s.metin)}</span><span><b>${yz(s.p)}</b> · oran ≥ ${sayi(s.en_dusuk)}</span></div>`).join("");
+  return `<div class="kart" onclick="this.classList.toggle('acik')">
+    <div class="satir"><span class="kucuk ara">${h(m.lig || "")} · ${saat(m.baslama)}</span>${rozetGuven(m.guven)}${sonucVar ? " " + rozetSonuc(m.tuttu, m.skor) : ""}</div>
+    <div class="takim">${h(m.ev)} – ${h(m.dep)}</div>
+    <div class="secim"><span class="m">${h(m.secim_metin || m.secim)}</span><span class="yuzde">${yz(m.ihtimal)}</span></div>
+    ${cubuk(m.ihtimal)}
+    <div class="kucuk" style="margin-top:6px">Değerli oran ≥ <b style="color:var(--yazi)">${sayi(m.en_dusuk_oran)}</b>${m.piyasa_oran ? " · piyasa " + sayi(m.piyasa_oran) : ""} · dokun: diğer seçenekler</div>
+    <div class="detay">${sec || '<div class="kucuk">Başka seçenek yok.</div>'}
+      <div style="margin-top:10px"><button class="btn ikincil" onclick="event.stopPropagation();degereGonder(${m.ihtimal})">💰 İddaa oranıyla değer hesapla</button></div>
+    </div>
+  </div>`;
+}
+
+function sayac(liste) {
+  const t = liste.filter(x => x === true).length, y = liste.filter(x => x === false).length;
+  return {t, y, b: liste.length - t - y};
+}
+
+function cizBugun(v) {
+  const g = v.gunluk, k = v.komut;
+  if (!g && !(k && k.tum && k.tum.length)) {
+    return `<div class="bos">📭 Bu gün için tahmin yok.<br><span class="kucuk">Bot her sabah 09:30 civarında günün seçimlerini hazırlar.</span></div>`;
+  }
+  let html = "";
+  if (g) {
+    const tum = g.tum || [];
+    const harita = Object.fromEntries(tum.map(m => [m.id, m]));
+    const secilen = (g.secilen || []).map(id => harita[id]).filter(Boolean);
+    const s = sayac(secilen.map(m => m.tuttu));
+    html += `<div class="ozet">
+      <div><b>${secilen.length}</b><span>seçim</span></div>
+      <div><b style="color:var(--yesil)">${s.t}</b><span>tuttu</span></div>
+      <div><b style="color:var(--kirmizi)">${s.y}</b><span>yattı</span></div>
+      <div><b>${s.b}</b><span>bekliyor</span></div></div>`;
+    html += `<h2>Günün seçimleri</h2>`;
+    html += secilen.length ? secilen.map(macKarti).join("") : `<div class="kart kucuk">Bugün eşiği geçen seçim çıkmadı.</div>`;
+    const diger = tum.filter(m => !(g.secilen || []).includes(m.id));
+    if (diger.length) {
+      html += `<details><summary class="katla">▸ Analiz edilen diğer ${diger.length} maç</summary>${diger.map(macKarti).join("")}</details>`;
+    }
+  }
+  if (k && k.tum && k.tum.length) {
+    const adlar = {basketbol: "🏀 Basketbol", hokey: "🏒 Buz hokeyi", tenis: "🎾 Tenis", futbol: "⚽ Futbol"};
+    const gruplar = {};
+    k.tum.forEach(m => (gruplar[m.spor || "diger"] = gruplar[m.spor || "diger"] || []).push(m));
+    for (const [sp, liste] of Object.entries(gruplar)) {
+      html += `<h2>${adlar[sp] || sp} (komutla istenen)</h2>` + liste.map(macKarti).join("");
+    }
+  }
+  return html;
+}
+
+function kuponKutusu(ad, guven, ayaklar, alt, sonuc) {
+  return `<div class="kupon">
+    <div class="bas">
+      <div class="guven"><span class="ad">${ad}</span>${sonuc || ""}<span class="y">${yz(guven)}</span></div>
+      <div class="kucuk">Kupon güveni</div>
+      <div class="gcubuk"><i style="width:${Math.max(2, (guven || 0) * 100)}%"></i></div>
+    </div>
+    ${ayaklar.map(a => `<div class="ayak">
+      <div class="ust2"><span class="t">${h(a.baslik)}</span>${a.sonuc !== undefined ? rozetSonuc(a.sonuc) : ""}<span class="y">${yz(a.p)}</span></div>
+      <div class="m">${h(a.metin)}${a.ek ? ` <span class="kucuk">· ${h(a.ek)}</span>` : ""}</div>
+      ${cubuk(a.p, true)}
+    </div>`).join("")}
+    <div class="alt">${alt}</div>
+  </div>`;
+}
+
+function kuponSonucu(ayaklar) {
+  const s = ayaklar.map(a => a.sonuc);
+  if (s.some(x => x === false)) return rozetSonuc(false) + " ";
+  if (s.length && s.every(x => x === true)) return rozetSonuc(true) + " ";
+  return "";
+}
+
+function cizKupon(v) {
+  let html = "";
+  const g = v.gunluk;
+  const harita = Object.fromEntries(((g && g.tum) || []).map(m => [m.id, m]));
+  const sabah = (g && g.kuponlar) || [];
+  if (sabah.length) {
+    html += `<h2>Sabah kombineleri</h2>`;
+    sabah.forEach(k => {
+      const ayaklar = (k.idler || []).map(id => harita[id]).filter(Boolean).map(m => ({
+        baslik: `${m.ev} – ${m.dep}`, metin: m.secim_metin || m.secim, p: m.ihtimal,
+        ek: saat(m.baslama), sonuc: m.tuttu === true || m.tuttu === false ? m.tuttu : null
+      }));
+      html += kuponKutusu(kac(k.boyut || ayaklar.length) + " Kombine", k.ihtimal, ayaklar,
+        `Değerli olması için toplam oran ≥ <b style="color:var(--yazi)">${sayi(k.asgari_oran)}</b>`, kuponSonucu(ayaklar));
+    });
+  }
+  const sistem = (g && g.sistem_kuponlari) || [];
+  if (sistem.length) {
+    html += `<h2>Sistem kuponları</h2>`;
+    sistem.forEach(k => {
+      const ayaklar = (k.bacaklar || []).map(b => {
+        const m = harita[b.id] || {};
+        return {baslik: `${b.ev} – ${b.dep}`, metin: b.metin, p: b.p, ek: "oran ≈ " + sayi(b.oran)};
+      });
+      html += kuponKutusu(h(k.ad), k.p_kazanc, ayaklar,
+        `${k.kolon} kolon · kazanç ${sayi(k.min_kat)}x – ${sayi(k.max_kat)}x`);
+    });
+  }
+  const c = v.canli;
+  const ck = (c && c.canli_kuponlar) || [];
+  if (ck.length) {
+    const th = Object.fromEntries(((c && c.tahminler) || []).map(t => [t.anahtar, t]));
+    html += `<h2>Canlı kombineler</h2>`;
+    ck.slice().reverse().forEach(k => {
+      const ayaklar = (k.bacaklar || []).map(a => th[a]).filter(Boolean).map(t => ({
+        baslik: `${t.ev} – ${t.dep}`, metin: t.metin, p: t.ihtimal, ek: `${t.dakika}' ${t.skor}`,
+        sonuc: t.sonuc === true || t.sonuc === false ? t.sonuc : null
+      }));
+      html += kuponKutusu(kac(k.boyut || ayaklar.length) + " Canlı Kombine", k.ihtimal, ayaklar,
+        `${saat(k.zaman)} · değerli toplam oran ≥ <b style="color:var(--yazi)">${sayi(k.asgari_oran)}</b>`, kuponSonucu(ayaklar));
+    });
+  }
+  if (!html) html = `<div class="bos">🎟️ Bu gün için kupon yok.<br><span class="kucuk">Kombineler sabah seçimlerinden ve canlı tahminlerden kurulur.</span></div>`;
+  else html += `<div class="kucuk" style="padding:0 4px">📉 iddaa marjı her maçta katlanır: uzun vadede 2'li ≈ %77, 3'lü ≈ %68, 4'lü ≈ %60, 5'li ≈ %53 geri döner.</div>`;
+  return html;
+}
+
+function cizCanli(v) {
+  const c = v.canli;
+  const t = ((c && c.tahminler) || []).slice().sort((a, b) => (b.zaman || "").localeCompare(a.zaman || ""));
+  if (!t.length) return `<div class="bos">⚡ Bu gün henüz canlı tahmin yok.<br><span class="kucuk">Bot maçları takip ediyor; uygun an gelince tahmin düşer ve sana bildirim gelir.</span></div>`;
+  const s = sayac(t.map(x => x.sonuc));
+  const biten = s.t + s.y;
+  let html = `<div class="ozet">
+    <div><b>${t.length}</b><span>tahmin</span></div>
+    <div><b style="color:var(--yesil)">${s.t}</b><span>tuttu</span></div>
+    <div><b style="color:var(--kirmizi)">${s.y}</b><span>yattı</span></div>
+    <div><b>${biten ? "%" + Math.round(s.t / biten * 100) : "–"}</b><span>isabet</span></div></div>`;
+  const simge = {gol: "⚽", kart: "🟨", korner: "🚩"};
+  html += `<h2>Canlı tahminler</h2>`;
+  html += t.map(x => `<div class="kart">
+    <div class="satir"><span class="kucuk ara">${simge[x.kategori] || "⚡"} ${saat(x.zaman)} · ${x.dakika}' · ${h(x.skor)} iken</span>${rozetSonuc(x.sonuc === true || x.sonuc === false ? x.sonuc : null, x.sonuc != null ? x.bitis_skor : null)}</div>
+    <div class="takim">${h(x.ev)} – ${h(x.dep)}</div>
+    <div class="secim"><span class="m">${h(x.metin)}</span><span class="yuzde">${yz(x.ihtimal)}</span></div>
+    ${cubuk(x.ihtimal)}
+  </div>`).join("");
+  return html;
+}
+
+function cizKarne(v) {
+  let html = "";
+  const ist = durum.ist && durum.ist.gunler;
+  if (ist) {
+    const gunler = Object.keys(ist).sort().reverse();
+    const top = {"GÜÇLÜ": [0, 0], "ORTA": [0, 0]};
+    gunler.forEach(g => ["GÜÇLÜ", "ORTA"].forEach(k => { if (ist[g][k]) { top[k][0] += ist[g][k][0]; top[k][1] += ist[g][k][1]; } }));
+    const hepsi = [top["GÜÇLÜ"][0] + top["ORTA"][0], top["GÜÇLÜ"][1] + top["ORTA"][1]];
+    const kutu = (ad, x) => `<div class="kart"><div class="satir"><span class="ara" style="font-weight:600">${ad}</span><span class="yuzde">${x[1] ? "%" + Math.round(x[0] / x[1] * 100) : "–"}</span></div>
+      <div class="kucuk">${x[0]} / ${x[1]} tuttu</div>${cubuk(x[1] ? x[0] / x[1] : 0)}</div>`;
+    html += `<h2>Sabah seçimleri – toplam (${gunler.length} gün)</h2>` + kutu("Hepsi", hepsi) + kutu("GÜÇLÜ", top["GÜÇLÜ"]) + kutu("ORTA", top["ORTA"]);
+    html += `<h2>Gün gün</h2><div class="kart" style="padding:4px 10px"><table>
+      <tr><th>Gün</th><th>GÜÇLÜ</th><th>ORTA</th><th>Toplam</th></tr>
+      ${gunler.map(g => {
+        const a = ist[g]["GÜÇLÜ"] || [0, 0], b = ist[g]["ORTA"] || [0, 0];
+        const tt = a[0] + b[0], tp = a[1] + b[1];
+        const gun = new Date(g + "T12:00:00Z").toLocaleDateString("tr-TR", {day: "numeric", month: "short", timeZone: "UTC"});
+        return `<tr><td>${gun}</td><td>${a[0]}/${a[1]}</td><td>${b[0]}/${b[1]}</td><td><b>${tp ? "%" + Math.round(tt / tp * 100) : "–"}</b></td></tr>`;
+      }).join("")}</table></div>`;
+    html += `<div class="kucuk" style="padding:0 4px">Karne her sabah bir önceki günün sonuçlarıyla güncellenir. 100 bahisten az örnek gürültüdür; isabet tek başına kâr demek değildir.</div>`;
+  }
+  const c = v.canli;
+  if (c && c.tahminler && c.tahminler.length) {
+    const kat = {};
+    c.tahminler.forEach(x => { const k = x.kategori || "diğer"; (kat[k] = kat[k] || []).push(x.sonuc); });
+    html += `<h2>Canlı – ${gunAdi(durum.gun).split(" · ")[0]}</h2><div class="kart" style="padding:4px 10px"><table>
+      <tr><th>Tür</th><th>Tuttu</th><th>Yattı</th><th>Bekliyor</th><th>İsabet</th></tr>
+      ${Object.entries(kat).map(([k, l]) => { const s = sayac(l); const b = s.t + s.y;
+        return `<tr><td>${h(k)}</td><td>${s.t}</td><td>${s.y}</td><td>${s.b}</td><td><b>${b ? "%" + Math.round(s.t / b * 100) : "–"}</b></td></tr>`; }).join("")}
+    </table></div>`;
+  }
+  return html || `<div class="bos">📊 Karne verisi henüz yok.</div>`;
+}
+
+// ---------- değer hesaplayıcı (botun /ev komutuyla aynı hesap)
+function degereGonder(p) {
+  durum.ayaklar = [{o: "", p: String(Math.round(p * 100))}];
+  sekmeAc("deger");
+  setTimeout(() => { const i = document.querySelector('input[data-a="0"][data-k="o"]'); if (i) i.focus(); }, 50);
+}
+function cizDeger() {
+  return `<h2>💰 Değer hesapla (/ev)</h2>
+  <div class="kart">
+    <div class="kucuk" style="margin-bottom:10px">iddaa oranını ve botun yüzdesini gir. Birden fazla satır = kombine.</div>
+    ${durum.ayaklar.map((a, i) => `<div class="girdi"><span class="no">${i + 1})</span>
+      <input inputmode="decimal" placeholder="Oran (1,85)" value="${h(a.o)}" data-a="${i}" data-k="o" oninput="ayakYaz(this)">
+      <input inputmode="decimal" placeholder="Bot % (62)" value="${h(a.p)}" data-a="${i}" data-k="p" oninput="ayakYaz(this)">
+      ${durum.ayaklar.length > 1 ? `<button class="sil" onclick="ayakSil(${i})">✕</button>` : ""}</div>`).join("")}
+    <div class="girdi"><span class="no">₺</span><input inputmode="decimal" placeholder="Tutar (isteğe bağlı, vergi için)" value="${h(durum.tutar)}" oninput="durum.tutar=this.value;degerHesapla()"></div>
+    <div class="satir" style="margin-top:4px">
+      <button class="btn ikincil" onclick="durum.ayaklar.push({o:'',p:''});ciz()">+ Maç ekle</button>
+      <span class="ara"></span>
+      <span class="kucuk">Canlı bahis</span>
+      <label class="sw"><input type="checkbox" ${durum.canliEsik ? "checked" : ""} onchange="durum.canliEsik=this.checked;degerHesapla()"><span></span></label>
+    </div>
+  </div>
+  <div id="karar"></div>`;
+}
+function ayakYaz(el) { durum.ayaklar[+el.dataset.a][el.dataset.k] = el.value; degerHesapla(); }
+function ayakSil(i) { durum.ayaklar.splice(i, 1); ciz(); }
+const sayiOku = s => parseFloat(String(s).replace("%", "").replace(",", "."));
+function degerHesapla() {
+  const kutu = document.getElementById("karar");
+  if (!kutu) return;
+  const ay = [];
+  for (const a of durum.ayaklar) {
+    const o = sayiOku(a.o); let p = sayiOku(a.p);
+    if (isNaN(o) && isNaN(p)) continue;
+    if (isNaN(o) || isNaN(p) || o <= 1) { kutu.innerHTML = ""; return; }
+    if (p > 1) p = p / 100;
+    if (!(p > 0 && p < 1)) { kutu.innerHTML = ""; return; }
+    ay.push([o, p]);
+  }
+  if (!ay.length) { kutu.innerHTML = ""; return; }
+  const VERGI_ESIK = 66935, VERGI = 0.20;
+  const esik = durum.canliEsik ? 0.05 : 0.03;
+  const O = ay.reduce((x, a) => x * a[0], 1), P = ay.reduce((x, a) => x * a[1], 1);
+  const tutar = sayiOku(durum.tutar);
+  let etkin = O;
+  if (tutar > 0) { const od = tutar * O; etkin = (od - Math.max(0, od - VERGI_ESIK) * VERGI) / tutar; }
+  const e = P * etkin - 1;
+  const b = etkin - 1, kelly = b > 0 ? Math.max(0, Math.min(0.02, ((b * P - (1 - P)) / b) * 0.25)) : 0;
+  const isaretli = x => (x >= 0 ? "+" : "") + (x * 100).toFixed(1).replace(".", ",") + "%";
+  const sinif = e >= esik ? "k-iyi" : e > 0 ? "k-sinir" : "k-kotu";
+  const baslik = e >= esik ? "✅ DEĞERLİ" : e > 0 ? "🟡 SINIRDA" : "❌ DEĞERSİZ";
+  let s = `<div class="karar ${sinif}"><div class="baslik">${baslik}</div>`;
+  s += `<div class="kucuk">${durum.canliEsik ? "Canlı" : "Maç öncesi"} eşiği ${isaretli(esik)}</div>`;
+  if (ay.length > 1) {
+    s += `<div style="margin:8px 0">` + ay.map(([o, p], i) => `${i + 1}) oran ${sayi(o)} · %${Math.round(p * 100)} · adil ${sayi(1 / p)} · EV <b>${isaretli(p * o - 1)}</b>`).join("<br>") + `</div>`;
+  }
+  s += `Toplam oran <b>${sayi(O)}</b> · tutma ihtimali <b>%${(P * 100).toFixed(1).replace(".", ",")}</b><br>`;
+  s += `Adil oran <b>${sayi(1 / P)}</b> · beklenen değer <b>${isaretli(e)}</b><br>`;
+  s += `100 TL başına uzun vadede <b>${(e * 100 >= 0 ? "+" : "") + Math.round(e * 100)} TL</b><br>`;
+  const dolgu = ay.map(([o, p], i) => p * o - 1 < 0 ? i + 1 : 0).filter(Boolean);
+  if (ay.length > 1 && dolgu.length) s += `<div style="margin-top:6px">⚠️ ${dolgu.join(", ")}. maç negatif EV'li “dolgu”: kombinenin değerini yok eder, çıkar.</div>`;
+  if (tutar > 0 && tutar * O > VERGI_ESIK) {
+    const fmt = x => Math.round(x).toLocaleString("tr-TR");
+    s += `<div style="margin-top:6px">🧾 ${fmt(tutar)} TL ile ödeme ${fmt(tutar * O)} TL; ${fmt(VERGI_ESIK)} TL üstüne %20 vergi → net ≈ ${fmt(etkin * tutar)} TL</div>`;
+  }
+  s += `<div style="margin-top:8px">` + (e >= esik && kelly > 0
+    ? `Miktar: model henüz kanıtlanmadı → <b>sabit, kasanın %0,5-1'i</b> (çeyrek Kelly %${(kelly * 100).toFixed(1).replace(".", ",")}, tavan %2)`
+    : `Miktar: <b>oynama</b> (eşiği geçen avantaj yok)`) + `</div>`;
+  s += `<div class="kucuk" style="margin-top:8px">Değerli = iddaa oranı adil oranın üstünde. Takım değil fiyat seçilir.</div></div>`;
+  kutu.innerHTML = s;
+}
+
+// ---------- ayarlar
+const AYARLAR = [
+  ["bildirim", "Bildirimler", "Kapalıysa uygulama arka planda hiç kontrol etmez"],
+  ["b_sabah", "Günün tahminleri hazır", "Sabah seçimleri gelince"],
+  ["b_canli", "Canlı tahmin ve canlı kombine", "Maç içinde yeni tahmin düşünce"],
+  ["b_sonuc", "Sonuçlar", "Tahmin tuttu / yattı"],
+];
+function ayarlarAc() {
+  const k = document.getElementById("ayarlar");
+  const izin = A ? A.bildirimIzniVar() : true;
+  k.innerHTML = `<div class="ust"><div class="logo">Ayarlar</div><button class="ikonbtn" onclick="ayarlarKapat()">✕</button></div>
+    ${!izin ? `<div class="kart" style="margin-top:14px;border-color:var(--sari)">Bildirim izni kapalı. <button class="btn" style="margin-top:8px" onclick="A.bildirimIzniIste();setTimeout(ayarlarAc,1500)">İzin ver</button></div>` : ""}
+    <h2>Bildirimler</h2>
+    <div class="kart" style="padding:2px 14px">${AYARLAR.map(([ad, b, a]) => `<div class="anahtar"><div class="ara"><div>${b}</div><div>${a}</div></div>
+      <label class="sw"><input type="checkbox" ${A && A.ayarAl(ad) ? "checked" : ""} onchange="A && A.ayarYaz('${ad}', this.checked)"><span></span></label></div>`).join("")}</div>
+    <div class="kucuk" style="padding:0 4px;line-height:1.5">Uygulama yaklaşık 15 dakikada bir kontrol eder. Telefon pil tasarrufundayken Android bu süreyi uzatabilir; gecikme olursa Ayarlar › Uygulamalar › Analizlia › Pil › <b>Kısıtlama yok</b> seç.</div>
+    <div class="satir" style="margin-top:12px;gap:10px">
+      <button class="btn ikincil" onclick="A && A.denemeBildirimi()">Deneme bildirimi</button>
+      <button class="btn ikincil" onclick="A && A.simdiKontrol()">Şimdi kontrol et</button>
+    </div>
+    <h2>Bot</h2>
+    <div class="kart"><div style="margin-bottom:10px">Komutlar (/basketbol, /tenis, /ev …) Telegram'dan çalışmaya devam eder.</div>
+      <button class="btn" onclick="A ? A.ac('https://t.me/AnalizliaBot') : location.href='https://t.me/AnalizliaBot'">Telegram'da @AnalizliaBot'u aç</button></div>
+    <div class="not">Analizlia ${A ? "v" + A.surum() : ""} · Veriler botun GitHub kayıtlarından okunur.<br>🔞 18+ · Bilgilendirme amaçlıdır · YEDAM 115</div>`;
+  k.classList.add("goster");
+}
+function ayarlarKapat() { document.getElementById("ayarlar").classList.remove("goster"); }
+
+// ---------- başlangıç
+sekmeAc((location.hash || "#bugun").slice(1) || "bugun");
+yenile();
+setInterval(() => { if (!document.hidden && durum.gun === bugunTR() && durum.sekme !== "deger") yenile(true); }, 60000);
+</script>
+</body>
+</html>

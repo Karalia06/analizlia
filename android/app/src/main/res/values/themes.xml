@@ -1,0 +1,9 @@
+<resources>
+    <style name="Tema" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/zemin</item>
+        <item name="android:statusBarColor">@color/zemin</item>
+        <item name="android:navigationBarColor">@color/zemin</item>
+        <item name="colorPrimary">@color/yesil</item>
+        <item name="colorAccent">@color/yesil</item>
+    </style>
+</resources>
