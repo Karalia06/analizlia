@@ -21,6 +21,7 @@ import kupon
 import canli_model
 import baglam
 import sonuc
+import sohbet
 import telegram
 
 TR = ZoneInfo("Europe/Istanbul")
@@ -444,7 +445,15 @@ def kontrol(durum, dun_durum=None):
             if bg.engel:
                 continue
             lh_k, la_k = canli_model.ayarla(m["lh"] * r, m["la"] * r, m["lh"], m["la"], dk, bg.ist)
-            tum_c = canli_model.adaylar(lh_k * bg.lh, la_k * bg.la, ev, dep, m["ev"], m["dep"], dk,
+            sx, sx_metin = 1.0, ""
+            if DINLEYICI is not None:  # Chatango sohbeti: en fazla ±%5 ek sinyal
+                try:
+                    sx, sx_metin = DINLEYICI.sinyal(m["ev"], m["dep"])
+                except Exception as e:
+                    print("sohbet sinyal hatası:", e, file=sys.stderr)
+            if sx_metin:
+                bg.gerekce.append(sx_metin)
+            tum_c = canli_model.adaylar(lh_k * bg.lh * sx, la_k * bg.la * sx, ev, dep, m["ev"], m["dep"], dk,
                                         ad == "STATUS_FIRST_HALF", m.get("lig_kodu"), ist,
                                         SURPRIZ_ALT, OTO_UST, kart_c=bg.kart, korner_c=bg.korner)
             tum_c = baglam.uygula(tum_c, bg)
@@ -461,7 +470,7 @@ def kontrol(durum, dun_durum=None):
                 "anahtar": anahtar, "mac_id": m["id"], "ev": m["ev"], "dep": m["dep"],
                 "dakika": dk, "skor": f"{ev}-{dep}", "metin": metin, "ihtimal": round(p, 3),
                 "kural": list(kural), "sonuc": None, "zaman": simd.isoformat(),
-                "kategori": kategori})
+                "kategori": kategori, "sohbet_carpan": round(sx, 3)})
             mac_bilgi = {k_: m[k_] for k_ in ("id", "ev", "dep", "lig", "lig_kodu", "baslama") if k_ in m}
             sistem_ = bant_sec(tum_c, SISTEM_ALT, SISTEM_UST, SISTEM_HEDEF)
             surpriz_ = bant_sec(tum_c, SURPRIZ_ALT, SURPRIZ_UST, SURPRIZ_HEDEF)
@@ -603,6 +612,8 @@ YARDIM = ("🤖 <b>Analizlia komutları</b>\n"
           "/tenis – aktif ATP/WTA turnuvalarının tahminleri\n"
           "/canlitahmin – şu an oynanan maçlardan en güvenilir canlı tahminler\n"
           "/canli – şu an takip edilen maçlar ve açık canlı tahminler\n"
+          "/sohbet – Chatango sohbetinin özeti, en çok konuşulan maçlar, son mesajlar "
+          "(/sohbet kapat · /sohbet ac: uyarılar)\n"
           "/ev 1.85 62 – iddaa oranı + bot yüzdesi → değerli mi? (kombine: /ev 1.50 70 1.60 65)\n"
           "/rapor – son 30 günün performansı (isabet, kalibrasyon, Brier)\n"
           "/limit 500 – günlük tutar limiti koy · /oynadim 100 – oynadığını kaydet\n"
@@ -1147,6 +1158,16 @@ def komut(metin, durum):
         canli_basketbol_komutu(durum)
     elif k in ("/canlitahmin", "/canli_tahmin", "/ct"):
         canli_tahmin_komutu(durum)
+    elif k == "/sohbet":
+        arg = (metin.split()[1:] or [""])[0].lower()
+        if arg in ("kapat", "kapa", "sus"):
+            a = sohbet.ayar_oku(); a["uyari"] = False; sohbet.ayar_yaz(a)
+            telegram.mesaj("🔕 Sohbet uyarıları kapatıldı. Açmak için /sohbet ac")
+        elif arg in ("ac", "aç"):
+            a = sohbet.ayar_oku(); a["uyari"] = True; sohbet.ayar_yaz(a)
+            telegram.mesaj("🔔 Sohbet uyarıları açık.")
+        else:
+            telegram.mesaj(sohbet.ozet(DINLEYICI, sohbet_maclari(taze=True)))
     elif k == "/canli":
         simd = simdi()
         satir = []
@@ -1176,11 +1197,115 @@ def komut(metin, durum):
         telegram.mesaj("Bu komutu tanımıyorum. /yardim yazarak komutları görebilirsin.")
 
 
+# ---------------------------------------------------------------- Chatango sohbeti
+DINLEYICI = None
+_sohbet = {"maclar": [], "maclar_t": 0, "kontrol_t": 0, "bulma_t": 0}
+
+
+def sohbet_maclari(taze=False):
+    """Şu an oynanan maçlar: takipteki maçlar + ESPN'de bizim liglerde oynananlar (10 dk önbellek)."""
+    if not taze and time.time() - _sohbet["maclar_t"] < 600:
+        return _sohbet["maclar"]
+    simd = simdi()
+    out, gorulen = [], set()
+    for m in takip_edilecek_maclar():
+        if m.get("spor", "futbol") != "futbol":
+            continue
+        bas = zaman(m["baslama"])
+        if bas - timedelta(minutes=10) <= simd <= bas + timedelta(hours=2, minutes=30):
+            out.append({"id": m["id"], "ev": m["ev"], "dep": m["dep"], "lig": m.get("lig", ""),
+                        "analizli": "lh" in m})
+            gorulen.add((m["ev"], m["dep"]))
+    try:
+        for c in oynanan_maclar():
+            if any(min(sonuc.benzerlik(e, c["ev_ad"]), sonuc.benzerlik(d_, c["dep_ad"])) >= 0.55
+                   for e, d_ in gorulen):
+                continue
+            out.append({"id": c["olay"].get("id", c["ev_ad"]), "ev": c["ev_ad"], "dep": c["dep_ad"],
+                        "lig": c["lig_kodu"], "dk": c["dk"], "skor": f"{c['ev']}-{c['dep']}",
+                        "analizli": False})
+    except Exception as e:
+        print("sohbet maç listesi hatası:", e, file=sys.stderr)
+    _sohbet["maclar"], _sohbet["maclar_t"] = out, time.time()
+    return out
+
+
+def sohbet_kontrol(durum):
+    """20 sn'de bir: sohbette olay patlaması ve çok konuşulan maç var mı?"""
+    d = DINLEYICI
+    if d is None or time.time() - _sohbet["kontrol_t"] < 20:
+        return
+    _sohbet["kontrol_t"] = time.time()
+    ayar = sohbet.ayar_oku()
+    if d.bagli and not ayar.get("ilk_baglanti_bildirildi"):
+        ayar["ilk_baglanti_bildirildi"] = True
+        sohbet.ayar_yaz(ayar)
+        telegram.mesaj(f"💬 Sohbet bağlantısı kuruldu: <b>{d.oda}</b>.chatango.com\n"
+                       f"Mesajlar canlı okunuyor. Özet için /sohbet")
+    if not d.bagli or not ayar.get("uyari", True):
+        return
+    gun = datetime.now(TR).date().isoformat()
+    olaylar = d.olaylar()
+    if olaylar or time.time() - _sohbet["bulma_t"] > 300:
+        maclar = sohbet_maclari()
+    else:
+        maclar = []
+    # 1) olay yakalama
+    for tur, ilgili, kisi in olaylar:
+        # hangi maç? önce olay mesajlarında geçen, yoksa son 3 dk'da en çok konuşulan
+        aday = None
+        for m in maclar:
+            if d.mac_mesajlari(m["ev"], m["dep"], sohbet.OLAY_PENCERE):
+                a_ev, a_dep = sohbet.takim_anahtarlari(m["ev"]), sohbet.takim_anahtarlari(m["dep"])
+                if any(any(sohbet._gecer_mi(k, sohbet.kelimeler(x["metin"])) for k in a_ev | a_dep)
+                       for x in ilgili):
+                    aday = m
+                    break
+        if aday is None:
+            sirali = d.en_cok_konusulan(maclar, 180)
+            aday = sirali[0][0] if sirali else None
+        anahtar = f"{tur}:{aday['id'] if aday else 'genel'}"
+        if not d.uyari_hakki(anahtar, gun):
+            continue
+        simge = {"gol": "⚽", "penaltı": "🎯", "kırmızı": "🟥"}.get(tur, "❗")
+        mac_satir = (f"Muhtemel maç: <b>{aday['ev']} – {aday['dep']}</b>" if aday
+                     else "Hangi maç olduğu sohbetten anlaşılmadı")
+        ornek = " | ".join(x["metin"][:40] for x in ilgili[-3:])
+        butonlar = [("📊 Canlı durum", f"d:{aday['id']}")] if aday and aday.get("analizli") else None
+        telegram.mesaj(f"{simge} <b>SOHBETTE {tur.upper()} SESİ</b> · son 1,5 dk {kisi} kişi\n"
+                       f"{mac_satir}\n<i>“{sohbet.html.escape(ornek)}”</i>\n"
+                       f"<i>Doğrulanmadı: sohbet şaka/tezahürat da olabilir. ESPN'de görününce bot "
+                       f"hesabını kendisi günceller.</i>", butonlar=butonlar)
+    # 2) maç bulma (5 dk'da bir)
+    if time.time() - _sohbet["bulma_t"] > 300:
+        _sohbet["bulma_t"] = time.time()
+        for m, n, k in d.en_cok_konusulan(maclar)[:1]:
+            if n < sohbet.BULMA_EN_AZ_MESAJ or k < sohbet.BULMA_EN_AZ_KISI or d.mac_bildirildi_mi(m["id"]):
+                continue
+            if not d.uyari_hakki(f"bulma:{m['id']}", gun):
+                continue
+            _, yorum = d.sinyal(m["ev"], m["dep"])
+            ek = f" · {m['dk']}′ · {m['skor']}" if m.get("dk") is not None else ""
+            if m.get("analizli"):
+                alt = "Bu maç zaten canlı takipte; uygun dakikada tahmin gelecek."
+                butonlar = [("📊 Canlı durum", f"d:{m['id']}")]
+            else:
+                alt = "Sabah analizinde yoktu. Canlı oranlarla analiz için düğmeye bas."
+                butonlar = [("⚡ Canlı analiz yap (/canlitahmin)", "ct")]
+            telegram.mesaj(f"🔥 <b>SOHBETTE ÇOK KONUŞULAN MAÇ</b>{ek}\n<b>{m['ev']} – {m['dep']}</b>\n"
+                           f"Son 10 dk: {n} mesaj, {k} kişi\n"
+                           + (f"<i>{yorum}</i>\n" if yorum else "") + alt, butonlar=butonlar)
+
+
 def komutlari_dinle(sure, durum, ofset):
     """`sure` saniye boyunca Telegram mesajlarını bekle ve cevapla."""
     bitis = time.time() + sure
     while time.time() < bitis:
-        bekle = int(min(25, max(1, bitis - time.time())))
+        try:
+            sohbet_kontrol(durum)
+        except Exception as e:
+            print("sohbet kontrol hatası:", e, file=sys.stderr)
+        bekle = int(min(20, max(1, bitis - time.time())))
         try:
             r = requests.get(f"{telegram.URL}/getUpdates",
                              params={"offset": ofset, "timeout": bekle,
@@ -1189,7 +1314,7 @@ def komutlari_dinle(sure, durum, ofset):
             for u in r.json().get("result", []):
                 ofset = u["update_id"] + 1
                 if u.get("callback_query"):
-                    dugme_isle(u["callback_query"])
+                    dugme_isle(u["callback_query"], durum)
                     continue
                 msg = u.get("message") or {}
                 if str(msg.get("chat", {}).get("id")) != str(telegram.CHAT_ID):
@@ -1345,7 +1470,7 @@ def mac_durum_metni(mac_id):
     return "\n".join(satir)
 
 
-def dugme_isle(cq):
+def dugme_isle(cq, durum=None):
     veri = cq.get("data", "")
     mesaj_ = cq.get("message") or {}
     chat = mesaj_.get("chat", {}).get("id")
@@ -1363,6 +1488,9 @@ def dugme_isle(cq):
             else:
                 telegram.dugme_cevapla(cq["id"])
                 telegram.mesaj(metin, butonlar=dugme)
+        elif veri == "ct" and durum is not None:
+            telegram.dugme_cevapla(cq["id"], "Analiz başlıyor")
+            canli_tahmin_komutu(durum)
         else:
             telegram.dugme_cevapla(cq["id"])
     except Exception as e:
@@ -1512,6 +1640,13 @@ def main():
                                         text=True).stdout.strip() or None
     except Exception:
         pass
+    global DINLEYICI
+    try:
+        DINLEYICI = sohbet.Dinleyici()
+        DINLEYICI.baslat()
+    except Exception as e:
+        print("sohbet başlatılamadı:", e, file=sys.stderr)
+        DINLEYICI = None
     basla = time.time()
     ofset = None
     son_kod_kontrol = time.time()

@@ -98,3 +98,20 @@ Rehber 1 ve 2'nin derlenmiş/düzeltilmiş hali. Önceki kuralların tamamı ge�
 
 Yapılamayanlar: CLV takibi (iddaa oranı + Pinnacle kapanışı gerekir), cash-out değerlendirmesi, xG/npxG,
 Elo, hakem shrinkage (hakem verisi yok), kadro/dinlenme bayrakları.
+
+---
+
+# Chatango sohbeti (Aralık 2026, kullanıcı isteği)
+
+`sohbet.py`, canlı takip açıkken `justintvforumumuz.chatango.com` sohbetine anonim olarak bağlanır
+(sadece okur, yazmaz). Oda adı `SOHBET_ODASI` ortam değişkeniyle değiştirilebilir.
+
+| Özellik | Botta |
+|---|---|
+| Ek sinyal | Maç son 10 dk'da ≥5 mesaj / ≥3 kişiyle konuşuluyorsa atak ve durgun sözleri sayılır; kalan gol beklentisi en fazla ±%5 oynar, gerekçede "💬 sohbet" satırı çıkar. Tahmin kaydında `sohbet_carpan` tutulur (sonra karnede ölçülebilir). |
+| Olay yakalama | 90 sn içinde ≥3 kişi gol / penaltı / kırmızı yazarsa uyarı; aynı tür 4 dk tekrarlanmaz, günde en fazla 30 uyarı. |
+| Maç bulma | 5 dk'da bir: oynanan maçlardan sohbette en çok konuşulan (≥8 mesaj, ≥4 kişi) bildirilir; analizde yoksa "⚡ Canlı analiz" düğmesi `/canlitahmin` çalıştırır. Aynı maç saatte bir. |
+| /sohbet | Bağlantı durumu, son 15 dk mesaj/kişi, en çok konuşulan maçlar, son 10 mesaj. `/sohbet kapat` / `/sohbet ac` uyarıları susturur/açar. |
+
+Sınırlar: sohbet yayından 10-40 sn geride olur, çoğu mesaj tezahürat; takım adları kısaltma
+sözlüğüyle eşleştirilir (gs, fb, bjk, ts, barça, psg…), yanlış eşleşme olabilir. Ana veri yine ESPN.
