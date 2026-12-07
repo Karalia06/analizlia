@@ -322,6 +322,131 @@
    },
    "kategori": "kart",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "87f25622dfe85003e75251c017542c00#1",
+   "mac_id": "87f25622dfe85003e75251c017542c00",
+   "ev": "Alverca",
+   "dep": "Moreirense FC",
+   "dakika": 56,
+   "skor": "3-1",
+   "metin": "Korner 4,5 Üst (şu an 3)",
+   "ihtimal": 0.765,
+   "kural": [
+    "korner_ust",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T21:33:21.950797+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "87f25622dfe85003e75251c017542c00#s2133akart14",
+   "mac_id": "87f25622dfe85003e75251c017542c00",
+   "ev": "Alverca",
+   "dep": "Moreirense FC",
+   "dakika": 56,
+   "skor": "3-1",
+   "metin": "Kart 6,5 Alt (şu an 3)",
+   "ihtimal": 0.774,
+   "kural": [
+    "kart_alt",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T21:33:21.950797+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "87f25622dfe85003e75251c017542c00",
+    "ev": "Alverca",
+    "dep": "Moreirense FC",
+    "lig": "Portekiz Primeira Liga",
+    "lig_kodu": "soccer_portugal_primeira_liga",
+    "baslama": "2026-12-07T20:15:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "87f25622dfe85003e75251c017542c00#s2133akorner15",
+   "mac_id": "87f25622dfe85003e75251c017542c00",
+   "ev": "Alverca",
+   "dep": "Moreirense FC",
+   "dakika": 56,
+   "skor": "3-1",
+   "metin": "Korner 5,5 Üst (şu an 3)",
+   "ihtimal": 0.55,
+   "kural": [
+    "korner_ust",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T21:33:21.950797+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "87f25622dfe85003e75251c017542c00",
+    "ev": "Alverca",
+    "dep": "Moreirense FC",
+    "lig": "Portekiz Primeira Liga",
+    "lig_kodu": "soccer_portugal_primeira_liga",
+    "baslama": "2026-12-07T20:15:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "87f25622dfe85003e75251c017542c00#s2133akorner16",
+   "mac_id": "87f25622dfe85003e75251c017542c00",
+   "ev": "Alverca",
+   "dep": "Moreirense FC",
+   "dakika": 56,
+   "skor": "3-1",
+   "metin": "Korner 5,5 Alt (şu an 3)",
+   "ihtimal": 0.45,
+   "kural": [
+    "korner_alt",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T21:33:21.950797+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "87f25622dfe85003e75251c017542c00",
+    "ev": "Alverca",
+    "dep": "Moreirense FC",
+    "lig": "Portekiz Primeira Liga",
+    "lig_kodu": "soccer_portugal_primeira_liga",
+    "baslama": "2026-12-07T20:15:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "87f25622dfe85003e75251c017542c00#s2133akart17",
+   "mac_id": "87f25622dfe85003e75251c017542c00",
+   "ev": "Alverca",
+   "dep": "Moreirense FC",
+   "dakika": 56,
+   "skor": "3-1",
+   "metin": "Kart 6,5 Üst (şu an 3)",
+   "ihtimal": 0.226,
+   "kural": [
+    "kart_ust",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T21:33:21.950797+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "87f25622dfe85003e75251c017542c00",
+    "ev": "Alverca",
+    "dep": "Moreirense FC",
+    "lig": "Portekiz Primeira Liga",
+    "lig_kodu": "soccer_portugal_primeira_liga",
+    "baslama": "2026-12-07T20:15:00Z"
+   },
+   "kategori": "kart",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
