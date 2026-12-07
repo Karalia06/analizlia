@@ -1642,6 +1642,101 @@
     "baslama": "2026-12-07T17:30:00Z"
    },
    "kategori": "korner"
+  },
+  {
+   "anahtar": "b179b898dfd55412a2e75dfe42752adc#1",
+   "mac_id": "b179b898dfd55412a2e75dfe42752adc",
+   "ev": "Venezia",
+   "dep": "Sassuolo",
+   "dakika": 55,
+   "skor": "1-1",
+   "metin": "MS 2,5 Üst",
+   "ihtimal": 0.7,
+   "kural": [
+    "gol",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T18:47:19.462081+00:00",
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "b179b898dfd55412a2e75dfe42752adc#s1847akart65",
+   "mac_id": "b179b898dfd55412a2e75dfe42752adc",
+   "ev": "Venezia",
+   "dep": "Sassuolo",
+   "dakika": 55,
+   "skor": "1-1",
+   "metin": "Kart 7,5 Üst (şu an 5)",
+   "ihtimal": 0.529,
+   "kural": [
+    "kart_ust",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T18:47:19.462081+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "b179b898dfd55412a2e75dfe42752adc",
+    "ev": "Venezia",
+    "dep": "Sassuolo",
+    "lig": "İtalya Serie A",
+    "lig_kodu": "soccer_italy_serie_a",
+    "baslama": "2026-12-07T17:30:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "b179b898dfd55412a2e75dfe42752adc#s1847asonuc66",
+   "mac_id": "b179b898dfd55412a2e75dfe42752adc",
+   "ev": "Venezia",
+   "dep": "Sassuolo",
+   "dakika": 55,
+   "skor": "1-1",
+   "metin": "Beraberlik (MS X)",
+   "ihtimal": 0.392,
+   "kural": [
+    "ms_x",
+    null
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T18:47:19.462081+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "b179b898dfd55412a2e75dfe42752adc",
+    "ev": "Venezia",
+    "dep": "Sassuolo",
+    "lig": "İtalya Serie A",
+    "lig_kodu": "soccer_italy_serie_a",
+    "baslama": "2026-12-07T17:30:00Z"
+   },
+   "kategori": "sonuc"
+  },
+  {
+   "anahtar": "b179b898dfd55412a2e75dfe42752adc#s1847akorner67",
+   "mac_id": "b179b898dfd55412a2e75dfe42752adc",
+   "ev": "Venezia",
+   "dep": "Sassuolo",
+   "dakika": 55,
+   "skor": "1-1",
+   "metin": "Korner 10,5 Üst (şu an 5)",
+   "ihtimal": 0.216,
+   "kural": [
+    "korner_ust",
+    11
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T18:47:19.462081+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "b179b898dfd55412a2e75dfe42752adc",
+    "ev": "Venezia",
+    "dep": "Sassuolo",
+    "lig": "İtalya Serie A",
+    "lig_kodu": "soccer_italy_serie_a",
+    "baslama": "2026-12-07T17:30:00Z"
+   },
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": [
