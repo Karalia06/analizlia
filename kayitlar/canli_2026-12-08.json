@@ -1,0 +1,104 @@
+{
+ "tahminler": [
+  {
+   "anahtar": "e14f8c52d44db0f33abb0c108145fb09#1",
+   "mac_id": "e14f8c52d44db0f33abb0c108145fb09",
+   "ev": "Fiorentina",
+   "dep": "Cagliari",
+   "dakika": 56,
+   "skor": "2-1",
+   "metin": "Kart 1,5 Üst (şu an 1)",
+   "ihtimal": 0.667,
+   "kural": [
+    "kart_ust",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T21:05:43.183645+00:00",
+   "kategori": "kart",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "e14f8c52d44db0f33abb0c108145fb09#s2105agol1",
+   "mac_id": "e14f8c52d44db0f33abb0c108145fb09",
+   "ev": "Fiorentina",
+   "dep": "Cagliari",
+   "dakika": 56,
+   "skor": "2-1",
+   "metin": "MS 4,5 Alt",
+   "ihtimal": 0.579,
+   "kural": [
+    "alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T21:05:43.183645+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "e14f8c52d44db0f33abb0c108145fb09",
+    "ev": "Fiorentina",
+    "dep": "Cagliari",
+    "lig": "İtalya Serie A",
+    "lig_kodu": "soccer_italy_serie_a",
+    "baslama": "2026-12-07T19:45:00Z"
+   },
+   "kategori": "gol",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "e14f8c52d44db0f33abb0c108145fb09#s2105agol2",
+   "mac_id": "e14f8c52d44db0f33abb0c108145fb09",
+   "ev": "Fiorentina",
+   "dep": "Cagliari",
+   "dakika": 56,
+   "skor": "2-1",
+   "metin": "MS 4,5 Üst",
+   "ihtimal": 0.421,
+   "kural": [
+    "gol",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T21:05:43.183645+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "e14f8c52d44db0f33abb0c108145fb09",
+    "ev": "Fiorentina",
+    "dep": "Cagliari",
+    "lig": "İtalya Serie A",
+    "lig_kodu": "soccer_italy_serie_a",
+    "baslama": "2026-12-07T19:45:00Z"
+   },
+   "kategori": "gol",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "e14f8c52d44db0f33abb0c108145fb09#s2105agol3",
+   "mac_id": "e14f8c52d44db0f33abb0c108145fb09",
+   "ev": "Fiorentina",
+   "dep": "Cagliari",
+   "dakika": 56,
+   "skor": "2-1",
+   "metin": "MS 3,5 Alt",
+   "ihtimal": 0.237,
+   "kural": [
+    "alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T21:05:43.183645+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "e14f8c52d44db0f33abb0c108145fb09",
+    "ev": "Fiorentina",
+    "dep": "Cagliari",
+    "lig": "İtalya Serie A",
+    "lig_kodu": "soccer_italy_serie_a",
+    "baslama": "2026-12-07T19:45:00Z"
+   },
+   "kategori": "gol",
+   "tur": "surpriz"
+  }
+ ],
+ "bildirilen_sonuclar": []
+}
