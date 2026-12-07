@@ -358,12 +358,14 @@
  "bildirilen_sonuclar": [
   "c392b1fa1b32963c5daf3a415a0dfc2a",
   "24d5861f7f820bd4e070deaaa063fac9",
-  "028e5ee425462599c489905e1781f155"
+  "028e5ee425462599c489905e1781f155",
+  "882987ed4060bb57d0b0e2304d93d5fd"
  ],
  "mac_sonuc": {
   "c392b1fa1b32963c5daf3a415a0dfc2a": true,
   "24d5861f7f820bd4e070deaaa063fac9": false,
-  "028e5ee425462599c489905e1781f155": true
+  "028e5ee425462599c489905e1781f155": true,
+  "882987ed4060bb57d0b0e2304d93d5fd": false
  },
  "bildirilen_kuponlar": [
   "2026-12-06#2",
