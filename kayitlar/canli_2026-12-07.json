@@ -1426,6 +1426,101 @@
     "baslama": "2026-12-07T17:00:00Z"
    },
    "kategori": "korner"
+  },
+  {
+   "anahtar": "3462be3b074af1dfbf0e92b6ff4bb411#1",
+   "mac_id": "3462be3b074af1dfbf0e92b6ff4bb411",
+   "ev": "Panetolikos Agrinio",
+   "dep": "Atromitos Athens",
+   "dakika": 55,
+   "skor": "2-1",
+   "metin": "Kart 9,5 Alt (şu an 5)",
+   "ihtimal": 0.745,
+   "kural": [
+    "kart_alt",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T18:16:42.610567+00:00",
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "3462be3b074af1dfbf0e92b6ff4bb411#s1816akart56",
+   "mac_id": "3462be3b074af1dfbf0e92b6ff4bb411",
+   "ev": "Panetolikos Agrinio",
+   "dep": "Atromitos Athens",
+   "dakika": 55,
+   "skor": "2-1",
+   "metin": "Kart 8,5 Alt (şu an 5)",
+   "ihtimal": 0.59,
+   "kural": [
+    "kart_alt",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T18:16:42.610567+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "3462be3b074af1dfbf0e92b6ff4bb411",
+    "ev": "Panetolikos Agrinio",
+    "dep": "Atromitos Athens",
+    "lig": "Yunanistan Süper Lig",
+    "lig_kodu": "soccer_greece_super_league",
+    "baslama": "2026-12-07T17:00:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "3462be3b074af1dfbf0e92b6ff4bb411#s1816akart57",
+   "mac_id": "3462be3b074af1dfbf0e92b6ff4bb411",
+   "ev": "Panetolikos Agrinio",
+   "dep": "Atromitos Athens",
+   "dakika": 55,
+   "skor": "2-1",
+   "metin": "Kart 8,5 Üst (şu an 5)",
+   "ihtimal": 0.41,
+   "kural": [
+    "kart_ust",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T18:16:42.610567+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "3462be3b074af1dfbf0e92b6ff4bb411",
+    "ev": "Panetolikos Agrinio",
+    "dep": "Atromitos Athens",
+    "lig": "Yunanistan Süper Lig",
+    "lig_kodu": "soccer_greece_super_league",
+    "baslama": "2026-12-07T17:00:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "3462be3b074af1dfbf0e92b6ff4bb411#s1816akorner58",
+   "mac_id": "3462be3b074af1dfbf0e92b6ff4bb411",
+   "ev": "Panetolikos Agrinio",
+   "dep": "Atromitos Athens",
+   "dakika": 55,
+   "skor": "2-1",
+   "metin": "Korner 12,5 Üst (şu an 6)",
+   "ihtimal": 0.217,
+   "kural": [
+    "korner_ust",
+    13
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T18:16:42.610567+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "3462be3b074af1dfbf0e92b6ff4bb411",
+    "ev": "Panetolikos Agrinio",
+    "dep": "Atromitos Athens",
+    "lig": "Yunanistan Süper Lig",
+    "lig_kodu": "soccer_greece_super_league",
+    "baslama": "2026-12-07T17:00:00Z"
+   },
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": [
