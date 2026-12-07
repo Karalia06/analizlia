@@ -213,6 +213,8 @@ class Dinleyici:
         self._uyari_gun = ("", 0)
         self._bildirilen_mac = {}
         self._duz_dene = False
+        self.oturum = ""
+        self.deneme = 0
 
     # --- bağlantı
     def baslat(self):
@@ -249,8 +251,9 @@ class Dinleyici:
                              user_agent_header="Mozilla/5.0", open_timeout=15,
                              close_timeout=5, max_size=2 ** 22,
                              **({} if sifresiz else {"ssl": _eski_ssl()})) as ws:
-                    uid = str(random.randrange(10 ** 15, 10 ** 16))
-                    ws.send(f"bauth:{self.oda}:{uid}:::\x00")
+                    # Chatango sırası: önce sürüm ("v"), sunucu "v:..." deyince anonim giriş (bauth)
+                    ws.send("v\x00")
+                    self.deneme += 1
                     son_ping = time.time()
                     dogrulandi = False
                     while self._calis:
@@ -270,6 +273,10 @@ class Dinleyici:
                             if not satir:
                                 continue
                             komut = satir.split(":", 1)[0]
+                            if komut == "v" and not dogrulandi:
+                                ws.send(f"bauth:{self.oda}:{self.oturum}::\x00")
+                            elif komut == "ok" and len(satir.split(":")) > 2:
+                                self.oturum = satir.split(":")[2]   # oturum kimliği (sonraki bağlantılar)
                             if komut in ("ok", "inited") and not dogrulandi:
                                 dogrulandi = True
                                 self.bagli, self.sunucu, self.son_hata = True, host, ""
@@ -397,7 +404,8 @@ def ozet(d, maclar):
         return "💬 Sohbet dinleyicisi çalışmıyor."
     son15 = d.son(900)
     kisi = {m["kim"] for m in son15}
-    durum = "🟢 bağlı" if d.bagli else f"🔴 bağlı değil ({html.escape(d.son_hata or 'bağlanıyor')})"
+    durum = (f"🟢 bağlı ({d.sunucu})" if d.bagli else
+             f"🔴 bağlı değil · {d.sunucu} · {d.deneme}. deneme ({html.escape(d.son_hata or 'bağlanıyor')})")
     satir = [f"💬 <b>SOHBET</b> · {html.escape(d.oda)} · {durum}",
              f"Son 15 dk: <b>{len(son15)}</b> mesaj, <b>{len(kisi)}</b> kişi"]
     olay = {tur: sum(1 for m in son15 if rx.search(norm(m["metin"]))) for tur, rx in OLAY.items()}
