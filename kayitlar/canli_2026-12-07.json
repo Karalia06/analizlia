@@ -844,6 +844,127 @@
    "kategori": "kart",
    "bitis_skor": "4-3",
    "bildirildi": true
+  },
+  {
+   "anahtar": "151b28716c53b3d5493e572e3825abb9#0",
+   "mac_id": "151b28716c53b3d5493e572e3825abb9",
+   "ev": "Kasimpasa SK",
+   "dep": "Goztepe",
+   "dakika": 25,
+   "skor": "0-0",
+   "metin": "Korner 8,5 Alt (şu an 1)",
+   "ihtimal": 0.762,
+   "kural": [
+    "korner_alt",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T17:24:30.407667+00:00",
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "151b28716c53b3d5493e572e3825abb9#s1724akart32",
+   "mac_id": "151b28716c53b3d5493e572e3825abb9",
+   "ev": "Kasimpasa SK",
+   "dep": "Goztepe",
+   "dakika": 25,
+   "skor": "0-0",
+   "metin": "Kart 3,5 Alt (şu an 0)",
+   "ihtimal": 0.787,
+   "kural": [
+    "kart_alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T17:24:30.407667+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "151b28716c53b3d5493e572e3825abb9",
+    "ev": "Kasimpasa SK",
+    "dep": "Goztepe",
+    "lig": "Türkiye Süper Lig",
+    "lig_kodu": "soccer_turkey_super_league",
+    "baslama": "2026-12-07T17:00:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "151b28716c53b3d5493e572e3825abb9#s1724aiy33",
+   "mac_id": "151b28716c53b3d5493e572e3825abb9",
+   "ev": "Kasimpasa SK",
+   "dep": "Goztepe",
+   "dakika": 25,
+   "skor": "0-0",
+   "metin": "İY 0,5 Alt",
+   "ihtimal": 0.522,
+   "kural": [
+    "iy_alt",
+    0
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T17:24:30.407667+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "151b28716c53b3d5493e572e3825abb9",
+    "ev": "Kasimpasa SK",
+    "dep": "Goztepe",
+    "lig": "Türkiye Süper Lig",
+    "lig_kodu": "soccer_turkey_super_league",
+    "baslama": "2026-12-07T17:00:00Z"
+   },
+   "kategori": "iy"
+  },
+  {
+   "anahtar": "151b28716c53b3d5493e572e3825abb9#s1724akg34",
+   "mac_id": "151b28716c53b3d5493e572e3825abb9",
+   "ev": "Kasimpasa SK",
+   "dep": "Goztepe",
+   "dakika": 25,
+   "skor": "0-0",
+   "metin": "KG Var",
+   "ihtimal": 0.399,
+   "kural": [
+    "kg",
+    true
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T17:24:30.407667+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "151b28716c53b3d5493e572e3825abb9",
+    "ev": "Kasimpasa SK",
+    "dep": "Goztepe",
+    "lig": "Türkiye Süper Lig",
+    "lig_kodu": "soccer_turkey_super_league",
+    "baslama": "2026-12-07T17:00:00Z"
+   },
+   "kategori": "kg"
+  },
+  {
+   "anahtar": "151b28716c53b3d5493e572e3825abb9#s1724akart35",
+   "mac_id": "151b28716c53b3d5493e572e3825abb9",
+   "ev": "Kasimpasa SK",
+   "dep": "Goztepe",
+   "dakika": 25,
+   "skor": "0-0",
+   "metin": "Kart 3,5 Üst (şu an 0)",
+   "ihtimal": 0.213,
+   "kural": [
+    "kart_ust",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T17:24:30.407667+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "151b28716c53b3d5493e572e3825abb9",
+    "ev": "Kasimpasa SK",
+    "dep": "Goztepe",
+    "lig": "Türkiye Süper Lig",
+    "lig_kodu": "soccer_turkey_super_league",
+    "baslama": "2026-12-07T17:00:00Z"
+   },
+   "kategori": "kart"
   }
  ],
  "bildirilen_sonuclar": [
