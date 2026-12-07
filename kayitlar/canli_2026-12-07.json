@@ -1953,9 +1953,11 @@
     "korner_ust",
     7
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-07T20:16:12.089205+00:00",
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "3-1",
+   "bildirildi": true
   },
   {
    "anahtar": "e14f8c52d44db0f33abb0c108145fb09#s2016agol74",
@@ -1970,7 +1972,7 @@
     "gol",
     3
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-07T20:16:12.089205+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1981,7 +1983,9 @@
     "lig_kodu": "soccer_italy_serie_a",
     "baslama": "2026-12-07T19:45:00Z"
    },
-   "kategori": "gol"
+   "kategori": "gol",
+   "bitis_skor": "3-1",
+   "bildirildi": true
   },
   {
    "anahtar": "e14f8c52d44db0f33abb0c108145fb09#s2016akorner75",
@@ -1996,7 +2000,7 @@
     "korner_alt",
     8
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-07T20:16:12.089205+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2007,7 +2011,9 @@
     "lig_kodu": "soccer_italy_serie_a",
     "baslama": "2026-12-07T19:45:00Z"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "3-1",
+   "bildirildi": true
   },
   {
    "anahtar": "e14f8c52d44db0f33abb0c108145fb09#s2016asonuc76",
@@ -2022,7 +2028,7 @@
     "kazanir",
     "dep"
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-07T20:16:12.089205+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2033,7 +2039,9 @@
     "lig_kodu": "soccer_italy_serie_a",
     "baslama": "2026-12-07T19:45:00Z"
    },
-   "kategori": "sonuc"
+   "kategori": "sonuc",
+   "bitis_skor": "3-1",
+   "bildirildi": true
   },
   {
    "anahtar": "e14f8c52d44db0f33abb0c108145fb09#s2016akorner77",
@@ -2048,7 +2056,7 @@
     "korner_ust",
     11
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-07T20:16:12.089205+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2059,7 +2067,9 @@
     "lig_kodu": "soccer_italy_serie_a",
     "baslama": "2026-12-07T19:45:00Z"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "3-1",
+   "bildirildi": true
   },
   {
    "anahtar": "dce7c3c907eb304c1884dc9f87ecda2f#0",
