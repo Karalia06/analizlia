@@ -512,7 +512,7 @@
     "korner_alt",
     10
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-07T15:40:07.168565+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -523,7 +523,9 @@
     "lig_kodu": "soccer_spain_segunda_division",
     "baslama": "2026-12-07T15:15:00Z"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "4-3",
+   "bildirildi": true
   },
   {
    "anahtar": "102c3c9356ec9be6892ac45b6bf1dd84#s1540kart19",
@@ -538,7 +540,7 @@
     "kart_alt",
     3
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-07T15:40:07.168608+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -549,7 +551,9 @@
     "lig_kodu": "soccer_spain_segunda_division",
     "baslama": "2026-12-07T15:15:00Z"
    },
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "4-3",
+   "bildirildi": true
   },
   {
    "anahtar": "102c3c9356ec9be6892ac45b6bf1dd84#s1540sonuc20",
@@ -564,7 +568,7 @@
     "kazanir",
     "dep"
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-07T15:40:07.168624+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -575,7 +579,9 @@
     "lig_kodu": "soccer_spain_segunda_division",
     "baslama": "2026-12-07T15:15:00Z"
    },
-   "kategori": "sonuc"
+   "kategori": "sonuc",
+   "bitis_skor": "4-3",
+   "bildirildi": true
   },
   {
    "anahtar": "102c3c9356ec9be6892ac45b6bf1dd84#s1540iy21",
@@ -602,7 +608,8 @@
     "baslama": "2026-12-07T15:15:00Z"
    },
    "kategori": "iy",
-   "bitis_skor": "1-2"
+   "bitis_skor": "1-2",
+   "bildirildi": true
   },
   {
    "anahtar": "102c3c9356ec9be6892ac45b6bf1dd84#s1540korner22",
@@ -617,7 +624,7 @@
     "korner_alt",
     6
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-07T15:40:07.168646+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -628,7 +635,9 @@
     "lig_kodu": "soccer_spain_segunda_division",
     "baslama": "2026-12-07T15:15:00Z"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "4-3",
+   "bildirildi": true
   },
   {
    "anahtar": "102c3c9356ec9be6892ac45b6bf1dd84#0",
@@ -643,9 +652,11 @@
     "alt",
     3
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-07T15:40:54.202613+00:00",
-   "kategori": "gol"
+   "kategori": "gol",
+   "bitis_skor": "4-3",
+   "bildirildi": true
   },
   {
    "anahtar": "102c3c9356ec9be6892ac45b6bf1dd84#s1540akg24",
@@ -660,7 +671,7 @@
     "kg",
     true
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-07T15:40:54.202613+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -671,7 +682,9 @@
     "lig_kodu": "soccer_spain_segunda_division",
     "baslama": "2026-12-07T15:15:00Z"
    },
-   "kategori": "kg"
+   "kategori": "kg",
+   "bitis_skor": "4-3",
+   "bildirildi": true
   },
   {
    "anahtar": "102c3c9356ec9be6892ac45b6bf1dd84#s1540akorner25",
@@ -686,7 +699,7 @@
     "korner_ust",
     11
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-07T15:40:54.202613+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -697,7 +710,9 @@
     "lig_kodu": "soccer_spain_segunda_division",
     "baslama": "2026-12-07T15:15:00Z"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "4-3",
+   "bildirildi": true
   },
   {
    "anahtar": "102c3c9356ec9be6892ac45b6bf1dd84#1",
@@ -712,9 +727,11 @@
     "korner_ust",
     12
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-07T16:29:37.477400+00:00",
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "4-3",
+   "bildirildi": true
   },
   {
    "anahtar": "102c3c9356ec9be6892ac45b6bf1dd84#s1629akart27",
@@ -729,7 +746,7 @@
     "kart_alt",
     6
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-07T16:29:37.477400+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -740,7 +757,9 @@
     "lig_kodu": "soccer_spain_segunda_division",
     "baslama": "2026-12-07T15:15:00Z"
    },
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "4-3",
+   "bildirildi": true
   },
   {
    "anahtar": "102c3c9356ec9be6892ac45b6bf1dd84#s1629akorner28",
@@ -755,7 +774,7 @@
     "korner_alt",
     13
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-07T16:29:37.477400+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -766,7 +785,9 @@
     "lig_kodu": "soccer_spain_segunda_division",
     "baslama": "2026-12-07T15:15:00Z"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "4-3",
+   "bildirildi": true
   },
   {
    "anahtar": "102c3c9356ec9be6892ac45b6bf1dd84#s1629akorner29",
@@ -781,7 +802,7 @@
     "korner_ust",
     14
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-07T16:29:37.477400+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -792,7 +813,9 @@
     "lig_kodu": "soccer_spain_segunda_division",
     "baslama": "2026-12-07T15:15:00Z"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "4-3",
+   "bildirildi": true
   },
   {
    "anahtar": "102c3c9356ec9be6892ac45b6bf1dd84#s1629akart30",
@@ -807,7 +830,7 @@
     "kart_ust",
     7
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-07T16:29:37.477400+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -818,7 +841,9 @@
     "lig_kodu": "soccer_spain_segunda_division",
     "baslama": "2026-12-07T15:15:00Z"
    },
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "4-3",
+   "bildirildi": true
   }
  ],
  "bildirilen_sonuclar": [
@@ -888,5 +913,13 @@
    ],
    "zaman": "2026-12-06T21:42:21.810881+00:00"
   }
- ]
+ ],
+ "mac_skor": {
+  "102c3c9356ec9be6892ac45b6bf1dd84": [
+   4,
+   3,
+   1,
+   2
+  ]
+ }
 }
