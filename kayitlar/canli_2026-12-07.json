@@ -1023,7 +1023,7 @@
     "iy_alt",
     1
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-07T17:27:34.171141+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1034,7 +1034,8 @@
     "lig_kodu": "soccer_greece_super_league",
     "baslama": "2026-12-07T17:00:00Z"
    },
-   "kategori": "iy"
+   "kategori": "iy",
+   "bitis_skor": "2-1"
   },
   {
    "anahtar": "3462be3b074af1dfbf0e92b6ff4bb411#s1727aiy39",
@@ -1049,7 +1050,7 @@
     "iy_ust",
     2
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-07T17:27:34.171141+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1060,7 +1061,8 @@
     "lig_kodu": "soccer_greece_super_league",
     "baslama": "2026-12-07T17:00:00Z"
    },
-   "kategori": "iy"
+   "kategori": "iy",
+   "bitis_skor": "2-1"
   },
   {
    "anahtar": "3462be3b074af1dfbf0e92b6ff4bb411#s1727akorner40",
