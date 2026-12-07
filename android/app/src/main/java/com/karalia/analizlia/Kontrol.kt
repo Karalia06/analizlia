@@ -74,6 +74,7 @@ class Kontrol(c: Context, p: WorkerParameters) : CoroutineWorker(c, p) {
             val bugun = LocalDate.now(TR)
             sabahKontrol(c, bugun.toString(), ilk)
             canliKontrol(c, listOf(bugun.minusDays(1).toString(), bugun.toString()), ilk)
+            try { Takip.kontrol(c, false) } catch (_: Exception) {}
             Ayar.metinYaz(c, "ilk_kontrol", Instant.now().toString())
             Result.success()
         } catch (e: Exception) {

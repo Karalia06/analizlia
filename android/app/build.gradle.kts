@@ -13,8 +13,8 @@ android {
         applicationId = "com.karalia.analizlia"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
     }
 
     // İmza bilgileri depoda tutulmaz: imza/imza.properties (gitignore'da)

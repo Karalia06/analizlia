@@ -125,5 +125,21 @@ class MainActivity : AppCompatActivity() {
 
         @JavascriptInterface
         fun surum(): String = BuildConfigBilgi.SURUM
+
+        @JavascriptInterface
+        fun takipAl(): String = Takip.liste(this@MainActivity).toString()
+
+        @JavascriptInterface
+        fun takipYaz(j: String) = Takip.yaz(this@MainActivity, j)
+
+        /** CORS derdi olmadan dış adresten veri: sonuç window.__cevap(no, metin|null) ile döner. */
+        @JavascriptInterface
+        fun indir(url: String, no: Int) {
+            Thread {
+                val m = if (url.startsWith("https://site.api.espn.com/")) Takip.getir(url) else null
+                val arg = if (m == null) "null" else org.json.JSONObject.quote(m)
+                runOnUiThread { web.evaluateJavascript("window.__cevap($no,$arg)", null) }
+            }.start()
+        }
     }
 }

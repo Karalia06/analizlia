@@ -3,7 +3,7 @@ package com.karalia.analizlia
 import android.content.Context
 
 object BuildConfigBilgi {
-    const val SURUM = "1.0"
+    const val SURUM = "1.1"
 }
 
 /** Bildirim tercihleri ve "görülmüş" kayıtları. */
@@ -16,6 +16,7 @@ object Ayar {
         "b_sabah" to true,      // günün seçimleri hazır
         "b_canli" to true,      // yeni canlı tahmin / canlı kombine
         "b_sonuc" to true,      // tahmin sonuçları
+        "b_takip" to true,      // takip ettiğim maçlar: başlama, gol, bitiş
     )
 
     fun al(c: Context, ad: String): Boolean =

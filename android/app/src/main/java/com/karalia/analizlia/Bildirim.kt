@@ -12,6 +12,7 @@ object Bildirim {
     const val KANAL_SABAH = "sabah"
     const val KANAL_CANLI = "canli"
     const val KANAL_SONUC = "sonuc"
+    const val KANAL_TAKIP = "takip"
 
     fun kanallariKur(c: Context) {
         val nm = c.getSystemService(NotificationManager::class.java)
@@ -23,6 +24,9 @@ object Bildirim {
         )
         nm.createNotificationChannel(
             NotificationChannel(KANAL_SONUC, "Sonuçlar", NotificationManager.IMPORTANCE_DEFAULT)
+        )
+        nm.createNotificationChannel(
+            NotificationChannel(KANAL_TAKIP, "Takip ettiğim maçlar", NotificationManager.IMPORTANCE_HIGH)
         )
     }
 
@@ -43,7 +47,7 @@ object Bildirim {
             .setContentIntent(pi)
             .setAutoCancel(true)
             .setPriority(
-                if (kanal == KANAL_CANLI) NotificationCompat.PRIORITY_HIGH else NotificationCompat.PRIORITY_DEFAULT
+                if (kanal == KANAL_CANLI || kanal == KANAL_TAKIP) NotificationCompat.PRIORITY_HIGH else NotificationCompat.PRIORITY_DEFAULT
             )
         try {
             NotificationManagerCompat.from(c).notify(id, b.build())

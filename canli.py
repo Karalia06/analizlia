@@ -465,8 +465,9 @@ def kontrol(durum, dun_durum=None):
             mac_bilgi = {k_: m[k_] for k_ in ("id", "ev", "dep", "lig", "lig_kodu", "baslama") if k_ in m}
             sistem_ = bant_sec(tum_c, SISTEM_ALT, SISTEM_UST, SISTEM_HEDEF)
             surpriz_ = bant_sec(tum_c, SURPRIZ_ALT, SURPRIZ_UST, SURPRIZ_HEDEF)
-            for x in sec[1:] + [y for y in (yuksek, sistem_, surpriz_) if y]:
-                takibe_al(durum, mac_bilgi, dk, ev, dep, x[0], x[1], x[2], x[3], simd, "a")
+            for x, tur_ in [(y, None) for y in sec[1:]] + [(y, t_) for y, t_ in (
+                    (yuksek, "yuksek"), (sistem_, "sistem"), (surpriz_, "surpriz")) if y]:
+                takibe_al(durum, mac_bilgi, dk, ev, dep, x[0], x[1], x[2], x[3], simd, "a", tur=tur_)
             diger = "".join(f"\n▫️ {x[1]} · %{x[2] * 100:.0f} · ≈ {oran_yazi(tahmini_oran(x[2]))}"
                             for x in sec[1:])
             if yuksek:
@@ -795,8 +796,10 @@ def canli_tahmin_komutu(durum):
         g2 = canli_model.secenekler(guvenli, 2)
         sis = bant_sec(a, SISTEM_ALT, SISTEM_UST, SISTEM_HEDEF, haric={x[0] for x in g2})
         sur = bant_sec(a, SURPRIZ_ALT, SURPRIZ_UST, SURPRIZ_HEDEF)
-        for x in g2 + [y for y in (yk, sis, sur) if y]:
-            takibe_al(durum, c["mac"], c["dk"], c["ev"], c["dep"], x[0], x[1], x[2], x[3], simdi())
+        for x, tur_ in [(y, None) for y in g2] + [(y, t_) for y, t_ in (
+                (yk, "yuksek"), (sis, "sistem"), (sur, "surpriz")) if y]:
+            takibe_al(durum, c["mac"], c["dk"], c["ev"], c["dep"], x[0], x[1], x[2], x[3], simdi(),
+                      tur=tur_)
         sec = [{"metin": x[1], "p": x[2], "oran": tahmini_oran(x[2])} for x in g2]
         if yk:
             sec.append({"metin": yk[1], "p": yk[2], "oran": tahmini_oran(yk[2]), "yuksek": True})
@@ -849,7 +852,7 @@ def canli_tahmin_komutu(durum):
     git_kaydet(f"Canlı tahmin komutu {gun}")
 
 
-def takibe_al(durum, mac, dk, ev, dep, kategori, metin, p, kural, simd, ek=""):
+def takibe_al(durum, mac, dk, ev, dep, kategori, metin, p, kural, simd, ek="", tur=None):
     """Bir canlı seçeneği takibe al (aynı maçta aynı açık tahmin varsa tekrar ekleme)."""
     if any(x["mac_id"] == mac["id"] and x["metin"] == metin and x.get("sonuc") is None
            for x in durum["tahminler"]):
@@ -859,7 +862,7 @@ def takibe_al(durum, mac, dk, ev, dep, kategori, metin, p, kural, simd, ek=""):
         "mac_id": mac["id"], "ev": mac["ev"], "dep": mac["dep"], "dakika": dk,
         "skor": f"{ev}-{dep}", "metin": metin, "ihtimal": round(p, 3), "kural": list(kural),
         "sonuc": None, "zaman": simd.isoformat(), "kaynak": "secenek", "mac": mac,
-        "kategori": kategori})
+        "kategori": kategori, **({"tur": tur} if tur else {})})
 
 
 def yuksek_sec(adaylar_, haric=()):
