@@ -1521,6 +1521,127 @@
     "baslama": "2026-12-07T17:00:00Z"
    },
    "kategori": "korner"
+  },
+  {
+   "anahtar": "0de65cb1f8a580e5e7a1a1781b75d1d9#1",
+   "mac_id": "0de65cb1f8a580e5e7a1a1781b75d1d9",
+   "ev": "Córdoba",
+   "dep": "Las Palmas",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Córdoba kazanır",
+   "ihtimal": 0.771,
+   "kural": [
+    "kazanir",
+    "ev"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T18:44:14.759549+00:00",
+   "kategori": "sonuc"
+  },
+  {
+   "anahtar": "0de65cb1f8a580e5e7a1a1781b75d1d9#s1844agol60",
+   "mac_id": "0de65cb1f8a580e5e7a1a1781b75d1d9",
+   "ev": "Córdoba",
+   "dep": "Las Palmas",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "MS 1,5 Üst",
+   "ihtimal": 0.702,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T18:44:14.759549+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "0de65cb1f8a580e5e7a1a1781b75d1d9",
+    "ev": "Córdoba",
+    "dep": "Las Palmas",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-07T17:30:00Z"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "0de65cb1f8a580e5e7a1a1781b75d1d9#s1844akorner61",
+   "mac_id": "0de65cb1f8a580e5e7a1a1781b75d1d9",
+   "ev": "Córdoba",
+   "dep": "Las Palmas",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Korner 7,5 Alt (şu an 4)",
+   "ihtimal": 0.508,
+   "kural": [
+    "korner_alt",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T18:44:14.759549+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "0de65cb1f8a580e5e7a1a1781b75d1d9",
+    "ev": "Córdoba",
+    "dep": "Las Palmas",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-07T17:30:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "0de65cb1f8a580e5e7a1a1781b75d1d9#s1844akg62",
+   "mac_id": "0de65cb1f8a580e5e7a1a1781b75d1d9",
+   "ev": "Córdoba",
+   "dep": "Las Palmas",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "KG Var",
+   "ihtimal": 0.396,
+   "kural": [
+    "kg",
+    true
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T18:44:14.759549+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "0de65cb1f8a580e5e7a1a1781b75d1d9",
+    "ev": "Córdoba",
+    "dep": "Las Palmas",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-07T17:30:00Z"
+   },
+   "kategori": "kg"
+  },
+  {
+   "anahtar": "0de65cb1f8a580e5e7a1a1781b75d1d9#s1844akorner63",
+   "mac_id": "0de65cb1f8a580e5e7a1a1781b75d1d9",
+   "ev": "Córdoba",
+   "dep": "Las Palmas",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Korner 9,5 Üst (şu an 4)",
+   "ihtimal": 0.191,
+   "kural": [
+    "korner_ust",
+    10
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T18:44:14.759549+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "0de65cb1f8a580e5e7a1a1781b75d1d9",
+    "ev": "Córdoba",
+    "dep": "Las Palmas",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-07T17:30:00Z"
+   },
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": [
