@@ -69,3 +69,12 @@ bu katman oran/Poisson ihtimallerinin üstüne maçın "durumunu" ekler (`baglam
 - Hakem adı ve kart profili (ESPN vermiyor) — rehberdeki Süper Lig hakem tablosu bu yüzden kullanılamıyor.
 - Canlı xG / büyük şans, uzatma süresi tabelası, değişikliğin hücum/savunma tipi, PPDA, field tilt.
 - İlk 11 ve sakat listesi otomatik kontrolü.
+
+## Sistem ve sürpriz seçenekleri (Aralık 2026, kullanıcı isteği)
+- Her maçta: ★ ana seçim, alternatifler, 1,50+ (turuncu), **SİSTEM** (mavi, ≈1,90-2,30 iddaa oranı → ihtimal %39-47)
+  ve **SÜRPRİZ** (mor, ≈3,10+ → ihtimal %12-29). Tahmini iddaa oranı = 0,90 / ihtimal.
+- Sürpriz için İY/MS pazarları eklendi (iki yarı bağımsız Poisson, ilk yarı payı %45). 8 sezonluk testte
+  (18.861 maç) 1/1 ve 2/2 hafif yüksek, dönüşler düşük çıktı → `model.KALIBRASYON_IYMS` ile düzeltildi.
+- Sistem kuponları: her maçın SİSTEM seçeneğinden, kupon liglerinden, en yüksek ihtimalliler:
+  3'ten 2 (3 kolon), 4'ten 3 (4 kolon), 5'ten 3-4 (15 kolon). Kartta kazanma ihtimali, en kötü/en iyi kazanç
+  katı ve uzun vadeli geri dönüş (0,90^k). Sonuç, maçlar bitince bildirilir.

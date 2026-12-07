@@ -178,6 +178,13 @@ def on_mac_analiz():
                 sirali = [("sonuc", m["secim_metin"], p, None)] + sirali
             m["secenekler"] = [{"metin": x[1], "p": round(float(x[2]), 4), "en_dusuk": en_dusuk_oran(x[2])}
                                for x in sirali[:4]]
+            for hedef_, alt_, ust_, bayrak in ((0.43, 0.39, 0.47, "sistem"), (0.22, 0.12, 0.29, "surpriz")):
+                xs = secenekler(m, sd_f, sd_t, hedef=hedef_, alt=alt_, ust=ust_)
+                if xs:
+                    x = min(xs, key=lambda z: abs(z[2] - hedef_))
+                    m["secenekler"].append({"metin": x[1], "p": round(float(x[2]), 4),
+                                            "en_dusuk": en_dusuk_oran(x[2]),
+                                            "iddaa": round(0.90 / x[2], 2), bayrak: True})
             out.append(m)
     out.sort(key=lambda m: m["baslama"])
     return out

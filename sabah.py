@@ -40,9 +40,11 @@ def main(gonder=True, zorla=False):
     os.makedirs(KAYIT, exist_ok=True)
     gun = datetime.now(TR).strftime("%Y-%m-%d")
     kuponlar = kupon.olustur(secilen)
+    sistemler = kupon.sabah_sistem(sonuclar)  # sisteme en uygun maçlar: analiz edilen tüm maçlardan
     with open(os.path.join(KAYIT, f"{gun}.json"), "w", encoding="utf-8") as fh:
         json.dump({"tarih": gun, "tum": sonuclar, "secilen": [s["id"] for s in secilen],
-                   "kuponlar": kuponlar}, fh, ensure_ascii=False, indent=1)
+                   "kuponlar": kuponlar, "sistem_kuponlari": sistemler},
+                  fh, ensure_ascii=False, indent=1)
 
     guclu = sum(s["guven"] == "GÜÇLÜ" for s in secilen)
     print(f"{len(maclar)} maç, {len(secilen)} seçim ({guclu} güçlü), kalan API hakkı: {veri.kalan_hak}")
@@ -66,7 +68,21 @@ def main(gonder=True, zorla=False):
                 aciklama += "\n📊 Maç başlayınca canlı skor/korner/kart için düğmeye bas."
             telegram.gorsel(ciz(p, baslik), aciklama, butonlar=telegram.mac_dugmeleri(p))
     kupon_gonder(kuponlar, sonuclar)
+    sistem_gonder(sistemler)
     return secilen
+
+
+SISTEM_NOTU = ("🎰 Sistem kuponu: bir-iki maç yatsa da kazanabilirsin; karşılığında kolon sayısı kadar "
+               "yatırım yaparsın. Her maç ≈1,90-2,30 oranlı “SİSTEM” seçeneğinden seçildi.\n"
+               "<i>Sistem kuponu marjı ortadan kaldırmaz, sadece riski dağıtır. Oranlar tahminidir. "
+               "Bahis tavsiyesi değildir. 18+</i>")
+
+
+def sistem_gonder(sistemler):
+    if not sistemler:
+        return
+    dugmeler = telegram.mac_dugmeleri(sistemler[-1]["bacaklar"])
+    telegram.gorsel(kart.sistem_kuponlari(sistemler), SISTEM_NOTU, butonlar=dugmeler)
 
 
 def kupon_gonder(kuponlar, maclar):

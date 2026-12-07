@@ -59,3 +59,87 @@ def durum(kupon, maclar):
 def ad(n):
     """2'li, 3'lü, 4'lü, 5'li"""
     return f"{n}'" + {2: "li", 3: "lü", 4: "lü", 5: "li", 6: "lı"}.get(n, "li")
+
+
+# ---------------------------------------------------------------- sistem kuponları
+from itertools import combinations
+
+SISTEMLER = [((2,), 3), ((3,), 4), ((3, 4), 5)]   # 3'ten 2, 4'ten 3, 5'ten 3-4
+IDDAA_PAYI = 0.90
+
+
+def en_az_tutma(ps, k):
+    """Bağımsız ayaklarda en az k tanesinin tutma ihtimali."""
+    dp = [1.0] + [0.0] * len(ps)
+    for p in ps:
+        for j in range(len(ps), 0, -1):
+            dp[j] = dp[j] * (1 - p) + dp[j - 1] * p
+        dp[0] *= 1 - p
+    return sum(dp[k:])
+
+
+def sistem_hesapla(bacaklar, ks):
+    """bacaklar: [{'p', 'oran'}], ks: kolon boyları. Kolon başına 1 birim yatırım."""
+    n = len(bacaklar)
+    kolonlar = [c for k in ks for c in combinations(range(n), k)]
+    kolon = len(kolonlar)
+    oran = [b["oran"] for b in bacaklar]
+    # en kötü kazanç: en düşük oranlı en küçük kolon tutar
+    kmin = min(ks)
+    en_dusuk = sorted(oran)[:kmin]
+    min_kat = math.prod(en_dusuk) / kolon
+    max_kat = sum(math.prod(oran[i] for i in c) for c in kolonlar) / kolon
+    beklenen = sum(math.prod(bacaklar[i]["p"] * oran[i] for i in c) for c in kolonlar) / kolon
+    return {"kolon": kolon, "p_kazanc": en_az_tutma([b["p"] for b in bacaklar], kmin),
+            "min_kat": round(min_kat, 2), "max_kat": round(max_kat, 2),
+            "beklenen": round(beklenen, 3)}
+
+
+def sistem_ad(ks, n):
+    return f"SİSTEM {'-'.join(str(k) for k in ks)}/{n}"
+
+
+def sistem_olustur(bacak_havuzu):
+    """bacak_havuzu: [{'id', 'metin', 'p', 'oran', ...}] (her maçtan bir sistem seçeneği).
+    En yüksek ihtimallilerden 3'ten 2, 4'ten 3 ve 5'ten 3-4 sistem kuponları."""
+    havuz = sorted(bacak_havuzu, key=lambda b: -b["p"])
+    out = []
+    for ks, n in SISTEMLER:
+        if len(havuz) < n:
+            break
+        bacaklar = havuz[:n]
+        out.append({"ad": sistem_ad(ks, n), "ks": list(ks), "n": n, "bacaklar": bacaklar,
+                    **sistem_hesapla(bacaklar, ks)})
+    return out
+
+
+def sabah_sistem(secilen):
+    """Sabah seçimlerinden: her maçın 'sistem' seçeneği (≈1,90-2,30) ile sistem kuponları."""
+    simdi = datetime.now(timezone.utc)
+    havuz = []
+    for m in secilen:
+        if m.get("spor", "futbol") != "futbol" or m.get("lig_kodu") not in KUPON_LIGLERI:
+            continue
+        if datetime.fromisoformat(m["baslama"].replace("Z", "+00:00")) <= simdi:
+            continue
+        s = next((x for x in m.get("secenekler", []) if x.get("sistem")), None)
+        if s:
+            havuz.append({"id": m["id"], "ev": m["ev"], "dep": m["dep"], "baslama": m["baslama"],
+                          "metin": s["metin"], "p": s["p"], "oran": IDDAA_PAYI / s["p"]})
+    return sistem_olustur(havuz)
+
+
+def sistem_durum(kp, sonuclar):
+    """sonuclar: {mac_id: True/False}. ('kazandi'|'kaybetti'|'bekliyor', tutan, kazanc_kat)"""
+    r = [sonuclar.get(b["id"]) for b in kp["bacaklar"]]
+    tutan = sum(1 for x in r if x)
+    yatan = sum(1 for x in r if x is False)
+    kmin = min(kp["ks"])
+    if kp["n"] - yatan < kmin:
+        return "kaybetti", tutan, 0.0
+    if None in r:
+        return "bekliyor", tutan, 0.0
+    oran = [b["oran"] for b in kp["bacaklar"]]
+    tut = [i for i, x in enumerate(r) if x]
+    kazanc = sum(math.prod(oran[i] for i in c) for k in kp["ks"] for c in combinations(tut, k))
+    return "kazandi", tutan, round(kazanc / kp["kolon"], 2)

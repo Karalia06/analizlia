@@ -68,7 +68,47 @@ def pazarlar(t):
         p[f"{c:.1f} Alt".replace(".", ",")] = t[top < c].sum()
     p["Çifte Şans 1-X"] = p["MS 1"] + p["MS X"]
     p["Çifte Şans X-2"] = p["MS X"] + p["MS 2"]
+    p["Çifte Şans 1-2"] = p["MS 1"] + p["MS 2"]
+    p["4,5 Üst"] = t[top > 4.5].sum()
+    p["KG Var ve 2,5 Üst"] = t[(i > 0) & (j > 0) & (top > 2.5)].sum()
     return p
+
+
+ILK_YARI_PAYI = 0.45   # gollerin ~%45'i ilk yarıda (Süper Lig'de %54'ü ikinci yarıda)
+
+
+def iy_ms(lh, la, iy_payi=ILK_YARI_PAYI):
+    """İY/MS ihtimalleri: iki yarı bağımsız Poisson. Anahtarlar 'İY/MS 1/1' gibi."""
+    k = np.arange(9)
+    f = np.array([math.factorial(x) for x in k], float)
+    pois = lambda m: np.exp(-m) * m ** k / f
+    a1, b1 = pois(lh * iy_payi), pois(la * iy_payi)
+    a2, b2 = pois(lh * (1 - iy_payi)), pois(la * (1 - iy_payi))
+    iy = np.outer(a1, b1)      # ilk yarı skoru
+    ik = np.outer(a2, b2)      # ikinci yarı skoru
+    d1 = {}                    # ilk yarı fark dağılımı
+    d2 = {}
+    for x in range(9):
+        for y in range(9):
+            d1[x - y] = d1.get(x - y, 0) + iy[x, y]
+            d2[x - y] = d2.get(x - y, 0) + ik[x, y]
+    isaret = lambda v: "1" if v > 0 else ("X" if v == 0 else "2")
+    out = {}
+    for f1, q1 in d1.items():
+        for f2, q2 in d2.items():
+            anahtar = f"İY/MS {isaret(f1)}/{isaret(f1 + f2)}"
+            out[anahtar] = out.get(anahtar, 0) + q1 * q2
+    # 8 sezonluk test (18.861 maç) kalibrasyon düzeltmesi: bağımsız yarılar 1/1, 2/2'yi
+    # biraz yüksek; dönüşleri (1/X, 2/1...) düşük buluyor
+    for k_, c_ in KALIBRASYON_IYMS.items():
+        out[k_] *= c_
+    t_ = sum(out.values())
+    return {k_: v / t_ for k_, v in out.items()}
+
+
+KALIBRASYON_IYMS = {"İY/MS 1/1": 0.946, "İY/MS 2/2": 0.903, "İY/MS 1/X": 1.18,
+                    "İY/MS 2/X": 1.18, "İY/MS 1/2": 1.41, "İY/MS 2/1": 1.27,
+                    "İY/MS X/X": 1.06, "İY/MS X/1": 0.99, "İY/MS X/2": 0.97}
 
 
 def gol_beklentisi(p1, px, p2, cizgi=None, p_ust=None):

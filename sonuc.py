@@ -212,10 +212,22 @@ def tuttu_mu(secim, ev, dep):
     return kurallar[secim]
 
 
-def secenek_tuttu(metin, ev, dep, ev_ad, dep_ad):
-    """Kartta gösterilen herhangi bir seçeneğin sonucu (futbol ve basketbol). Bilinmiyorsa None."""
+def secenek_tuttu(metin, ev, dep, ev_ad, dep_ad, iy=None):
+    """Kartta gösterilen herhangi bir seçeneğin sonucu (futbol ve basketbol). Bilinmiyorsa None.
+    iy: ilk yarı skoru (İY/MS için)."""
     import re
     m = metin.replace("★ ", "").strip()
+    top = ev + dep
+    ozel = {"Çifte Şans 1-2": ev != dep, "4,5 Üst": top > 4.5, "4,5 Alt": top < 4.5,
+            "KG Var ve 2,5 Üst": ev > 0 and dep > 0 and top > 2.5}
+    if m in ozel:
+        return ozel[m]
+    im = re.match(r"İY/MS ([1X2])/([1X2])$", m)
+    if im:
+        if iy is None:
+            return None
+        s = lambda a, b: "1" if a > b else ("X" if a == b else "2")
+        return s(*iy) == im.group(1) and s(ev, dep) == im.group(2)
     try:
         return tuttu_mu(m, ev, dep)
     except KeyError:

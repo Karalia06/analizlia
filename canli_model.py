@@ -130,6 +130,18 @@ def adaylar(lh, la, ev, dep, ev_ad, dep_ad, dk, ilk_yari, lig, ist=None, alt=0.6
         c.append(("sonuc", f"{lider} kazanır", float(kaz), ("kazanir", "ev" if on_ev else "dep")))
         c.append(("sonuc", f"Çifte Şans: {lider} kaybetmez", float(kaybetmez),
                   ("cs", "ev" if on_ev else "dep")))
+        geride = dep_ad if on_ev else ev_ad
+        c.append(("sonuc", f"{geride} kazanır", float(tab[(fark + i - j) < 0].sum()),
+                  ("kazanir", "dep" if on_ev else "ev")))
+        c.append(("sonuc", "Beraberlik (MS X)", float(tab[(fark + i - j) == 0].sum()), ("ms_x", None)))
+    else:
+        pa = poisson.pmf(np.arange(12), lh)
+        pb = poisson.pmf(np.arange(12), la)
+        tab = np.outer(pa, pb)
+        i, j = np.indices(tab.shape)
+        c.append(("sonuc", f"{ev_ad} kazanır", float(tab[i > j].sum()), ("kazanir", "ev")))
+        c.append(("sonuc", f"{dep_ad} kazanır", float(tab[i < j].sum()), ("kazanir", "dep")))
+        c.append(("sonuc", "Beraberlik (MS X)", float(tab[i == j].sum()), ("ms_x", None)))
     # Korner ve kart
     if ist:
         for tur, ad in (("korner", "Korner"), ("kart", "Kart")):
@@ -168,6 +180,8 @@ def sonuc_kontrol(kural, ad_bitti, ilk_yari_bitti, ev, dep, ist):
         if not ad_bitti:
             return None
         return ev > dep if deger == "ev" else dep > ev
+    if tur == "ms_x":
+        return (ev == dep) if ad_bitti else None
     if tur == "cs":
         if not ad_bitti:
             return None

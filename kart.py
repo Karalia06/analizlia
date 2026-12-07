@@ -71,8 +71,16 @@ def ciz(secimler, baslik="FUTBOL · GÜNÜN SEÇİMLERİ", tarih=None):
         yy = y + bas_h
         for i, o in enumerate(sl):
             ana = i == 0
-            r = renk if ana else (90, 98, 112)
-            a = (YESIL_A if guclu else TURUNCU_A) if ana else (238, 241, 245)
+            if ana:
+                r, a = renk, (YESIL_A if guclu else TURUNCU_A)
+            elif o.get("sistem"):
+                r, a = MAVI, MAVI_A
+            elif o.get("surpriz"):
+                r, a = MOR, MOR_A
+            elif o.get("yuksek"):
+                r, a = TURUNCU, TURUNCU_A
+            else:
+                r, a = (90, 98, 112), (238, 241, 245)
             etiket = ("★ " if ana else "") + o["metin"]
             fe = f("Bold" if ana else "SemiBold", 13)
             while d.textlength(etiket, font=fe) > 250 * S and len(etiket) > 8:
@@ -80,9 +88,14 @@ def ciz(secimler, baslik="FUTBOL · GÜNÜN SEÇİMLERİ", tarih=None):
             w = d.textlength(etiket, font=fe)
             d.rounded_rectangle((x0 + 16 * S, yy, x0 + 28 * S + w, yy + 23 * S), 5 * S, fill=a)
             d.text((x0 + 22 * S, yy + 3 * S), etiket, font=fe, fill=r)
-            d.text((x0 + 40 * S + w, yy + 4 * S), f"%{o['p'] * 100:.0f}", font=f("SemiBold", 13), fill=r)
+            ek = ("  · 1,50+" if o.get("yuksek") and not ana else "  · SİSTEM" if o.get("sistem")
+                  else "  · SÜRPRİZ" if o.get("surpriz") else "")
+            d.text((x0 + 40 * S + w, yy + 4 * S), f"%{o['p'] * 100:.0f}{ek}", font=f("SemiBold", 13), fill=r)
             fo = f("Bold", 14)
-            ot = f"{o['en_dusuk']:.2f}".replace(".", ",")
+            if o.get("sistem") or o.get("surpriz"):
+                ot = f"≈{o.get('iddaa') or 0.9 / o['p']:.2f}".replace(".", ",")
+            else:
+                ot = f"{o['en_dusuk']:.2f}".replace(".", ",")
             d.text((x1 - 16 * S - d.textlength(ot, font=fo), yy + 3 * S), ot, font=fo, fill=YAZI)
             yy += opt_h
         y += h + bosluk
@@ -368,15 +381,81 @@ def canli_secenekler(maclar, baslik="CANLI · MAÇ SEÇENEKLERİ"):
                 etiket = etiket[:-2]
             w = d.textlength(etiket, font=fe)
             yk = o.get("yuksek")
-            d.rounded_rectangle((x0 + 16 * S, yy, x0 + 28 * S + w, yy + 23 * S), 5 * S,
-                                fill=TURUNCU_A if yk else YESIL_A)
-            d.text((x0 + 22 * S, yy + 3 * S), etiket, font=fe, fill=TURUNCU if yk else YESIL)
+            rr, aa = ((MAVI, MAVI_A) if o.get("sistem") else (MOR, MOR_A) if o.get("surpriz")
+                      else (TURUNCU, TURUNCU_A) if yk else (YESIL, YESIL_A))
+            d.rounded_rectangle((x0 + 16 * S, yy, x0 + 28 * S + w, yy + 23 * S), 5 * S, fill=aa)
+            d.text((x0 + 22 * S, yy + 3 * S), etiket, font=fe, fill=rr)
             d.text((x0 + 40 * S + w, yy + 4 * S),
-                   f"%{o['p'] * 100:.0f}" + ("  · 1,50+" if yk else ""),
-                   font=f("SemiBold", 13), fill=TURUNCU if yk else GRI)
+                   f"%{o['p'] * 100:.0f}" + ("  · 1,50+" if yk else "  · SİSTEM" if o.get("sistem")
+                                             else "  · SÜRPRİZ" if o.get("surpriz") else ""),
+                   font=f("SemiBold", 13), fill=GRI if rr == YESIL else rr)
             fo = f("Bold", 14)
             ot = f"{o['oran']:.2f}".replace(".", ",")
             d.text((x1 - 16 * S - d.textlength(ot, font=fo), yy + 3 * S), ot, font=fo, fill=YAZI)
             yy += opt_h
+        y += h + bosluk
+    return img
+
+
+MAVI, MAVI_A = (37, 99, 190), (226, 236, 252)
+MOR, MOR_A = (140, 60, 170), (243, 230, 248)
+
+
+def sistem_kuponlari(kuponlar, baslik="SİSTEM KUPONLARI"):
+    """Her sistem kuponu ayrı kutuda: üstte kazanma ihtimali (yeşil çubuk), kolon ve kazanç,
+    altında maçlar (her birinin yüzdesi ve ≈ oranı)."""
+    satir, bas_h, bosluk, ust = 46 * S, 112 * S, 14 * S, 78 * S
+    H = ust + sum(bas_h + len(k["bacaklar"]) * satir + 12 * S + bosluk for k in kuponlar) + 14 * S
+    img = Image.new("RGB", (G, H), ARKA)
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((8 * S, 8 * S, G - 8 * S, H - 8 * S), 16 * S, fill=PANEL)
+    d.text((24 * S, 22 * S), baslik, font=f("Bold", 19), fill=(255, 255, 255))
+    d.text((24 * S, 48 * S), f"{tarih_yazisi()} · maç başına ≈1,90-2,30 oran",
+           font=f("Regular", 13), fill=(170, 176, 188))
+    x0, x1 = 18 * S, G - 18 * S
+    y = ust
+    for k in kuponlar:
+        h = bas_h + len(k["bacaklar"]) * satir + 12 * S
+        d.rounded_rectangle((x0, y, x1, y + h), 12 * S, fill=KART)
+        d.text((x0 + 16 * S, y + 12 * S), k["ad"], font=f("Bold", 15), fill=MAVI)
+        yuzde = f"%{k['p_kazanc'] * 100:.0f}"
+        fy = f("Bold", 22)
+        d.text((x1 - 16 * S - d.textlength(yuzde, font=fy), y + 8 * S), yuzde, font=fy, fill=YESIL)
+        ft = f("Regular", 11)
+        etiket = f"en az {min(k['ks'])} tutma ihtimali"
+        d.text((x1 - 24 * S - d.textlength(yuzde, font=fy) - d.textlength(etiket, font=ft),
+                y + 17 * S), etiket, font=ft, fill=GRI)
+        cy = y + 42 * S
+        d.rounded_rectangle((x0 + 16 * S, cy, x1 - 16 * S, cy + 10 * S), 5 * S, fill=(232, 236, 240))
+        dolu = x0 + 16 * S + int((x1 - x0 - 32 * S) * k["p_kazanc"])
+        d.rounded_rectangle((x0 + 16 * S, cy, max(dolu, x0 + 26 * S), cy + 10 * S), 5 * S, fill=YESIL)
+        v = lambda x: f"{x:.2f}".replace(".", ",")
+        d.text((x0 + 16 * S, y + 60 * S),
+               f"{k['kolon']} kolon · {min(k['ks'])} tutarsa ≈ {v(k['min_kat'])}x · "
+               f"hepsi tutarsa ≈ {v(k['max_kat'])}x", font=f("SemiBold", 12), fill=YAZI)
+        d.text((x0 + 16 * S, y + 80 * S),
+               f"(x = yatırılan toplam tutarın katı · uzun vadede geri dönüş %{k['beklenen'] * 100:.0f})",
+               font=f("Regular", 11), fill=GRI)
+        d.line((x0 + 16 * S, y + bas_h - 8 * S, x1 - 16 * S, y + bas_h - 8 * S),
+               fill=(232, 236, 240), width=S)
+        yy = y + bas_h
+        for b in k["bacaklar"]:
+            isim = b.get("baslik") or f"{b['ev']} – {b['dep']}"
+            fi = f("SemiBold", 13)
+            if d.textlength(isim, font=fi) > 330 * S:
+                while d.textlength(isim + "…", font=fi) > 330 * S and len(isim) > 10:
+                    isim = isim[:-1]
+                isim = isim.rstrip() + "…"
+            d.text((x0 + 16 * S, yy), isim, font=fi, fill=YAZI)
+            if b.get("alt"):
+                alt = b["alt"]
+            else:
+                saat = datetime.fromisoformat(b["baslama"].replace("Z", "+00:00")).astimezone(TR)
+                alt = f"{saat:%H:%M} · {b['metin']} · ≈ {v(b['oran'])}"
+            d.text((x0 + 16 * S, yy + 19 * S), alt, font=f("Regular", 12), fill=GRI)
+            p = f"%{b['p'] * 100:.0f}"
+            fp = f("Bold", 15)
+            d.text((x1 - 16 * S - d.textlength(p, font=fp), yy + 8 * S), p, font=fp, fill=MAVI)
+            yy += satir
         y += h + bosluk
     return img
