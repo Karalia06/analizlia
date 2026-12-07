@@ -158,6 +158,18 @@ DURGUN = re.compile(r"\b(sikici|uyuyor|uyku|uyudu|durgun|tempo yok|pas pas|oyun 
                     r"kapanmis|kapandi|yavas|bitti bu)")
 
 
+def _eski_ssl():
+    """Chatango sunucuları eski TLS yeniden anlaşması istiyor; Python 3.12+ bunu varsayılan reddeder."""
+    import ssl
+    ctx = ssl.create_default_context()
+    ctx.options |= getattr(ssl, "OP_LEGACY_SERVER_CONNECT", 0x4)
+    try:
+        ctx.set_ciphers("DEFAULT:@SECLEVEL=1")
+    except ssl.SSLError:
+        pass
+    return ctx
+
+
 # ------------------------------------------------------------------ dinleyici
 class Dinleyici:
     def __init__(self, oda=ODA):
@@ -173,6 +185,7 @@ class Dinleyici:
         self._son_uyari = {}
         self._uyari_gun = ("", 0)
         self._bildirilen_mac = {}
+        self._duz_dene = False
 
     # --- bağlantı
     def baslat(self):
@@ -196,10 +209,14 @@ class Dinleyici:
         bekle, sira = 5, 0
         while self._calis:
             host = adaylar[sira % len(adaylar)]
+            # Chatango eski TLS kullanıyor: önce şifreli (8081, eski uyum açık), olmazsa düz (8080)
+            sifresiz = self._duz_dene
+            adres = f"ws://{host}:8080/" if sifresiz else f"wss://{host}:8081/"
             try:
-                with connect(f"wss://{host}:8081/", origin="http://st.chatango.com",
+                with connect(adres, origin="http://st.chatango.com",
                              user_agent_header="Mozilla/5.0", open_timeout=15,
-                             close_timeout=5, max_size=2 ** 22) as ws:
+                             close_timeout=5, max_size=2 ** 22,
+                             **({} if sifresiz else {"ssl": _eski_ssl()})) as ws:
                     uid = str(random.randrange(10 ** 15, 10 ** 16))
                     ws.send(f"bauth:{self.oda}:{uid}:::\x00")
                     son_ping = time.time()
@@ -235,8 +252,11 @@ class Dinleyici:
                                     self._ekle(m)
             except Exception as e:
                 self.son_hata = f"{type(e).__name__}: {e}"[:200]
+                if not self.bagli and self.baglanti_sayisi == 0:
+                    self._duz_dene = not self._duz_dene   # şifreli/düz sırayla dene
                 print("sohbet bağlantı hatası:", host, self.son_hata, file=sys.stderr)
-                if not self.bagli and "reddetti" not in self.son_hata and self.baglanti_sayisi == 0:
+                if (not self.bagli and "reddetti" not in self.son_hata and self.baglanti_sayisi == 0
+                        and not self._duz_dene):
                     sira += 1          # hiç bağlanamadıysa sıradaki sunucuyu dene
             self.bagli = False
             time.sleep(bekle)
