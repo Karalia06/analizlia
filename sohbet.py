@@ -120,7 +120,10 @@ _TR = str.maketrans("çğıöşüâîûÇĞİIÖŞÜ", "cgiosuaiucgiiosu")
 
 
 def norm(s):
-    return re.sub(r"[^a-z0-9 ]", " ", s.translate(_TR).lower())
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s.translate(_TR).lower())   # Málaga -> malaga, Atlético -> atletico
+    s = "".join(ch for ch in s if not unicodedata.combining(ch))
+    return re.sub(r"[^a-z0-9 ]", " ", s)
 
 
 def kelimeler(s):
@@ -321,14 +324,16 @@ class Dinleyici:
         a_ev, a_dep = takim_anahtarlari(ev_ad), takim_anahtarlari(dep_ad)
         out = []
         for m in self.son(saniye):
+            if spam_mi(m["metin"]):
+                continue
             w = kelimeler(m["metin"])
             if any(_gecer_mi(k, w) for k in a_ev) or any(_gecer_mi(k, w) for k in a_dep):
                 out.append(m)
         return out
 
-    def sinyal(self, ev_ad, dep_ad):
+    def sinyal(self, ev_ad, dep_ad, saniye=SINYAL_PENCERE):
         """(çarpan, açıklama). Yeterli konuşma yoksa (1.0, '')."""
-        mm = self.mac_mesajlari(ev_ad, dep_ad)
+        mm = self.mac_mesajlari(ev_ad, dep_ad, saniye)
         kisi = {m["kim"] for m in mm}
         if len(mm) < SINYAL_EN_AZ_MESAJ or len(kisi) < SINYAL_EN_AZ_KISI:
             return 1.0, ""
@@ -355,7 +360,7 @@ class Dinleyici:
     # --- olay yakalama
     def olaylar(self):
         """Son OLAY_PENCERE saniyede en az OLAY_EN_AZ_KISI kişinin yazdığı olaylar."""
-        mm = self.son(OLAY_PENCERE)
+        mm = [m for m in self.son(OLAY_PENCERE) if not spam_mi(m["metin"])]
         out = []
         for tur, rx in OLAY.items():
             ilgili = [m for m in mm if rx.search(norm(m["metin"]))]
@@ -423,3 +428,96 @@ def ozet(d, maclar):
     satir.append("\n<i>Sohbet yayından 10-40 sn geride olabilir; tahminde küçük bir ek sinyal "
                  "olarak kullanılıyor. /sohbet kapat – uyarıları sustur · /sohbet ac – aç</i>")
     return "\n".join(satir)
+
+
+# ------------------------------------------------------------------ sohbetteki bahis tercihleri
+SPAM = re.compile(r"bonus|deneme|\bhttp|www|\bstop\b|\bstar\b|para yollama|uye ol|kayit ol|promosyon")
+
+
+def spam_mi(metin):
+    return bool(SPAM.search(norm(metin)))
+
+
+_CIZGI = re.compile(r"\b(\d)\s?5\s?(ust|alt)\b")
+
+
+def tercihler(mesajlar, ev_ad, dep_ad):
+    """Sohbet mesajlarından bahis tercihlerini çıkar.
+    Döner: {anahtar: {"kim": set, "ornek": metin}}; anahtar örn. ('cizgi', 3.5, 'ust'),
+    ('kg', 'var'), ('kazanir', 'ev'|'dep'), ('beraberlik',), ('takim_gol', 'ev', True), ('gol_gelir', True)"""
+    a_ev, a_dep = takim_anahtarlari(ev_ad), takim_anahtarlari(dep_ad)
+    out = {}
+
+    def ekle(k, m):
+        d = out.setdefault(k, {"kim": set(), "ornek": m["metin"][:60]})
+        d["kim"].add(m["kim"])
+
+    for m in mesajlar:
+        if spam_mi(m["metin"]):
+            continue
+        n = norm(m["metin"])
+        w = n.split()
+        if "iy" in w or "ilk yari" in n or "korner" in n or "kart" in n:
+            continue   # ilk yarı/korner/kart tercihleri bu komutta yok
+        ev_var = any(_gecer_mi(k, w) for k in a_ev)
+        dep_var = any(_gecer_mi(k, w) for k in a_dep)
+        taraf = "ev" if ev_var and not dep_var else "dep" if dep_var and not ev_var else None
+        for x, yon in _CIZGI.findall(n):   # "sevilla 3.5 üst" sohbette genelde maç toplamı demek
+            ekle(("cizgi", int(x) + 0.5, yon), m)
+        if re.search(r"\bkg (var|olur)|karsilikli gol (var|olur)|\bkgv\b", n):
+            ekle(("kg", "var"), m)
+        if re.search(r"\bkg yok|karsilikli gol yok|\bkgy\b", n):
+            ekle(("kg", "yok"), m)
+        if re.search(r"\bms ?1\b", n):
+            ekle(("kazanir", "ev"), m)
+        elif re.search(r"\bms ?2\b", n):
+            ekle(("kazanir", "dep"), m)
+        elif re.search(r"\bms ?(x|0)\b|berabere", n):
+            ekle(("beraberlik",), m)
+        if taraf and re.search(r"\b(kazanir|kazanacak|alir|alacak|yener|yenecek|kazandi)\b", n):
+            ekle(("kazanir", taraf), m)
+        if taraf and re.search(r"gol (atar|atacak|bulur|bulacak)|atar bu|atacak bu", n):
+            ekle(("takim_gol", taraf, True), m)
+        if taraf and re.search(r"gol (atamaz|atmaz|bulamaz)", n):
+            ekle(("takim_gol", taraf, False), m)
+        if re.search(r"\bgol (gelir|gelecek|olur|geliyor)|bir gol daha|1 gol daha", n):
+            ekle(("gol_gelir", True), m)
+        if re.search(r"gol (gelmez|olmaz|cikmaz)|boyle biter|bu skorla biter", n):
+            ekle(("gol_gelir", False), m)
+    return out
+
+
+def _pois(lmb, k):
+    import math
+    return math.exp(-lmb) * lmb ** k / math.factorial(k)
+
+
+def ihtimal(anahtar, lh, la, ev, dep):
+    """Kalan gol beklentisi (lh, la) ve mevcut skorla sohbet tercihinin ihtimali + iddaa yazısı."""
+    ust = 10
+    tablo = [[_pois(lh, i) * _pois(la, j) for j in range(ust)] for i in range(ust)]
+
+    def p(f):
+        return sum(tablo[i][j] for i in range(ust) for j in range(ust) if f(ev + i, dep + j, i, j))
+
+    t = anahtar[0]
+    if t == "cizgi":
+        c, yon = anahtar[1], anahtar[2]
+        return p(lambda a, b, i, j: (a + b > c) == (yon == "ust")), f"MS {str(c).replace('.', ',')} {'Üst' if yon == 'ust' else 'Alt'}"
+    if t == "kg":
+        var = p(lambda a, b, i, j: a > 0 and b > 0)
+        return (var, "KG Var") if anahtar[1] == "var" else (1 - var, "KG Yok")
+    if t == "kazanir":
+        if anahtar[1] == "ev":
+            return p(lambda a, b, i, j: a > b), "MS 1"
+        return p(lambda a, b, i, j: b > a), "MS 2"
+    if t == "beraberlik":
+        return p(lambda a, b, i, j: a == b), "MS X"
+    if t == "takim_gol":
+        evm = anahtar[1] == "ev"
+        atar = p(lambda a, b, i, j: (i if evm else j) > 0)
+        return (atar, "{} bir gol daha atar") if anahtar[2] else (1 - atar, "{} başka gol atamaz")
+    if t == "gol_gelir":
+        g = 1 - tablo[0][0]
+        return (g, f"MS {ev + dep},5 Üst (bir gol daha)") if anahtar[1] else (1 - g, f"MS {ev + dep},5 Alt (gol gelmez)")
+    return None, ""

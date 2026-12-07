@@ -115,3 +115,10 @@ Elo, hakem shrinkage (hakem verisi yok), kadro/dinlenme bayrakları.
 
 Sınırlar: sohbet yayından 10-40 sn geride olur, çoğu mesaj tezahürat; takım adları kısaltma
 sözlüğüyle eşleştirilir (gs, fb, bjk, ts, barça, psg…), yanlış eşleşme olabilir. Ana veri yine ESPN.
+
+## /sohbettahmin (Aralık 2026)
+Son 15 dk'da sohbette en az 3 mesajla konuşulan, şu an oynanan (bizim liglerdeki) en fazla 3 maç için:
+- **Bot tahmini**: canlı model (sabah analizi varsa o, yoksa canlı oranlar) × sohbet çarpanı (±%5); %60-90 bandından seçilir ve takibe alınır.
+- **Sohbetin tercihleri**: mesajlardan "3.5 üst", "kg var/yok", "ms 1/2/x", "X kazanır", "X gol atar", "gol gelir/gelmez" çıkarılır; kaç kişinin yazdığı ve modelin o seçeneğe verdiği ihtimal yan yana gösterilir (✅ ≥%60, 🟡 %40-60, ❌ <%40).
+- **Neden?**: mesaj/kişi sayısı, kalan gol beklentisi, sohbet çarpanı, canlı bağlam (şut, kart, skor durumu), olay sözleri ve son yorumlar.
+- Reklam/bonus mesajları (bonus, deneme, http, *stop*…) sinyallerden çıkarılır.

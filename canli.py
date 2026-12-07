@@ -612,6 +612,7 @@ YARDIM = ("🤖 <b>Analizlia komutları</b>\n"
           "/tenis – aktif ATP/WTA turnuvalarının tahminleri\n"
           "/canlitahmin – şu an oynanan maçlardan en güvenilir canlı tahminler\n"
           "/canli – şu an takip edilen maçlar ve açık canlı tahminler\n"
+          "/sohbettahmin – sohbette konuşulan canlı maçlar için tahmin + gerekçe\n"
           "/sohbet – Chatango sohbetinin özeti, en çok konuşulan maçlar, son mesajlar "
           "(/sohbet kapat · /sohbet ac: uyarılar)\n"
           "/ev 1.85 62 – iddaa oranı + bot yüzdesi → değerli mi? (kombine: /ev 1.50 70 1.60 65)\n"
@@ -1158,6 +1159,8 @@ def komut(metin, durum):
         canli_basketbol_komutu(durum)
     elif k in ("/canlitahmin", "/canli_tahmin", "/ct"):
         canli_tahmin_komutu(durum)
+    elif k in ("/sohbettahmin", "/sohbet_tahmin", "/st"):
+        sohbet_tahmin_komutu(durum)
     elif k == "/sohbet":
         arg = (metin.split()[1:] or [""])[0].lower()
         if arg in ("kapat", "kapa", "sus"):
@@ -1295,6 +1298,136 @@ def sohbet_kontrol(durum):
             telegram.mesaj(f"🔥 <b>SOHBETTE ÇOK KONUŞULAN MAÇ</b>{ek}\n<b>{m['ev']} – {m['dep']}</b>\n"
                            f"Son 10 dk: {n} mesaj, {k} kişi\n"
                            + (f"<i>{yorum}</i>\n" if yorum else "") + alt, butonlar=butonlar)
+
+
+
+def sohbet_tahmin_komutu(durum):
+    """/sohbettahmin: sohbette en çok konuşulan, şu an oynanan maçlar için tahmin + gerekçe."""
+    import html as _h
+    from canli_model import kalan_beklenti
+    d = DINLEYICI
+    if d is None or not d.bagli:
+        telegram.mesaj("💬 Sohbete şu an bağlı değilim; /sohbet ile durumu gör.")
+        return
+    telegram.mesaj("⏳ Sohbet ve oynanan maçlar taranıyor…")
+    sonuc._onbellek.clear()
+    oynanan = oynanan_maclar()
+    PENCERE = 900
+    sirali = []
+    for c in oynanan:
+        mm = d.mac_mesajlari(c["ev_ad"], c["dep_ad"], PENCERE)
+        if len(mm) >= 3:
+            sirali.append((len(mm), c, mm))
+    sirali.sort(key=lambda x: -x[0])
+    if not sirali:
+        telegram.mesaj(f"Son 15 dakikada sohbette, şu an oynanan {len(oynanan)} maçtan hiçbiri yeterince "
+                       f"konuşulmadı (en az 3 mesaj gerekiyor). /sohbet ile sohbetin özetine bakabilirsin.")
+        return
+    analizli = [m for m in takip_edilecek_maclar() if m.get("spor", "futbol") == "futbol" and "lh" in m]
+    harcanan = 0
+    import veri
+    for n_mesaj, c, mm in sirali[:3]:
+        kaynak, mu, mac = None, None, None
+        es = next((m for m in analizli if m["lig_kodu"] == c["lig_kodu"] and
+                   min(sonuc.benzerlik(m["ev"], c["ev_ad"]), sonuc.benzerlik(m["dep"], c["dep_ad"])) >= 0.55),
+                  None)
+        ist = istatistik(c["olay"], c["lig_kodu"])
+        if es:
+            r = kalan_oran(c["dk"])
+            mac = {k: es[k] for k in ("id", "ev", "dep", "lig", "lig_kodu", "baslama")}
+            bg = baglam.degerlendir(mac["id"], mac["ev"], mac["dep"], c["dk"], c["ev"], c["dep"], ist)
+            mu = canli_model.ayarla(es["lh"] * r, es["la"] * r, es["lh"], es["la"], c["dk"], bg.ist)
+            mu = (mu[0] * bg.lh, mu[1] * bg.la)
+            kaynak = "sabah analizi + canlı istatistik"
+        else:
+            try:
+                if harcanan + 2 <= KOMUT_ORAN_BUTCE or c["lig_kodu"] in _canli_oran:
+                    oranlar, maliyet = _canli_oranlari_al(c["lig_kodu"])
+                    harcanan += maliyet
+                    o = next((x for x in oranlar if min(sonuc.benzerlik(x["ev"], c["ev_ad"]),
+                                                        sonuc.benzerlik(x["dep"], c["dep_ad"])) >= 0.55), None)
+                    if o:
+                        mu = kalan_beklenti(*o["p"], c["ev"], c["dep"], o["cizgi"], o["p_ust"])
+                        mac = {"id": o["id"], "ev": c["ev_ad"], "dep": c["dep_ad"],
+                               "lig": veri.LIGLER.get(c["lig_kodu"], c["lig_kodu"]),
+                               "lig_kodu": c["lig_kodu"], "baslama": c["baslama"]}
+                        kaynak = "canlı bahis oranları"
+            except Exception as e:
+                print("sohbet tahmin oran hatası:", e, file=sys.stderr)
+            mac = mac or {"id": str(c["olay"].get("id")), "ev": c["ev_ad"], "dep": c["dep_ad"],
+                          "lig": c["lig_kodu"], "lig_kodu": c["lig_kodu"], "baslama": c["baslama"]}
+            bg = baglam.degerlendir(mac["id"], mac["ev"], mac["dep"], c["dk"], c["ev"], c["dep"], ist,
+                                    oran_tabanli=True)
+        kisi = len({m["kim"] for m in mm})
+        sx, sx_metin = d.sinyal(c["ev_ad"], c["dep_ad"], PENCERE)
+        tercih = sohbet.tercihler(mm, c["ev_ad"], c["dep_ad"])
+        olay_say = {tur: sum(1 for m in mm if rx.search(sohbet.norm(m["metin"])))
+                    for tur, rx in sohbet.OLAY.items()}
+        bas = (f"💬 <b>SOHBET TAHMİNİ</b> · {c['dk']}′ · {_h.escape(str(mac['lig']))}\n"
+               f"{_h.escape(mac['ev'])} <b>{c['ev']}-{c['dep']}</b> {_h.escape(mac['dep'])}\n")
+        neden = [f"Sohbette son 15 dk bu maç için {n_mesaj} mesaj, {kisi} kişi"]
+        satir = []
+        if mu is not None:
+            lh, la = mu[0] * sx, mu[1] * sx
+            neden.append(f"Model ({kaynak}): kalan gol beklentisi {lh + la:.2f} "
+                         f"({_h.escape(mac['ev'])} {lh:.2f} · {_h.escape(mac['dep'])} {la:.2f})")
+            if sx_metin:
+                neden.append(sx_metin.replace("💬 ", ""))
+            if bg.metin():
+                neden.append(bg.metin())
+            a = canli_model.adaylar(lh, la, c["ev"], c["dep"], mac["ev"], mac["dep"], c["dk"],
+                                    c["olay"]["status"]["type"]["name"] == "STATUS_FIRST_HALF",
+                                    c["lig_kodu"], ist, SURPRIZ_ALT, KOMUT_UST,
+                                    kart_c=bg.kart, korner_c=bg.korner)
+            a = baglam.uygula(a, bg)
+            guvenli = [x for x in a if x[2] >= KOMUT_ALT]
+            if bg.engel:
+                satir.append(f"⏸ Az önce önemli bir olay oldu ({_h.escape(str(bg.engel))}); bot yeni tahmin vermiyor.")
+            elif guvenli:
+                k_, metin, p, kural = canli_model.secenekler(guvenli, 1)[0]
+                satir.append(f"★ <b>Bot tahmini: {_h.escape(metin)}</b> · %{p * 100:.0f} · "
+                             f"≈ {oran_yazi(tahmini_oran(p))}")
+                takibe_al(durum, mac, c["dk"], c["ev"], c["dep"], k_, metin, p, kural, simdi())
+            else:
+                satir.append("Bot bu maçta %60 üstü güvenli bir seçenek bulamadı.")
+        else:
+            neden.append("Bu maç için model verisi yok (sabah analizinde değil, canlı oran alınamadı); "
+                         "sadece sohbet özeti veriliyor")
+        if tercih:
+            satir.append("\n🗣 <b>Sohbetin tercihleri</b>")
+            for anahtar, v in sorted(tercih.items(), key=lambda x: -len(x[1]["kim"]))[:4]:
+                n_k = len(v["kim"])
+                if mu is not None:
+                    p_, ad_ = sohbet.ihtimal(anahtar, lh, la, c["ev"], c["dep"])
+                    takim = mac["ev"] if (len(anahtar) > 1 and anahtar[1] == "ev") else mac["dep"]
+                    ad_ = ad_.format(takim)
+                    if p_ >= 0.995:
+                        satir.append(f"• {_h.escape(ad_)} — {n_k} kişi · ✔️ zaten gerçekleşti")
+                        continue
+                    if p_ <= 0.005:
+                        satir.append(f"• {_h.escape(ad_)} — {n_k} kişi · ✖️ artık mümkün değil")
+                        continue
+                    yorum = ("✅ model de destekliyor" if p_ >= 0.60 else
+                             "🟡 yarı yarıya" if p_ >= 0.40 else "❌ model zayıf görüyor")
+                    satir.append(f"• {_h.escape(ad_)} — {n_k} kişi · model %{p_ * 100:.0f} "
+                                 f"(≈ {oran_yazi(tahmini_oran(p_))}) {yorum}")
+                else:
+                    satir.append(f"• “{_h.escape(v['ornek'])}” — {n_k} kişi")
+        else:
+            satir.append("\n🗣 Sohbette bu maç için net bir bahis tercihi yazılmadı.")
+        if any(olay_say.values()):
+            neden.append("sohbette geçen olay sözleri: " +
+                         ", ".join(f"{k} {v}" for k, v in olay_say.items() if v))
+        orn = [m for m in mm if not sohbet.spam_mi(m["metin"])][-3:]
+        if orn:
+            neden.append("son yorumlar: " + " | ".join(f"“{_h.escape(m['metin'][:45])}”" for m in orn))
+        telegram.mesaj(bas + "\n".join(satir) + "\n\n📝 <b>Neden?</b>\n" +
+                       "\n".join(f"• {x}" for x in neden) +
+                       "\n\n<i>Sohbet tercihi kalabalığın görüşüdür, isabet garantisi yok; bot tahmini "
+                       "takibe alındı, sonucu maç bitince gelir. 18+ · YEDAM 115</i>",
+                       butonlar=[("📊 Canlı durum", f"d:{mac['id']}")] if es else None)
+    durum_kaydet(datetime.now(TR).date().isoformat(), durum)
+    git_kaydet(f"Sohbet tahmini {datetime.now(TR).date().isoformat()}")
 
 
 def komutlari_dinle(sure, durum, ofset):
