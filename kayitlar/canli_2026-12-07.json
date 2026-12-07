@@ -2461,10 +2461,12 @@
     "kg",
     false
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-07T20:43:50.980096+00:00",
    "kategori": "kg",
-   "sohbet_carpan": 1.0
+   "sohbet_carpan": 1.0,
+   "bitis_skor": "4-2",
+   "bildirildi": true
   },
   {
    "anahtar": "87f25622dfe85003e75251c017542c00#s2043akart93",
@@ -2479,7 +2481,7 @@
     "kart_alt",
     8
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-07T20:43:50.980096+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2490,7 +2492,9 @@
     "lig_kodu": "soccer_portugal_primeira_liga",
     "baslama": "2026-12-07T20:15:00Z"
    },
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "4-2",
+   "bildirildi": true
   },
   {
    "anahtar": "87f25622dfe85003e75251c017542c00#s2043agol94",
@@ -2505,7 +2509,7 @@
     "alt",
     1
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-07T20:43:50.980096+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2517,7 +2521,9 @@
     "baslama": "2026-12-07T20:15:00Z"
    },
    "kategori": "gol",
-   "tur": "yuksek"
+   "tur": "yuksek",
+   "bitis_skor": "4-2",
+   "bildirildi": true
   },
   {
    "anahtar": "87f25622dfe85003e75251c017542c00#s2043agol95",
@@ -2532,7 +2538,7 @@
     "gol",
     2
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-07T20:43:50.980096+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2544,7 +2550,9 @@
     "baslama": "2026-12-07T20:15:00Z"
    },
    "kategori": "gol",
-   "tur": "sistem"
+   "tur": "sistem",
+   "bitis_skor": "4-2",
+   "bildirildi": true
   },
   {
    "anahtar": "87f25622dfe85003e75251c017542c00#s2043akorner96",
@@ -2559,7 +2567,7 @@
     "korner_ust",
     9
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-07T20:43:50.980096+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2571,7 +2579,9 @@
     "baslama": "2026-12-07T20:15:00Z"
    },
    "kategori": "korner",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "4-2",
+   "bildirildi": true
   }
  ],
  "bildirilen_sonuclar": [
