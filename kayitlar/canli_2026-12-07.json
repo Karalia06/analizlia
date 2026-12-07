@@ -1808,6 +1808,127 @@
    "kategori": "korner",
    "bitis_skor": "2-1",
    "bildirildi": true
+  },
+  {
+   "anahtar": "65dc4828cb292f311e5252ec86277cf3#0",
+   "mac_id": "65dc4828cb292f311e5252ec86277cf3",
+   "ev": "Guiseley AFC",
+   "dep": "Notts County FC",
+   "dakika": 25,
+   "skor": "0-2",
+   "metin": "MS 3,5 Üst",
+   "ihtimal": 0.75,
+   "kural": [
+    "gol",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T19:54:43.097416+00:00",
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "65dc4828cb292f311e5252ec86277cf3#s1954akorner69",
+   "mac_id": "65dc4828cb292f311e5252ec86277cf3",
+   "ev": "Guiseley AFC",
+   "dep": "Notts County FC",
+   "dakika": 25,
+   "skor": "0-2",
+   "metin": "Korner 8,5 Üst (şu an 3)",
+   "ihtimal": 0.753,
+   "kural": [
+    "korner_ust",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T19:54:43.097416+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "65dc4828cb292f311e5252ec86277cf3",
+    "ev": "Guiseley AFC",
+    "dep": "Notts County FC",
+    "lig": "İngiltere FA Cup",
+    "lig_kodu": "soccer_fa_cup",
+    "baslama": "2026-12-07T19:30:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "65dc4828cb292f311e5252ec86277cf3#s1954aiy70",
+   "mac_id": "65dc4828cb292f311e5252ec86277cf3",
+   "ev": "Guiseley AFC",
+   "dep": "Notts County FC",
+   "dakika": 25,
+   "skor": "0-2",
+   "metin": "İY 2,5 Üst",
+   "ihtimal": 0.571,
+   "kural": [
+    "iy_ust",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T19:54:43.097416+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "65dc4828cb292f311e5252ec86277cf3",
+    "ev": "Guiseley AFC",
+    "dep": "Notts County FC",
+    "lig": "İngiltere FA Cup",
+    "lig_kodu": "soccer_fa_cup",
+    "baslama": "2026-12-07T19:30:00Z"
+   },
+   "kategori": "iy"
+  },
+  {
+   "anahtar": "65dc4828cb292f311e5252ec86277cf3#s1954aiy71",
+   "mac_id": "65dc4828cb292f311e5252ec86277cf3",
+   "ev": "Guiseley AFC",
+   "dep": "Notts County FC",
+   "dakika": 25,
+   "skor": "0-2",
+   "metin": "İY 2,5 Alt",
+   "ihtimal": 0.429,
+   "kural": [
+    "iy_alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T19:54:43.097416+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "65dc4828cb292f311e5252ec86277cf3",
+    "ev": "Guiseley AFC",
+    "dep": "Notts County FC",
+    "lig": "İngiltere FA Cup",
+    "lig_kodu": "soccer_fa_cup",
+    "baslama": "2026-12-07T19:30:00Z"
+   },
+   "kategori": "iy"
+  },
+  {
+   "anahtar": "65dc4828cb292f311e5252ec86277cf3#s1954aiy72",
+   "mac_id": "65dc4828cb292f311e5252ec86277cf3",
+   "ev": "Guiseley AFC",
+   "dep": "Notts County FC",
+   "dakika": 25,
+   "skor": "0-2",
+   "metin": "İY 3,5 Üst",
+   "ihtimal": 0.208,
+   "kural": [
+    "iy_ust",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T19:54:43.097416+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "65dc4828cb292f311e5252ec86277cf3",
+    "ev": "Guiseley AFC",
+    "dep": "Notts County FC",
+    "lig": "İngiltere FA Cup",
+    "lig_kodu": "soccer_fa_cup",
+    "baslama": "2026-12-07T19:30:00Z"
+   },
+   "kategori": "iy"
   }
  ],
  "bildirilen_sonuclar": [
