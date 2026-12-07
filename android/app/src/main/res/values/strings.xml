@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">Analizlia</string>
+    <string name="widget_aciklama">Günün bankoları ve takip ettiğin maçlar</string>
 </resources>

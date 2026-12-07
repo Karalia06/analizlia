@@ -68,7 +68,8 @@ class Kontrol(c: Context, p: WorkerParameters) : CoroutineWorker(c, p) {
 
     override suspend fun doWork(): Result = withContext(Dispatchers.IO) {
         val c = applicationContext
-        if (!Ayar.al(c, "bildirim")) return@withContext Result.success()
+        try { widgetVerisi(c) } catch (_: Exception) {}
+        if (!Ayar.al(c, "bildirim") || kilitliMi(c)) return@withContext Result.success()
         try {
             val ilk = Ayar.metin(c, "ilk_kontrol") == null  // ilk çalışmada eskileri sessizce işaretle
             val bugun = LocalDate.now(TR)
@@ -80,6 +81,25 @@ class Kontrol(c: Context, p: WorkerParameters) : CoroutineWorker(c, p) {
         } catch (e: Exception) {
             Result.retry()
         }
+    }
+
+    /** Ana ekran widget'ı: günün en güvenli 3 seçimi + takipteki maçlar. */
+    private fun widgetVerisi(c: Context) {
+        val gun = LocalDate.now(TR).toString()
+        val d = indir("$gun.json") ?: return
+        val tum = d.optJSONArray("tum") ?: JSONArray()
+        val secilen = d.optJSONArray("secilen") ?: JSONArray()
+        val idler = (0 until secilen.length()).map { secilen.getString(it) }.toSet()
+        val l = (0 until tum.length()).map { tum.getJSONObject(it) }.filter { it.optString("id") in idler }
+            .sortedByDescending { it.optDouble("ihtimal") }.take(3)
+        val satir = JSONArray()
+        l.forEach {
+            satir.put("${it.optString("ev")} – ${it.optString("dep")}  ·  ${it.optString("secim_metin", it.optString("secim"))} ${yuzde(it.optDouble("ihtimal"))}")
+        }
+        val eski = try { JSONObject(Ayar.metin(c, "widget") ?: "{}") } catch (_: Exception) { JSONObject() }
+        eski.put("baslik", "Günün bankoları").put("satirlar", satir).put("zaman", java.time.LocalTime.now(TR).toString().take(5))
+        Ayar.metinYaz(c, "widget", eski.toString())
+        Widget.yenile(c)
     }
 
     private fun sabahKontrol(c: Context, gun: String, ilk: Boolean) {
@@ -103,6 +123,23 @@ class Kontrol(c: Context, p: WorkerParameters) : CoroutineWorker(c, p) {
             if (kupon > 0) append(" · $kupon kombine kupon")
         }
         Bildirim.goster(c, Bildirim.KANAL_SABAH, 1000, "☀️ Günün tahminleri hazır", metin, "bugun")
+        // favori takımlar
+        try {
+            val fav = JSONObject(Ayar.metin(c, "kv_favori") ?: "{}").optJSONArray("takimlar") ?: JSONArray()
+            val adlar = (0 until fav.length()).map { fav.getString(it) }
+            if (adlar.isNotEmpty()) {
+                val bulunan = mutableListOf<String>()
+                for (i in 0 until tum.length()) {
+                    val m = tum.getJSONObject(i)
+                    val ev = m.optString("ev"); val dep = m.optString("dep")
+                    if (adlar.any { Takip.benzer(it, ev) >= 1.0 || Takip.benzer(it, dep) >= 1.0 }) {
+                        bulunan.add("$ev – $dep: ${m.optString("secim_metin", m.optString("secim"))} ${yuzde(m.optDouble("ihtimal"))}")
+                    }
+                }
+                if (bulunan.isNotEmpty()) Bildirim.goster(c, Bildirim.KANAL_SABAH, 1001,
+                    "⭐ Favori takımının maçı var", bulunan.joinToString("\n"), "bugun")
+            }
+        } catch (_: Exception) {}
     }
 
     private fun canliKontrol(c: Context, gunler: List<String>, ilk: Boolean) {

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/w_kok"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="@drawable/widget_zemin">
+    <TextView android:id="@+id/w_baslik" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="#22C55E" android:textStyle="bold" android:textSize="14sp" android:text="Analizlia" />
+    <TextView android:id="@+id/w_satirlar" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:layout_marginTop="6dp" android:textColor="#E8F0EB" android:textSize="12.5sp"
+        android:lineSpacingExtra="3dp" android:text="Yükleniyor…" />
+    <TextView android:id="@+id/w_takip" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="#FACC15" android:textSize="12sp" android:singleLine="true" android:ellipsize="end" />
+    <TextView android:id="@+id/w_zaman" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="end" android:textColor="#8FA398" android:textSize="10sp" />
+</LinearLayout>

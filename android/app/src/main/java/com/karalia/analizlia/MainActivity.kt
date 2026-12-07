@@ -36,6 +36,7 @@ class MainActivity : AppCompatActivity() {
         web.setBackgroundColor(0xFF0E1512.toInt())
         web.settings.javaScriptEnabled = true
         web.settings.domStorageEnabled = true
+        web.settings.textZoom = 100
         web.addJavascriptInterface(Kopru(), "Android")
         web.webViewClient = object : WebViewClient() {
             override fun shouldInterceptRequest(v: WebView, r: WebResourceRequest): WebResourceResponse? =
@@ -125,6 +126,66 @@ class MainActivity : AppCompatActivity() {
 
         @JavascriptInterface
         fun surum(): String = BuildConfigBilgi.SURUM
+
+        /** Genel kalıcı kayıt (ayarlar, kuponum, defter, favoriler, limitler). */
+        @JavascriptInterface
+        fun kvAl(k: String): String? = Ayar.metin(this@MainActivity, "kv_$k")
+
+        @JavascriptInterface
+        fun kvYaz(k: String, v: String) {
+            Ayar.metinYaz(this@MainActivity, "kv_$k", v)
+            if (k == "favori" || k == "limit") Kontrol.planla(this@MainActivity)
+        }
+
+        /** Görseli (PNG, base64) paylaş. */
+        @JavascriptInterface
+        fun paylas(base64: String, metin: String) {
+            try {
+                val bayt = android.util.Base64.decode(base64.substringAfter(","), android.util.Base64.DEFAULT)
+                val klasor = java.io.File(cacheDir, "paylas").apply { mkdirs() }
+                val dosya = java.io.File(klasor, "analizlia.png")
+                dosya.writeBytes(bayt)
+                val uri = androidx.core.content.FileProvider.getUriForFile(
+                    this@MainActivity, "$packageName.dosyalar", dosya
+                )
+                val niyet = Intent(Intent.ACTION_SEND).apply {
+                    type = "image/png"
+                    putExtra(Intent.EXTRA_STREAM, uri)
+                    putExtra(Intent.EXTRA_TEXT, metin)
+                    addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+                }
+                runOnUiThread { startActivity(Intent.createChooser(niyet, "Paylaş")) }
+            } catch (e: Exception) {
+                metinPaylas(metin)
+            }
+        }
+
+        @JavascriptInterface
+        fun metinPaylas(metin: String) {
+            val niyet = Intent(Intent.ACTION_SEND).apply { type = "text/plain"; putExtra(Intent.EXTRA_TEXT, metin) }
+            runOnUiThread { startActivity(Intent.createChooser(niyet, "Gönder")) }
+        }
+
+        @JavascriptInterface
+        fun eposta(adres: String, konu: String, metin: String) {
+            val niyet = Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:")).apply {
+                putExtra(Intent.EXTRA_EMAIL, arrayOf(adres))
+                putExtra(Intent.EXTRA_SUBJECT, konu)
+                putExtra(Intent.EXTRA_TEXT, metin)
+            }
+            runOnUiThread {
+                try { startActivity(niyet) } catch (_: Exception) { metinPaylas(metin) }
+            }
+        }
+
+        @JavascriptInterface
+        fun widgetGuncelle(json: String) {
+            Ayar.metinYaz(this@MainActivity, "widget", json)
+            Widget.yenile(this@MainActivity)
+        }
+
+        @JavascriptInterface
+        fun kapat() = runOnUiThread { finishAffinity() }
 
         @JavascriptInterface
         fun takipAl(): String = Takip.liste(this@MainActivity).toString()

@@ -160,7 +160,7 @@ object Takip {
             val eski = durumlar.optString(mid, "")
             durumlar.put(mid, yeni)
             if (ilk || eski == yeni || eski.isEmpty() && durum == "pre") continue
-            if (!Ayar.al(c, "b_takip")) continue
+            if (!Ayar.al(c, "b_takip") || kilitliMi(c)) continue
             val evAd = k0.optString("ev"); val depAd = k0.optString("dep")
             val eskiDurum = eski.substringBefore("|")
             val eskiSkor = eski.substringAfter("|", "")

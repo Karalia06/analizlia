@@ -3,7 +3,7 @@ package com.karalia.analizlia
 import android.content.Context
 
 object BuildConfigBilgi {
-    const val SURUM = "1.1"
+    const val SURUM = "1.2"
 }
 
 /** Bildirim tercihleri ve "görülmüş" kayıtları. */
@@ -42,3 +42,10 @@ object Ayar {
         c.getSharedPreferences(DOSYA, Context.MODE_PRIVATE).edit().putString(ad, deger).apply()
     }
 }
+
+/** Kendini dışlama: kilit süresi dolmadıysa hiçbir bildirim gönderilmez. */
+fun kilitliMi(c: Context): Boolean = try {
+    val j = org.json.JSONObject(Ayar.metin(c, "kv_limit") ?: "{}")
+    val bitis = j.optString("kilit_bitis")
+    bitis.isNotEmpty() && java.time.Instant.parse(bitis).isAfter(java.time.Instant.now())
+} catch (_: Exception) { false }
