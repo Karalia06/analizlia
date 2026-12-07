@@ -1822,9 +1822,11 @@
     "gol",
     4
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-07T19:54:43.097416+00:00",
-   "kategori": "gol"
+   "kategori": "gol",
+   "bitis_skor": "2-4",
+   "bildirildi": true
   },
   {
    "anahtar": "65dc4828cb292f311e5252ec86277cf3#s1954akorner69",
@@ -1839,7 +1841,7 @@
     "korner_ust",
     9
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-07T19:54:43.097416+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1850,7 +1852,9 @@
     "lig_kodu": "soccer_fa_cup",
     "baslama": "2026-12-07T19:30:00Z"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "2-4",
+   "bildirildi": true
   },
   {
    "anahtar": "65dc4828cb292f311e5252ec86277cf3#s1954aiy70",
@@ -2320,10 +2324,12 @@
     "kart_alt",
     1
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-07T20:43:50.980096+00:00",
    "kategori": "kart",
-   "sohbet_carpan": 1.0
+   "sohbet_carpan": 1.0,
+   "bitis_skor": "2-4",
+   "bildirildi": true
   },
   {
    "anahtar": "65dc4828cb292f311e5252ec86277cf3#s2043akart89",
@@ -2338,7 +2344,7 @@
     "kart_alt",
     0
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-07T20:43:50.980096+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2350,7 +2356,9 @@
     "baslama": "2026-12-07T19:30:00Z"
    },
    "kategori": "kart",
-   "tur": "yuksek"
+   "tur": "yuksek",
+   "bitis_skor": "2-4",
+   "bildirildi": true
   },
   {
    "anahtar": "65dc4828cb292f311e5252ec86277cf3#s2043akorner90",
@@ -2365,7 +2373,7 @@
     "korner_alt",
     9
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-07T20:43:50.980096+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2377,7 +2385,9 @@
     "baslama": "2026-12-07T19:30:00Z"
    },
    "kategori": "korner",
-   "tur": "sistem"
+   "tur": "sistem",
+   "bitis_skor": "2-4",
+   "bildirildi": true
   },
   {
    "anahtar": "65dc4828cb292f311e5252ec86277cf3#s2043akorner91",
@@ -2392,7 +2402,7 @@
     "korner_ust",
     12
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-07T20:43:50.980096+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2404,7 +2414,9 @@
     "baslama": "2026-12-07T19:30:00Z"
    },
    "kategori": "korner",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "2-4",
+   "bildirildi": true
   },
   {
    "anahtar": "87f25622dfe85003e75251c017542c00#0",
