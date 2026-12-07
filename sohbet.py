@@ -50,11 +50,38 @@ _TSW = [['5', 75], ['6', 75], ['7', 75], ['8', 75], ['16', 75], ['17', 75], ['18
         ['81', 116], ['82', 116], ['83', 116], ['84', 116]]
 
 
+# Özel sunucusu olan odalar (md5(oda adı) -> sunucu no). Açılışta Chatango'dan güncellenir.
+_EX = {"856c72b367c65b0a8b313d3d46d1bb79": 67}   # justintvforumumuz -> s67
+_tablo_alindi = False
+
+
+def tablo_guncelle():
+    """Chatango'nun güncel sunucu tablosunu (_chatangoTagserver) indir."""
+    global _TSW, _EX, _tablo_alindi
+    import json as _json
+    import requests
+    r = requests.get("https://st.chatango.com/cfg/nc/r.json", timeout=15).json()["r"]
+    h = requests.get(f"https://st.chatango.com/h5/gz/r{r}/id.html", timeout=20).text
+    a = h.index("_chatangoTagserver = ") + len("_chatangoTagserver = ")
+    t = _json.loads(h[a:h.index("</script>", a)].strip().rstrip(";"))
+    _TSW = [[n, t["sw"][g]] for n, g in t["sm"]]
+    _EX = {k: int(v) for k, v in t["ex"].items()}
+    _tablo_alindi = True
+
+
 def sunucu(oda):
+    import hashlib
+    ozel = _EX.get(hashlib.md5(oda.encode()).hexdigest())
+    if ozel:
+        return f"s{ozel}.chatango.com"
     g = oda.replace('_', 'q').replace('-', 'q')
     fnv = int(g[:min(5, len(g))], 36)
     lnv = g[6:6 + min(3, len(g) - 5)]
-    lnv = max(int(lnv, 36), 1000) if lnv else 1000
+    try:
+        lnv = int(lnv, 36)
+    except ValueError:
+        lnv = 1000
+    lnv = 1000 if lnv <= 1000 else lnv
     num = (fnv % lnv) / lnv
     top = sum(w for _, w in _TSW)
     c = 0
@@ -205,6 +232,11 @@ class Dinleyici:
                 self.son_hata = "websockets paketi yüklenemedi"
                 print("sohbet:", self.son_hata, file=sys.stderr)
                 return
+        try:
+            tablo_guncelle()
+        except Exception as e:
+            print("sohbet: sunucu tablosu alınamadı, kayıtlı tablo kullanılıyor:", e, file=sys.stderr)
+        self.sunucu = sunucu(self.oda)
         adaylar = [self.sunucu] + [f"s{s}.chatango.com" for s, _ in _TSW if f"s{s}.chatango.com" != self.sunucu]
         bekle, sira = 5, 0
         while self._calis:
