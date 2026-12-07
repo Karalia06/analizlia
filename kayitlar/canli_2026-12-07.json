@@ -1086,6 +1086,248 @@
     "baslama": "2026-12-07T17:00:00Z"
    },
    "kategori": "korner"
+  },
+  {
+   "anahtar": "b179b898dfd55412a2e75dfe42752adc#0",
+   "mac_id": "b179b898dfd55412a2e75dfe42752adc",
+   "ev": "Venezia",
+   "dep": "Sassuolo",
+   "dakika": 27,
+   "skor": "0-1",
+   "metin": "Kart 9,5 Alt (şu an 3)",
+   "ihtimal": 0.739,
+   "kural": [
+    "kart_alt",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T17:58:12.213104+00:00",
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "b179b898dfd55412a2e75dfe42752adc#s1758akorner42",
+   "mac_id": "b179b898dfd55412a2e75dfe42752adc",
+   "ev": "Venezia",
+   "dep": "Sassuolo",
+   "dakika": 27,
+   "skor": "0-1",
+   "metin": "Korner 6,5 Üst (şu an 2)",
+   "ihtimal": 0.73,
+   "kural": [
+    "korner_ust",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T17:58:12.213104+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "b179b898dfd55412a2e75dfe42752adc",
+    "ev": "Venezia",
+    "dep": "Sassuolo",
+    "lig": "İtalya Serie A",
+    "lig_kodu": "soccer_italy_serie_a",
+    "baslama": "2026-12-07T17:30:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "b179b898dfd55412a2e75dfe42752adc#s1758akorner43",
+   "mac_id": "b179b898dfd55412a2e75dfe42752adc",
+   "ev": "Venezia",
+   "dep": "Sassuolo",
+   "dakika": 27,
+   "skor": "0-1",
+   "metin": "Korner 8,5 Alt (şu an 2)",
+   "ihtimal": 0.554,
+   "kural": [
+    "korner_alt",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T17:58:12.213104+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "b179b898dfd55412a2e75dfe42752adc",
+    "ev": "Venezia",
+    "dep": "Sassuolo",
+    "lig": "İtalya Serie A",
+    "lig_kodu": "soccer_italy_serie_a",
+    "baslama": "2026-12-07T17:30:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "b179b898dfd55412a2e75dfe42752adc#s1758akorner44",
+   "mac_id": "b179b898dfd55412a2e75dfe42752adc",
+   "ev": "Venezia",
+   "dep": "Sassuolo",
+   "dakika": 27,
+   "skor": "0-1",
+   "metin": "Korner 8,5 Üst (şu an 2)",
+   "ihtimal": 0.446,
+   "kural": [
+    "korner_ust",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T17:58:12.213104+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "b179b898dfd55412a2e75dfe42752adc",
+    "ev": "Venezia",
+    "dep": "Sassuolo",
+    "lig": "İtalya Serie A",
+    "lig_kodu": "soccer_italy_serie_a",
+    "baslama": "2026-12-07T17:30:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "b179b898dfd55412a2e75dfe42752adc#s1758akorner45",
+   "mac_id": "b179b898dfd55412a2e75dfe42752adc",
+   "ev": "Venezia",
+   "dep": "Sassuolo",
+   "dakika": 27,
+   "skor": "0-1",
+   "metin": "Korner 10,5 Üst (şu an 2)",
+   "ihtimal": 0.212,
+   "kural": [
+    "korner_ust",
+    11
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T17:58:12.213104+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "b179b898dfd55412a2e75dfe42752adc",
+    "ev": "Venezia",
+    "dep": "Sassuolo",
+    "lig": "İtalya Serie A",
+    "lig_kodu": "soccer_italy_serie_a",
+    "baslama": "2026-12-07T17:30:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "0de65cb1f8a580e5e7a1a1781b75d1d9#0",
+   "mac_id": "0de65cb1f8a580e5e7a1a1781b75d1d9",
+   "ev": "Córdoba",
+   "dep": "Las Palmas",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Kart 3,5 Alt (şu an 0)",
+   "ihtimal": 0.751,
+   "kural": [
+    "kart_alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T17:58:12.213104+00:00",
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "0de65cb1f8a580e5e7a1a1781b75d1d9#s1758akorner47",
+   "mac_id": "0de65cb1f8a580e5e7a1a1781b75d1d9",
+   "ev": "Córdoba",
+   "dep": "Las Palmas",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Korner 12,5 Alt (şu an 3)",
+   "ihtimal": 0.778,
+   "kural": [
+    "korner_alt",
+    12
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T17:58:12.213104+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "0de65cb1f8a580e5e7a1a1781b75d1d9",
+    "ev": "Córdoba",
+    "dep": "Las Palmas",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-07T17:30:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "0de65cb1f8a580e5e7a1a1781b75d1d9#s1758akart48",
+   "mac_id": "0de65cb1f8a580e5e7a1a1781b75d1d9",
+   "ev": "Córdoba",
+   "dep": "Las Palmas",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Kart 2,5 Alt (şu an 0)",
+   "ihtimal": 0.571,
+   "kural": [
+    "kart_alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T17:58:12.213104+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "0de65cb1f8a580e5e7a1a1781b75d1d9",
+    "ev": "Córdoba",
+    "dep": "Las Palmas",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-07T17:30:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "0de65cb1f8a580e5e7a1a1781b75d1d9#s1758akart49",
+   "mac_id": "0de65cb1f8a580e5e7a1a1781b75d1d9",
+   "ev": "Córdoba",
+   "dep": "Las Palmas",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Kart 2,5 Üst (şu an 0)",
+   "ihtimal": 0.429,
+   "kural": [
+    "kart_ust",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T17:58:12.213104+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "0de65cb1f8a580e5e7a1a1781b75d1d9",
+    "ev": "Córdoba",
+    "dep": "Las Palmas",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-07T17:30:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "0de65cb1f8a580e5e7a1a1781b75d1d9#s1758akorner50",
+   "mac_id": "0de65cb1f8a580e5e7a1a1781b75d1d9",
+   "ev": "Córdoba",
+   "dep": "Las Palmas",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Korner 12,5 Üst (şu an 3)",
+   "ihtimal": 0.222,
+   "kural": [
+    "korner_ust",
+    13
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T17:58:12.213104+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "0de65cb1f8a580e5e7a1a1781b75d1d9",
+    "ev": "Córdoba",
+    "dep": "Las Palmas",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-07T17:30:00Z"
+   },
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": [
