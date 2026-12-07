@@ -590,7 +590,7 @@
     "iy_ust",
     2
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-07T15:40:07.168636+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -601,7 +601,8 @@
     "lig_kodu": "soccer_spain_segunda_division",
     "baslama": "2026-12-07T15:15:00Z"
    },
-   "kategori": "iy"
+   "kategori": "iy",
+   "bitis_skor": "1-2"
   },
   {
    "anahtar": "102c3c9356ec9be6892ac45b6bf1dd84#s1540korner22",
