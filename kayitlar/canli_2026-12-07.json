@@ -901,7 +901,7 @@
     "iy_alt",
     0
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-07T17:24:30.407667+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -912,7 +912,8 @@
     "lig_kodu": "soccer_turkey_super_league",
     "baslama": "2026-12-07T17:00:00Z"
    },
-   "kategori": "iy"
+   "kategori": "iy",
+   "bitis_skor": "0-0"
   },
   {
    "anahtar": "151b28716c53b3d5493e572e3825abb9#s1724akg34",
