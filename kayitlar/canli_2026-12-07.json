@@ -1331,6 +1331,101 @@
     "baslama": "2026-12-07T17:30:00Z"
    },
    "kategori": "korner"
+  },
+  {
+   "anahtar": "151b28716c53b3d5493e572e3825abb9#1",
+   "mac_id": "151b28716c53b3d5493e572e3825abb9",
+   "ev": "Kasimpasa SK",
+   "dep": "Goztepe",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Kasimpasa SK kazanır",
+   "ihtimal": 0.774,
+   "kural": [
+    "kazanir",
+    "ev"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T18:13:35.601241+00:00",
+   "kategori": "sonuc"
+  },
+  {
+   "anahtar": "151b28716c53b3d5493e572e3825abb9#s1813agol52",
+   "mac_id": "151b28716c53b3d5493e572e3825abb9",
+   "ev": "Kasimpasa SK",
+   "dep": "Goztepe",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "MS 2,5 Alt",
+   "ihtimal": 0.684,
+   "kural": [
+    "alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T18:13:35.601241+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "151b28716c53b3d5493e572e3825abb9",
+    "ev": "Kasimpasa SK",
+    "dep": "Goztepe",
+    "lig": "Türkiye Süper Lig",
+    "lig_kodu": "soccer_turkey_super_league",
+    "baslama": "2026-12-07T17:00:00Z"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "151b28716c53b3d5493e572e3825abb9#s1813akorner53",
+   "mac_id": "151b28716c53b3d5493e572e3825abb9",
+   "ev": "Kasimpasa SK",
+   "dep": "Goztepe",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Korner 7,5 Alt (şu an 4)",
+   "ihtimal": 0.508,
+   "kural": [
+    "korner_alt",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T18:13:35.601241+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "151b28716c53b3d5493e572e3825abb9",
+    "ev": "Kasimpasa SK",
+    "dep": "Goztepe",
+    "lig": "Türkiye Süper Lig",
+    "lig_kodu": "soccer_turkey_super_league",
+    "baslama": "2026-12-07T17:00:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "151b28716c53b3d5493e572e3825abb9#s1813akorner54",
+   "mac_id": "151b28716c53b3d5493e572e3825abb9",
+   "ev": "Kasimpasa SK",
+   "dep": "Goztepe",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Korner 9,5 Üst (şu an 4)",
+   "ihtimal": 0.191,
+   "kural": [
+    "korner_ust",
+    10
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T18:13:35.601241+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "151b28716c53b3d5493e572e3825abb9",
+    "ev": "Kasimpasa SK",
+    "dep": "Goztepe",
+    "lig": "Türkiye Süper Lig",
+    "lig_kodu": "soccer_turkey_super_league",
+    "baslama": "2026-12-07T17:00:00Z"
+   },
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": [
