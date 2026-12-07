@@ -38,24 +38,53 @@ def _yuzde(x, isaretli=False):
     return ("%+" if False else "%") + (f"{x * 100:+.1f}" if isaretli else f"{x * 100:.1f}").replace(".", ",")
 
 
-def ev_metni(ayaklar):
-    """ayaklar: [(oran, p)]. Tek bahis ya da kombine için açıklamalı sonuç."""
+VERGI_ESIK = 66935      # 2026: ikramiyenin bu tutarı aşan kısmından %20 vergi
+VERGI_ORAN = 0.20
+ESIK_MAC_ONCESI = 0.03  # Rehber 3 §12.3: maç öncesi en az +%3 EV
+ESIK_CANLI = 0.05       # canlıda daha yüksek belirsizlik: en az +%5 EV
+
+
+def vergili_odeme(tutar, oran):
+    odeme = tutar * oran
+    return odeme - max(0.0, odeme - VERGI_ESIK) * VERGI_ORAN
+
+
+def ev_metni(ayaklar, canli=False, tutar=None):
+    """ayaklar: [(oran, p)]. Tek bahis ya da kombine için açıklamalı sonuç.
+    canli=True: eşik +%5. tutar verilirse büyük ikramiye vergisi hesaba katılır."""
     toplam_oran = math.prod(o for o, _ in ayaklar)
     p = math.prod(q for _, q in ayaklar)
-    e = ev(p, toplam_oran)
-    satir = []
+    esik = ESIK_CANLI if canli else ESIK_MAC_ONCESI
+    if tutar:
+        etkin_oran = vergili_odeme(tutar, toplam_oran) / tutar
+    else:
+        etkin_oran = toplam_oran
+    e = ev(p, etkin_oran)
+    satir, dolgu = [], []
     if len(ayaklar) > 1:
         for i, (o, q) in enumerate(ayaklar, 1):
+            ei = ev(q, o)
+            if ei < 0:
+                dolgu.append(i)
             satir.append(f"{i}) oran {_s(o)} · ihtimal %{q * 100:.0f} · adil {_s(1 / q)} · "
-                         f"EV {_yuzde(ev(q, o), True)}")
-    isaret = "✅ <b>DEĞERLİ</b>" if e > 0.03 else ("🟡 <b>SINIRDA</b>" if e > 0 else "❌ <b>DEĞERSİZ</b>")
-    k = kelly(p, toplam_oran)
+                         f"EV {_yuzde(ei, True)}")
+    isaret = ("✅ <b>DEĞERLİ</b>" if e >= esik else
+              "🟡 <b>SINIRDA</b>" if e > 0 else "❌ <b>DEĞERSİZ</b>")
+    k = kelly(p, etkin_oran)
     metin = ("\n".join(satir) + "\n\n" if satir else "") + (
-        f"{isaret}\nToplam oran {_s(toplam_oran)} · tutma ihtimali {_yuzde(p)}\n"
+        f"{isaret} <i>({'canlı' if canli else 'maç öncesi'} eşiği {_yuzde(esik, True)})</i>\n"
+        f"Toplam oran {_s(toplam_oran)} · tutma ihtimali {_yuzde(p)}\n"
         f"Adil oran {_s(1 / p)} · beklenen değer <b>{_yuzde(e, True)}</b>\n"
         f"(100 TL başına uzun vadede {e * 100:+.0f} TL)\n")
-    if k > 0:
-        metin += f"Önerilen miktar (çeyrek Kelly): kasanın <b>{_yuzde(k)}</b>'i (en fazla %2)\n"
+    if dolgu:
+        metin += (f"⚠️ {', '.join(map(str, dolgu))}. ayak negatif EV'li “dolgu” maç: kombinenin "
+                  f"değerini yok eder, çıkar.\n")
+    if tutar and tutar * toplam_oran > VERGI_ESIK:
+        metin += (f"🧾 {tutar:,.0f} TL ile ödeme {tutar * toplam_oran:,.0f} TL; {VERGI_ESIK:,} TL üstüne "
+                  f"%20 vergi → net ≈ {vergili_odeme(tutar, toplam_oran):,.0f} TL\n").replace(",", ".")
+    if e >= esik and k > 0:
+        metin += (f"Miktar: model henüz kanıtlanmadı → <b>sabit, kasanın %0,5-1'i</b> "
+                  f"(çeyrek Kelly %{k * 100:.1f}, tavan %2)\n").replace(".", ",", 1)
     else:
-        metin += "Önerilen miktar: <b>oynama</b> (avantaj yok)\n"
+        metin += "Miktar: <b>oynama</b> (eşiği geçen avantaj yok)\n"
     return metin

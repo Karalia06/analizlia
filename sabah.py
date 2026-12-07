@@ -63,7 +63,7 @@ def main(gonder=True, zorla=False):
             if spi == len(gonderilecek) - 1 and i == len(parcalar) - 1:
                 aciklama = (f"🟢 Güçlü: {guclu}   🟠 Orta: {len(secilen) - guclu}\n"
                             f"<i>“En düşük oran” altındaki oranlarda oynamaya değmez. "
-                            f"Bahis tavsiyesi değildir.</i>")
+                            f"Bahis tavsiyesi değildir. 18+ · YEDAM 115</i>")
             if aciklama:
                 aciklama += "\n📊 Maç başlayınca canlı skor/korner/kart için düğmeye bas."
             telegram.gorsel(ciz(p, baslik), aciklama, butonlar=telegram.mac_dugmeleri(p))
@@ -97,7 +97,7 @@ KUPON_NOTU = ("🎟 Kupon güveni = maçların ihtimallerinin çarpımı.\n"
               "✔️ En sağlamı 2-3 maçlık kısa kombine; 4-5'li eğlence/piyango kategorisidir.\n"
               "👕 İlk 11'ler maçtan ~1 saat önce açıklanır: kaleci/golcü eksikse o maçı çıkar.\n"
               "<i>“Asgari toplam oran” altındaki kuponda oynamaya değmez. "
-              "Maç sayısı arttıkça büro payı da katlanır. Bahis tavsiyesi değildir.</i>")
+              "Maç sayısı arttıkça büro payı da katlanır. Bahis tavsiyesi değildir. 18+ · YEDAM 115</i>")
 
 
 if __name__ == "__main__":

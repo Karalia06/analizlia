@@ -603,6 +603,8 @@ YARDIM = ("🤖 <b>Analizlia komutları</b>\n"
           "/canlitahmin – şu an oynanan maçlardan en güvenilir canlı tahminler\n"
           "/canli – şu an takip edilen maçlar ve açık canlı tahminler\n"
           "/ev 1.85 62 – iddaa oranı + bot yüzdesi → değerli mi? (kombine: /ev 1.50 70 1.60 65)\n"
+          "/rapor – son 30 günün performansı (isabet, kalibrasyon, Brier)\n"
+          "/limit 500 – günlük tutar limiti koy · /oynadim 100 – oynadığını kaydet\n"
           "/yardim – bu liste\n\n"
           "🔞 Sadece 18+ ve yasal iddaa. Bahis gelir kaynağı değildir; kaybetmeyi göze aldığın "
           "küçük miktarlarla oyna. Destek: YEDAM 115 (Yeşilay, 7/24, ücretsiz)")
@@ -821,6 +823,7 @@ def canli_tahmin_komutu(durum):
         return
     telegram.gorsel(kart.canli_secenekler(satirlar[:8]),
                     "📋 Her maç için seçenekler (hepsi takipte). Turuncu 1,50+ · mavi SİSTEM (≈1,90-2,30) · mor SÜRPRİZ (≈3,10+).\n"
+                    "✍️ Girmeden önce kriterini yaz: hangi koşulda, ne kadarla oynuyorsun? Korner/kart deneysel. 18+ · YEDAM 115\n"
                     "Maçın canlı skor/korner/kart durumu için altındaki düğmeye bas.\n"
                     "Aşağıda bunlardan kurulan güvenli ve 1,50+ kuponlar var." + not_,
                     butonlar=telegram.mac_dugmeleri(satirlar[:8]))
@@ -1096,9 +1099,27 @@ def komut(metin, durum):
                 telegram.gorsel(kart.ciz(grup[i:i + 8], f"{ad} · GÜNÜN SEÇİMLERİ"),
                                 "Maçın canlı durumu için düğmeye bas.",
                                 butonlar=telegram.mac_dugmeleri(grup[i:i + 8]))
+    elif k in ("/limit", "/oynadim", "/oynadım"):
+        limit_komut("/limit" if k == "/limit" else "/oynadim", metin.split()[1:])
+    elif k in ("/rapor", "/performans"):
+        import rapor
+        try:
+            gun_ = int(metin.split()[1]) if len(metin.split()) > 1 else 30
+        except ValueError:
+            gun_ = 30
+        telegram.mesaj(rapor.metin(gun_))
     elif k == "/ev":
         import deger
-        parcalar = metin.replace(",", ".").split()[1:]
+        parcalar = metin.replace(",", ".").lower().split()[1:]
+        canli_mi = any(x in ("canli", "canlı", "c") for x in parcalar)
+        tutar = None
+        for x in parcalar:
+            if x.endswith("tl"):
+                try:
+                    tutar = float(x[:-2])
+                except ValueError:
+                    pass
+        parcalar = [x for x in parcalar if x not in ("canli", "canlı", "c") and not x.endswith("tl")]
         try:
             sayilar = [float(x.replace("%", "")) for x in parcalar]
             if not sayilar or len(sayilar) % 2:
@@ -1112,10 +1133,13 @@ def komut(metin, durum):
                 ayaklar.append((o, p))
         except ValueError:
             telegram.mesaj("Kullanım: <code>/ev ORAN YÜZDE</code>\nÖrnek: <code>/ev 1.85 62</code> "
-                           "(iddaa oranı 1,85, bot %62 diyor)\nKombine: <code>/ev 1.50 70 1.60 65</code>")
+                           "(iddaa oranı 1,85, bot %62 diyor)\nKombine: <code>/ev 1.50 70 1.60 65</code>\n"
+                           "Canlı bahis: <code>/ev canli 1.85 62</code> (eşik +%5)\n"
+                           "Vergi için tutar: <code>/ev 25 5 2000tl</code>")
             return
-        telegram.mesaj("💰 <b>Değer analizi</b>\n" + deger.ev_metni(ayaklar) +
-                       "<i>Değerli = iddaa oranı adil oranın üstünde. Takım değil fiyat seçilir.</i>")
+        telegram.mesaj("💰 <b>Değer analizi</b>\n" + deger.ev_metni(ayaklar, canli_mi, tutar) +
+                       "<i>Değerli = iddaa oranı adil oranın üstünde. Takım değil fiyat seçilir. "
+                       "18+ · YEDAM 115</i>")
     elif k in ("/canlibasketbol", "/canli_basketbol", "/cb"):
         canli_basketbol_komutu(durum)
     elif k in ("/canlitahmin", "/canli_tahmin", "/ct"):
@@ -1341,6 +1365,87 @@ def dugme_isle(cq):
     except Exception as e:
         print("düğme hatası:", e, file=sys.stderr)
         telegram.dugme_cevapla(cq["id"], "Bir hata oldu, tekrar dene")
+
+
+# ---------------------------------------------------------------- sorumlu oyun: limit
+# Tutarlar herkese açık depoya YAZILMAZ; sohbette sabitlenmiş bir mesajda tutulur.
+import re as _re
+
+
+def limit_oku():
+    pm = telegram.sohbet().get("pinned_message") or {}
+    t = pm.get("text") or ""
+    d = {"gun": datetime.now(TR).date().isoformat(), "limit": None, "bahis_limit": None,
+         "harcanan": 0.0, "adet": 0, "mesaj_id": None}
+    if not t.startswith("📒 LİMİT"):
+        return d
+    d["mesaj_id"] = pm.get("message_id")
+    g = _re.search(r"Gün: (\d{4}-\d{2}-\d{2})", t)
+    lm = _re.search(r"Günlük tutar limiti: ([\d.]+) TL", t)
+    bl = _re.search(r"Günlük bahis limiti: (\d+)", t)
+    hc = _re.search(r"Bugün: ([\d.]+) TL · (\d+) bahis", t)
+    if lm:
+        d["limit"] = float(lm.group(1))
+    if bl:
+        d["bahis_limit"] = int(bl.group(1))
+    if g and g.group(1) == d["gun"] and hc:   # yeni günde sayaç sıfırlanır
+        d["harcanan"], d["adet"] = float(hc.group(1)), int(hc.group(2))
+    return d
+
+
+def limit_yaz(d):
+    t = (f"📒 LİMİT TAKİBİ\nGün: {d['gun']}\n"
+         f"Günlük tutar limiti: {d['limit']:.0f} TL\n" if d["limit"] else
+         f"📒 LİMİT TAKİBİ\nGün: {d['gun']}\nGünlük tutar limiti: yok\n")
+    if d["bahis_limit"]:
+        t += f"Günlük bahis limiti: {d['bahis_limit']}\n"
+    t += f"Bugün: {d['harcanan']:.0f} TL · {d['adet']} bahis\n(18+ · YEDAM 115)"
+    if d["mesaj_id"] and telegram.duzenle(telegram.CHAT_ID, d["mesaj_id"], t):
+        return
+    r = telegram.mesaj(t)
+    if r.get("message_id"):
+        telegram.sabitle(r["message_id"])
+
+
+def limit_komut(k, args):
+    d = limit_oku()
+    if k == "/limit":
+        if args:
+            try:
+                d["limit"] = float(args[0].replace(",", "."))
+                d["bahis_limit"] = int(args[1]) if len(args) > 1 else d["bahis_limit"]
+            except ValueError:
+                telegram.mesaj("Kullanım: <code>/limit 500</code> (günlük TL) veya "
+                               "<code>/limit 500 5</code> (TL ve bahis sayısı)")
+                return
+            limit_yaz(d)
+            telegram.mesaj(f"✅ Günlük limit: {d['limit']:.0f} TL"
+                           + (f", {d['bahis_limit']} bahis" if d["bahis_limit"] else "")
+                           + ". Oynadıkça <code>/oynadim TUTAR</code> yaz; limite yaklaşınca uyarırım.")
+        else:
+            telegram.mesaj(f"📒 Bugün {d['harcanan']:.0f} TL · {d['adet']} bahis"
+                           + (f" / limit {d['limit']:.0f} TL" if d["limit"] else " (limit yok)")
+                           + "\nLimit koymak için: <code>/limit 500</code>")
+        return
+    # /oynadim
+    try:
+        tutar = float(args[0].replace(",", "."))
+    except (IndexError, ValueError):
+        telegram.mesaj("Kullanım: <code>/oynadim 100</code> (bugün oynadığın tutar)")
+        return
+    d["harcanan"] += tutar
+    d["adet"] += 1
+    limit_yaz(d)
+    msj = f"📒 Kaydedildi. Bugün: {d['harcanan']:.0f} TL · {d['adet']} bahis"
+    asildi = (d["limit"] and d["harcanan"] > d["limit"]) or \
+             (d["bahis_limit"] and d["adet"] > d["bahis_limit"])
+    yakin = d["limit"] and d["harcanan"] >= 0.8 * d["limit"]
+    if asildi:
+        msj += ("\n\n🛑 <b>Günlük limitini aştın.</b> Bugün burada dur; kaybı kovalamak en pahalı "
+                "hatadır. Zorlanıyorsan Yeşilay YEDAM 115 (ücretsiz, gizli).")
+    elif yakin:
+        msj += "\n⚠️ Limitinin %80'ine ulaştın."
+    telegram.mesaj(msj)
 
 
 SABAH_SAAT = (9, 30)

@@ -67,3 +67,13 @@ def mac_dugmeleri(maclar):
         ev, dep = m["ev"][:16], m["dep"][:16]
         out.append((f"📊 {ev} – {dep}", f"d:{m['id']}"))
     return out
+
+
+def sohbet():
+    r = requests.get(f"{URL}/getChat", params={"chat_id": CHAT_ID}, timeout=30)
+    return r.json().get("result", {})
+
+
+def sabitle(mesaj_id):
+    requests.post(f"{URL}/pinChatMessage", data={"chat_id": CHAT_ID, "message_id": mesaj_id,
+                                                  "disable_notification": True}, timeout=30)

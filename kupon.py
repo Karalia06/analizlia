@@ -3,6 +3,7 @@ import math
 from datetime import datetime, timezone
 
 BOYUTLAR = (2, 3, 4, 5)
+MARJ_ESIK = 0.10   # Rehber 3 §12.1: uluslararası marjı yüksek (sığ piyasa) maçları kupona alma
 KUPON_LIGLERI = {
     "soccer_turkey_super_league", "soccer_uefa_champs_league", "soccer_uefa_europa_league",
     "soccer_uefa_europa_conference_league", "soccer_epl", "soccer_spain_la_liga",
@@ -20,6 +21,7 @@ def olustur(secilen, boyutlar=BOYUTLAR):
     # Rehber 2 B2/B8: kombineye sadece düzenli takip edilen (veri ve kadro haberi bol) liglerden maç
     sirali = [m for m in secilen if m.get("spor", "futbol") == "futbol"
               and (not m.get("lig_kodu") or m["lig_kodu"] in KUPON_LIGLERI)
+              and (m.get("pay") is None or m["pay"] <= MARJ_ESIK)
               and datetime.fromisoformat(m["baslama"].replace("Z", "+00:00")) > simdi]
     sirali.sort(key=lambda m: -m["ihtimal"])
     kuponlar = []
@@ -119,6 +121,8 @@ def sabah_sistem(secilen):
     havuz = []
     for m in secilen:
         if m.get("spor", "futbol") != "futbol" or m.get("lig_kodu") not in KUPON_LIGLERI:
+            continue
+        if m.get("pay") is not None and m["pay"] > MARJ_ESIK:
             continue
         if datetime.fromisoformat(m["baslama"].replace("Z", "+00:00")) <= simdi:
             continue

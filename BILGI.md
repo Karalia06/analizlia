@@ -78,3 +78,23 @@ bu katman oran/Poisson ihtimallerinin üstüne maçın "durumunu" ekler (`baglam
 - Sistem kuponları: her maçın SİSTEM seçeneğinden, kupon liglerinden, en yüksek ihtimalliler:
   3'ten 2 (3 kolon), 4'ten 3 (4 kolon), 5'ten 3-4 (15 kolon). Kartta kazanma ihtimali, en kötü/en iyi kazanç
   katı ve uzun vadeli geri dönüş (0,90^k). Sonuç, maçlar bitince bildirilir.
+
+---
+
+# Rehber 3: "İddaa & Canlı Bahis — AI Eğitim Rehberi" (Aralık 2026)
+Rehber 1 ve 2'nin derlenmiş/düzeltilmiş hali. Önceki kuralların tamamı geçerli; yeni eklenenler:
+
+| Rehber 3 | Botta |
+|---|---|
+| §2.2 overround ≠ hold (β=1,136 → overround %13,6, hold %12) | `deger.IDDAA_GERI_ODEME = 0,88` (hold) |
+| §4.2 kombine EV = Π(1+EVᵢ)−1, negatif EV'li "dolgu" maç | `/ev` kombinede dolgu ayağı uyarır |
+| §4.3 2026: 66.935 TL üstü ikramiyeye %20 vergi | `/ev ... 2000tl` ile net ödeme ve vergili EV |
+| §12.3 EV eşiği: maç öncesi +%3, canlı +%5 | `/ev` (canlı için `/ev canli ...`) |
+| §8/§12.3 stake: kanıtlanana kadar sabit %0,5–1, Kelly tavanı %2 | `/ev` miktar satırı |
+| §12.1 marj filtresi | Uluslararası marjı >%10 olan maçlar kombine/sistem kuponuna girmez (`kupon.MARJ_ESIK`) |
+| §12.2 kalibrasyon kapısı, her öneride n | Korner/kart "deneysel" olarak işaretli; `/rapor` pazar bazında n gösterir |
+| §12.5 şeffaflık: isabet, ROI, düşüş, pazar/lig kırılımı | `/rapor [gün]`: isabet, kalibrasyon, Brier, varsayımsal ROI (en iyi büro oranı), en büyük düşüş |
+| §12.6 sorumlu oyun: 18+ · YEDAM 115, limit komutu, yazılı giriş kriteri | Kart/mesajlarda 18+ · YEDAM 115; `/limit` + `/oynadim` (tutarlar sadece sohbette sabitlenmiş mesajda, depoda değil); canlıda "kriterini yaz" hatırlatması |
+
+Yapılamayanlar: CLV takibi (iddaa oranı + Pinnacle kapanışı gerekir), cash-out değerlendirmesi, xG/npxG,
+Elo, hakem shrinkage (hakem verisi yok), kadro/dinlenme bayrakları.
