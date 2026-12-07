@@ -989,9 +989,11 @@
     "kazanir",
     "dep"
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-07T17:27:34.171141+00:00",
-   "kategori": "sonuc"
+   "kategori": "sonuc",
+   "bitis_skor": "2-1",
+   "bildirildi": true
   },
   {
    "anahtar": "3462be3b074af1dfbf0e92b6ff4bb411#s1727agol37",
@@ -1006,7 +1008,7 @@
     "alt",
     3
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-07T17:27:34.171141+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1017,7 +1019,9 @@
     "lig_kodu": "soccer_greece_super_league",
     "baslama": "2026-12-07T17:00:00Z"
    },
-   "kategori": "gol"
+   "kategori": "gol",
+   "bitis_skor": "2-1",
+   "bildirildi": true
   },
   {
    "anahtar": "3462be3b074af1dfbf0e92b6ff4bb411#s1727aiy38",
@@ -1044,7 +1048,8 @@
     "baslama": "2026-12-07T17:00:00Z"
    },
    "kategori": "iy",
-   "bitis_skor": "2-1"
+   "bitis_skor": "2-1",
+   "bildirildi": true
   },
   {
    "anahtar": "3462be3b074af1dfbf0e92b6ff4bb411#s1727aiy39",
@@ -1071,7 +1076,8 @@
     "baslama": "2026-12-07T17:00:00Z"
    },
    "kategori": "iy",
-   "bitis_skor": "2-1"
+   "bitis_skor": "2-1",
+   "bildirildi": true
   },
   {
    "anahtar": "3462be3b074af1dfbf0e92b6ff4bb411#s1727akorner40",
@@ -1086,7 +1092,7 @@
     "korner_ust",
     7
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-07T17:27:34.171141+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1097,7 +1103,9 @@
     "lig_kodu": "soccer_greece_super_league",
     "baslama": "2026-12-07T17:00:00Z"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "2-1",
+   "bildirildi": true
   },
   {
    "anahtar": "b179b898dfd55412a2e75dfe42752adc#0",
@@ -1457,9 +1465,11 @@
     "kart_alt",
     9
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-07T18:16:42.610567+00:00",
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "2-1",
+   "bildirildi": true
   },
   {
    "anahtar": "3462be3b074af1dfbf0e92b6ff4bb411#s1816akart56",
@@ -1474,7 +1484,7 @@
     "kart_alt",
     8
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-07T18:16:42.610567+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1485,7 +1495,9 @@
     "lig_kodu": "soccer_greece_super_league",
     "baslama": "2026-12-07T17:00:00Z"
    },
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "2-1",
+   "bildirildi": true
   },
   {
    "anahtar": "3462be3b074af1dfbf0e92b6ff4bb411#s1816akart57",
@@ -1500,7 +1512,7 @@
     "kart_ust",
     9
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-07T18:16:42.610567+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1511,7 +1523,9 @@
     "lig_kodu": "soccer_greece_super_league",
     "baslama": "2026-12-07T17:00:00Z"
    },
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "2-1",
+   "bildirildi": true
   },
   {
    "anahtar": "3462be3b074af1dfbf0e92b6ff4bb411#s1816akorner58",
@@ -1526,7 +1540,7 @@
     "korner_ust",
     13
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-07T18:16:42.610567+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1537,7 +1551,9 @@
     "lig_kodu": "soccer_greece_super_league",
     "baslama": "2026-12-07T17:00:00Z"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "2-1",
+   "bildirildi": true
   },
   {
    "anahtar": "0de65cb1f8a580e5e7a1a1781b75d1d9#1",
@@ -1836,6 +1852,12 @@
    1,
    0,
    0
+  ],
+  "3462be3b074af1dfbf0e92b6ff4bb411": [
+   2,
+   1,
+   2,
+   1
   ]
  }
 }
