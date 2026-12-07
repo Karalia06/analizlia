@@ -1929,6 +1929,127 @@
     "baslama": "2026-12-07T19:30:00Z"
    },
    "kategori": "iy"
+  },
+  {
+   "anahtar": "e14f8c52d44db0f33abb0c108145fb09#0",
+   "mac_id": "e14f8c52d44db0f33abb0c108145fb09",
+   "ev": "Fiorentina",
+   "dep": "Cagliari",
+   "dakika": 27,
+   "skor": "0-1",
+   "metin": "Korner 6,5 Üst (şu an 2)",
+   "ihtimal": 0.73,
+   "kural": [
+    "korner_ust",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T20:16:12.089205+00:00",
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "e14f8c52d44db0f33abb0c108145fb09#s2016agol74",
+   "mac_id": "e14f8c52d44db0f33abb0c108145fb09",
+   "ev": "Fiorentina",
+   "dep": "Cagliari",
+   "dakika": 27,
+   "skor": "0-1",
+   "metin": "MS 2,5 Üst",
+   "ihtimal": 0.722,
+   "kural": [
+    "gol",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T20:16:12.089205+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "e14f8c52d44db0f33abb0c108145fb09",
+    "ev": "Fiorentina",
+    "dep": "Cagliari",
+    "lig": "İtalya Serie A",
+    "lig_kodu": "soccer_italy_serie_a",
+    "baslama": "2026-12-07T19:45:00Z"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "e14f8c52d44db0f33abb0c108145fb09#s2016akorner75",
+   "mac_id": "e14f8c52d44db0f33abb0c108145fb09",
+   "ev": "Fiorentina",
+   "dep": "Cagliari",
+   "dakika": 27,
+   "skor": "0-1",
+   "metin": "Korner 8,5 Alt (şu an 2)",
+   "ihtimal": 0.554,
+   "kural": [
+    "korner_alt",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T20:16:12.089205+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "e14f8c52d44db0f33abb0c108145fb09",
+    "ev": "Fiorentina",
+    "dep": "Cagliari",
+    "lig": "İtalya Serie A",
+    "lig_kodu": "soccer_italy_serie_a",
+    "baslama": "2026-12-07T19:45:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "e14f8c52d44db0f33abb0c108145fb09#s2016asonuc76",
+   "mac_id": "e14f8c52d44db0f33abb0c108145fb09",
+   "ev": "Fiorentina",
+   "dep": "Cagliari",
+   "dakika": 27,
+   "skor": "0-1",
+   "metin": "Cagliari kazanır",
+   "ihtimal": 0.425,
+   "kural": [
+    "kazanir",
+    "dep"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T20:16:12.089205+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "e14f8c52d44db0f33abb0c108145fb09",
+    "ev": "Fiorentina",
+    "dep": "Cagliari",
+    "lig": "İtalya Serie A",
+    "lig_kodu": "soccer_italy_serie_a",
+    "baslama": "2026-12-07T19:45:00Z"
+   },
+   "kategori": "sonuc"
+  },
+  {
+   "anahtar": "e14f8c52d44db0f33abb0c108145fb09#s2016akorner77",
+   "mac_id": "e14f8c52d44db0f33abb0c108145fb09",
+   "ev": "Fiorentina",
+   "dep": "Cagliari",
+   "dakika": 27,
+   "skor": "0-1",
+   "metin": "Korner 10,5 Üst (şu an 2)",
+   "ihtimal": 0.212,
+   "kural": [
+    "korner_ust",
+    11
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-07T20:16:12.089205+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "e14f8c52d44db0f33abb0c108145fb09",
+    "ev": "Fiorentina",
+    "dep": "Cagliari",
+    "lig": "İtalya Serie A",
+    "lig_kodu": "soccer_italy_serie_a",
+    "baslama": "2026-12-07T19:45:00Z"
+   },
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": [
