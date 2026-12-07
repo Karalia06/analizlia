@@ -227,10 +227,12 @@
     "kazanir",
     "dep"
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-07T21:18:01.982010+00:00",
    "kategori": "sonuc",
-   "sohbet_carpan": 1.0
+   "sohbet_carpan": 1.0,
+   "bitis_skor": "1-2",
+   "bildirildi": true
   },
   {
    "anahtar": "9035077cf66552dd82691284970bad78#s2118akg9",
@@ -245,7 +247,7 @@
     "kg",
     false
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-07T21:18:01.982010+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -256,7 +258,9 @@
     "lig_kodu": "soccer_spl",
     "baslama": "2026-12-07T20:00:00Z"
    },
-   "kategori": "kg"
+   "kategori": "kg",
+   "bitis_skor": "1-2",
+   "bildirildi": true
   },
   {
    "anahtar": "9035077cf66552dd82691284970bad78#s2118akorner10",
@@ -271,7 +275,7 @@
     "korner_alt",
     7
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-07T21:18:01.982010+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -283,7 +287,9 @@
     "baslama": "2026-12-07T20:00:00Z"
    },
    "kategori": "korner",
-   "tur": "yuksek"
+   "tur": "yuksek",
+   "bitis_skor": "1-2",
+   "bildirildi": true
   },
   {
    "anahtar": "9035077cf66552dd82691284970bad78#s2118akorner11",
@@ -298,7 +304,7 @@
     "korner_ust",
     8
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-07T21:18:01.982010+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -310,7 +316,9 @@
     "baslama": "2026-12-07T20:00:00Z"
    },
    "kategori": "korner",
-   "tur": "sistem"
+   "tur": "sistem",
+   "bitis_skor": "1-2",
+   "bildirildi": true
   },
   {
    "anahtar": "9035077cf66552dd82691284970bad78#s2118akart12",
@@ -325,7 +333,7 @@
     "kart_alt",
     3
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-07T21:18:01.982010+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -337,7 +345,9 @@
     "baslama": "2026-12-07T20:00:00Z"
    },
    "kategori": "kart",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "1-2",
+   "bildirildi": true
   },
   {
    "anahtar": "87f25622dfe85003e75251c017542c00#1",
@@ -505,7 +515,7 @@
     "alt",
     2
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-07T21:42:29.211249+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -516,12 +526,15 @@
     "lig_kodu": "soccer_spl",
     "baslama": "2026-12-07T20:00:00Z"
    },
-   "kategori": "gol"
+   "kategori": "gol",
+   "bitis_skor": "1-2",
+   "bildirildi": true
   }
  ],
  "bildirilen_sonuclar": [
   "65dc4828cb292f311e5252ec86277cf3",
-  "dce7c3c907eb304c1884dc9f87ecda2f"
+  "dce7c3c907eb304c1884dc9f87ecda2f",
+  "9035077cf66552dd82691284970bad78"
  ],
  "mac_skor": {
   "65dc4828cb292f311e5252ec86277cf3": [
@@ -541,10 +554,17 @@
    1,
    2,
    1
+  ],
+  "9035077cf66552dd82691284970bad78": [
+   1,
+   2,
+   0,
+   1
   ]
  },
  "mac_sonuc": {
   "65dc4828cb292f311e5252ec86277cf3": true,
-  "dce7c3c907eb304c1884dc9f87ecda2f": true
+  "dce7c3c907eb304c1884dc9f87ecda2f": true,
+  "9035077cf66552dd82691284970bad78": true
  }
 }

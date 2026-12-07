@@ -2219,10 +2219,12 @@
     "kart_alt",
     7
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-07T20:28:28.198178+00:00",
    "kategori": "kart",
-   "sohbet_carpan": 1.0
+   "sohbet_carpan": 1.0,
+   "bitis_skor": "1-2",
+   "bildirildi": true
   },
   {
    "anahtar": "9035077cf66552dd82691284970bad78#s2028akorner84",
@@ -2237,7 +2239,7 @@
     "korner_ust",
     5
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-07T20:28:28.198178+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2248,7 +2250,9 @@
     "lig_kodu": "soccer_spl",
     "baslama": "2026-12-07T20:00:00Z"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "1-2",
+   "bildirildi": true
   },
   {
    "anahtar": "9035077cf66552dd82691284970bad78#s2028agol85",
@@ -2263,7 +2267,7 @@
     "gol",
     2
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-07T20:28:28.198178+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2275,7 +2279,9 @@
     "baslama": "2026-12-07T20:00:00Z"
    },
    "kategori": "gol",
-   "tur": "yuksek"
+   "tur": "yuksek",
+   "bitis_skor": "1-2",
+   "bildirildi": true
   },
   {
    "anahtar": "9035077cf66552dd82691284970bad78#s2028agol86",
@@ -2290,7 +2296,7 @@
     "alt",
     1
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-07T20:28:28.198178+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2302,7 +2308,9 @@
     "baslama": "2026-12-07T20:00:00Z"
    },
    "kategori": "gol",
-   "tur": "sistem"
+   "tur": "sistem",
+   "bitis_skor": "1-2",
+   "bildirildi": true
   },
   {
    "anahtar": "9035077cf66552dd82691284970bad78#s2028akorner87",
@@ -2317,7 +2325,7 @@
     "korner_ust",
     9
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-07T20:28:28.198178+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2329,7 +2337,9 @@
     "baslama": "2026-12-07T20:00:00Z"
    },
    "kategori": "korner",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "1-2",
+   "bildirildi": true
   },
   {
    "anahtar": "65dc4828cb292f311e5252ec86277cf3#1",
