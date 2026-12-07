@@ -42,7 +42,25 @@
      "p": 0.7017,
      "en_dusuk": 1.43
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    103,
+    117
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Detroit Pistons",
+    "dep": "Boston Celtics",
+    "secim": "MS 2",
+    "secim_metin": "Boston Celtics kazanır",
+    "spor": "basketbol",
+    "lig": "NBA",
+    "guven": "ORTA",
+    "ihtimal": 0.67,
+    "skor": "103-117",
+    "tuttu": true
+   }
   },
   {
    "id": "c831f17ecf92e2899770e70dd077daad",
@@ -86,7 +104,25 @@
      "p": 0.6985,
      "en_dusuk": 1.44
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    88,
+    102
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Portland Trail Blazers",
+    "dep": "Memphis Grizzlies",
+    "secim": "MS 1",
+    "secim_metin": "Portland Trail Blazers kazanır",
+    "spor": "basketbol",
+    "lig": "NBA",
+    "guven": "ORTA",
+    "ihtimal": 0.6255,
+    "skor": "88-102",
+    "tuttu": false
+   }
   },
   {
    "id": "028e5ee425462599c489905e1781f155",
@@ -130,7 +166,25 @@
      "p": 0.7017,
      "en_dusuk": 1.43
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    121,
+    110
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Houston Rockets",
+    "dep": "Phoenix Suns",
+    "secim": "MS 1",
+    "secim_metin": "Houston Rockets kazanır",
+    "spor": "basketbol",
+    "lig": "NBA",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.7838,
+    "skor": "121-110",
+    "tuttu": true
+   }
   }
  ],
  "secilen": [

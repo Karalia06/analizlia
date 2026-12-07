@@ -1,0 +1,593 @@
+{
+ "tarih": "2026-12-07",
+ "tum": [
+  {
+   "id": "102c3c9356ec9be6892ac45b6bf1dd84",
+   "ev": "Burgos CF",
+   "dep": "Cádiz CF",
+   "baslama": "2026-12-07T15:15:00Z",
+   "p": [
+    0.4846101728640387,
+    0.2816994387210054,
+    0.2336903884149559
+   ],
+   "pay": 0.03134960479359883,
+   "cizgi": null,
+   "p_ust": null,
+   "en_iyi_oran": {
+    "MS 1": 2.06,
+    "MS X": 3.55,
+    "MS 2": 4.3
+   },
+   "buro_sayisi": 20,
+   "spor": "futbol",
+   "lig": "İspanya La Liga 2",
+   "lig_kodu": "soccer_spain_segunda_division",
+   "lh": 1.43,
+   "la": 0.91,
+   "secim": "MS 1",
+   "secim_metin": "MS 1",
+   "ihtimal": 0.4846,
+   "en_dusuk_oran": 2.07,
+   "piyasa_oran": 2.06,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.4846,
+    "MS X": 0.2817,
+    "MS 2": 0.2337,
+    "KG Var": 0.4603,
+    "KG Yok": 0.5397,
+    "1,5 Üst": 0.6839,
+    "1,5 Alt": 0.3161,
+    "2,5 Üst": 0.4138,
+    "2,5 Alt": 0.5862,
+    "3,5 Üst": 0.2082,
+    "3,5 Alt": 0.7918,
+    "Çifte Şans 1-X": 0.7663,
+    "Çifte Şans X-2": 0.5154
+   },
+   "secenekler": [
+    {
+     "metin": "MS 1",
+     "p": 0.4846,
+     "en_dusuk": 2.07,
+     "yuksek": true
+    },
+    {
+     "metin": "Çifte Şans 1-X",
+     "p": 0.7663,
+     "en_dusuk": 1.31
+    }
+   ]
+  },
+  {
+   "id": "151b28716c53b3d5493e572e3825abb9",
+   "ev": "Kasimpasa SK",
+   "dep": "Goztepe",
+   "baslama": "2026-12-07T17:00:00Z",
+   "p": [
+    0.3669787275476471,
+    0.2797619203119074,
+    0.3532593521404456
+   ],
+   "pay": 0.03084992666616948,
+   "cizgi": null,
+   "p_ust": null,
+   "en_iyi_oran": {
+    "MS 1": 2.72,
+    "MS X": 3.58,
+    "MS 2": 2.82
+   },
+   "buro_sayisi": 21,
+   "spor": "futbol",
+   "lig": "Türkiye Süper Lig",
+   "lig_kodu": "soccer_turkey_super_league",
+   "lh": 1.29,
+   "la": 1.26,
+   "secim": "MS 1",
+   "secim_metin": "MS 1",
+   "ihtimal": 0.367,
+   "en_dusuk_oran": 2.73,
+   "piyasa_oran": 2.72,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.367,
+    "MS X": 0.2798,
+    "MS 2": 0.3533,
+    "KG Var": 0.525,
+    "KG Yok": 0.475,
+    "1,5 Üst": 0.7286,
+    "1,5 Alt": 0.2714,
+    "2,5 Üst": 0.4682,
+    "2,5 Alt": 0.5318,
+    "3,5 Üst": 0.2526,
+    "3,5 Alt": 0.7474,
+    "Çifte Şans 1-X": 0.6467,
+    "Çifte Şans X-2": 0.633
+   },
+   "secenekler": [
+    {
+     "metin": "MS 1",
+     "p": 0.367,
+     "en_dusuk": 2.73,
+     "yuksek": true
+    },
+    {
+     "metin": "Çifte Şans 1-X",
+     "p": 0.6467,
+     "en_dusuk": 1.55
+    }
+   ]
+  },
+  {
+   "id": "3462be3b074af1dfbf0e92b6ff4bb411",
+   "ev": "Panetolikos Agrinio",
+   "dep": "Atromitos Athens",
+   "baslama": "2026-12-07T17:00:00Z",
+   "p": [
+    0.26487461527592904,
+    0.3070189643757679,
+    0.4281064203483031
+   ],
+   "pay": 0.037025762501914805,
+   "cizgi": null,
+   "p_ust": null,
+   "en_iyi_oran": {
+    "MS 1": 3.65,
+    "MS X": 3.2,
+    "MS 2": 2.34
+   },
+   "buro_sayisi": 18,
+   "spor": "futbol",
+   "lig": "Yunanistan Süper Lig",
+   "lig_kodu": "soccer_greece_super_league",
+   "lh": 0.89,
+   "la": 1.21,
+   "secim": "MS 2",
+   "secim_metin": "MS 2",
+   "ihtimal": 0.4281,
+   "en_dusuk_oran": 2.34,
+   "piyasa_oran": 2.34,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.2649,
+    "MS X": 0.307,
+    "MS 2": 0.4281,
+    "KG Var": 0.4217,
+    "KG Yok": 0.5783,
+    "1,5 Üst": 0.6287,
+    "1,5 Alt": 0.3713,
+    "2,5 Üst": 0.3522,
+    "2,5 Alt": 0.6478,
+    "3,5 Üst": 0.1626,
+    "3,5 Alt": 0.8374,
+    "Çifte Şans 1-X": 0.5719,
+    "Çifte Şans X-2": 0.7351
+   },
+   "secenekler": [
+    {
+     "metin": "MS 2",
+     "p": 0.4281,
+     "en_dusuk": 2.34,
+     "yuksek": true
+    },
+    {
+     "metin": "Çifte Şans X-2",
+     "p": 0.7351,
+     "en_dusuk": 1.37
+    }
+   ]
+  },
+  {
+   "id": "b179b898dfd55412a2e75dfe42752adc",
+   "ev": "Venezia",
+   "dep": "Sassuolo",
+   "baslama": "2026-12-07T17:30:00Z",
+   "p": [
+    0.42425468407053746,
+    0.2794815128574696,
+    0.296263803071993
+   ],
+   "pay": 0.031386147417089116,
+   "cizgi": null,
+   "p_ust": null,
+   "en_iyi_oran": {
+    "MS 1": 2.36,
+    "MS X": 3.7,
+    "MS 2": 3.4
+   },
+   "buro_sayisi": 24,
+   "spor": "futbol",
+   "lig": "İtalya Serie A",
+   "lig_kodu": "soccer_italy_serie_a",
+   "lh": 1.39,
+   "la": 1.12,
+   "secim": "MS 1",
+   "secim_metin": "MS 1",
+   "ihtimal": 0.4243,
+   "en_dusuk_oran": 2.36,
+   "piyasa_oran": 2.36,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.4243,
+    "MS X": 0.2795,
+    "MS 2": 0.2963,
+    "KG Var": 0.511,
+    "KG Yok": 0.489,
+    "1,5 Üst": 0.7198,
+    "1,5 Alt": 0.2802,
+    "2,5 Üst": 0.4572,
+    "2,5 Alt": 0.5428,
+    "3,5 Üst": 0.2433,
+    "3,5 Alt": 0.7567,
+    "Çifte Şans 1-X": 0.7037,
+    "Çifte Şans X-2": 0.5757
+   },
+   "secenekler": [
+    {
+     "metin": "MS 1",
+     "p": 0.4243,
+     "en_dusuk": 2.36,
+     "yuksek": true
+    },
+    {
+     "metin": "Çifte Şans 1-X",
+     "p": 0.7037,
+     "en_dusuk": 1.43
+    }
+   ]
+  },
+  {
+   "id": "0de65cb1f8a580e5e7a1a1781b75d1d9",
+   "ev": "Córdoba",
+   "dep": "Las Palmas",
+   "baslama": "2026-12-07T17:30:00Z",
+   "p": [
+    0.5505355274505171,
+    0.22528217648489146,
+    0.22418229606459145
+   ],
+   "pay": 0.034613634057312215,
+   "cizgi": null,
+   "p_ust": null,
+   "en_iyi_oran": {
+    "MS 1": 1.81,
+    "MS X": 4.5,
+    "MS 2": 4.35
+   },
+   "buro_sayisi": 20,
+   "spor": "futbol",
+   "lig": "İspanya La Liga 2",
+   "lig_kodu": "soccer_spain_segunda_division",
+   "lh": 2.0,
+   "la": 1.22,
+   "secim": "MS 1",
+   "secim_metin": "MS 1",
+   "ihtimal": 0.5505,
+   "en_dusuk_oran": 1.82,
+   "piyasa_oran": 1.81,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.5505,
+    "MS X": 0.2253,
+    "MS 2": 0.2242,
+    "KG Var": 0.6142,
+    "KG Yok": 0.3858,
+    "1,5 Üst": 0.8364,
+    "1,5 Alt": 0.1636,
+    "2,5 Üst": 0.6245,
+    "2,5 Alt": 0.3755,
+    "3,5 Üst": 0.4022,
+    "3,5 Alt": 0.5978,
+    "Çifte Şans 1-X": 0.7758,
+    "Çifte Şans X-2": 0.4495
+   },
+   "secenekler": [
+    {
+     "metin": "MS 1",
+     "p": 0.5505,
+     "en_dusuk": 1.82,
+     "yuksek": true
+    },
+    {
+     "metin": "Çifte Şans 1-X",
+     "p": 0.7758,
+     "en_dusuk": 1.29
+    }
+   ]
+  },
+  {
+   "id": "65dc4828cb292f311e5252ec86277cf3",
+   "ev": "Guiseley AFC",
+   "dep": "Notts County FC",
+   "baslama": "2026-12-07T19:30:00Z",
+   "p": [
+    0.1601254253030383,
+    0.20333868618482892,
+    0.6365358885121328
+   ],
+   "pay": 0.05506217638570576,
+   "cizgi": null,
+   "p_ust": null,
+   "en_iyi_oran": {
+    "MS 1": 6.6,
+    "MS X": 4.5,
+    "MS 2": 1.57
+   },
+   "buro_sayisi": 13,
+   "spor": "futbol",
+   "lig": "İngiltere FA Cup",
+   "lig_kodu": "soccer_fa_cup",
+   "lh": 1.02,
+   "la": 2.2,
+   "secim": "MS 2",
+   "secim_metin": "MS 2",
+   "ihtimal": 0.6365,
+   "en_dusuk_oran": 1.58,
+   "piyasa_oran": 1.57,
+   "guven": "ORTA",
+   "pazarlar": {
+    "MS 1": 0.1601,
+    "MS X": 0.2033,
+    "MS 2": 0.6365,
+    "KG Var": 0.5744,
+    "KG Yok": 0.4256,
+    "1,5 Üst": 0.8366,
+    "1,5 Alt": 0.1634,
+    "2,5 Üst": 0.6254,
+    "2,5 Alt": 0.3746,
+    "3,5 Üst": 0.4032,
+    "3,5 Alt": 0.5968,
+    "Çifte Şans 1-X": 0.3635,
+    "Çifte Şans X-2": 0.8399
+   },
+   "secenekler": [
+    {
+     "metin": "MS 2",
+     "p": 0.6365,
+     "en_dusuk": 1.58
+    },
+    {
+     "metin": "Çifte Şans X-2",
+     "p": 0.8399,
+     "en_dusuk": 1.2
+    }
+   ]
+  },
+  {
+   "id": "e14f8c52d44db0f33abb0c108145fb09",
+   "ev": "Fiorentina",
+   "dep": "Cagliari",
+   "baslama": "2026-12-07T19:45:00Z",
+   "p": [
+    0.5604369798829976,
+    0.24011934970006138,
+    0.19944367041694108
+   ],
+   "pay": 0.033844055983788035,
+   "cizgi": null,
+   "p_ust": null,
+   "en_iyi_oran": {
+    "MS 1": 1.77,
+    "MS X": 4.12,
+    "MS 2": 5.3
+   },
+   "buro_sayisi": 24,
+   "spor": "futbol",
+   "lig": "İtalya Serie A",
+   "lig_kodu": "soccer_italy_serie_a",
+   "lh": 1.81,
+   "la": 0.99,
+   "secim": "MS 1",
+   "secim_metin": "MS 1",
+   "ihtimal": 0.5604,
+   "en_dusuk_oran": 1.79,
+   "piyasa_oran": 1.77,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.5604,
+    "MS X": 0.2401,
+    "MS 2": 0.1994,
+    "KG Var": 0.5327,
+    "KG Yok": 0.4673,
+    "1,5 Üst": 0.7756,
+    "1,5 Alt": 0.2244,
+    "2,5 Üst": 0.5323,
+    "2,5 Alt": 0.4677,
+    "3,5 Üst": 0.3097,
+    "3,5 Alt": 0.6903,
+    "Çifte Şans 1-X": 0.8006,
+    "Çifte Şans X-2": 0.4396
+   },
+   "secenekler": [
+    {
+     "metin": "MS 1",
+     "p": 0.5604,
+     "en_dusuk": 1.79,
+     "yuksek": true
+    },
+    {
+     "metin": "Çifte Şans 1-X",
+     "p": 0.8006,
+     "en_dusuk": 1.25
+    }
+   ]
+  },
+  {
+   "id": "dce7c3c907eb304c1884dc9f87ecda2f",
+   "ev": "Sevilla",
+   "dep": "Málaga",
+   "baslama": "2026-12-07T20:00:00Z",
+   "p": [
+    0.6701315020005173,
+    0.2034568279149355,
+    0.12641167008454715
+   ],
+   "pay": 0.032866852083750286,
+   "cizgi": null,
+   "p_ust": null,
+   "en_iyi_oran": {
+    "MS 1": 1.5,
+    "MS X": 4.9,
+    "MS 2": 8.2
+   },
+   "buro_sayisi": 20,
+   "spor": "futbol",
+   "lig": "İspanya La Liga",
+   "lig_kodu": "soccer_spain_la_liga",
+   "lh": 2.1,
+   "la": 0.8,
+   "secim": "MS 1",
+   "secim_metin": "MS 1",
+   "ihtimal": 0.6701,
+   "en_dusuk_oran": 1.5,
+   "piyasa_oran": 1.5,
+   "guven": "ORTA",
+   "pazarlar": {
+    "MS 1": 0.6701,
+    "MS X": 0.2035,
+    "MS 2": 0.1264,
+    "KG Var": 0.4876,
+    "KG Yok": 0.5124,
+    "1,5 Üst": 0.79,
+    "1,5 Alt": 0.21,
+    "2,5 Üst": 0.554,
+    "2,5 Alt": 0.446,
+    "3,5 Üst": 0.3304,
+    "3,5 Alt": 0.6696,
+    "Çifte Şans 1-X": 0.8736,
+    "Çifte Şans X-2": 0.3299
+   },
+   "secenekler": [
+    {
+     "metin": "MS 1",
+     "p": 0.6701,
+     "en_dusuk": 1.5
+    }
+   ]
+  },
+  {
+   "id": "9035077cf66552dd82691284970bad78",
+   "ev": "Hibernian",
+   "dep": "Rangers",
+   "baslama": "2026-12-07T20:00:00Z",
+   "p": [
+    0.16500018476848335,
+    0.21553859214263987,
+    0.6194612230888767
+   ],
+   "pay": 0.005175983436852993,
+   "cizgi": null,
+   "p_ust": null,
+   "en_iyi_oran": {
+    "MS 1": 6.0,
+    "MS X": 4.6,
+    "MS 2": 1.61
+   },
+   "buro_sayisi": 17,
+   "spor": "futbol",
+   "lig": "İskoçya Premiership",
+   "lig_kodu": "soccer_spl",
+   "lh": 0.97,
+   "la": 2.05,
+   "secim": "MS 2",
+   "secim_metin": "MS 2",
+   "ihtimal": 0.6195,
+   "en_dusuk_oran": 1.62,
+   "piyasa_oran": 1.61,
+   "guven": "ORTA",
+   "pazarlar": {
+    "MS 1": 0.165,
+    "MS X": 0.2155,
+    "MS 2": 0.6195,
+    "KG Var": 0.5455,
+    "KG Yok": 0.4545,
+    "1,5 Üst": 0.8089,
+    "1,5 Alt": 0.1911,
+    "2,5 Üst": 0.5816,
+    "2,5 Alt": 0.4184,
+    "3,5 Üst": 0.3575,
+    "3,5 Alt": 0.6425,
+    "Çifte Şans 1-X": 0.3805,
+    "Çifte Şans X-2": 0.835
+   },
+   "secenekler": [
+    {
+     "metin": "MS 2",
+     "p": 0.6195,
+     "en_dusuk": 1.62
+    },
+    {
+     "metin": "Çifte Şans X-2",
+     "p": 0.835,
+     "en_dusuk": 1.2
+    }
+   ]
+  },
+  {
+   "id": "87f25622dfe85003e75251c017542c00",
+   "ev": "Alverca",
+   "dep": "Moreirense FC",
+   "baslama": "2026-12-07T20:15:00Z",
+   "p": [
+    0.5186337891075121,
+    0.2749991210248396,
+    0.20636708986764823
+   ],
+   "pay": 0.040230480271518765,
+   "cizgi": null,
+   "p_ust": null,
+   "en_iyi_oran": {
+    "MS 1": 1.93,
+    "MS X": 3.55,
+    "MS 2": 4.8
+   },
+   "buro_sayisi": 19,
+   "spor": "futbol",
+   "lig": "Portekiz Primeira Liga",
+   "lig_kodu": "soccer_portugal_primeira_liga",
+   "lh": 1.49,
+   "la": 0.84,
+   "secim": "MS 1",
+   "secim_metin": "MS 1",
+   "ihtimal": 0.5186,
+   "en_dusuk_oran": 1.93,
+   "piyasa_oran": 1.93,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.5186,
+    "MS X": 0.275,
+    "MS 2": 0.2064,
+    "KG Var": 0.4472,
+    "KG Yok": 0.5528,
+    "1,5 Üst": 0.6828,
+    "1,5 Alt": 0.3172,
+    "2,5 Üst": 0.4127,
+    "2,5 Alt": 0.5873,
+    "3,5 Üst": 0.2074,
+    "3,5 Alt": 0.7926,
+    "Çifte Şans 1-X": 0.7936,
+    "Çifte Şans X-2": 0.4814
+   },
+   "secenekler": [
+    {
+     "metin": "MS 1",
+     "p": 0.5186,
+     "en_dusuk": 1.93,
+     "yuksek": true
+    },
+    {
+     "metin": "Çifte Şans 1-X",
+     "p": 0.7936,
+     "en_dusuk": 1.27
+    }
+   ]
+  }
+ ],
+ "secilen": [
+  "65dc4828cb292f311e5252ec86277cf3",
+  "dce7c3c907eb304c1884dc9f87ecda2f",
+  "9035077cf66552dd82691284970bad78"
+ ],
+ "kuponlar": []
+}

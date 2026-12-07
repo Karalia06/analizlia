@@ -67,7 +67,25 @@
      "p": 0.5358,
      "en_dusuk": 1.87
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    2,
+    2
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Erzurum BB",
+    "dep": "Kocaelispor",
+    "secim": "2,5 Alt",
+    "secim_metin": "2,5 Alt",
+    "spor": "futbol",
+    "lig": "Türkiye Süper Lig",
+    "guven": "ORTA",
+    "ihtimal": 0.6075,
+    "skor": "2-2",
+    "tuttu": false
+   }
   },
   {
    "id": "388c70bbc3bc49af4a2245b4caebd730",
@@ -198,7 +216,25 @@
      "p": 0.5197,
      "en_dusuk": 1.93
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    6,
+    2
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Besiktas JK",
+    "dep": "Samsunspor",
+    "secim": "MS 1",
+    "secim_metin": "MS 1",
+    "spor": "futbol",
+    "lig": "Türkiye Süper Lig",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.8023,
+    "skor": "6-2",
+    "tuttu": true
+   }
   },
   {
    "id": "53c7c293706d99a7332c13f186ace321",
@@ -261,7 +297,25 @@
      "p": 0.5517,
      "en_dusuk": 1.82
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    0,
+    0
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Genclerbirligi SK",
+    "dep": "Eyüpspor",
+    "secim": "MS 1",
+    "secim_metin": "MS 1",
+    "spor": "futbol",
+    "lig": "Türkiye Süper Lig",
+    "guven": "ORTA",
+    "ihtimal": 0.6644,
+    "skor": "0-0",
+    "tuttu": false
+   }
   },
   {
    "id": "b3ecf4f05571a5c613459857c9b3f7b0",
@@ -528,7 +582,25 @@
      "p": 0.4844,
      "en_dusuk": 2.07
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    2,
+    2
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Lazio",
+    "dep": "Atalanta BC",
+    "secim": "KG Var",
+    "secim_metin": "KG Var",
+    "spor": "futbol",
+    "lig": "İtalya Serie A",
+    "guven": "ORTA",
+    "ihtimal": 0.6505,
+    "skor": "2-2",
+    "tuttu": true
+   }
   },
   {
    "id": "f518a80f5839eb0ed1dbb7a3a786b5ce",
@@ -644,7 +716,25 @@
      "p": 0.8252,
      "en_dusuk": 1.22
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    0,
+    1
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "FC Schalke 04",
+    "dep": "Borussia Dortmund",
+    "secim": "MS 2",
+    "secim_metin": "MS 2",
+    "spor": "futbol",
+    "lig": "Almanya Bundesliga",
+    "guven": "ORTA",
+    "ihtimal": 0.6104,
+    "skor": "0-1",
+    "tuttu": true
+   }
   },
   {
    "id": "59e9722830fbf906910c1526eddf110c",
@@ -712,7 +802,25 @@
      "p": 0.6047,
      "en_dusuk": 1.66
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    1,
+    1
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Athletic Bilbao",
+    "dep": "Real Madrid",
+    "secim": "2,5 Üst",
+    "secim_metin": "2,5 Üst",
+    "spor": "futbol",
+    "lig": "İspanya La Liga",
+    "guven": "ORTA",
+    "ihtimal": 0.6531,
+    "skor": "1-1",
+    "tuttu": false
+   }
   },
   {
    "id": "0dc487aae976fbb79c150de91847dfad",
@@ -775,7 +883,25 @@
      "p": 0.5652,
      "en_dusuk": 1.77
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    3,
+    0
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Trabzonspor",
+    "dep": "Çorum FK",
+    "secim": "MS 1",
+    "secim_metin": "MS 1",
+    "spor": "futbol",
+    "lig": "Türkiye Süper Lig",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.7269,
+    "skor": "3-0",
+    "tuttu": true
+   }
   },
   {
    "id": "3160c4ebce077755037d4ff63025fca5",
@@ -1022,7 +1148,25 @@
      "p": 0.5775,
      "en_dusuk": 1.74
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    4,
+    0
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Juventus",
+    "dep": "Udinese",
+    "secim": "MS 1",
+    "secim_metin": "MS 1",
+    "spor": "futbol",
+    "lig": "İtalya Serie A",
+    "guven": "ORTA",
+    "ihtimal": 0.6601,
+    "skor": "4-0",
+    "tuttu": true
+   }
   },
   {
    "id": "93deed2cc6f80d75270abbb13437c51c",
@@ -1085,7 +1229,25 @@
      "p": 0.5784,
      "en_dusuk": 1.73
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    0,
+    3
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Getafe",
+    "dep": "Valencia",
+    "secim": "2,5 Alt",
+    "secim_metin": "2,5 Alt",
+    "spor": "futbol",
+    "lig": "İspanya La Liga",
+    "guven": "ORTA",
+    "ihtimal": 0.6582,
+    "skor": "0-3",
+    "tuttu": false
+   }
   },
   {
    "id": "c392b1fa1b32963c5daf3a415a0dfc2a",
@@ -1148,7 +1310,25 @@
      "p": 0.5777,
      "en_dusuk": 1.74
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    1,
+    0
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "AC Milan",
+    "dep": "Parma",
+    "secim": "MS 1",
+    "secim_metin": "MS 1",
+    "spor": "futbol",
+    "lig": "İtalya Serie A",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.7946,
+    "skor": "1-0",
+    "tuttu": true
+   }
   },
   {
    "id": "2c07c0c3ca22cd045e140f4054b91323",
@@ -1274,7 +1454,25 @@
      "p": 0.5677,
      "en_dusuk": 1.77
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    5,
+    6
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Atlético Madrid",
+    "dep": "Real Betis",
+    "secim": "MS 1",
+    "secim_metin": "MS 1",
+    "spor": "futbol",
+    "lig": "İspanya La Liga",
+    "guven": "ORTA",
+    "ihtimal": 0.6148,
+    "skor": "5-6",
+    "tuttu": false
+   }
   }
  ],
  "secilen": [
