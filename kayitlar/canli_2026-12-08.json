@@ -1982,6 +1982,406 @@
     "baslama": "2026-12-08T17:45:00Z"
    },
    "kategori": "gol"
+  },
+  {
+   "anahtar": "85c1782488b30523109ebc391efbd6b0#s1852gol74",
+   "mac_id": "85c1782488b30523109ebc391efbd6b0",
+   "ev": "Viking FK",
+   "dep": "Feyenoord",
+   "dakika": 49,
+   "skor": "2-1",
+   "metin": "MS 5,5 Alt",
+   "ihtimal": 0.751,
+   "kural": [
+    "alt",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T18:52:16.096429+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "85c1782488b30523109ebc391efbd6b0",
+    "ev": "Viking FK",
+    "dep": "Feyenoord",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-08T17:45:00Z"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "85c1782488b30523109ebc391efbd6b0#s1852korner75",
+   "mac_id": "85c1782488b30523109ebc391efbd6b0",
+   "ev": "Viking FK",
+   "dep": "Feyenoord",
+   "dakika": 49,
+   "skor": "2-1",
+   "metin": "Korner 6,5 Üst (şu an 4)",
+   "ihtimal": 0.767,
+   "kural": [
+    "korner_ust",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T18:52:16.096485+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "85c1782488b30523109ebc391efbd6b0",
+    "ev": "Viking FK",
+    "dep": "Feyenoord",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-08T17:45:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "85c1782488b30523109ebc391efbd6b0#s1852kart76",
+   "mac_id": "85c1782488b30523109ebc391efbd6b0",
+   "ev": "Viking FK",
+   "dep": "Feyenoord",
+   "dakika": 49,
+   "skor": "2-1",
+   "metin": "Kart 0,5 Alt (şu an 0)",
+   "ihtimal": 0.489,
+   "kural": [
+    "kart_alt",
+    0
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T18:52:16.096511+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "85c1782488b30523109ebc391efbd6b0",
+    "ev": "Viking FK",
+    "dep": "Feyenoord",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-08T17:45:00Z"
+   },
+   "kategori": "kart",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "85c1782488b30523109ebc391efbd6b0#s1852korner77",
+   "mac_id": "85c1782488b30523109ebc391efbd6b0",
+   "ev": "Viking FK",
+   "dep": "Feyenoord",
+   "dakika": 49,
+   "skor": "2-1",
+   "metin": "Korner 8,5 Üst (şu an 4)",
+   "ihtimal": 0.419,
+   "kural": [
+    "korner_ust",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T18:52:16.096536+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "85c1782488b30523109ebc391efbd6b0",
+    "ev": "Viking FK",
+    "dep": "Feyenoord",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-08T17:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "85c1782488b30523109ebc391efbd6b0#s1852sonuc78",
+   "mac_id": "85c1782488b30523109ebc391efbd6b0",
+   "ev": "Viking FK",
+   "dep": "Feyenoord",
+   "dakika": 49,
+   "skor": "2-1",
+   "metin": "Beraberlik (MS X)",
+   "ihtimal": 0.208,
+   "kural": [
+    "ms_x",
+    null
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T18:52:16.096561+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "85c1782488b30523109ebc391efbd6b0",
+    "ev": "Viking FK",
+    "dep": "Feyenoord",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-08T17:45:00Z"
+   },
+   "kategori": "sonuc",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "0e4ac9baa85b97d437b08b2f6a66e633#s1852korner79",
+   "mac_id": "0e4ac9baa85b97d437b08b2f6a66e633",
+   "ev": "Villarreal",
+   "dep": "Sabah FK",
+   "dakika": 48,
+   "skor": "2-1",
+   "metin": "Korner 11,5 Alt (şu an 5)",
+   "ihtimal": 0.758,
+   "kural": [
+    "korner_alt",
+    11
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T18:52:16.216008+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "0e4ac9baa85b97d437b08b2f6a66e633",
+    "ev": "Villarreal",
+    "dep": "Sabah FK",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-08T17:45:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "0e4ac9baa85b97d437b08b2f6a66e633#s1852kart80",
+   "mac_id": "0e4ac9baa85b97d437b08b2f6a66e633",
+   "ev": "Villarreal",
+   "dep": "Sabah FK",
+   "dakika": 48,
+   "skor": "2-1",
+   "metin": "Kart 2,5 Alt (şu an 1)",
+   "ihtimal": 0.588,
+   "kural": [
+    "kart_alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T18:52:16.216099+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "0e4ac9baa85b97d437b08b2f6a66e633",
+    "ev": "Villarreal",
+    "dep": "Sabah FK",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-08T17:45:00Z"
+   },
+   "kategori": "kart",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "0e4ac9baa85b97d437b08b2f6a66e633#s1852kart81",
+   "mac_id": "0e4ac9baa85b97d437b08b2f6a66e633",
+   "ev": "Villarreal",
+   "dep": "Sabah FK",
+   "dakika": 48,
+   "skor": "2-1",
+   "metin": "Kart 2,5 Üst (şu an 1)",
+   "ihtimal": 0.412,
+   "kural": [
+    "kart_ust",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T18:52:16.216126+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "0e4ac9baa85b97d437b08b2f6a66e633",
+    "ev": "Villarreal",
+    "dep": "Sabah FK",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-08T17:45:00Z"
+   },
+   "kategori": "kart",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "0e4ac9baa85b97d437b08b2f6a66e633#s1852kart82",
+   "mac_id": "0e4ac9baa85b97d437b08b2f6a66e633",
+   "ev": "Villarreal",
+   "dep": "Sabah FK",
+   "dakika": 48,
+   "skor": "2-1",
+   "metin": "Kart 3,5 Üst (şu an 1)",
+   "ihtimal": 0.203,
+   "kural": [
+    "kart_ust",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T18:52:16.216152+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "0e4ac9baa85b97d437b08b2f6a66e633",
+    "ev": "Villarreal",
+    "dep": "Sabah FK",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-08T17:45:00Z"
+   },
+   "kategori": "kart",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "c864cc38ea603d8823b22046dbe99870#s1852korner83",
+   "mac_id": "c864cc38ea603d8823b22046dbe99870",
+   "ev": "Sampdoria",
+   "dep": "Modena",
+   "dakika": 19,
+   "skor": "0-0",
+   "metin": "Korner 9,5 Alt (şu an 1)",
+   "ihtimal": 0.737,
+   "kural": [
+    "korner_alt",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T18:52:16.410510+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "c864cc38ea603d8823b22046dbe99870",
+    "ev": "Sampdoria",
+    "dep": "Modena",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-08T18:30:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "c864cc38ea603d8823b22046dbe99870#s1852kart84",
+   "mac_id": "c864cc38ea603d8823b22046dbe99870",
+   "ev": "Sampdoria",
+   "dep": "Modena",
+   "dakika": 19,
+   "skor": "0-0",
+   "metin": "Kart 1,5 Üst (şu an 0)",
+   "ihtimal": 0.734,
+   "kural": [
+    "kart_ust",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T18:52:16.410578+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "c864cc38ea603d8823b22046dbe99870",
+    "ev": "Sampdoria",
+    "dep": "Modena",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-08T18:30:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "c864cc38ea603d8823b22046dbe99870#s1852kg85",
+   "mac_id": "c864cc38ea603d8823b22046dbe99870",
+   "ev": "Sampdoria",
+   "dep": "Modena",
+   "dakika": 19,
+   "skor": "0-0",
+   "metin": "KG Yok",
+   "ihtimal": 0.582,
+   "kural": [
+    "kg",
+    false
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T18:52:16.410605+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "c864cc38ea603d8823b22046dbe99870",
+    "ev": "Sampdoria",
+    "dep": "Modena",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-08T18:30:00Z"
+   },
+   "kategori": "kg",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "c864cc38ea603d8823b22046dbe99870#s1852kg86",
+   "mac_id": "c864cc38ea603d8823b22046dbe99870",
+   "ev": "Sampdoria",
+   "dep": "Modena",
+   "dakika": 19,
+   "skor": "0-0",
+   "metin": "KG Var",
+   "ihtimal": 0.418,
+   "kural": [
+    "kg",
+    true
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T18:52:16.410630+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "c864cc38ea603d8823b22046dbe99870",
+    "ev": "Sampdoria",
+    "dep": "Modena",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-08T18:30:00Z"
+   },
+   "kategori": "kg",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "c864cc38ea603d8823b22046dbe99870#s1852korner87",
+   "mac_id": "c864cc38ea603d8823b22046dbe99870",
+   "ev": "Sampdoria",
+   "dep": "Modena",
+   "dakika": 19,
+   "skor": "0-0",
+   "metin": "Korner 5,5 Alt (şu an 1)",
+   "ihtimal": 0.222,
+   "kural": [
+    "korner_alt",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T18:52:16.410655+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "c864cc38ea603d8823b22046dbe99870",
+    "ev": "Sampdoria",
+    "dep": "Modena",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-08T18:30:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "85c1782488b30523109ebc391efbd6b0#k1852ykorner",
+   "mac_id": "85c1782488b30523109ebc391efbd6b0",
+   "ev": "Viking FK",
+   "dep": "Feyenoord",
+   "dakika": 49,
+   "skor": "2-1",
+   "metin": "Korner 8,5 Alt (şu an 4)",
+   "ihtimal": 0.581,
+   "kural": [
+    "korner_alt",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T18:52:17.641366+00:00",
+   "kaynak": "komut",
+   "kupon": true,
+   "mac": {
+    "id": "85c1782488b30523109ebc391efbd6b0",
+    "ev": "Viking FK",
+    "dep": "Feyenoord",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-08T17:45:00Z"
+   },
+   "kategori": "korner"
   }
  ],
  "bildirilen_sonuclar": [
@@ -2051,5 +2451,53 @@
   "dce7c3c907eb304c1884dc9f87ecda2f": true,
   "9035077cf66552dd82691284970bad78": true,
   "0da97ff00aab5214a380b8f0b487e59f": true
- }
+ },
+ "canli_kuponlar": [
+  {
+   "boyut": 2,
+   "ihtimal": 0.569,
+   "asgari_oran": 1.76,
+   "tahmini_oran": 1.4236153903365245,
+   "bacaklar": [
+    "85c1782488b30523109ebc391efbd6b0#s1852gol74",
+    "0e4ac9baa85b97d437b08b2f6a66e633#s1852korner79"
+   ],
+   "zaman": "2026-12-08T18:52:17.641366+00:00"
+  },
+  {
+   "boyut": 3,
+   "ihtimal": 0.4174,
+   "asgari_oran": 2.4,
+   "tahmini_oran": 1.7463881831148649,
+   "bacaklar": [
+    "85c1782488b30523109ebc391efbd6b0#s1852gol74",
+    "0e4ac9baa85b97d437b08b2f6a66e633#s1852korner79",
+    "c864cc38ea603d8823b22046dbe99870#s1852kart84"
+   ],
+   "zaman": "2026-12-08T18:52:17.641366+00:00"
+  },
+  {
+   "boyut": 2,
+   "ihtimal": 0.3382,
+   "asgari_oran": 2.96,
+   "tahmini_oran": 2.395200004632249,
+   "bacaklar": [
+    "85c1782488b30523109ebc391efbd6b0#k1852ykorner",
+    "c864cc38ea603d8823b22046dbe99870#s1852kg85"
+   ],
+   "zaman": "2026-12-08T18:52:17.641366+00:00"
+  },
+  {
+   "boyut": 3,
+   "ihtimal": 0.1989,
+   "asgari_oran": 5.03,
+   "tahmini_oran": 3.664621406851772,
+   "bacaklar": [
+    "85c1782488b30523109ebc391efbd6b0#k1852ykorner",
+    "c864cc38ea603d8823b22046dbe99870#s1852kg85",
+    "0e4ac9baa85b97d437b08b2f6a66e633#s1852kart80"
+   ],
+   "zaman": "2026-12-08T18:52:17.641366+00:00"
+  }
+ ]
 }
