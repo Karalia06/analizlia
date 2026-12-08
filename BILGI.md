@@ -164,3 +164,17 @@ Gemini herkese açık YouTube videosunu link üzerinden izler (görüntü+ses); 
   429 = günlük ücretsiz kota doldu.
 - Kayıt: kayitlar/video_GÜN.json (kanal karnesi için ileride).
 - Takım verilmezse kupon liglerinden ilk 3 futbol maçı; YouTube kotası: maç başına ≈200 birim.
+
+## /insta – Instagram tahmin sayfaları (Aralık 2026)
+`insta.py`. Resmi Instagram Graph API **Business Discovery** (kazıma yok): kullanıcının kendi Instagram işletme
+hesabı üzerinden başka herkese açık işletme/içerik üreticisi hesaplarının son 36 saatlik gönderileri okunur.
+Kişisel hesaplar okunamaz (API izin vermez).
+- Komutlar: `/insta ekle s1 s2` (link ya da @ad olur), `/insta sil s1`, `/insta liste`, `/insta [takım]`.
+- Gizli anahtarlar: `META_IG_TOKEN` (Graph API Explorer'dan, 60 günlük uzatılmış kullanıcı anahtarı; izinler
+  instagram_basic, pages_show_list, pages_read_engagement, business_management), isteğe bağlı `META_IG_USER_ID`
+  (yoksa /me/accounts'tan bulunur). Hata 190 = anahtar süresi doldu.
+- Gönderi açıklaması + en fazla 4 görsel/kısa video (≤18 MB, büyükse kapak) Gemini'ye satır içi verilir; bugünün
+  maç listesiyle JSON tahmin çıkarılır. Okunan gönderiler kayitlar/insta_GÜN.json'da önbellekli (Gemini kotası),
+  bir komutta en fazla 25 yeni gönderi. Takip listesi kayitlar/insta_takip.json.
+- Karşılaştırma Analizlia'nın kendi ihtimaliyle (futbol: video.futbol_ihtimal, basketbol: video.basket_ihtimal);
+  2+ sayfanın aynı tahmini "ortak görüş" olarak gösterilir.

@@ -8,6 +8,7 @@
 import json
 import math
 import os
+import re
 import subprocess
 import sys
 import time
@@ -612,6 +613,7 @@ YARDIM = ("🤖 <b>Analizlia komutları</b>\n"
           "/tenis – aktif ATP/WTA turnuvalarının tahminleri\n"
           "/canlitahmin – şu an oynanan maçlardan en güvenilir canlı tahminler\n"
           "/canli – şu an takip edilen maçlar ve açık canlı tahminler\n"
+          "/insta ekle|sil|liste <sayfa> · /insta [takım] – takip edilen Instagram tahmin sayfalarının tahminleri vs bot\n"
           "/videoanaliz [takım|basketbol] – maçın analiz videosunu Gemini izler; tahminler botla karşılaştırılır\n"
           "/yenidenbaslat – botu kapatıp yeniden başlat (yeni anahtarları yükler)\n"
           "/yorumlar [takım] – YouTube yorumlarındaki taraftar tahminleri ve karşılaştırma "
@@ -1178,6 +1180,8 @@ def komut(metin, durum):
         YENIDEN_BASLAT = True
         telegram.mesaj("🔄 Bot kapanıp yeniden başlıyor (yeni GitHub anahtarları da yüklenecek). "
                        "Birkaç dakika içinde tekrar hazır olur; sabah analizi ve takipteki tahminler korunur.")
+    elif k in ("/insta", "/instagram", "/instatahmin"):
+        insta_komutu(metin)
     elif k in ("/videoanaliz", "/video", "/videolar"):
         video_analiz_komutu(metin)
     elif k in ("/yorumlar", "/taraftar", "/yorum"):
@@ -1718,6 +1722,185 @@ def video_analiz_komutu(metin):
     if kayit:
         video.kaydet(gun, kayit)
         git_kaydet(f"Video analizi {gun}")
+
+
+
+def _bugunun_maclari():
+    """Bugünün analiz edilmiş futbol maçları + (varsa, oran harcamadan) basketbol maçları."""
+    simd = simdi()
+    gun = datetime.now(TR).date().isoformat()
+    out = []
+    yol = os.path.join(KAYIT, f"{gun}.json")
+    if os.path.exists(yol):
+        with open(yol, encoding="utf-8") as fh:
+            out += [m for m in json.load(fh).get("tum", []) if m.get("spor", "futbol") == "futbol"
+                    and m.get("p") and zaman(m["baslama"]) > simd - timedelta(hours=2)]
+    try:
+        with open(komut_yolu(gun), encoding="utf-8") as fh:
+            out += [m for m in json.load(fh).get("tum", []) if m.get("spor") == "basketbol"
+                    and m.get("p_ev") is not None and zaman(m["baslama"]) > simd - timedelta(hours=2)]
+    except (FileNotFoundError, ValueError):
+        pass
+    return out
+
+
+def _mac_bul(yazi, maclar):
+    import sosyal
+    parca = re.split(r"\s+(?:–|-|vs\.?|v)\s+", yazi or "", maxsplit=1)
+    if len(parca) == 2:
+        a, b = parca
+        for m in maclar:
+            if (min(sonuc.benzerlik(a, m["ev"]), sonuc.benzerlik(b, m["dep"])) >= 0.6 or
+                    (sosyal._bahsediyor(m["ev"], a) and sosyal._bahsediyor(m["dep"], b))):
+                return m
+    for m in maclar:
+        if sosyal._bahsediyor(m["ev"], yazi or "") and sosyal._bahsediyor(m["dep"], yazi or ""):
+            return m
+    return None
+
+
+def insta_komutu(metin):
+    """/insta ekle|sil|liste <kullanıcı> · /insta [takım]: takip edilen sayfaların tahminleri vs bot."""
+    import html as _h
+    import insta
+    import video
+    p = metin.split()
+    alt = p[1].lower() if len(p) > 1 else ""
+    if alt in ("ekle", "takip", "add"):
+        if len(p) < 3:
+            telegram.mesaj("Örnek: /insta ekle sayfaadi  (birden fazla: /insta ekle sayfa1 sayfa2)")
+            return
+        liste, eklenen, sorun = insta.takip_listesi(), [], []
+        for x in p[2:]:
+            k = insta.kullanici_adi(x)
+            if not k:
+                sorun.append(f"{x}: geçersiz kullanıcı adı")
+                continue
+            if insta.TOKEN:
+                try:
+                    bd = insta.sayfa_var_mi(k)
+                    if not bd:
+                        sorun.append(f"@{k}: bulunamadı")
+                        continue
+                except insta.InstaHata as e:
+                    sorun.append(f"@{k}: {e}")
+                    continue
+            liste.append(k)
+            eklenen.append(k)
+        insta.takip_yaz(liste)
+        git_kaydet("Instagram takip listesi")
+        telegram.mesaj((("✅ Takibe alındı: " + ", ".join("@" + _h.escape(k) for k in eklenen)) if eklenen else "")
+                       + ("\n⚠️ " + "\n⚠️ ".join(_h.escape(x) for x in sorun) if sorun else "")
+                       + ("" if insta.TOKEN else "\n<i>Instagram anahtarı henüz yok; sayfa varlığı kontrol edilmedi.</i>"))
+        return
+    if alt in ("sil", "cikar", "çıkar", "kaldir", "kaldır"):
+        sil = {insta.kullanici_adi(x) for x in p[2:]}
+        liste = [k for k in insta.takip_listesi() if k not in sil]
+        insta.takip_yaz(liste)
+        git_kaydet("Instagram takip listesi")
+        telegram.mesaj("🗑 Takipten çıkarıldı. Kalan: " + (", ".join("@" + _h.escape(k) for k in liste) or "yok"))
+        return
+    if alt in ("liste", "list", "takiptekiler"):
+        liste = insta.takip_listesi()
+        telegram.mesaj("📋 Takip edilen sayfalar:\n" + ("\n".join("• @" + _h.escape(k) for k in liste) if liste
+                       else "Henüz yok. /insta ekle sayfaadi") )
+        return
+    # tahmin taraması
+    eksik = [ad for ad, var in (("META_IG_TOKEN", bool(insta.TOKEN)), ("GEMINI_API_KEY", bool(video.GEMINI_ANAHTAR))) if not var]
+    if eksik:
+        telegram.mesaj("🔑 Eksik anahtar: " + ", ".join(f"<code>{x}</code>" for x in eksik) +
+                       "\nKurulum adımları için Claude'a sor; anahtarı GitHub Secrets'a ekleyip /yenidenbaslat yaz.")
+        return
+    liste = insta.takip_listesi()
+    if not liste:
+        telegram.mesaj("Takip edilen sayfa yok. Örnek: /insta ekle sayfaadi")
+        return
+    maclar = _bugunun_maclari()
+    if not maclar:
+        telegram.mesaj("Bugünün analiz edilmiş maçı yok (sabah analizi 09:30'da; basketbol için önce /basketbol).")
+        return
+    filtre = " ".join(p[1:]).strip()
+    gun = datetime.now(TR).date().isoformat()
+    okunmus = insta.okunmus_gonderiler(gun)
+    telegram.mesaj(f"📸 {len(liste)} sayfanın son 36 saatteki gönderileri okunuyor…")
+    yeni_kayit, mac_tahmin, eslesmeyen, hatalar, okunan = [], {}, [], [], 0
+    YENI_SINIR = 25
+    for kadi in liste:
+        try:
+            gonderiler = insta.sayfa_gonderileri(kadi)
+        except insta.InstaHata as e:
+            hatalar.append(f"@{kadi}: {e}")
+            if "süresi dolmuş" in str(e) or "sınırı" in str(e):
+                break
+            continue
+        for g in gonderiler:
+            if g["id"] in okunmus:
+                r = okunmus[g["id"]]["sonuc"]
+            elif okunan < YENI_SINIR:
+                r = insta.gonderiyi_oku(g, maclar)
+                okunan += 1
+                if r.get("hata"):
+                    hatalar.append(f"@{kadi}: {r['hata']}")
+                    if "kota" in r["hata"]:
+                        break
+                    continue
+                yeni_kayit.append({"gonderi_id": g["id"], "sayfa": kadi, "link": g.get("permalink"),
+                                   "zaman": g["zaman"].isoformat(), "sonuc": r})
+            else:
+                continue
+            for t in (r.get("tahminler") or []):
+                if not isinstance(t, dict):
+                    continue
+                m = _mac_bul(t.get("mac"), maclar)
+                if not m:
+                    eslesmeyen.append((kadi, t))
+                    continue
+                mac_tahmin.setdefault(m["id"], (m, []))[1].append((kadi, t, g.get("permalink"), r.get("yorum_ozeti")))
+    if yeni_kayit:
+        insta.kaydet(gun, yeni_kayit)
+        git_kaydet(f"Instagram tahminleri {gun}")
+    import basketbol
+    secili = [(m, ts) for m, ts in mac_tahmin.values()
+              if not filtre or sonuc.benzerlik(filtre, m["ev"]) >= 0.7 or sonuc.benzerlik(filtre, m["dep"]) >= 0.7]
+    secili.sort(key=lambda x: (-len(x[1]), x[0]["baslama"]))
+    if not secili:
+        telegram.mesaj("Takip edilen sayfalarda bugünün maçları için tahmin bulunamadı."
+                       + ("\n⚠️ " + "\n⚠️ ".join(_h.escape(h) for h in hatalar[:5]) if hatalar else ""))
+        return
+    for m, ts in secili[:10]:
+        saat = zaman(m["baslama"]).astimezone(TR)
+        basket_mi = m.get("spor") == "basketbol"
+        satir = [f"📸 {'🏀' if basket_mi else '⚽'} <b>{_h.escape(m['ev'])} – {_h.escape(m['dep'])}</b> · {saat:%H:%M} · "
+                 f"{len(ts)} tahmin, {len({k for k, *_ in ts})} sayfa"]
+        sayim = {}
+        for kadi, t, link, ozet in ts[:8]:
+            if basket_mi:
+                sig = basketbol.LIG.get(m.get("lig_kodu"), ("", 12, 17))[2]
+                ad, pb = video.basket_ihtimal(t, m["ev"], m["dep"], m["p_ev"], m["toplam_ort"], sig,
+                                              m.get("toplam_cizgi"))
+            else:
+                ort = {"p": m["p"], "ust": m.get("pazarlar", {}).get("2,5 Üst"), "kg": m.get("pazarlar", {}).get("KG Var")}
+                ad, pb = video.futbol_ihtimal(t, ort, m["ev"], m["dep"])
+            sayim[ad] = sayim.get(ad, 0) + 1
+            oran = f" · oran {t['oran']}" if t.get("oran") else ""
+            satir.append(f"• <a href=\"{link}\">@{_h.escape(kadi)}</a>: <b>{_h.escape(ad)}</b>{_h.escape(oran)} → "
+                         + (f"bot %{pb * 100:.0f} " if pb is not None else "") + video.yorumla(pb))
+            if t.get("gerekce"):
+                satir.append(f"   <i>{_h.escape(str(t['gerekce'])[:140])}</i>")
+        ortak = [f"{a} ({n} sayfa)" for a, n in sorted(sayim.items(), key=lambda x: -x[1]) if n >= 2]
+        if ortak:
+            satir.append("👥 Sayfaların ortak görüşü: " + _h.escape(", ".join(ortak)))
+        bs = m.get("secim_metin") or m.get("secim")
+        if bs:
+            satir.append(f"★ <b>Botun tahmini:</b> {_h.escape(str(bs))}" +
+                         (f" · %{m['ihtimal'] * 100:.0f}" if m.get("ihtimal") else ""))
+        satir.append("<i>Sayfa tahminleri kişisel görüştür; bahis tavsiyesi değildir. 18+</i>")
+        telegram.mesaj("\n".join(satir))
+    if eslesmeyen:
+        telegram.mesaj(f"ℹ️ Bugünün analizinde olmayan maçlar için {len(eslesmeyen)} tahmin daha vardı "
+                       f"(ör. {_h.escape(str(eslesmeyen[0][1].get('mac'))[:50])}).")
+    if hatalar:
+        telegram.mesaj("⚠️ " + "\n⚠️ ".join(_h.escape(h) for h in hatalar[:5]))
 
 
 
