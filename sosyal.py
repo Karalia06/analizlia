@@ -44,23 +44,30 @@ def _yt(yol, **p):
     return r.json()
 
 
-def youtube_yorumlari(ev, dep, baslama):
-    """Maçla ilgili son 4 günde yüklenmiş videolardan (video başlığı, yorumlar) listesi."""
+def youtube_yorumlari(ev, dep, baslama, spor="futbol"):
+    """Maçla ilgili son 4 günde yüklenmiş videolardan (video başlığı, yorumlar) listesi.
+    Türkçe aramada 2'den az video çıkarsa İngilizce "prediction" araması da yapılır (+100 kota)."""
     if not YT_ANAHTAR:
         return [], []
     once = (baslama - timedelta(days=4)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    ara = _yt("search", part="snippet", type="video", maxResults=8, order="relevance",
-              q=f"{ev} {dep} tahmin", publishedAfter=once, relevanceLanguage="tr")
+    ogeler = _yt("search", part="snippet", type="video", maxResults=8, order="relevance",
+                 q=f"{ev} {dep} tahmin" + (" basketbol" if spor == "basketbol" else ""),
+                 publishedAfter=once, relevanceLanguage="tr").get("items", [])
+    if len([v for v in ogeler if _gecer(ev, v["snippet"]["title"]) or _gecer(dep, v["snippet"]["title"])]) < 2:
+        ogeler += _yt("search", part="snippet", type="video", maxResults=8, order="relevance",
+                      q=f"{ev} vs {dep} prediction", publishedAfter=once).get("items", [])
     videolar = []
-    for v in ara.get("items", []):
+    for v in ogeler:
         baslik = v["snippet"]["title"]
         # başlıkta iki takımdan en az biri geçmeli (alakasız videoları ele)
         if max(sonuc.benzerlik(ev, baslik), sonuc.benzerlik(dep, baslik)) < 0.6 and not (
                 _gecer(ev, baslik) or _gecer(dep, baslik)):
             continue
-        videolar.append((v["id"]["videoId"], baslik))
+        if (v["id"]["videoId"], baslik) not in videolar:
+            videolar.append((v["id"]["videoId"], baslik))
         if len(videolar) >= YT_VIDEO:
             break
+    videolar = list(dict.fromkeys(videolar))[:YT_VIDEO]
     yorumlar = []
     for vid, baslik in videolar:
         sayfa = None
@@ -167,3 +174,68 @@ def taraftar_gorusu(ev, dep, baslama):
             "en_cok_skor": en_cok, "kaynaklar": kaynaklar, "yorum_sayisi": len(yorumlar),
             "ornek": ornek, "hatalar": hatalar,
             "platform": sorted({y["kaynak"] for y in yorumlar})}
+
+
+# ------------------------------------------------------------------ basketbol
+_SKOR_B = re.compile(r"(?<!\d)(\d{2,3})\s?[-–:]\s?(\d{2,3})(?!\d)")
+_TOPLAM_B = re.compile(r"(\d{3})[.,]5\s*(ust|alt|over|under|u|a|o)\b|\b(over|under|o|u)\s?(\d{3})[.,]5")
+
+
+def _son_ad(t):
+    """NBA takımlarında yorumlarda genelde son kelime kullanılır (Celtics, Spurs)."""
+    w = sohbet.norm(t).split()
+    return w[-1] if w else ""
+
+
+def _bahsediyor(takim, metin):
+    return _gecer(takim, metin) or (len(_son_ad(takim)) >= 4 and _son_ad(takim) in sohbet.kelimeler(metin))
+
+
+def oylar_basket(yorumlar, ev, dep, cizgi):
+    kazanan, ust, skorlar, ornek = {}, {}, {}, []
+    for y in yorumlar:
+        if sohbet.spam_mi(y["metin"]):
+            continue
+        n, kim = sohbet.norm(y["metin"]), y["kim"]
+        ev_v, dep_v = _bahsediyor(ev, y["metin"]), _bahsediyor(dep, y["metin"])
+        m = _SKOR_B.search(y["metin"])
+        if m:
+            a, b = int(m.group(1)), int(m.group(2))
+            if 60 <= a <= 170 and 60 <= b <= 170 and a != b:
+                if ev_v != dep_v:          # tek takım adı geçiyorsa kazanan o takımdır
+                    yuksek, dusuk = max(a, b), min(a, b)
+                    a, b = (yuksek, dusuk) if ev_v else (dusuk, yuksek)
+                skorlar.setdefault(kim, (a, b))
+                kazanan.setdefault(kim, a > b)
+                if cizgi:
+                    ust.setdefault(kim, a + b > cizgi)
+                if len(ornek) < 4:
+                    ornek.append(y["metin"][:70])
+                continue
+        if re.search(r"\b(kazanir|kazanacak|alir|alacak|yener|win|wins|to win)\b", n) and ev_v != dep_v:
+            kazanan.setdefault(kim, ev_v)
+        n2 = re.sub(r"(\d{3}) 5\b", r"\1.5", n)      # norm noktayı siler: "220 5" -> "220.5"
+        for t in _TOPLAM_B.finditer(n2):
+            L = int(t.group(1) or t.group(4)) + 0.5
+            yon = (t.group(2) or t.group(3) or "")
+            if cizgi and abs(L - cizgi) <= 3:
+                ust.setdefault(kim, yon in ("ust", "over", "o"))
+                break
+    return kazanan, ust, skorlar, ornek
+
+
+def taraftar_basket(ev, dep, baslama, cizgi):
+    try:
+        yorumlar, kaynaklar = youtube_yorumlari(ev, dep, baslama, spor="basketbol")
+        hata = []
+    except Exception as e:
+        yorumlar, kaynaklar, hata = [], [], [str(e)[:80]]
+    kaz, ust, skorlar, ornek = oylar_basket(yorumlar, ev, dep, cizgi)
+    p_ev = (sum(kaz.values()) + 1) / (len(kaz) + 2) if len(kaz) >= 5 else None
+    p_ust = (sum(ust.values()) + 1) / (len(ust) + 2) if len(ust) >= 5 else None
+    ort = None
+    if skorlar:
+        ort = (sum(a for a, _ in skorlar.values()) / len(skorlar), sum(b for _, b in skorlar.values()) / len(skorlar))
+    return {"ev": p_ev, "ust": p_ust, "n_kazanan": len(kaz), "n_ust": len(ust), "ort_skor": ort,
+            "n_skor": len(skorlar), "kaynaklar": kaynaklar, "yorum_sayisi": len(yorumlar),
+            "ornek": ornek, "hatalar": hata, "platform": ["YouTube"] if yorumlar else []}

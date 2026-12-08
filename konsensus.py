@@ -348,3 +348,169 @@ def kupon_maclari(sonuclar):
                     "secim": o["metin"], "secim_metin": o["metin"], "ihtimal": o["p"],
                     "guven": "GÜÇLÜ" if o["p"] >= 0.70 else "ORTA"})
     return out
+
+
+# ================================================================== BASKETBOL
+POLY_SERI_BASKET = {"basketball_nba": 10345, "basketball_euroleague": 10371}
+
+
+def _norm_ust(cizgi, mu, sigma):
+    from scipy.stats import norm
+    return float(1 - norm.cdf((cizgi - mu) / sigma))
+
+
+def polymarket_basket(lig_kodlari, saat=30):
+    """[{takimlar: (A, B), p_a, toplamlar: [(çizgi, p_üst)], likidite, baslama}]"""
+    simd = datetime.now(timezone.utc)
+    a, b = simd - timedelta(hours=3), simd + timedelta(hours=saat + 3)
+    out = []
+    for lig in sorted(set(lig_kodlari)):
+        seri = POLY_SERI_BASKET.get(lig)
+        if not seri:
+            continue
+        try:
+            r = requests.get("https://gamma-api.polymarket.com/events", headers=UA, timeout=30,
+                             params={"series_id": seri, "closed": "false", "limit": 100,
+                                     "end_date_min": a.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                                     "end_date_max": b.strftime("%Y-%m-%dT%H:%M:%SZ")})
+            r.raise_for_status()
+            olaylar = r.json()
+        except Exception as e:
+            print("polymarket basketbol hatası", lig, e, file=sys.stderr)
+            continue
+        for e in olaylar if isinstance(olaylar, list) else []:
+            ml = [m for m in e.get("markets", []) if m.get("sportsMarketType") == "moneyline"]
+            if len(ml) != 1:
+                continue
+            try:
+                ad = json.loads(ml[0].get("outcomes") or "[]")
+            except ValueError:
+                continue
+            p_a = _orta(ml[0])
+            if len(ad) != 2 or p_a is None:
+                continue
+            toplamlar = []
+            for m in e["markets"]:
+                if m.get("sportsMarketType") == "totals" and m.get("line") is not None:
+                    p = _orta(m)
+                    if p is not None and 0.03 < p < 0.97:
+                        toplamlar.append((float(m["line"]), p))
+            bas = ml[0].get("gameStartTime") or e.get("endDate")
+            out.append({"kaynak": "polymarket", "takimlar": (ad[0], ad[1]), "p_a": p_a,
+                        "toplamlar": toplamlar, "likidite": float(e.get("liquidity") or 0),
+                        "baslama": _zaman(bas)})
+    return out
+
+
+def analiz_et_basket(mac, poly):
+    """Basketbol maçı: Analizlia (normal dağılım modeli) ⊕ Polymarket."""
+    import basketbol
+    sig_t = basketbol.LIG.get(mac.get("lig_kodu"), ("", 12, 17))[2]
+    cizgi = mac.get("toplam_cizgi") or mac.get("toplam_ort")
+    a_ev = mac["p_ev"]
+    a_ust = _norm_ust(cizgi, mac["toplam_ort"], sig_t) if cizgi else None
+    pm, ev_a = None, True
+    for x in poly:
+        if abs((_zaman(mac["baslama"]) - x["baslama"]).total_seconds()) > 3 * 3600:
+            continue
+        A, B = x["takimlar"]
+        if min(sonuc.benzerlik(mac["ev"], A), sonuc.benzerlik(mac["dep"], B)) >= 0.6:
+            pm, ev_a = x, True
+            break
+        if min(sonuc.benzerlik(mac["ev"], B), sonuc.benzerlik(mac["dep"], A)) >= 0.6:
+            pm, ev_a = x, False
+            break
+    if not pm:
+        return None
+    w = W_DIS["polymarket"] if pm["likidite"] >= POLY_LIKIT else (
+        W_DIS["polymarket"] * 0.3 if pm["likidite"] >= POLY_SIG else 0.0)
+    if not w:
+        return None
+    p_ev = pm["p_a"] if ev_a else 1 - pm["p_a"]
+    p_ust = None
+    if pm["toplamlar"] and cizgi:
+        # Polymarket'in en yakın çizgisinden ortalamayı çıkar, bizim çizgideki ihtimali hesapla
+        from scipy.stats import norm
+        L, p = min(pm["toplamlar"], key=lambda t: abs(t[0] - cizgi))
+        mu = L + sig_t * float(norm.ppf(min(0.97, max(0.03, p))))
+        p_ust = _norm_ust(cizgi, mu, sig_t)
+    o_ev = havuz2([(W_ORTAK["analizlia"], a_ev), (W_ORTAK["dis"], p_ev)])
+    o_ust = havuz2([(W_ORTAK["analizlia"], a_ust), (W_ORTAK["dis"], p_ust)])
+    c = str(cizgi).replace(".", ",")
+    sec = {f"{mac['ev']} kazanır": o_ev, f"{mac['dep']} kazanır": 1 - o_ev}
+    if o_ust is not None:
+        sec[f"Toplam {c} Üst"], sec[f"Toplam {c} Alt"] = o_ust, 1 - o_ust
+    adaylar = [(k, p) for k, p in sec.items() if 0.58 <= p <= 0.92]
+    ortak = None
+    if adaylar:
+        k, p = min(adaylar, key=lambda x: abs(x[1] - HEDEF))
+        ortak = {"metin": k, "p": p}
+    a_sec = None
+    sm = mac.get("secim_metin") or ""
+    if sm in sec:
+        kendi = {f"{mac['ev']} kazanır": a_ev, f"{mac['dep']} kazanır": 1 - a_ev}
+        if a_ust is not None:
+            kendi[f"Toplam {c} Üst"], kendi[f"Toplam {c} Alt"] = a_ust, 1 - a_ust
+        dis = {f"{mac['ev']} kazanır": p_ev, f"{mac['dep']} kazanır": 1 - p_ev}
+        if p_ust is not None:
+            dis[f"Toplam {c} Üst"], dis[f"Toplam {c} Alt"] = p_ust, 1 - p_ust
+        a_sec = {"metin": sm, "p_analizlia": kendi.get(sm), "p_dis": dis.get(sm), "p_ortak": sec[sm]}
+    return {"id": mac["id"], "ev": mac["ev"], "dep": mac["dep"], "baslama": mac["baslama"],
+            "lig": mac.get("lig", ""), "lig_kodu": mac.get("lig_kodu"), "spor": "basketbol",
+            "cizgi": cizgi, "sigma": sig_t,
+            "analizlia": {"ev": a_ev, "ust": a_ust}, "polymarket": {"ev": p_ev, "ust": p_ust,
+                                                                     "likidite": pm["likidite"]},
+            "ortak": {"ev": o_ev, "ust": o_ust}, "ortak_tahmin": ortak, "analizlia_secimi": a_sec,
+            "fark": abs(a_ev - p_ev)}
+
+
+def basket_ortalamasi(maclar):
+    simd = datetime.now(timezone.utc)
+    maclar = [m for m in maclar if m.get("p_ev") is not None and _zaman(m["baslama"]) > simd]
+    if not maclar:
+        return [], "Önümüzdeki 24 saatte analiz edilmiş basketbol maçı yok."
+    poly = polymarket_basket([m.get("lig_kodu") for m in maclar])
+    sonuclar = sorted((x for x in (analiz_et_basket(m, poly) for m in maclar) if x),
+                      key=lambda x: x["baslama"])
+    return sonuclar, f"{len(maclar)} basketbol maçının {len(sonuclar)} tanesi Polymarket'te bulundu."
+
+
+def mesajlar_basket(sonuclar, tr_saat):
+    import html
+    parcalar, simdiki = [], ""
+    for x in sonuclar:
+        saat = _zaman(x["baslama"]).astimezone(tr_saat)
+        c = str(x["cizgi"]).replace(".", ",")
+        tablo = [f"Kaynak      Ev  Dep  {c} Üst"]
+        for ad, d in (("Analizlia", x["analizlia"]), ("Polymarket", x["polymarket"]), ("Ortalama", x["ortak"])):
+            tablo.append(f"{ad:<10} {_y(d['ev'])} {_y(1 - d['ev'])}   {_y(d.get('ust'))}")
+        satir = [f"🏀 <b>{html.escape(x['ev'])} – {html.escape(x['dep'])}</b> · {saat:%H:%M} · {html.escape(x['lig'])}",
+                 "<pre>" + html.escape("\n".join(tablo)) + "</pre>"]
+        if x["ortak_tahmin"]:
+            satir.append(f"★ <b>Ortak tahmin: {html.escape(x['ortak_tahmin']['metin'])}</b> · "
+                         f"%{x['ortak_tahmin']['p'] * 100:.0f}")
+        a = x["analizlia_secimi"]
+        if a and a["p_dis"] is not None:
+            fark = (a["p_dis"] - a["p_analizlia"]) * 100
+            isaret = "✅ siteler de aynı görüşte" if abs(fark) < 5 else (
+                "🟡 siteler biraz farklı" if abs(fark) < 10 else "⚠️ siteler belirgin farklı")
+            satir.append(f"Analizlia'nın seçimi {html.escape(a['metin'])}: Analizlia %{a['p_analizlia'] * 100:.0f} · "
+                         f"Polymarket %{a['p_dis'] * 100:.0f} · ortalama %{a['p_ortak'] * 100:.0f} — {isaret}")
+        if x["fark"] >= 0.10:
+            satir.append("⚠️ Kaynaklar kazananda 10 puandan fazla ayrışıyor: sakatlık/kadro haberini kontrol et.")
+        blok = "\n".join(satir) + "\n\n"
+        if len(simdiki) + len(blok) > 3800:
+            parcalar.append(simdiki)
+            simdiki = ""
+        simdiki += blok
+    if simdiki:
+        parcalar.append(simdiki)
+    return parcalar
+
+
+def kupon_maclari_basket(sonuclar):
+    return [{"id": x["id"], "ev": x["ev"], "dep": x["dep"], "baslama": x["baslama"],
+             "lig_kodu": x["lig_kodu"], "pay": None, "spor": "basketbol",
+             "secim": x["ortak_tahmin"]["metin"], "secim_metin": x["ortak_tahmin"]["metin"],
+             "ihtimal": x["ortak_tahmin"]["p"], "guven": "GÜÇLÜ" if x["ortak_tahmin"]["p"] >= 0.70 else "ORTA"}
+            for x in sonuclar if x["ortak_tahmin"]]

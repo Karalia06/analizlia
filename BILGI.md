@@ -141,3 +141,13 @@ Son 15 dk'da sohbette en az 3 mesajla konuşulan, şu an oynanan (bizim liglerde
 - Oylar: skor tahmini (takım adı skordan sonra gelirse ona göre çevrilir), "X kazanır", ms 1/x/2, 2.5 üst/alt, kg, İngilizce over/btts/to win. Kişi başı pazar başına 1 oy; en az 5 oy; Laplace düzeltmesi.
 - Taraftar satırı /ortalama'ya **katılmaz** (yanlı), sadece karşılaştırılır. Takım verilmezse kupon liglerindeki ilk 5 maç.
 - Anahtarlar `canli.yml` ortam değişkenlerinde; eklenince sonraki canlı takip turunda devreye girer.
+
+## Basketbol: /ortalama basketbol ve /yorumlar basketbol (Aralık 2026)
+- Veri: `spor_verisi("basketbol")` (= /basketbol'ün analizleri, komut_GÜN.json; 2 saat önbellek, yoksa oranları çeker).
+- `konsensus.polymarket_basket`: Polymarket NBA (seri 10345) ve Euroleague (10371); moneyline (iki çıktılı tek pazar,
+  takım sırası Polymarket'te ters olabilir → isimle eşleşir) ve çoklu toplam çizgileri. En yakın toplam çizgisinden
+  ortalama sayı geri çözülüp Analizlia'nın çizgisindeki Üst ihtimali normal dağılımla hesaplanır (σ = basketbol.LIG).
+- Ortak: Analizlia %55 ⊕ Polymarket %45 (logit). Kupon: en az 2 maç varsa 2'li/3'lü.
+- `/yorumlar basketbol` (ilk 5 maç) veya `/yorumlar celtics`: YouTube yorumlarından skor tahmini (60-170 arası; tek takım adı
+  geçiyorsa yüksek skor o takıma), "X kazanır / wins", "220.5 üst / over 220.5" (Analizlia çizgisine ±3). Türkçe aramada
+  2'den az video çıkarsa İngilizce "EV vs DEP prediction" araması da yapılır (futbolda da).
