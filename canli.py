@@ -612,6 +612,7 @@ YARDIM = ("🤖 <b>Analizlia komutları</b>\n"
           "/tenis – aktif ATP/WTA turnuvalarının tahminleri\n"
           "/canlitahmin – şu an oynanan maçlardan en güvenilir canlı tahminler\n"
           "/canli – şu an takip edilen maçlar ve açık canlı tahminler\n"
+          "/ortalama – tahmin siteleri (Polymarket, ClubElo) ile Analizlia'nın ortalaması + kupon\n"
           "/sohbettahmin – sohbette konuşulan canlı maçlar için tahmin + gerekçe\n"
           "/sohbet – Chatango sohbetinin özeti, en çok konuşulan maçlar, son mesajlar "
           "(/sohbet kapat · /sohbet ac: uyarılar)\n"
@@ -1159,6 +1160,8 @@ def komut(metin, durum):
         canli_basketbol_komutu(durum)
     elif k in ("/canlitahmin", "/canli_tahmin", "/ct"):
         canli_tahmin_komutu(durum)
+    elif k in ("/ortalama", "/ortalamatahmin", "/konsensus"):
+        ortalama_komutu()
     elif k in ("/sohbettahmin", "/sohbet_tahmin", "/st"):
         sohbet_tahmin_komutu(durum)
     elif k == "/sohbet":
@@ -1428,6 +1431,39 @@ def sohbet_tahmin_komutu(durum):
                        butonlar=[("📊 Canlı durum", f"d:{mac['id']}")] if es else None)
     durum_kaydet(datetime.now(TR).date().isoformat(), durum)
     git_kaydet(f"Sohbet tahmini {datetime.now(TR).date().isoformat()}")
+
+
+
+def ortalama_komutu():
+    """/ortalama: Polymarket + ClubElo ortalaması ile Analizlia'yı karşılaştır, ortak tahmin ve kupon."""
+    import konsensus
+    telegram.mesaj("⏳ Tahmin siteleri taranıyor (Polymarket, ClubElo)…")
+    try:
+        sonuclar, bilgi = konsensus.gunun_ortalamasi()
+    except Exception as e:
+        print("ortalama hatası:", e, file=sys.stderr)
+        telegram.mesaj("Tahmin sitelerinden veri alınamadı, biraz sonra tekrar dene.")
+        return
+    if not sonuclar:
+        telegram.mesaj(f"⚖️ {bilgi}")
+        return
+    parcalar = konsensus.mesajlar(sonuclar, TR)
+    for i, metin in enumerate(parcalar):
+        bas = ("⚖️ <b>ORTALAMA TAHMİN</b> · Analizlia + tahmin siteleri\n"
+               f"<i>{bilgi} Sayılar yüzde ihtimal.</i>\n\n") if i == 0 else ""
+        telegram.mesaj(bas + metin)
+    kmaclar = konsensus.kupon_maclari(sonuclar)
+    kuponlar = kupon.olustur(kmaclar, boyutlar=(2, 3, 4))
+    if kuponlar:
+        telegram.gorsel(kart.kuponlar(kuponlar, kmaclar, baslik="ORTALAMA KUPONLARI"),
+                        "🎟 <b>Ortalama kuponları</b>: her maçta kaynakların ortak tahmini kullanıldı.\n"
+                        "📝 Nasıl hesaplandı: Polymarket (tahmin piyasası, likit maçlarda) ve ClubElo "
+                        "(Elo puanı) birleştirilip 'siteler' ortalaması çıkarıldı; bu, Analizlia'yla "
+                        "%55/%45 ağırlıkla log-odds yöntemiyle birleştirildi.\n"
+                        "<i>Analizlia'nın maç sonucu ihtimalleri de bahis oranlarından geldiği için "
+                        "Polymarket genelde ona çok yakın çıkar; asıl farklı görüş ClubElo'dan gelir. "
+                        "Oranlar tahminidir, bahis tavsiyesi değildir. 18+ · YEDAM 115</i>")
+    git_kaydet(f"Ortalama tahmin {datetime.now(TR).date().isoformat()}")
 
 
 def komutlari_dinle(sure, durum, ofset):

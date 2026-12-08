@@ -172,7 +172,7 @@ def karne(satirlar, ozet, tarih):
 ADLAR = {2: "2'Lİ KUPON", 3: "3'LÜ KUPON", 4: "4'LÜ KUPON · EĞLENCE", 5: "5'Lİ KUPON · EĞLENCE"}
 
 
-def kuponlar(kuponlar, maclar, tarih=None, durumlar=None):
+def kuponlar(kuponlar, maclar, tarih=None, durumlar=None, baslik="GÜNÜN KUPONLARI"):
     """Her kupon ayrı kutuda: üstte kupon güveni (yeşil çubuk), altında maçlar ve kendi güvenleri.
     durumlar: {boyut: 'tuttu'|'yatti'} verilirse kutu köşesine sonuç yazılır."""
     m = {x["id"]: x for x in maclar}
@@ -186,7 +186,7 @@ def kuponlar(kuponlar, maclar, tarih=None, durumlar=None):
     img = Image.new("RGB", (G, H), ARKA)
     d = ImageDraw.Draw(img)
     d.rounded_rectangle((8 * S, 8 * S, G - 8 * S, H - 8 * S), 16 * S, fill=PANEL)
-    d.text((24 * S, 22 * S), "GÜNÜN KUPONLARI", font=f("Bold", 19), fill=(255, 255, 255))
+    d.text((24 * S, 22 * S), baslik, font=f("Bold", 19), fill=(255, 255, 255))
     d.text((24 * S, 48 * S), f"{tarih or tarih_yazisi()} · kombine", font=f("Regular", 13),
            fill=(170, 176, 188))
     if not kuponlar:

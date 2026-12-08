@@ -122,3 +122,14 @@ Son 15 dk'da sohbette en az 3 mesajla konuşulan, şu an oynanan (bizim liglerde
 - **Sohbetin tercihleri**: mesajlardan "3.5 üst", "kg var/yok", "ms 1/2/x", "X kazanır", "X gol atar", "gol gelir/gelmez" çıkarılır; kaç kişinin yazdığı ve modelin o seçeneğe verdiği ihtimal yan yana gösterilir (✅ ≥%60, 🟡 %40-60, ❌ <%40).
 - **Neden?**: mesaj/kişi sayısı, kalan gol beklentisi, sohbet çarpanı, canlı bağlam (şut, kart, skor durumu), olay sözleri ve son yorumlar.
 - Reklam/bonus mesajları (bonus, deneme, http, *stop*…) sinyallerden çıkarılır.
+
+## /ortalama – tahmin siteleri + Analizlia ortalaması (Aralık 2026)
+`konsensus.py`. Bugünün sabah analizindeki, başlamamış futbol maçları için:
+- **Polymarket** (gamma-api.polymarket.com, anahtarsız): 1/X/2, 2,5 Alt/Üst, KG. Alış-satış ortası ≈ ihtimal. Likidite ≥ $20.000 tam ağırlık, $2.000-20.000 %30 ağırlık, altı alınmaz.
+- **ClubElo** (clubelo.com/Fixtures sayfası; eski CSV API kapandı): Elo'ya dayalı 1/X/2.
+- Siteler ortalaması = log havuz (Polymarket 0,65 · ClubElo 0,35); ortak tahmin = Analizlia 0,55 ⊕ siteler 0,45.
+- Ortak tahmin: tek sonuç / 2,5 / KG pazarlarından %58-92 arası, %70'e en yakın; yoksa çifte şans 1-X/X-2.
+- Maç eşleştirme: başlama saati ±3 saat + iki takım adı benzerliği ≥ 0,6 (`sonuc.benzerlik`).
+- Kayıt: `kayitlar/ortalama_GÜN.json` (ileride ağırlıkları isabete göre ayarlamak için).
+- Kullanılmayanlar: Forebet, The Analyst (403 bot engeli), Sofascore, Mackolik (kullanım koşulları), iddaa.com yazar yorumları (iç API).
+- Not: Analizlia'nın MS ihtimalleri de bahis oranlarından geldiği için Polymarket'e çok yakındır; bağımsız görüş esas olarak ClubElo'dan gelir.
