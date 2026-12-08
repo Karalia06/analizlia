@@ -2382,6 +2382,78 @@
     "baslama": "2026-12-08T17:45:00Z"
    },
    "kategori": "korner"
+  },
+  {
+   "anahtar": "85c1782488b30523109ebc391efbd6b0#1",
+   "mac_id": "85c1782488b30523109ebc391efbd6b0",
+   "ev": "Viking FK",
+   "dep": "Feyenoord",
+   "dakika": 55,
+   "skor": "2-1",
+   "metin": "MS 3,5 Üst",
+   "ihtimal": 0.77,
+   "kural": [
+    "gol",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T18:57:45.513501+00:00",
+   "kategori": "gol",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "85c1782488b30523109ebc391efbd6b0#s1857agol90",
+   "mac_id": "85c1782488b30523109ebc391efbd6b0",
+   "ev": "Viking FK",
+   "dep": "Feyenoord",
+   "dakika": 55,
+   "skor": "2-1",
+   "metin": "MS 4,5 Alt",
+   "ihtimal": 0.568,
+   "kural": [
+    "alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T18:57:45.513501+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "85c1782488b30523109ebc391efbd6b0",
+    "ev": "Viking FK",
+    "dep": "Feyenoord",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-08T17:45:00Z"
+   },
+   "kategori": "gol",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "85c1782488b30523109ebc391efbd6b0#s1857agol91",
+   "mac_id": "85c1782488b30523109ebc391efbd6b0",
+   "ev": "Viking FK",
+   "dep": "Feyenoord",
+   "dakika": 55,
+   "skor": "2-1",
+   "metin": "MS 3,5 Alt",
+   "ihtimal": 0.23,
+   "kural": [
+    "alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T18:57:45.513501+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "85c1782488b30523109ebc391efbd6b0",
+    "ev": "Viking FK",
+    "dep": "Feyenoord",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-08T17:45:00Z"
+   },
+   "kategori": "gol",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
