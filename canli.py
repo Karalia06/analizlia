@@ -2428,6 +2428,16 @@ def main():
                 git_kaydet(f"Yeniden başlatma {gun}")
             except Exception as e:
                 print("yeniden başlatma kaydı hatası:", e, file=sys.stderr)
+            # yerine yeni turu hemen başlat (GITHUB_TOKEN ile workflow_dispatch izinli; sırada bekler,
+            # bu görev bitince açılır). Zamanlayıcıya güvenme: GitHub cron'u sık sık gecikiyor.
+            try:
+                r = subprocess.run(["gh", "workflow", "run", "canli.yml", "--ref", "main"],
+                                   capture_output=True, text=True, timeout=60)
+                print("yeni tur tetiklendi:", r.returncode, r.stderr[:200])
+                if r.returncode != 0:
+                    telegram.mesaj("⚠️ Yeni tur otomatik başlatılamadı; en geç yarım saat içinde zamanlayıcı başlatır.")
+            except Exception as e:
+                print("yeni tur tetiklenemedi:", e, file=sys.stderr)
             print("kullanıcı isteğiyle yeniden başlatılıyor")
             return
 
