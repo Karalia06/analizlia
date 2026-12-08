@@ -283,10 +283,12 @@
     "kazanir",
     "ev"
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-08T21:00:04.201766+00:00",
    "kategori": "sonuc",
-   "sohbet_carpan": 1.0
+   "sohbet_carpan": 1.0,
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "cfcc80c16b9b15c3e694cf8468b177b0#s2100akart11",
@@ -301,7 +303,7 @@
     "kart_alt",
     0
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-08T21:00:04.201766+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -313,7 +315,9 @@
     "baslama": "2026-12-08T19:45:00Z"
    },
    "kategori": "kart",
-   "tur": "yuksek"
+   "tur": "yuksek",
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "cfcc80c16b9b15c3e694cf8468b177b0#s2100akorner12",
@@ -328,7 +332,7 @@
     "korner_ust",
     20
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-08T21:00:04.201766+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -340,7 +344,9 @@
     "baslama": "2026-12-08T19:45:00Z"
    },
    "kategori": "korner",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "2015587e6e21c65fdda2bdf16ffe276b#1",
@@ -1712,7 +1718,9 @@
    "tur": "surpriz"
   }
  ],
- "bildirilen_sonuclar": [],
+ "bildirilen_sonuclar": [
+  "cfcc80c16b9b15c3e694cf8468b177b0"
+ ],
  "mac_skor": {
   "2015587e6e21c65fdda2bdf16ffe276b": [
    2,
@@ -1743,9 +1751,18 @@
    2,
    1,
    0
+  ],
+  "cfcc80c16b9b15c3e694cf8468b177b0": [
+   1,
+   1,
+   1,
+   0
   ]
  },
  "bildirilen_sistem": [
   "2026-12-08#SİSTEM 3/4"
- ]
+ ],
+ "mac_sonuc": {
+  "cfcc80c16b9b15c3e694cf8468b177b0": false
+ }
 }

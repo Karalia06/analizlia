@@ -3145,10 +3145,12 @@
     "gol",
     3
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-08T20:10:52.815443+00:00",
    "kategori": "gol",
-   "sohbet_carpan": 1.0
+   "sohbet_carpan": 1.0,
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "cfcc80c16b9b15c3e694cf8468b177b0#s2010akorner116",
@@ -3163,7 +3165,7 @@
     "korner_alt",
     10
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-08T20:10:52.815443+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -3174,7 +3176,9 @@
     "lig_kodu": "soccer_efl_champ",
     "baslama": "2026-12-08T19:45:00Z"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "cfcc80c16b9b15c3e694cf8468b177b0#s2010akart117",
@@ -3189,7 +3193,7 @@
     "kart_ust",
     2
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-08T20:10:52.815443+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -3201,7 +3205,9 @@
     "baslama": "2026-12-08T19:45:00Z"
    },
    "kategori": "kart",
-   "tur": "yuksek"
+   "tur": "yuksek",
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "cfcc80c16b9b15c3e694cf8468b177b0#s2010akart118",
@@ -3216,7 +3222,7 @@
     "kart_alt",
     1
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-08T20:10:52.815443+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -3228,7 +3234,9 @@
     "baslama": "2026-12-08T19:45:00Z"
    },
    "kategori": "kart",
-   "tur": "sistem"
+   "tur": "sistem",
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "cfcc80c16b9b15c3e694cf8468b177b0#s2010akorner119",
@@ -3243,7 +3251,7 @@
     "korner_alt",
     6
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-08T20:10:52.815443+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -3255,7 +3263,9 @@
     "baslama": "2026-12-08T19:45:00Z"
    },
    "kategori": "korner",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "2015587e6e21c65fdda2bdf16ffe276b#0",
@@ -4950,7 +4960,7 @@
     "korner_ust",
     12
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-08T20:14:28.998014+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -4961,7 +4971,9 @@
     "lig_kodu": "soccer_efl_champ",
     "baslama": "2026-12-08T19:45:00Z"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "cfcc80c16b9b15c3e694cf8468b177b0#s2014kart183",
@@ -4976,7 +4988,7 @@
     "kart_alt",
     2
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-08T20:14:28.998114+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -4987,7 +4999,9 @@
     "lig_kodu": "soccer_efl_champ",
     "baslama": "2026-12-08T19:45:00Z"
    },
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "cfcc80c16b9b15c3e694cf8468b177b0#s2014gol184",
@@ -5002,7 +5016,7 @@
     "alt",
     3
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-08T20:14:28.998159+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -5014,7 +5028,9 @@
     "baslama": "2026-12-08T19:45:00Z"
    },
    "kategori": "gol",
-   "tur": "yuksek"
+   "tur": "yuksek",
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "cfcc80c16b9b15c3e694cf8468b177b0#s2014gol185",
@@ -5029,7 +5045,7 @@
     "gol",
     4
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-08T20:14:28.998201+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -5041,7 +5057,9 @@
     "baslama": "2026-12-08T19:45:00Z"
    },
    "kategori": "gol",
-   "tur": "sistem"
+   "tur": "sistem",
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "cfcc80c16b9b15c3e694cf8468b177b0#s2014kart186",
@@ -5056,7 +5074,7 @@
     "kart_alt",
     0
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-08T20:14:28.998244+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -5068,7 +5086,9 @@
     "baslama": "2026-12-08T19:45:00Z"
    },
    "kategori": "kart",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "2015587e6e21c65fdda2bdf16ffe276b#s2014korner187",
@@ -7159,7 +7179,7 @@
     "korner_ust",
     15
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-08T20:43:49.000868+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -7170,7 +7190,9 @@
     "lig_kodu": "soccer_efl_champ",
     "baslama": "2026-12-08T19:45:00Z"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "cfcc80c16b9b15c3e694cf8468b177b0#s2043kg264",
@@ -7185,7 +7207,7 @@
     "kg",
     false
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-08T20:43:49.001048+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -7197,7 +7219,9 @@
     "baslama": "2026-12-08T19:45:00Z"
    },
    "kategori": "kg",
-   "tur": "yuksek"
+   "tur": "yuksek",
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "cfcc80c16b9b15c3e694cf8468b177b0#s2043kg265",
@@ -7212,7 +7236,7 @@
     "kg",
     true
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-08T20:43:49.001106+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -7224,7 +7248,9 @@
     "baslama": "2026-12-08T19:45:00Z"
    },
    "kategori": "kg",
-   "tur": "sistem"
+   "tur": "sistem",
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "cfcc80c16b9b15c3e694cf8468b177b0#s2043korner266",
@@ -7239,7 +7265,7 @@
     "korner_alt",
     14
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-08T20:43:49.001163+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -7251,7 +7277,9 @@
     "baslama": "2026-12-08T19:45:00Z"
    },
    "kategori": "korner",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "2015587e6e21c65fdda2bdf16ffe276b#s2043kart267",
