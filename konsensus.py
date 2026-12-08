@@ -351,7 +351,18 @@ def kupon_maclari(sonuclar):
 
 
 # ================================================================== BASKETBOL
-POLY_SERI_BASKET = {"basketball_nba": 10345, "basketball_euroleague": 10371}
+POLY_SERI_BASKET = {"basketball_nba": 10345, "basketball_euroleague": 10371, "icehockey_nhl": 10346}
+
+
+def _seri_iki(lig):
+    """İki sonuçlu sporlar (basketbol, hokey, tenis) için Polymarket seri numarası."""
+    if lig in POLY_SERI_BASKET:
+        return POLY_SERI_BASKET[lig]
+    if (lig or "").startswith("tennis_atp"):
+        return 10365
+    if (lig or "").startswith("tennis_wta"):
+        return 10366
+    return None
 
 
 def _norm_ust(cizgi, mu, sigma):
@@ -365,7 +376,7 @@ def polymarket_basket(lig_kodlari, saat=30):
     a, b = simd - timedelta(hours=3), simd + timedelta(hours=saat + 3)
     out = []
     for lig in sorted(set(lig_kodlari)):
-        seri = POLY_SERI_BASKET.get(lig)
+        seri = _seri_iki(lig)
         if not seri:
             continue
         try:
@@ -514,3 +525,21 @@ def kupon_maclari_basket(sonuclar):
              "secim": x["ortak_tahmin"]["metin"], "secim_metin": x["ortak_tahmin"]["metin"],
              "ihtimal": x["ortak_tahmin"]["p"], "guven": "GÜÇLÜ" if x["ortak_tahmin"]["p"] >= 0.70 else "ORTA"}
             for x in sonuclar if x["ortak_tahmin"]]
+
+
+
+def iki_eslestir(mac, poly):
+    """Hokey/tenis: Polymarket'teki kazanan ihtimali (ev sahibi / ilk oyuncu için) ya da None."""
+    for x in poly:
+        if abs((_zaman(mac["baslama"]) - x["baslama"]).total_seconds()) > 3 * 3600:
+            continue
+        A, B = x["takimlar"]
+        w = W_DIS["polymarket"] if x["likidite"] >= POLY_LIKIT else (
+            W_DIS["polymarket"] * 0.3 if x["likidite"] >= POLY_SIG else 0.0)
+        if not w:
+            continue
+        if min(sonuc.benzerlik(mac["ev"], A), sonuc.benzerlik(mac["dep"], B)) >= 0.6:
+            return x["p_a"]
+        if min(sonuc.benzerlik(mac["ev"], B), sonuc.benzerlik(mac["dep"], A)) >= 0.6:
+            return 1 - x["p_a"]
+    return None

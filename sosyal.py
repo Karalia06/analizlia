@@ -51,7 +51,8 @@ def youtube_yorumlari(ev, dep, baslama, spor="futbol"):
         return [], []
     once = (baslama - timedelta(days=4)).strftime("%Y-%m-%dT%H:%M:%SZ")
     ogeler = _yt("search", part="snippet", type="video", maxResults=8, order="relevance",
-                 q=f"{ev} {dep} tahmin" + (" basketbol" if spor == "basketbol" else ""),
+                 q=f"{ev} {dep} tahmin" + {"basketbol": " basketbol", "hokey": " buz hokeyi",
+                                          "tenis": " tenis"}.get(spor, ""),
                  publishedAfter=once, relevanceLanguage="tr").get("items", [])
     if len([v for v in ogeler if _gecer(ev, v["snippet"]["title"]) or _gecer(dep, v["snippet"]["title"])]) < 2:
         ogeler += _yt("search", part="snippet", type="video", maxResults=8, order="relevance",
@@ -239,3 +240,36 @@ def taraftar_basket(ev, dep, baslama, cizgi):
     return {"ev": p_ev, "ust": p_ust, "n_kazanan": len(kaz), "n_ust": len(ust), "ort_skor": ort,
             "n_skor": len(skorlar), "kaynaklar": kaynaklar, "yorum_sayisi": len(yorumlar),
             "ornek": ornek, "hatalar": hata, "platform": ["YouTube"] if yorumlar else []}
+
+
+# ------------------------------------------------------------------ hokey / tenis (iki sonuçlu)
+_SKOR_K = re.compile(r"(?<![\d.,:])(\d{1,2})\s?[-–:]\s?(\d{1,2})(?![\d.,:%])")
+
+
+def taraftar_iki(ev, dep, baslama, spor):
+    """Hokey/tenis yorumlarından kazanan oyu: {'ev': p veya None, 'n_kazanan': n, ...}"""
+    try:
+        yorumlar, kaynaklar = youtube_yorumlari(ev, dep, baslama, spor=spor)
+        hata = []
+    except Exception as e:
+        yorumlar, kaynaklar, hata = [], [], [str(e)[:80]]
+    kaz = {}
+    for y in yorumlar:
+        if sohbet.spam_mi(y["metin"]):
+            continue
+        n, kim = sohbet.norm(y["metin"]), y["kim"]
+        ev_v, dep_v = _bahsediyor(ev, y["metin"]), _bahsediyor(dep, y["metin"])
+        m = _SKOR_K.search(y["metin"])
+        if m and not re.search(r"\b(dk|dakika|min|minute)\b", n):
+            a, b = int(m.group(1)), int(m.group(2))
+            if a != b and a <= 10 and b <= 10:
+                if ev_v != dep_v:
+                    kaz.setdefault(kim, ev_v)
+                else:
+                    kaz.setdefault(kim, a > b)
+                continue
+        if ev_v != dep_v and re.search(r"\b(kazanir|kazanacak|alir|alacak|yener|win|wins|to win)\b", n):
+            kaz.setdefault(kim, ev_v)
+    p = (sum(kaz.values()) + 1) / (len(kaz) + 2) if len(kaz) >= 5 else None
+    return {"ev": p, "ust": None, "n_kazanan": len(kaz), "kaynaklar": kaynaklar,
+            "yorum_sayisi": len(yorumlar), "hatalar": hata}

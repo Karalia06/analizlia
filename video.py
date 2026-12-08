@@ -41,7 +41,8 @@ def _sure_dk(iso):
 def videolari_bul(ev, dep, baslama, spor="futbol", adet=2):
     """Maçla ilgili son 3 günün analiz/tahmin videoları: [{id, baslik, kanal, sure_dk, url}]."""
     once = (baslama - timedelta(days=3)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    sorgular = [(f"{ev} {dep} maç analizi tahmin" + (" basketbol" if spor == "basketbol" else ""), "tr"),
+    ek = {"basketbol": " basketbol", "hokey": " buz hokeyi", "tenis": " tenis"}.get(spor, "")
+    sorgular = [(f"{ev} {dep} maç analizi tahmin" + ek, "tr"),
                 (f"{ev} vs {dep} preview prediction", None)]
     adaylar = []
     for q, dil in sorgular:
@@ -51,7 +52,7 @@ def videolari_bul(ev, dep, baslama, spor="futbol", adet=2):
         for v in sosyal._yt("search", **p).get("items", []):
             b = v["snippet"]["title"]
             if (sosyal._gecer(ev, b) or sosyal._gecer(dep, b) or
-                    (spor == "basketbol" and (sosyal._bahsediyor(ev, b) or sosyal._bahsediyor(dep, b)))):
+                    (spor != "futbol" and (sosyal._bahsediyor(ev, b) or sosyal._bahsediyor(dep, b)))):
                 if v["id"]["videoId"] not in [a["id"] for a in adaylar]:
                     adaylar.append({"id": v["id"]["videoId"], "baslik": b,
                                     "kanal": v["snippet"]["channelTitle"]})
@@ -80,6 +81,10 @@ def _istem(ev, dep, spor, cizgi=None):
     if spor == "basketbol":
         pazarlar = (f'"kazanan" (secim: "{ev}" veya "{dep}"), "toplam" (secim: "ust" veya "alt", cizgi: sayı), '
                     f'"skor" (secim: "112-105" gibi, ev sahibi önce)')
+    elif spor in ("hokey", "tenis"):
+        ornek = "3-2" if spor == "hokey" else "2-1 (set)"
+        pazarlar = (f'"kazanan" (secim: "{ev}" veya "{dep}"), "skor" (secim: "{ornek}" gibi, ilk yazılan '
+                    f'{ev} için)')
     else:
         pazarlar = ('"ms" (secim: "1", "X" veya "2"), "cifte_sans" ("1X","X2"), "ust_alt" (secim "ust"/"alt", '
                     'cizgi: 1.5/2.5/3.5), "kg" (secim "var"/"yok"), "skor" (secim: "2-1" gibi, ev sahibi önce)')

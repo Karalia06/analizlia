@@ -178,7 +178,7 @@ def birlestir_futbol(kaynaklar):
 def birlestir_basket(kaynaklar, ev, dep, cizgi):
     pe = konsensus.havuz2([(AGIRLIK[a], k.get("ev")) for a, k in kaynaklar.items() if k])
     pu = konsensus.havuz2([(AGIRLIK[a], k.get("ust")) for a, k in kaynaklar.items() if k])
-    c = str(cizgi).replace(".", ",")
+    c = str(cizgi).replace(".", ",") if cizgi else ""
     sec = {f"{ev} kazanır": pe, f"{dep} kazanır": 1 - pe}
     if pu is not None:
         sec[f"Toplam {c} Üst"], sec[f"Toplam {c} Alt"] = pu, 1 - pu
@@ -221,6 +221,14 @@ def tablo_futbol(kaynaklar, genel, sayilar):
 
 
 def tablo_basket(kaynaklar, genel, sayilar, cizgi):
+    if not cizgi:      # hokey / tenis: yalnızca kazanan
+        sat = ["Kaynak        Ev  Dep"]
+        for ad, d in list(kaynaklar.items()) + [("GENEL", genel)]:
+            if not d or d.get("ev") is None:
+                continue
+            et = ETIKET.get(ad, ad) + (f"({sayilar[ad]})" if sayilar.get(ad) else "")
+            sat.append(f"{et:<12} {_y(d['ev'])} {_y(1 - d['ev'])}")
+        return "\n".join(sat)
     c = str(cizgi).replace(".", ",")
     sat = [f"Kaynak        Ev  Dep  {c} Üst"]
     for ad, d in list(kaynaklar.items()) + [("GENEL", genel)]:

@@ -189,3 +189,7 @@ basketbolda Polymarket) · Video (Gemini) · Instagram · YouTube yorumları · 
 - Birleştirme log havuz; genel tahmin %58-92 tekil pazar (yoksa çifte şans), "x/y kaynak aynı yönde".
 - Basketbol oranları yalnızca `basketbol` istenirse ya da takım futbolda yoksa çekilir (oran hakkı).
 - Kayıt: kayitlar/hepsi_GÜN.json.
+- Hokey ve tenis (Aralık 2026): `/hepsi hokey`, `/hepsi tenis` ya da takım/oyuncu adı. İki sonuçlu (kazanan) yol:
+  bot p[0], Polymarket NHL (10346) / ATP (10365) / WTA (10366) kazanan fiyatı (`konsensus.iki_eslestir`),
+  Gemini video (kazanan/skor), Instagram, YouTube yorumları (`sosyal.taraftar_iki`: kazanır/win + küçük skorlar).
+  Sohbet yalnızca futbolda. Diğer sporların oranları yalnızca istenirse ya da takım futbolda bulunmazsa çekilir.
