@@ -470,7 +470,25 @@
      "iddaa": 4.43,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    2,
+    4
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Guiseley AFC",
+    "dep": "Notts County FC",
+    "secim": "MS 2",
+    "secim_metin": "MS 2",
+    "spor": "futbol",
+    "lig": "İngiltere FA Cup",
+    "guven": "ORTA",
+    "ihtimal": 0.6365,
+    "skor": "2-4",
+    "tuttu": true
+   }
   },
   {
    "id": "e14f8c52d44db0f33abb0c108145fb09",
@@ -627,7 +645,25 @@
      "iddaa": 4.42,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    6,
+    1
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Sevilla",
+    "dep": "Málaga",
+    "secim": "MS 1",
+    "secim_metin": "MS 1",
+    "spor": "futbol",
+    "lig": "İspanya La Liga",
+    "guven": "ORTA",
+    "ihtimal": 0.6701,
+    "skor": "6-1",
+    "tuttu": true
+   }
   },
   {
    "id": "9035077cf66552dd82691284970bad78",
@@ -704,7 +740,25 @@
      "iddaa": 4.18,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    1,
+    2
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Hibernian",
+    "dep": "Rangers",
+    "secim": "MS 2",
+    "secim_metin": "MS 2",
+    "spor": "futbol",
+    "lig": "İskoçya Premiership",
+    "guven": "ORTA",
+    "ihtimal": 0.6195,
+    "skor": "1-2",
+    "tuttu": true
+   }
   },
   {
    "id": "87f25622dfe85003e75251c017542c00",
