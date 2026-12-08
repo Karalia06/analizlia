@@ -57,6 +57,68 @@
     "p": 0.6922206783676392
    },
    "zaman": "2026-12-08T22:45:26.149533+00:00"
+  },
+  {
+   "mac_id": "682ca3a3a3b46db5ab6ffa4da19bf056",
+   "ev": "Carolina Hurricanes",
+   "dep": "New York Rangers",
+   "spor": "hokey",
+   "baslama": "2026-12-09T00:07:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.7873406357198968,
+     "ust": null
+    },
+    "siteler": {
+     "ev": 0.785,
+     "ust": null
+    },
+    "video": {
+     "ev": 0.8850489922810252,
+     "ust": null,
+     "n": 2
+    }
+   },
+   "genel": {
+    "ev": 0.8246802086649994,
+    "ust": null
+   },
+   "ortak": {
+    "metin": "Carolina Hurricanes kazanır",
+    "p": 0.8246802086649994
+   },
+   "zaman": "2026-12-08T22:53:59.400763+00:00"
+  },
+  {
+   "mac_id": "ea5e5a06ea138bf26a35bdc88a1e02a8",
+   "ev": "Florida Panthers",
+   "dep": "Boston Bruins",
+   "spor": "hokey",
+   "baslama": "2026-12-09T00:08:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.5665550524393627,
+     "ust": null
+    },
+    "siteler": {
+     "ev": 0.565,
+     "ust": null
+    },
+    "video": {
+     "ev": 0.7110367016262419,
+     "ust": null,
+     "n": 1
+    }
+   },
+   "genel": {
+    "ev": 0.6169378815430134,
+    "ust": null
+   },
+   "ortak": {
+    "metin": "Florida Panthers kazanır",
+    "p": 0.6169378815430134
+   },
+   "zaman": "2026-12-08T22:53:59.400763+00:00"
   }
  ]
 }
