@@ -2831,6 +2831,756 @@
    },
    "kategori": "korner",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "efdccc2a1cc95b14be2d59c1097e90e4#0",
+   "mac_id": "efdccc2a1cc95b14be2d59c1097e90e4",
+   "ev": "Blackburn Rovers",
+   "dep": "Norwich City",
+   "dakika": 26,
+   "skor": "0-1",
+   "metin": "Korner 8,5 Alt (şu an 1)",
+   "ihtimal": 0.747,
+   "kural": [
+    "korner_alt",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "efdccc2a1cc95b14be2d59c1097e90e4#s2010asonuc106",
+   "mac_id": "efdccc2a1cc95b14be2d59c1097e90e4",
+   "ev": "Blackburn Rovers",
+   "dep": "Norwich City",
+   "dakika": 26,
+   "skor": "0-1",
+   "metin": "Norwich City kazanır",
+   "ihtimal": 0.702,
+   "kural": [
+    "kazanir",
+    "dep"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "efdccc2a1cc95b14be2d59c1097e90e4",
+    "ev": "Blackburn Rovers",
+    "dep": "Norwich City",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-08T19:45:00Z"
+   },
+   "kategori": "sonuc"
+  },
+  {
+   "anahtar": "efdccc2a1cc95b14be2d59c1097e90e4#s2010akart107",
+   "mac_id": "efdccc2a1cc95b14be2d59c1097e90e4",
+   "ev": "Blackburn Rovers",
+   "dep": "Norwich City",
+   "dakika": 26,
+   "skor": "0-1",
+   "metin": "Kart 1,5 Üst (şu an 0)",
+   "ihtimal": 0.547,
+   "kural": [
+    "kart_ust",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "efdccc2a1cc95b14be2d59c1097e90e4",
+    "ev": "Blackburn Rovers",
+    "dep": "Norwich City",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-08T19:45:00Z"
+   },
+   "kategori": "kart",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "efdccc2a1cc95b14be2d59c1097e90e4#s2010akart108",
+   "mac_id": "efdccc2a1cc95b14be2d59c1097e90e4",
+   "ev": "Blackburn Rovers",
+   "dep": "Norwich City",
+   "dakika": 26,
+   "skor": "0-1",
+   "metin": "Kart 1,5 Alt (şu an 0)",
+   "ihtimal": 0.453,
+   "kural": [
+    "kart_alt",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "efdccc2a1cc95b14be2d59c1097e90e4",
+    "ev": "Blackburn Rovers",
+    "dep": "Norwich City",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-08T19:45:00Z"
+   },
+   "kategori": "kart",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "efdccc2a1cc95b14be2d59c1097e90e4#s2010akorner109",
+   "mac_id": "efdccc2a1cc95b14be2d59c1097e90e4",
+   "ev": "Blackburn Rovers",
+   "dep": "Norwich City",
+   "dakika": 26,
+   "skor": "0-1",
+   "metin": "Korner 4,5 Alt (şu an 1)",
+   "ihtimal": 0.195,
+   "kural": [
+    "korner_alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "efdccc2a1cc95b14be2d59c1097e90e4",
+    "ev": "Blackburn Rovers",
+    "dep": "Norwich City",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-08T19:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "eb5f38fa6074b27a098b8c534dba4347#0",
+   "mac_id": "eb5f38fa6074b27a098b8c534dba4347",
+   "ev": "Swansea City",
+   "dep": "Bolton Wanderers",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "Korner 10,5 Alt (şu an 2)",
+   "ihtimal": 0.735,
+   "kural": [
+    "korner_alt",
+    10
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "eb5f38fa6074b27a098b8c534dba4347#s2010akart111",
+   "mac_id": "eb5f38fa6074b27a098b8c534dba4347",
+   "ev": "Swansea City",
+   "dep": "Bolton Wanderers",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "Kart 2,5 Alt (şu an 0)",
+   "ihtimal": 0.721,
+   "kural": [
+    "kart_alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "eb5f38fa6074b27a098b8c534dba4347",
+    "ev": "Swansea City",
+    "dep": "Bolton Wanderers",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-08T19:45:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "eb5f38fa6074b27a098b8c534dba4347#s2010agol112",
+   "mac_id": "eb5f38fa6074b27a098b8c534dba4347",
+   "ev": "Swansea City",
+   "dep": "Bolton Wanderers",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "MS 1,5 Üst",
+   "ihtimal": 0.581,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "eb5f38fa6074b27a098b8c534dba4347",
+    "ev": "Swansea City",
+    "dep": "Bolton Wanderers",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-08T19:45:00Z"
+   },
+   "kategori": "gol",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "eb5f38fa6074b27a098b8c534dba4347#s2010agol113",
+   "mac_id": "eb5f38fa6074b27a098b8c534dba4347",
+   "ev": "Swansea City",
+   "dep": "Bolton Wanderers",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "MS 1,5 Alt",
+   "ihtimal": 0.419,
+   "kural": [
+    "alt",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "eb5f38fa6074b27a098b8c534dba4347",
+    "ev": "Swansea City",
+    "dep": "Bolton Wanderers",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-08T19:45:00Z"
+   },
+   "kategori": "gol",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "eb5f38fa6074b27a098b8c534dba4347#s2010akorner114",
+   "mac_id": "eb5f38fa6074b27a098b8c534dba4347",
+   "ev": "Swansea City",
+   "dep": "Bolton Wanderers",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "Korner 6,5 Alt (şu an 2)",
+   "ihtimal": 0.22,
+   "kural": [
+    "korner_alt",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "eb5f38fa6074b27a098b8c534dba4347",
+    "ev": "Swansea City",
+    "dep": "Bolton Wanderers",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-08T19:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "cfcc80c16b9b15c3e694cf8468b177b0#0",
+   "mac_id": "cfcc80c16b9b15c3e694cf8468b177b0",
+   "ev": "West Bromwich Albion",
+   "dep": "Cardiff City",
+   "dakika": 25,
+   "skor": "1-0",
+   "metin": "MS 2,5 Üst",
+   "ihtimal": 0.727,
+   "kural": [
+    "gol",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kategori": "gol",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "cfcc80c16b9b15c3e694cf8468b177b0#s2010akorner116",
+   "mac_id": "cfcc80c16b9b15c3e694cf8468b177b0",
+   "ev": "West Bromwich Albion",
+   "dep": "Cardiff City",
+   "dakika": 25,
+   "skor": "1-0",
+   "metin": "Korner 10,5 Alt (şu an 2)",
+   "ihtimal": 0.712,
+   "kural": [
+    "korner_alt",
+    10
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "cfcc80c16b9b15c3e694cf8468b177b0",
+    "ev": "West Bromwich Albion",
+    "dep": "Cardiff City",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-08T19:45:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "cfcc80c16b9b15c3e694cf8468b177b0#s2010akart117",
+   "mac_id": "cfcc80c16b9b15c3e694cf8468b177b0",
+   "ev": "West Bromwich Albion",
+   "dep": "Cardiff City",
+   "dakika": 25,
+   "skor": "1-0",
+   "metin": "Kart 1,5 Üst (şu an 0)",
+   "ihtimal": 0.561,
+   "kural": [
+    "kart_ust",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "cfcc80c16b9b15c3e694cf8468b177b0",
+    "ev": "West Bromwich Albion",
+    "dep": "Cardiff City",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-08T19:45:00Z"
+   },
+   "kategori": "kart",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "cfcc80c16b9b15c3e694cf8468b177b0#s2010akart118",
+   "mac_id": "cfcc80c16b9b15c3e694cf8468b177b0",
+   "ev": "West Bromwich Albion",
+   "dep": "Cardiff City",
+   "dakika": 25,
+   "skor": "1-0",
+   "metin": "Kart 1,5 Alt (şu an 0)",
+   "ihtimal": 0.439,
+   "kural": [
+    "kart_alt",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "cfcc80c16b9b15c3e694cf8468b177b0",
+    "ev": "West Bromwich Albion",
+    "dep": "Cardiff City",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-08T19:45:00Z"
+   },
+   "kategori": "kart",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "cfcc80c16b9b15c3e694cf8468b177b0#s2010akorner119",
+   "mac_id": "cfcc80c16b9b15c3e694cf8468b177b0",
+   "ev": "West Bromwich Albion",
+   "dep": "Cardiff City",
+   "dakika": 25,
+   "skor": "1-0",
+   "metin": "Korner 6,5 Alt (şu an 2)",
+   "ihtimal": 0.201,
+   "kural": [
+    "korner_alt",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "cfcc80c16b9b15c3e694cf8468b177b0",
+    "ev": "West Bromwich Albion",
+    "dep": "Cardiff City",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-08T19:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "2015587e6e21c65fdda2bdf16ffe276b#0",
+   "mac_id": "2015587e6e21c65fdda2bdf16ffe276b",
+   "ev": "Wrexham AFC",
+   "dep": "Charlton Athletic",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "Korner 8,5 Alt (şu an 1)",
+   "ihtimal": 0.747,
+   "kural": [
+    "korner_alt",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "2015587e6e21c65fdda2bdf16ffe276b#s2010agol121",
+   "mac_id": "2015587e6e21c65fdda2bdf16ffe276b",
+   "ev": "Wrexham AFC",
+   "dep": "Charlton Athletic",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "MS 2,5 Alt",
+   "ihtimal": 0.739,
+   "kural": [
+    "alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "2015587e6e21c65fdda2bdf16ffe276b",
+    "ev": "Wrexham AFC",
+    "dep": "Charlton Athletic",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-08T19:45:00Z"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "2015587e6e21c65fdda2bdf16ffe276b#s2010aiy122",
+   "mac_id": "2015587e6e21c65fdda2bdf16ffe276b",
+   "ev": "Wrexham AFC",
+   "dep": "Charlton Athletic",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "İY 0,5 Alt",
+   "ihtimal": 0.584,
+   "kural": [
+    "iy_alt",
+    0
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "2015587e6e21c65fdda2bdf16ffe276b",
+    "ev": "Wrexham AFC",
+    "dep": "Charlton Athletic",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-08T19:45:00Z"
+   },
+   "kategori": "iy",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "2015587e6e21c65fdda2bdf16ffe276b#s2010aiy123",
+   "mac_id": "2015587e6e21c65fdda2bdf16ffe276b",
+   "ev": "Wrexham AFC",
+   "dep": "Charlton Athletic",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "İY 0,5 Üst",
+   "ihtimal": 0.416,
+   "kural": [
+    "iy_ust",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "2015587e6e21c65fdda2bdf16ffe276b",
+    "ev": "Wrexham AFC",
+    "dep": "Charlton Athletic",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-08T19:45:00Z"
+   },
+   "kategori": "iy",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "2015587e6e21c65fdda2bdf16ffe276b#s2010akart124",
+   "mac_id": "2015587e6e21c65fdda2bdf16ffe276b",
+   "ev": "Wrexham AFC",
+   "dep": "Charlton Athletic",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "Kart 0,5 Alt (şu an 0)",
+   "ihtimal": 0.211,
+   "kural": [
+    "kart_alt",
+    0
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "2015587e6e21c65fdda2bdf16ffe276b",
+    "ev": "Wrexham AFC",
+    "dep": "Charlton Athletic",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-08T19:45:00Z"
+   },
+   "kategori": "kart",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "3b759854643eef665dffbb113e1cd755#0",
+   "mac_id": "3b759854643eef665dffbb113e1cd755",
+   "ev": "Millwall",
+   "dep": "Sheffield United",
+   "dakika": 25,
+   "skor": "1-0",
+   "metin": "Korner 8,5 Alt (şu an 1)",
+   "ihtimal": 0.726,
+   "kural": [
+    "korner_alt",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "3b759854643eef665dffbb113e1cd755#s2010akart126",
+   "mac_id": "3b759854643eef665dffbb113e1cd755",
+   "ev": "Millwall",
+   "dep": "Sheffield United",
+   "dakika": 25,
+   "skor": "1-0",
+   "metin": "Kart 2,5 Alt (şu an 0)",
+   "ihtimal": 0.709,
+   "kural": [
+    "kart_alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "3b759854643eef665dffbb113e1cd755",
+    "ev": "Millwall",
+    "dep": "Sheffield United",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-08T19:45:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "3b759854643eef665dffbb113e1cd755#s2010akorner127",
+   "mac_id": "3b759854643eef665dffbb113e1cd755",
+   "ev": "Millwall",
+   "dep": "Sheffield United",
+   "dakika": 25,
+   "skor": "1-0",
+   "metin": "Korner 6,5 Üst (şu an 1)",
+   "ihtimal": 0.541,
+   "kural": [
+    "korner_ust",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "3b759854643eef665dffbb113e1cd755",
+    "ev": "Millwall",
+    "dep": "Sheffield United",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-08T19:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "3b759854643eef665dffbb113e1cd755#s2010akorner128",
+   "mac_id": "3b759854643eef665dffbb113e1cd755",
+   "ev": "Millwall",
+   "dep": "Sheffield United",
+   "dakika": 25,
+   "skor": "1-0",
+   "metin": "Korner 6,5 Alt (şu an 1)",
+   "ihtimal": 0.459,
+   "kural": [
+    "korner_alt",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "3b759854643eef665dffbb113e1cd755",
+    "ev": "Millwall",
+    "dep": "Sheffield United",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-08T19:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "3b759854643eef665dffbb113e1cd755#s2010asonuc129",
+   "mac_id": "3b759854643eef665dffbb113e1cd755",
+   "ev": "Millwall",
+   "dep": "Sheffield United",
+   "dakika": 25,
+   "skor": "1-0",
+   "metin": "Beraberlik (MS X)",
+   "ihtimal": 0.208,
+   "kural": [
+    "ms_x",
+    null
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "3b759854643eef665dffbb113e1cd755",
+    "ev": "Millwall",
+    "dep": "Sheffield United",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-08T19:45:00Z"
+   },
+   "kategori": "sonuc",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "e3164a93436757388aeb19b97fe7a967#0",
+   "mac_id": "e3164a93436757388aeb19b97fe7a967",
+   "ev": "Queens Park Rangers",
+   "dep": "Wolverhampton Wanderers",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "Korner 8,5 Alt (şu an 1)",
+   "ihtimal": 0.747,
+   "kural": [
+    "korner_alt",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "e3164a93436757388aeb19b97fe7a967#s2010akart131",
+   "mac_id": "e3164a93436757388aeb19b97fe7a967",
+   "ev": "Queens Park Rangers",
+   "dep": "Wolverhampton Wanderers",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "Kart 2,5 Alt (şu an 0)",
+   "ihtimal": 0.721,
+   "kural": [
+    "kart_alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "e3164a93436757388aeb19b97fe7a967",
+    "ev": "Queens Park Rangers",
+    "dep": "Wolverhampton Wanderers",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-08T19:45:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "e3164a93436757388aeb19b97fe7a967#s2010akg132",
+   "mac_id": "e3164a93436757388aeb19b97fe7a967",
+   "ev": "Queens Park Rangers",
+   "dep": "Wolverhampton Wanderers",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "KG Yok",
+   "ihtimal": 0.588,
+   "kural": [
+    "kg",
+    false
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "e3164a93436757388aeb19b97fe7a967",
+    "ev": "Queens Park Rangers",
+    "dep": "Wolverhampton Wanderers",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-08T19:45:00Z"
+   },
+   "kategori": "kg",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "e3164a93436757388aeb19b97fe7a967#s2010akg133",
+   "mac_id": "e3164a93436757388aeb19b97fe7a967",
+   "ev": "Queens Park Rangers",
+   "dep": "Wolverhampton Wanderers",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "KG Var",
+   "ihtimal": 0.412,
+   "kural": [
+    "kg",
+    true
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "e3164a93436757388aeb19b97fe7a967",
+    "ev": "Queens Park Rangers",
+    "dep": "Wolverhampton Wanderers",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-08T19:45:00Z"
+   },
+   "kategori": "kg",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "e3164a93436757388aeb19b97fe7a967#s2010akart134",
+   "mac_id": "e3164a93436757388aeb19b97fe7a967",
+   "ev": "Queens Park Rangers",
+   "dep": "Wolverhampton Wanderers",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "Kart 0,5 Alt (şu an 0)",
+   "ihtimal": 0.211,
+   "kural": [
+    "kart_alt",
+    0
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T20:10:52.815443+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "e3164a93436757388aeb19b97fe7a967",
+    "ev": "Queens Park Rangers",
+    "dep": "Wolverhampton Wanderers",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-08T19:45:00Z"
+   },
+   "kategori": "kart",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
