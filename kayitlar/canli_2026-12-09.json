@@ -1315,6 +1315,230 @@
    },
    "kategori": "korner",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "c9c3058395e023c35505d79c505f7c23#1",
+   "mac_id": "c9c3058395e023c35505d79c505f7c23",
+   "ev": "AS Roma",
+   "dep": "Sporting Lisbon",
+   "dakika": 55,
+   "skor": "0-0",
+   "metin": "Kart 7,5 Alt (şu an 4)",
+   "ihtimal": 0.724,
+   "kural": [
+    "kart_alt",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T21:15:34.821835+00:00",
+   "kategori": "kart",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "c9c3058395e023c35505d79c505f7c23#s2115akg54",
+   "mac_id": "c9c3058395e023c35505d79c505f7c23",
+   "ev": "AS Roma",
+   "dep": "Sporting Lisbon",
+   "dakika": 55,
+   "skor": "0-0",
+   "metin": "KG Yok",
+   "ihtimal": 0.717,
+   "kural": [
+    "kg",
+    false
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T21:15:34.821835+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "c9c3058395e023c35505d79c505f7c23",
+    "ev": "AS Roma",
+    "dep": "Sporting Lisbon",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-08T20:00:00Z"
+   },
+   "kategori": "kg"
+  },
+  {
+   "anahtar": "c9c3058395e023c35505d79c505f7c23#s2115akart55",
+   "mac_id": "c9c3058395e023c35505d79c505f7c23",
+   "ev": "AS Roma",
+   "dep": "Sporting Lisbon",
+   "dakika": 55,
+   "skor": "0-0",
+   "metin": "Kart 6,5 Alt (şu an 4)",
+   "ihtimal": 0.539,
+   "kural": [
+    "kart_alt",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T21:15:34.821835+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "c9c3058395e023c35505d79c505f7c23",
+    "ev": "AS Roma",
+    "dep": "Sporting Lisbon",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-08T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "c9c3058395e023c35505d79c505f7c23#s2115asonuc56",
+   "mac_id": "c9c3058395e023c35505d79c505f7c23",
+   "ev": "AS Roma",
+   "dep": "Sporting Lisbon",
+   "dakika": 55,
+   "skor": "0-0",
+   "metin": "AS Roma kazanır",
+   "ihtimal": 0.447,
+   "kural": [
+    "kazanir",
+    "ev"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T21:15:34.821835+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "c9c3058395e023c35505d79c505f7c23",
+    "ev": "AS Roma",
+    "dep": "Sporting Lisbon",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-08T20:00:00Z"
+   },
+   "kategori": "sonuc",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "c9c3058395e023c35505d79c505f7c23#s2115akorner57",
+   "mac_id": "c9c3058395e023c35505d79c505f7c23",
+   "ev": "AS Roma",
+   "dep": "Sporting Lisbon",
+   "dakika": 55,
+   "skor": "0-0",
+   "metin": "Korner 10,5 Üst (şu an 5)",
+   "ihtimal": 0.216,
+   "kural": [
+    "korner_ust",
+    11
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T21:15:34.821835+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "c9c3058395e023c35505d79c505f7c23",
+    "ev": "AS Roma",
+    "dep": "Sporting Lisbon",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-08T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "87632464088d5ba058a6778feb2dc1a7#1",
+   "mac_id": "87632464088d5ba058a6778feb2dc1a7",
+   "ev": "Bayern Munich",
+   "dep": "Slavia Praha",
+   "dakika": 57,
+   "skor": "2-3",
+   "metin": "Çifte Şans: Slavia Praha kaybetmez",
+   "ihtimal": 0.667,
+   "kural": [
+    "cs",
+    "dep"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T21:15:34.821835+00:00",
+   "kategori": "sonuc",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "87632464088d5ba058a6778feb2dc1a7#s2115agol59",
+   "mac_id": "87632464088d5ba058a6778feb2dc1a7",
+   "ev": "Bayern Munich",
+   "dep": "Slavia Praha",
+   "dakika": 57,
+   "skor": "2-3",
+   "metin": "MS 6,5 Üst",
+   "ihtimal": 0.568,
+   "kural": [
+    "gol",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T21:15:34.821835+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "87632464088d5ba058a6778feb2dc1a7",
+    "ev": "Bayern Munich",
+    "dep": "Slavia Praha",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-08T20:00:00Z"
+   },
+   "kategori": "gol",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "87632464088d5ba058a6778feb2dc1a7#s2115agol60",
+   "mac_id": "87632464088d5ba058a6778feb2dc1a7",
+   "ev": "Bayern Munich",
+   "dep": "Slavia Praha",
+   "dakika": 57,
+   "skor": "2-3",
+   "metin": "MS 6,5 Alt",
+   "ihtimal": 0.432,
+   "kural": [
+    "alt",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T21:15:34.821835+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "87632464088d5ba058a6778feb2dc1a7",
+    "ev": "Bayern Munich",
+    "dep": "Slavia Praha",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-08T20:00:00Z"
+   },
+   "kategori": "gol",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "87632464088d5ba058a6778feb2dc1a7#s2115akorner61",
+   "mac_id": "87632464088d5ba058a6778feb2dc1a7",
+   "ev": "Bayern Munich",
+   "dep": "Slavia Praha",
+   "dakika": 57,
+   "skor": "2-3",
+   "metin": "Korner 8,5 Alt (şu an 6)",
+   "ihtimal": 0.218,
+   "kural": [
+    "korner_alt",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T21:15:34.821835+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "87632464088d5ba058a6778feb2dc1a7",
+    "ev": "Bayern Munich",
+    "dep": "Slavia Praha",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-08T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": []
