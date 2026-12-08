@@ -5547,7 +5547,7 @@
     "iy_alt",
     2
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-08T20:26:14.415874+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -5558,7 +5558,8 @@
     "lig_kodu": "soccer_uefa_champs_league",
     "baslama": "2026-12-08T20:00:00Z"
    },
-   "kategori": "iy"
+   "kategori": "iy",
+   "bitis_skor": "1-2"
   },
   {
    "anahtar": "9aeb221243f84003c1857479e76c7c09#s2026akart208",
