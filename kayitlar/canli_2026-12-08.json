@@ -2454,6 +2454,204 @@
    },
    "kategori": "gol",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "0e4ac9baa85b97d437b08b2f6a66e633#1",
+   "mac_id": "0e4ac9baa85b97d437b08b2f6a66e633",
+   "ev": "Villarreal",
+   "dep": "Sabah FK",
+   "dakika": 56,
+   "skor": "2-1",
+   "metin": "Korner 10,5 Alt (şu an 5)",
+   "ihtimal": 0.749,
+   "kural": [
+    "korner_alt",
+    10
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T19:00:48.988591+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "0e4ac9baa85b97d437b08b2f6a66e633#s1900akorner93",
+   "mac_id": "0e4ac9baa85b97d437b08b2f6a66e633",
+   "ev": "Villarreal",
+   "dep": "Sabah FK",
+   "dakika": 56,
+   "skor": "2-1",
+   "metin": "Korner 8,5 Üst (şu an 5)",
+   "ihtimal": 0.569,
+   "kural": [
+    "korner_ust",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T19:00:48.988591+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "0e4ac9baa85b97d437b08b2f6a66e633",
+    "ev": "Villarreal",
+    "dep": "Sabah FK",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-08T17:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "0e4ac9baa85b97d437b08b2f6a66e633#s1900akorner94",
+   "mac_id": "0e4ac9baa85b97d437b08b2f6a66e633",
+   "ev": "Villarreal",
+   "dep": "Sabah FK",
+   "dakika": 56,
+   "skor": "2-1",
+   "metin": "Korner 8,5 Alt (şu an 5)",
+   "ihtimal": 0.431,
+   "kural": [
+    "korner_alt",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T19:00:48.988591+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "0e4ac9baa85b97d437b08b2f6a66e633",
+    "ev": "Villarreal",
+    "dep": "Sabah FK",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-08T17:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "0e4ac9baa85b97d437b08b2f6a66e633#s1900akorner95",
+   "mac_id": "0e4ac9baa85b97d437b08b2f6a66e633",
+   "ev": "Villarreal",
+   "dep": "Sabah FK",
+   "dakika": 56,
+   "skor": "2-1",
+   "metin": "Korner 10,5 Üst (şu an 5)",
+   "ihtimal": 0.251,
+   "kural": [
+    "korner_ust",
+    11
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T19:00:48.988591+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "0e4ac9baa85b97d437b08b2f6a66e633",
+    "ev": "Villarreal",
+    "dep": "Sabah FK",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-08T17:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "c864cc38ea603d8823b22046dbe99870#0",
+   "mac_id": "c864cc38ea603d8823b22046dbe99870",
+   "ev": "Sampdoria",
+   "dep": "Modena",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "MS 2,5 Alt",
+   "ihtimal": 0.74,
+   "kural": [
+    "alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T19:00:48.988591+00:00",
+   "kategori": "gol",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "c864cc38ea603d8823b22046dbe99870#s1900akorner97",
+   "mac_id": "c864cc38ea603d8823b22046dbe99870",
+   "ev": "Sampdoria",
+   "dep": "Modena",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Korner 6,5 Alt (şu an 1)",
+   "ihtimal": 0.551,
+   "kural": [
+    "korner_alt",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T19:00:48.988591+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "c864cc38ea603d8823b22046dbe99870",
+    "ev": "Sampdoria",
+    "dep": "Modena",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-08T18:30:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "c864cc38ea603d8823b22046dbe99870#s1900asonuc98",
+   "mac_id": "c864cc38ea603d8823b22046dbe99870",
+   "ev": "Sampdoria",
+   "dep": "Modena",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Modena kazanır",
+   "ihtimal": 0.447,
+   "kural": [
+    "kazanir",
+    "dep"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T19:00:48.988591+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "c864cc38ea603d8823b22046dbe99870",
+    "ev": "Sampdoria",
+    "dep": "Modena",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-08T18:30:00Z"
+   },
+   "kategori": "sonuc",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "c864cc38ea603d8823b22046dbe99870#s1900akart99",
+   "mac_id": "c864cc38ea603d8823b22046dbe99870",
+   "ev": "Sampdoria",
+   "dep": "Modena",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Kart 3,5 Üst (şu an 0)",
+   "ihtimal": 0.216,
+   "kural": [
+    "kart_ust",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T19:00:48.988591+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "c864cc38ea603d8823b22046dbe99870",
+    "ev": "Sampdoria",
+    "dep": "Modena",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-08T18:30:00Z"
+   },
+   "kategori": "kart",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
