@@ -133,3 +133,11 @@ Son 15 dk'da sohbette en az 3 mesajla konuşulan, şu an oynanan (bizim liglerde
 - Kayıt: `kayitlar/ortalama_GÜN.json` (ileride ağırlıkları isabete göre ayarlamak için).
 - Kullanılmayanlar: Forebet, The Analyst (403 bot engeli), Sofascore, Mackolik (kullanım koşulları), iddaa.com yazar yorumları (iç API).
 - Not: Analizlia'nın MS ihtimalleri de bahis oranlarından geldiği için Polymarket'e çok yakındır; bağımsız görüş esas olarak ClubElo'dan gelir.
+
+## /yorumlar [takım] – YouTube + Reddit taraftar tahminleri (Aralık 2026)
+`sosyal.py`. Instagram/Facebook kullanılmaz: Meta API'si başka hesapların yorumlarını vermez, kazıma ToS'a aykırı.
+- **YouTube Data API v3** (`YOUTUBE_API_KEY`): "EV DEP tahmin" araması (son 4 gün), alakalı ilk 3 video × 200 yorum. Maç başına ≈105 kota birimi (günlük 10.000).
+- **Reddit** (`REDDIT_CLIENT_ID`/`REDDIT_CLIENT_SECRET`, script uygulaması, salt okuma): r/superlig, r/soccer ve takım subredditlerinde son bir haftanın maç konuları, üst seviye yorumlar.
+- Oylar: skor tahmini (takım adı skordan sonra gelirse ona göre çevrilir), "X kazanır", ms 1/x/2, 2.5 üst/alt, kg, İngilizce over/btts/to win. Kişi başı pazar başına 1 oy; en az 5 oy; Laplace düzeltmesi.
+- Taraftar satırı /ortalama'ya **katılmaz** (yanlı), sadece karşılaştırılır. Takım verilmezse kupon liglerindeki ilk 5 maç.
+- Anahtarlar `canli.yml` ortam değişkenlerinde; eklenince sonraki canlı takip turunda devreye girer.

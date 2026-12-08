@@ -612,6 +612,7 @@ YARDIM = ("🤖 <b>Analizlia komutları</b>\n"
           "/tenis – aktif ATP/WTA turnuvalarının tahminleri\n"
           "/canlitahmin – şu an oynanan maçlardan en güvenilir canlı tahminler\n"
           "/canli – şu an takip edilen maçlar ve açık canlı tahminler\n"
+          "/yorumlar [takım] – YouTube/Reddit yorumlarındaki taraftar tahminleri ve karşılaştırma\n"
           "/ortalama – tahmin siteleri (Polymarket, ClubElo) ile Analizlia'nın ortalaması + kupon\n"
           "/sohbettahmin – sohbette konuşulan canlı maçlar için tahmin + gerekçe\n"
           "/sohbet – Chatango sohbetinin özeti, en çok konuşulan maçlar, son mesajlar "
@@ -1160,6 +1161,8 @@ def komut(metin, durum):
         canli_basketbol_komutu(durum)
     elif k in ("/canlitahmin", "/canli_tahmin", "/ct"):
         canli_tahmin_komutu(durum)
+    elif k in ("/yorumlar", "/taraftar", "/yorum"):
+        yorumlar_komutu(metin)
     elif k in ("/ortalama", "/ortalamatahmin", "/konsensus"):
         ortalama_komutu()
     elif k in ("/sohbettahmin", "/sohbet_tahmin", "/st"):
@@ -1464,6 +1467,94 @@ def ortalama_komutu():
                         "Polymarket genelde ona çok yakın çıkar; asıl farklı görüş ClubElo'dan gelir. "
                         "Oranlar tahminidir, bahis tavsiyesi değildir. 18+ · YEDAM 115</i>")
     git_kaydet(f"Ortalama tahmin {datetime.now(TR).date().isoformat()}")
+
+
+
+def yorumlar_komutu(metin):
+    """/yorumlar [takım]: YouTube + Reddit yorumlarındaki taraftar tahminleri, ortalama ile karşılaştırma."""
+    import html as _h
+    import json as _j
+    import konsensus
+    import sosyal
+    var = sosyal.anahtarlar_var()
+    if not any(var.values()):
+        telegram.mesaj("🔑 YouTube/Reddit anahtarları henüz eklenmemiş.\n"
+                       "GitHub → analizlia → Settings → Secrets and variables → Actions → New repository secret:\n"
+                       "• <code>YOUTUBE_API_KEY</code>\n• <code>REDDIT_CLIENT_ID</code> ve <code>REDDIT_CLIENT_SECRET</code>\n"
+                       "Ekledikten sonraki canlı takip turunda (en geç ~6 saat) devreye girer.")
+        return
+    arg = " ".join(metin.split()[1:]).strip()
+    gun = datetime.now(TR).date().isoformat()
+    yol = os.path.join(KAYIT, f"{gun}.json")
+    if not os.path.exists(yol):
+        telegram.mesaj("Bugünün sabah analizi henüz yok.")
+        return
+    with open(yol, encoding="utf-8") as fh:
+        tum = [m for m in _j.load(fh).get("tum", []) if m.get("spor", "futbol") == "futbol" and m.get("p")]
+    simd = simdi()
+    gelecek = [m for m in tum if zaman(m["baslama"]) > simd - timedelta(hours=2)]
+    if arg:
+        secilen = [m for m in gelecek if sohbet._gecer_mi(sohbet.norm(arg).split()[0], sohbet.kelimeler(m["ev"] + " " + m["dep"]))
+                   or max(sonuc.benzerlik(arg, m["ev"]), sonuc.benzerlik(arg, m["dep"])) >= 0.7][:3]
+        if not secilen:
+            telegram.mesaj(f"Bugünün analizinde “{_h.escape(arg)}” maçı bulunamadı.")
+            return
+    else:
+        secilen = [m for m in gelecek if m.get("lig_kodu") in kupon.KUPON_LIGLERI][:5]
+    if not secilen:
+        telegram.mesaj("Yorum taranacak uygun maç yok.")
+        return
+    telegram.mesaj(f"⏳ {len(secilen)} maç için YouTube/Reddit yorumları ve tahmin siteleri taranıyor…")
+    try:
+        poly = konsensus.polymarket([m.get("lig_kodu") for m in secilen])
+        elo = konsensus.clubelo()
+    except Exception as e:
+        print("yorumlar konsensus hatası:", e, file=sys.stderr)
+        poly, elo = [], []
+
+    def y(p):
+        return "  –" if p is None else f"{p * 100:3.0f}"
+    for m in secilen:
+        k = konsensus.analiz_et(m, poly, elo) or {
+            "analizlia": {"p": m["p"], "ust": m.get("pazarlar", {}).get("2,5 Üst"), "kg": m.get("pazarlar", {}).get("KG Var")},
+            "dis": None, "ortak": {"p": m["p"], "ust": m.get("pazarlar", {}).get("2,5 Üst"),
+                                   "kg": m.get("pazarlar", {}).get("KG Var")}}
+        t = sosyal.taraftar_gorusu(m["ev"], m["dep"], zaman(m["baslama"]))
+        saat = zaman(m["baslama"]).astimezone(TR)
+        tablo = ["Kaynak       1   X   2  2,5Ü  KG"]
+        for ad, d in (("Analizlia", k["analizlia"]), ("Siteler", k.get("dis")), ("Ortalama", k["ortak"]),
+                      ("Taraftar", {"p": t["p"], "ust": t["ust"], "kg": t["kg"]})):
+            if not d:
+                continue
+            p = d["p"] or [None, None, None]
+            tablo.append(f"{ad:<10} {y(p[0])} {y(p[1])} {y(p[2])}  {y(d.get('ust'))} {y(d.get('kg'))}")
+        satir = [f"💬 <b>TARAFTAR YORUMLARI</b> · {_h.escape(m['ev'])} – {_h.escape(m['dep'])} · {saat:%H:%M}",
+                 "<pre>" + _h.escape("\n".join(tablo)) + "</pre>",
+                 f"Taranan yorum: {t['yorum_sayisi']} ({', '.join(t['platform']) or 'kaynak bulunamadı'}) · "
+                 f"tahmin içeren: sonuç {t['n_sonuc']}, 2,5 {t['n_ust']}, KG {t['n_kg']} kişi"]
+        if t["en_cok_skor"]:
+            satir.append("🎯 En çok yazılan skorlar: " + ", ".join(f"{a}-{b} ({n} kişi)" for (a, b), n in t["en_cok_skor"]))
+        if t["p"]:
+            o = k["ortak"]["p"]
+            fav_t, fav_o = max(range(3), key=lambda i: t["p"][i]), max(range(3), key=lambda i: o[i])
+            ad = ["ev sahibi", "beraberlik", "deplasman"]
+            fark = (t["p"][fav_o] - o[fav_o]) * 100
+            if fav_t != fav_o:
+                satir.append(f"⚠️ Taraftar {ad[fav_t]} diyor, ortalama {ad[fav_o]} diyor. Taraftar görüşü genelde "
+                             f"kendi takımına yanlıdır; tahmin değil, sinyal olarak bak.")
+            else:
+                satir.append(f"✅ Taraftar da {ad[fav_o]} tarafında (taraftar %{t['p'][fav_o] * 100:.0f}, "
+                             f"ortalama %{o[fav_o] * 100:.0f}, fark {fark:+.0f} puan).")
+        else:
+            satir.append("Sonuç tahmini için yeterli yorum yok (en az 5 kişi gerekiyor).")
+        if t["kaynaklar"]:
+            satir.append("📺 " + " | ".join(_h.escape(x[:60]) for x in t["kaynaklar"][:4]))
+        if t["ornek"]:
+            satir.append("🗨 " + " | ".join(f"“{_h.escape(x)}”" for x in t["ornek"][:3]))
+        if t["hatalar"]:
+            satir.append("<i>Uyarı: " + _h.escape("; ".join(t["hatalar"])) + "</i>")
+        satir.append("<i>Taraftar satırı /ortalama hesabına katılmaz; yalnızca karşılaştırma içindir. 18+</i>")
+        telegram.mesaj("\n".join(satir))
 
 
 def komutlari_dinle(sure, durum, ofset):
