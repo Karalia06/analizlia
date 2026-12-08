@@ -193,3 +193,15 @@ basketbolda Polymarket) · Video (Gemini) · Instagram · YouTube yorumları · 
   bot p[0], Polymarket NHL (10346) / ATP (10365) / WTA (10366) kazanan fiyatı (`konsensus.iki_eslestir`),
   Gemini video (kazanan/skor), Instagram, YouTube yorumları (`sosyal.taraftar_iki`: kazanır/win + küçük skorlar).
   Sohbet yalnızca futbolda. Diğer sporların oranları yalnızca istenirse ya da takım futbolda bulunmazsa çekilir.
+
+## /kuponolustur [bütçe] (Aralık 2026)
+`kuponolustur.py` + `canli.kupon_olustur_komutu`. Günün tüm uygun maçları: futbol (KUPON_LIGLERI, marj ≤ %10),
+NBA/Euroleague, NHL, tenis. Diğer sporların analizi `spor_verisi` (2 saat önbellek; yoksa oran hakkı harcar).
+- Maç başına genel ihtimal: bot + siteler + sohbet (eşit ağırlık, hepsi.py). Aynı gün /hepsi yapılmış maçta
+  /hepsi'nin genel sonucu kullanılır (video/Instagram/yorum dahil). Tüm maçlara video/yorum yapılmaz (kota/süre).
+- Kombine: maç başına %62-85 arası, %72'ye en yakın seçenek (tekil önce), en güvenlilerden 2/3/4/5'li; spor karışık.
+- Sistem: maç başına %45-58 arası, genel'in bota göre en çok öne çıktığı seçenek; kupon.sistem_olustur.
+- Tahmini iddaa oranı = 0,90 / bot ihtimali; BD = p_genel × oran − 1.
+- Bütçe: günlük risk %5 (pozitif BD'li kupon varsa %10); kuponlara tutma ihtimali × (1+BD) ağırlığıyla, 4-5'li
+  yarı ağırlık, 5 TL'ye yuvarlı. Etiketler: ✅ mantıklı (BD>%2) · 🟡 en güvenli · 🟠 orta risk · 🔴 eğlence.
+  Mesajda kaybı kovalamama ve YEDAM 115 uyarısı var. Kayıt: kayitlar/kuponolustur_GÜN.json.

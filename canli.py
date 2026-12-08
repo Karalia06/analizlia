@@ -613,6 +613,7 @@ YARDIM = ("🤖 <b>Analizlia komutları</b>\n"
           "/tenis – aktif ATP/WTA turnuvalarının tahminleri\n"
           "/canlitahmin – şu an oynanan maçlardan en güvenilir canlı tahminler\n"
           "/canli – şu an takip edilen maçlar ve açık canlı tahminler\n"
+          "/kuponolustur [bütçe] – günün tüm maçlarından kombine + sistem kuponları (bütçe yazarsan dağıtım önerisi)\n"
           "/hepsi [takım|basketbol|hokey|tenis] – bot + siteler + video + Instagram + YouTube yorum + sohbet: tek ortalama tahmin\n"
           "/insta ekle|sil|liste <sayfa> · /insta [takım] – takip edilen Instagram tahmin sayfalarının tahminleri vs bot\n"
           "/videoanaliz [takım|basketbol] – maçın analiz videosunu Gemini izler; tahminler botla karşılaştırılır\n"
@@ -1181,6 +1182,8 @@ def komut(metin, durum):
         YENIDEN_BASLAT = True
         telegram.mesaj("🔄 Bot kapanıp yeniden başlıyor (yeni GitHub anahtarları da yüklenecek). "
                        "Birkaç dakika içinde tekrar hazır olur; sabah analizi ve takipteki tahminler korunur.")
+    elif k in ("/kuponolustur", "/kupon_olustur", "/kuponoluştur", "/ko"):
+        kupon_olustur_komutu(metin)
     elif k in ("/hepsi", "/tumu", "/tümü", "/genel"):
         hepsi_komutu(metin)
     elif k in ("/insta", "/instagram", "/instatahmin"):
@@ -2147,6 +2150,138 @@ def hepsi_komutu(metin):
         git_kaydet(f"Hepsi analizi {gun}")
     except Exception as e:
         print("hepsi kayıt hatası:", e, file=sys.stderr)
+
+
+
+def kupon_olustur_komutu(metin):
+    """/kuponolustur [bütçe]: günün tüm sporlarından ortalama tahmine dayalı kombine + sistem kuponları."""
+    import html as _h
+    import basketbol
+    import hepsi as H
+    import konsensus
+    import kuponolustur as KO
+    arg = (metin.split()[1:] or [""])[0].replace(".", "").replace(",", ".").replace("tl", "").replace("TL", "")
+    try:
+        butce = float(arg) if arg else 0.0
+    except ValueError:
+        telegram.mesaj("Bütçeyi sayı olarak yaz. Örnek: /kuponolustur 1000")
+        return
+    telegram.mesaj("⏳ Günün futbol, basketbol, buz hokeyi ve tenis maçları analiz ediliyor… (1-2 dk)")
+    simd = simdi()
+    maclar = [m for m in _bugunun_maclari() if m.get("spor", "futbol") == "futbol"]
+    for sp in ("basketbol", "hokey", "tenis"):
+        try:
+            maclar += [m for m in spor_verisi(sp, sessiz=True)
+                       if m.get("p_ev") is not None or (m.get("p") and len(m["p"]) == 2)]
+        except Exception as e:
+            print("kuponolustur", sp, e, file=sys.stderr)
+    maclar = [m for m in maclar if KO.uygun_mu(m)]
+    if not maclar:
+        telegram.mesaj("Kupona uygun, başlamamış maç yok (futbol analizi 09:30'da gelir).")
+        return
+    try:
+        poly = konsensus.polymarket([m.get("lig_kodu") for m in maclar if m.get("spor", "futbol") == "futbol"])
+        elo = konsensus.clubelo()
+        poly_b = konsensus.polymarket_basket([m.get("lig_kodu") for m in maclar if m.get("spor") != "futbol"
+                                              and m.get("spor")])
+    except Exception as e:
+        print("kuponolustur site:", e, file=sys.stderr)
+        poly, elo, poly_b = [], [], []
+    gun = datetime.now(TR).date().isoformat()
+    hepsi_k = {}
+    try:
+        with open(os.path.join(KAYIT, f"hepsi_{gun}.json"), encoding="utf-8") as fh:
+            for k in json.load(fh).get("kayitlar", []):
+                hepsi_k[k["mac_id"]] = k          # son /hepsi sonucu
+    except (FileNotFoundError, ValueError):
+        pass
+    maclar_genel, sayim, tam = [], {}, 0
+    for m in maclar:
+        sp = m.get("spor", "futbol")
+        kaynak = {}
+        if sp == "futbol":
+            pz = m.get("pazarlar", {})
+            bot = {"p": m["p"], "ust": pz.get("2,5 Üst"), "kg": pz.get("KG Var")}
+            kaynak["analizlia"] = bot
+            k = konsensus.analiz_et(m, poly, elo)
+            if k:
+                kaynak["siteler"] = k["dis"]
+            if DINLEYICI is not None:
+                o = H.sohbet_oylari(DINLEYICI.mac_mesajlari(m["ev"], m["dep"], 3600), m["ev"], m["dep"])
+                if not o.bos_mu():
+                    kaynak["sohbet"] = H.futbol_oy_ihtimal(o, bot)
+            genel, _, _ = H.birlestir_futbol(kaynak)
+        else:
+            if sp == "basketbol":
+                sig = basketbol.LIG.get(m.get("lig_kodu"), ("", 12, 17))[2]
+                c = m.get("toplam_cizgi") or m.get("toplam_ort")
+                bot = {"ev": m["p_ev"], "ust": konsensus._norm_ust(c, m["toplam_ort"], sig) if c else None}
+                k = konsensus.analiz_et_basket(m, poly_b)
+                if k:
+                    kaynak["siteler"] = {"ev": k["polymarket"]["ev"], "ust": k["polymarket"]["ust"]}
+            else:
+                c = None
+                bot = {"ev": m["p"][0], "ust": None}
+                pe = konsensus.iki_eslestir(m, poly_b)
+                if pe is not None:
+                    kaynak["siteler"] = {"ev": pe, "ust": None}
+            kaynak["analizlia"] = bot
+            genel, _, _ = H.birlestir_basket(kaynak, m["ev"], m["dep"], c)
+        if m["id"] in hepsi_k and hepsi_k[m["id"]].get("genel"):
+            genel = hepsi_k[m["id"]]["genel"]      # /hepsi ile tam analiz yapılmış: onu kullan
+            tam += 1
+        sayim[sp] = sayim.get(sp, 0) + 1
+        maclar_genel.append((m, KO.secenekler(m, genel, bot)))
+    k_ayak = KO.kombine_ayaklari(maclar_genel)
+    s_ayak = KO.sistem_ayaklari(maclar_genel)
+    kombine = KO.kombineler(k_ayak)
+    sistem = KO.sistemler(s_ayak)
+    adlar = {"futbol": "futbol", "basketbol": "basketbol", "hokey": "buz hokeyi", "tenis": "tenis"}
+    ozet = ", ".join(f"{n} {adlar[sp]}" for sp, n in sayim.items())
+    telegram.mesaj(f"🎟 <b>KUPON OLUŞTUR</b> · {len(maclar)} maç analiz edildi ({ozet}).\n"
+                   f"Her maçta bot + tahmin siteleri + sohbet eşit ağırlıkla birleştirildi"
+                   + (f"; {tam} maçta /hepsi'nin tam analizi (video, Instagram, yorumlar) kullanıldı" if tam else "")
+                   + ".\n<i>Video ve yorum analizini de katmak istediğin maç için önce /hepsi takım yaz.</i>")
+    if kombine:
+        km = {a["id"]: a for a in k_ayak}
+        telegram.gorsel(kart.kuponlar(kombine, list(km.values()), baslik="KUPON OLUŞTUR · KOMBİNE"),
+                        "🎟 <b>Kombine kuponlar</b> (ortalama tahmine göre en güvenli seçimler).\n"
+                        + "\n".join(f"{kupon.ad(k['boyut'])}: tahmini toplam oran ≈ {k['tahmini_oran']:.2f}"
+                                    for k in kombine))
+    else:
+        telegram.mesaj("Kombine kupon için yeterli güvenli seçim (%62+) yok.")
+    if sistem:
+        telegram.gorsel(kart.sistem_kuponlari(sistem, "KUPON OLUŞTUR · SİSTEM"),
+                        "🎰 <b>Sistem kuponları</b>: bir-iki maç yatsa da kazanabilir; kolon sayısı kadar yatırım "
+                        "gerekir. Ayaklar ≈1,6-2,1 oranlı, ortalamanın bottan daha olumlu gördüğü seçeneklerden seçildi.")
+    if butce:
+        o = KO.butce_onerisi(butce, kombine, sistem)
+        if o:
+            sat = [f"💰 <b>BÜTÇE ÖNERİSİ</b> · {butce:,.0f} TL".replace(",", "."),
+                   f"Bugün riske edilecek toplam: <b>{o['risk']:,.0f} TL</b> "
+                   f"· bütçe payı %{o['risk'] / butce * 100:.0f}".replace(",", "."), ""]
+            for x in o["satirlar"]:
+                sat.append(f"• <b>{_h.escape(x['ad'], quote=False)}</b>: {x['tutar']:,.0f} TL · "
+                           f"{'kazanma' if x['sistem'] else 'tutma'} %{x['p'] * 100:.0f} · "
+                           f"{'en çok' if x['sistem'] else 'tutarsa'} ≈ {x['kazanc']:,.0f} TL · "
+                           f"beklenti {x['bd'] * 100:+.0f}%".replace(",", "."))
+                sat.append(f"   {x['karar']}")
+            sat += ["",
+                    "📌 <b>Neden bu kadar az?</b> iddaa oranlarında her maçta ≈%10 pay var ve kupondaki maç sayısı "
+                    "arttıkça bu pay katlanır; bu yüzden kuponların çoğunun uzun vadeli beklentisi negatiftir. "
+                    + ("Bugün tahmini beklentisi pozitif kupon var, risk payı %10'a çıkarıldı. "
+                       if o["pozitif"] else "Bugün beklentisi pozitif kupon yok; risk bütçenin %5'inde tutuldu. ")
+                    + f"Kalan {butce - o['risk']:,.0f} TL'ye dokunma; kaybı yeni kuponla kovalama.".replace(",", "."),
+                    "<i>Tutarlar öneridir, kazanç garantisi yoktur. Kaybetmeyi göze alamayacağın parayla oynama. "
+                    "Yalnızca yasal iddaa bayileri/siteleri. 18+ · Yardım: YEDAM 115</i>"]
+            telegram.mesaj("\n".join(sat))
+    try:
+        with open(os.path.join(KAYIT, f"kuponolustur_{gun}.json"), "w", encoding="utf-8") as fh:
+            json.dump({"zaman": simd.isoformat(), "kombine": kombine, "kombine_ayaklar": k_ayak,
+                       "sistem": sistem, "butce": butce or None}, fh, ensure_ascii=False, indent=1)
+        git_kaydet(f"Kupon oluştur {gun}")
+    except Exception as e:
+        print("kuponolustur kayıt:", e, file=sys.stderr)
 
 
 
