@@ -181,9 +181,8 @@ Kişisel hesaplar okunamaz (API izin vermez).
 
 ## /hepsi [takım|basketbol] – tüm kaynaklar tek ortalama (Aralık 2026)
 `hepsi.py` + `canli.hepsi_komutu`. Takım verilmezse kupon liglerinden ilk 3 futbol maçı; `basketbol` → ilk 2.
-Kaynaklar ve ağırlıklar (veri gelmeyen çıkarılır, kalanlar yeniden normalize):
-Analizlia 0,40 · Siteler (Polymarket+ClubElo / basketbolda Polymarket) 0,30 · Video (Gemini) 0,10 ·
-Instagram 0,08 · YouTube yorumları 0,07 · Chatango sohbeti (son 1 saat, sadece futbol) 0,05.
+Kaynaklar EŞİT ağırlıklı (kullanıcı isteği; veri gelmeyen çıkarılır): Analizlia · Siteler (Polymarket+ClubElo /
+basketbolda Polymarket) · Video (Gemini) · Instagram · YouTube yorumları · Chatango sohbeti (son 1 saat, futbol).
 - İhtimal veren kaynaklar doğrudan; oy veren kaynaklar (video, Instagram, yorum, sohbet) yumuşatılmış oy:
   p = (oy + K·p_bot)/(toplam oy + K), K=2. Video güveni: yüksek 1, orta 0,7, düşük 0,4; Gemini'nin ürettiği
   tahmin "düşük". Skor tahmini gol pazarlarına yarım oy.

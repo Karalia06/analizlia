@@ -9,11 +9,12 @@ Her kaynak aynı ihtimal biçimine çevrilir:
 yorum, sohbet) "yumuşatılmış oy"a çevrilir: oy oranı, botun ihtimaline doğru büzülür
   p = (oylar + K·p_bot) / (toplam_oy + K)
 böylece 1-2 oy ortalamayı uca savuramaz. Sonra log-odds (logaritmik) havuzla ağırlıklı birleştirilir.
-Ağırlıklar sabit (bahis piyasası en güçlü tahmin edici; taraftar/sayfa görüşü yanlı):
+Ağırlıklar: tüm kaynaklar eşit.
 """
 import konsensus
 
-AGIRLIK = {"analizlia": 0.40, "siteler": 0.30, "video": 0.10, "insta": 0.08, "yorum": 0.07, "sohbet": 0.05}
+# Kullanıcı isteği: tüm kaynaklar eşit ağırlıklı (veri gelmeyen kaynak çıkarılır, kalanlar eşit bölünür)
+AGIRLIK = {"analizlia": 1, "siteler": 1, "video": 1, "insta": 1, "yorum": 1, "sohbet": 1}
 K = 2.0                      # büzme gücü (sanal oy)
 GUVEN_AGIRLIK = {"yuksek": 1.0, "orta": 0.7, "dusuk": 0.4}
 ETIKET = {"analizlia": "Analizlia", "siteler": "Siteler", "video": "Video", "insta": "Instagram",

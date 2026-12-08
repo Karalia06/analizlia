@@ -2115,9 +2115,9 @@ def hepsi_komutu(metin):
         if katilmayan:
             satir.append("<i>Bu maçta veri gelmeyen kaynaklar: " +
                          ", ".join(H.ETIKET[x] for x in katilmayan) + "</i>")
-        satir.append("<i>Ağırlıklar: bot %40 · siteler %30 · video %10 · Instagram %8 · YT yorum %7 · sohbet %5 "
-                     "(veri gelmeyen kaynak çıkarılır). Oy veren kaynaklar az oyla uca kaçmasın diye bota doğru "
-                     "yumuşatılır. Bahis tavsiyesi değildir. 18+</i>")
+        satir.append(f"<i>Tüm kaynaklar eşit ağırlıklı ({len(kaynak)} kaynak, her biri %{100 / len(kaynak):.0f}). "
+                     "Oy veren kaynaklar az oyla uca kaçmasın diye bota doğru yumuşatılır. "
+                     "Bahis tavsiyesi değildir. 18+</i>")
         telegram.mesaj("\n".join(satir))
         kayit.append({"mac_id": m["id"], "ev": ev, "dep": dep, "spor": m.get("spor", "futbol"),
                       "baslama": m["baslama"], "kaynaklar": kaynak, "genel": genel, "ortak": ortak})
