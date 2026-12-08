@@ -1487,7 +1487,9 @@ def yorumlar_komutu(metin):
         telegram.mesaj("🔑 YouTube/Reddit anahtarları henüz eklenmemiş.\n"
                        "GitHub → analizlia → Settings → Secrets and variables → Actions → New repository secret:\n"
                        "• <code>YOUTUBE_API_KEY</code>\n• <code>REDDIT_CLIENT_ID</code> ve <code>REDDIT_CLIENT_SECRET</code>\n"
-                       "Ekledikten sonraki canlı takip turunda (en geç ~6 saat) devreye girer.")
+                       f"Bu bot turu {BASLAMA_TR:%d.%m %H:%M}'de açıldı ve anahtarları açılışta okur. Anahtarı "
+                       "bu saatten sonra eklediysen /yenidenbaslat yaz, 3-5 dk sonra /yorumlar ile tekrar dene. "
+                       "Hâlâ bu mesaj gelirse secret adı tam olarak YOUTUBE_API_KEY değildir ya da içi boş kaydedilmiştir.")
         return
     arg = " ".join(metin.split()[1:]).strip()
     gun = datetime.now(TR).date().isoformat()
@@ -1891,6 +1893,8 @@ def ice_aktar(gun, durum):
 
 
 YENIDEN_BASLAT = False
+# görevin ilk açılış saati (kod güncellemesiyle yeniden başlasa da korunur)
+BASLAMA_TR = datetime.fromisoformat(os.environ["GOREV_BASLAMA"]) if os.environ.get("GOREV_BASLAMA") else None
 
 
 def kod_guncellendi_mi():
@@ -1920,6 +1924,10 @@ def main():
     except Exception as e:
         print("sohbet başlatılamadı:", e, file=sys.stderr)
         DINLEYICI = None
+    global BASLAMA_TR
+    if BASLAMA_TR is None:
+        BASLAMA_TR = datetime.now(TR)
+        os.environ["GOREV_BASLAMA"] = BASLAMA_TR.isoformat()
     basla = time.time()
     ofset = None
     son_kod_kontrol = time.time()
