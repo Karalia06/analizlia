@@ -613,6 +613,7 @@ YARDIM = ("🤖 <b>Analizlia komutları</b>\n"
           "/tenis – aktif ATP/WTA turnuvalarının tahminleri\n"
           "/canlitahmin – şu an oynanan maçlardan en güvenilir canlı tahminler\n"
           "/canli – şu an takip edilen maçlar ve açık canlı tahminler\n"
+          "/hepsi [takım|basketbol] – bot + siteler + video + Instagram + YouTube yorum + sohbet: tek ortalama tahmin\n"
           "/insta ekle|sil|liste <sayfa> · /insta [takım] – takip edilen Instagram tahmin sayfalarının tahminleri vs bot\n"
           "/videoanaliz [takım|basketbol] – maçın analiz videosunu Gemini izler; tahminler botla karşılaştırılır\n"
           "/yenidenbaslat – botu kapatıp yeniden başlat (yeni anahtarları yükler)\n"
@@ -1180,6 +1181,8 @@ def komut(metin, durum):
         YENIDEN_BASLAT = True
         telegram.mesaj("🔄 Bot kapanıp yeniden başlıyor (yeni GitHub anahtarları da yüklenecek). "
                        "Birkaç dakika içinde tekrar hazır olur; sabah analizi ve takipteki tahminler korunur.")
+    elif k in ("/hepsi", "/tumu", "/tümü", "/genel"):
+        hepsi_komutu(metin)
     elif k in ("/insta", "/instagram", "/instatahmin"):
         insta_komutu(metin)
     elif k in ("/videoanaliz", "/video", "/videolar"):
@@ -1901,6 +1904,235 @@ def insta_komutu(metin):
                        f"(ör. {_h.escape(str(eslesmeyen[0][1].get('mac'))[:50])}).")
     if hatalar:
         telegram.mesaj("⚠️ " + "\n⚠️ ".join(_h.escape(h) for h in hatalar[:5]))
+
+
+
+def _insta_tahminleri(maclar):
+    """Takip edilen Instagram sayfalarından bugünün maçlarına ait tahminler: {mac_id: [(sayfa, tahmin)]}."""
+    import insta
+    import video
+    if not (insta.TOKEN and video.GEMINI_ANAHTAR and insta.takip_listesi()):
+        return {}, None
+    gun = datetime.now(TR).date().isoformat()
+    okunmus, yeni, out, hata, okunan = insta.okunmus_gonderiler(gun), [], {}, None, 0
+    for kadi in insta.takip_listesi():
+        try:
+            gonderiler = insta.sayfa_gonderileri(kadi)
+        except insta.InstaHata as e:
+            hata = str(e)
+            if "süresi dolmuş" in hata or "sınırı" in hata:
+                break
+            continue
+        for g in gonderiler:
+            if g["id"] in okunmus:
+                r = okunmus[g["id"]]["sonuc"]
+            elif okunan < 20:
+                r = insta.gonderiyi_oku(g, maclar)
+                okunan += 1
+                if r.get("hata"):
+                    hata = r["hata"]
+                    continue
+                yeni.append({"gonderi_id": g["id"], "sayfa": kadi, "link": g.get("permalink"),
+                             "zaman": g["zaman"].isoformat(), "sonuc": r})
+            else:
+                continue
+            for t in r.get("tahminler") or []:
+                if isinstance(t, dict):
+                    m = _mac_bul(t.get("mac"), maclar)
+                    if m:
+                        out.setdefault(m["id"], []).append((kadi, t))
+    if yeni:
+        insta.kaydet(gun, yeni)
+    return out, hata
+
+
+def hepsi_komutu(metin):
+    """/hepsi [takım|basketbol]: bot + siteler + video + Instagram + YouTube yorum + sohbet -> tek ortalama."""
+    import html as _h
+    import basketbol
+    import hepsi as H
+    import insta
+    import konsensus
+    import sosyal
+    import video
+    arg = " ".join(metin.split()[1:]).strip()
+    simd = simdi()
+    tum = _bugunun_maclari()
+    futbol = [m for m in tum if m.get("spor", "futbol") == "futbol" and zaman(m["baslama"]) > simd - timedelta(hours=1)]
+    _uy0 = lambda m: (sosyal._gecer(arg, m["ev"] + " " + m["dep"]) or sosyal._bahsediyor(m["ev"], arg)
+                      or sosyal._bahsediyor(m["dep"], arg)
+                      or max(sonuc.benzerlik(arg, m["ev"]), sonuc.benzerlik(arg, m["dep"])) >= 0.7)
+    # basketbol oranları yalnızca istenirse ya da takım futbolda yoksa çekilir (oran hakkı harcanmasın)
+    if arg.lower().startswith("basket") or (arg and not any(_uy0(m) for m in tum)):
+        try:
+            tum += [m for m in spor_verisi("basketbol", sessiz=True) if m.get("p_ev") is not None
+                    and m["id"] not in {x["id"] for x in tum}]
+        except Exception as e:
+            print("hepsi basketbol verisi:", e, file=sys.stderr)
+    basket = [m for m in tum if m.get("spor") == "basketbol" and zaman(m["baslama"]) > simd - timedelta(hours=1)]
+    uy = lambda m: (sosyal._gecer(arg, m["ev"] + " " + m["dep"]) or sosyal._bahsediyor(m["ev"], arg)
+                    or sosyal._bahsediyor(m["dep"], arg)
+                    or max(sonuc.benzerlik(arg, m["ev"]), sonuc.benzerlik(arg, m["dep"])) >= 0.7)
+    if arg.lower().startswith("basket"):
+        hedef = sorted(basket, key=lambda m: m["baslama"])[:2]
+    elif arg:
+        hedef = ([m for m in futbol if uy(m)] + [m for m in basket if uy(m)])[:2]
+    else:
+        hedef = [m for m in futbol if m.get("lig_kodu") in kupon.KUPON_LIGLERI][:3]
+    if not hedef:
+        telegram.mesaj("Uygun maç bulunamadı" + ("" if futbol else " (bugünün futbol analizi henüz yok, 09:30'da gelir)")
+                       + ".\nÖrnek: /hepsi galatasaray · /hepsi basketbol · /hepsi")
+        return
+    yt, gem = bool(sosyal.YT_ANAHTAR), bool(video.GEMINI_ANAHTAR)
+    eksikler = ([] if yt else ["YouTube yorum/video (YOUTUBE_API_KEY yok)"]) + \
+               ([] if gem else ["video analizi (GEMINI_API_KEY yok)"]) + \
+               ([] if insta.TOKEN else ["Instagram (kurulmadı)"])
+    telegram.mesaj(f"🧩 {len(hedef)} maç için tüm kaynaklar taranıyor: bot, siteler, video, Instagram, "
+                   f"YouTube yorumları, sohbet… (maç başına 1-3 dk)")
+    try:
+        poly = konsensus.polymarket([m.get("lig_kodu") for m in hedef if m.get("spor", "futbol") == "futbol"])
+        elo = konsensus.clubelo() if any(m.get("spor", "futbol") == "futbol" for m in hedef) else []
+        poly_b = konsensus.polymarket_basket([m.get("lig_kodu") for m in hedef if m.get("spor") == "basketbol"])
+    except Exception as e:
+        print("hepsi site hatası:", e, file=sys.stderr)
+        poly, elo, poly_b = [], [], []
+    try:
+        ig, ig_hata = _insta_tahminleri(tum)
+    except Exception as e:
+        ig, ig_hata = {}, str(e)[:100]
+    kayit = []
+    for m in hedef:
+        basket_mi = m.get("spor") == "basketbol"
+        ev, dep, bas = m["ev"], m["dep"], zaman(m["baslama"])
+        kaynak, sayi, notlar = {}, {}, []
+        # 1) bot
+        if basket_mi:
+            sig = basketbol.LIG.get(m.get("lig_kodu"), ("", 12, 17))[2]
+            cizgi = m.get("toplam_cizgi") or m.get("toplam_ort")
+            bot = {"ev": m["p_ev"], "ust": konsensus._norm_ust(cizgi, m["toplam_ort"], sig) if cizgi else None}
+        else:
+            cizgi = None
+            pz = m.get("pazarlar", {})
+            bot = {"p": m["p"], "ust": pz.get("2,5 Üst"), "kg": pz.get("KG Var")}
+        kaynak["analizlia"] = bot
+        # 2) siteler
+        try:
+            if basket_mi:
+                k = konsensus.analiz_et_basket(m, poly_b)
+                if k:
+                    kaynak["siteler"] = {"ev": k["polymarket"]["ev"], "ust": k["polymarket"]["ust"]}
+            else:
+                k = konsensus.analiz_et(m, poly, elo)
+                if k:
+                    kaynak["siteler"] = k["dis"]
+        except Exception as e:
+            print("hepsi siteler:", e, file=sys.stderr)
+        # 3) video (Gemini)
+        if yt and gem:
+            try:
+                o = H.Oylar()
+                for v in video.videolari_bul(ev, dep, bas, "basketbol" if basket_mi else "futbol"):
+                    r = video.izle(v["url"], ev, dep, "basketbol" if basket_mi else "futbol", cizgi)
+                    if r.get("hata"):
+                        notlar.append(f"video: {r['hata']}")
+                        if "kota" in r["hata"]:
+                            gem = False
+                            break
+                        continue
+                    if r.get("mac_ile_ilgili") is False:
+                        continue
+                    tl = [t for t in (r.get("videodaki_tahminler") or []) if isinstance(t, dict)]
+                    if not tl and isinstance(r.get("uretilen_tahmin"), dict):
+                        tl = [dict(r["uretilen_tahmin"], guven="dusuk")]
+                    for t in tl:
+                        w = H.GUVEN_AGIRLIK.get(str(t.get("guven", "orta")).lower(), 0.7)
+                        (H.basket_tahmin_ekle(o, t, ev, dep, cizgi, w) if basket_mi else H.futbol_tahmin_ekle(o, t, w))
+                    if r.get("ozet"):
+                        notlar.append(f"🎬 {v['kanal']}: {str(r['ozet'])[:220]}")
+                    for b in (r.get("onemli_bilgiler") or [])[:3]:
+                        notlar.append(f"ℹ️ {str(b)[:100]}")
+                if not o.bos_mu():
+                    kaynak["video"] = H.basket_oy_ihtimal(o, bot) if basket_mi else H.futbol_oy_ihtimal(o, bot)
+                    sayi["video"] = o.n
+            except Exception as e:
+                notlar.append(f"video: {str(e)[:100]}")
+        # 4) Instagram
+        if ig.get(m["id"]):
+            o = H.Oylar()
+            for _, t in ig[m["id"]]:
+                (H.basket_tahmin_ekle(o, t, ev, dep, cizgi) if basket_mi else H.futbol_tahmin_ekle(o, t))
+            if not o.bos_mu():
+                kaynak["insta"] = H.basket_oy_ihtimal(o, bot) if basket_mi else H.futbol_oy_ihtimal(o, bot)
+                sayi["insta"] = len({k_ for k_, _ in ig[m["id"]]})
+        # 5) YouTube yorumları
+        if yt:
+            try:
+                if basket_mi:
+                    t = sosyal.taraftar_basket(ev, dep, bas, cizgi)
+                    if t["ev"] is not None or t["ust"] is not None:
+                        kaynak["yorum"] = {"ev": t["ev"], "ust": t["ust"]}
+                        sayi["yorum"] = t["n_kazanan"]
+                else:
+                    t = sosyal.taraftar_gorusu(ev, dep, bas)
+                    if t["p"] or t["ust"] or t["kg"]:
+                        kaynak["yorum"] = {"p": t["p"], "ust": t["ust"], "kg": t["kg"]}
+                        sayi["yorum"] = t["n_sonuc"]
+                    if t["en_cok_skor"]:
+                        notlar.append("🎯 Yorumlarda en çok yazılan skor: " +
+                                      ", ".join(f"{a}-{b} ({n})" for (a, b), n in t["en_cok_skor"][:2]))
+            except Exception as e:
+                notlar.append(f"yorum: {str(e)[:100]}")
+        # 6) Chatango sohbeti (son 1 saat)
+        if DINLEYICI is not None and not basket_mi:
+            o = H.sohbet_oylari(DINLEYICI.mac_mesajlari(ev, dep, 3600), ev, dep)
+            if not o.bos_mu():
+                kaynak["sohbet"] = H.futbol_oy_ihtimal(o, bot)
+                sayi["sohbet"] = o.n
+        # birleştir ve gönder
+        if basket_mi:
+            genel, ortak, uyum = H.birlestir_basket(kaynak, ev, dep, cizgi)
+            tablo = H.tablo_basket(kaynak, genel, sayi, cizgi)
+        else:
+            genel, ortak, uyum = H.birlestir_futbol(kaynak)
+            tablo = H.tablo_futbol(kaynak, genel, sayi)
+        saat = bas.astimezone(TR)
+        satir = [f"🧩 {'🏀' if basket_mi else '⚽'} <b>{_h.escape(ev)} – {_h.escape(dep)}</b> · {saat:%H:%M} · "
+                 f"{_h.escape(str(m.get('lig', '')))}",
+                 "<pre>" + _h.escape(tablo) + "</pre>"]
+        if ortak:
+            satir.append(f"🏆 <b>GENEL TAHMİN: {_h.escape(ortak['metin'])}</b> · %{ortak['p'] * 100:.0f}"
+                         + (f" · {uyum[0]}/{uyum[1]} kaynak aynı yönde" if uyum and uyum[1] else ""))
+        else:
+            satir.append("🏆 Kaynakların ortalamasında %58'in üstünde net bir seçenek çıkmadı.")
+        bs = m.get("secim_metin") or m.get("secim")
+        if bs:
+            satir.append(f"🤖 Botun kendi tahmini: {_h.escape(str(bs))}"
+                         + (f" · %{m['ihtimal'] * 100:.0f}" if m.get("ihtimal") else "")
+                         + (" ✅ genel tahminle aynı" if ortak and ortak["metin"] == bs else ""))
+        if notlar:
+            satir.append("\n" + "\n".join(_h.escape(x) for x in notlar[:7]))
+        katilmayan = [x for x in ("siteler", "video", "insta", "yorum", "sohbet") if x not in kaynak]
+        if katilmayan:
+            satir.append("<i>Bu maçta veri gelmeyen kaynaklar: " +
+                         ", ".join(H.ETIKET[x] for x in katilmayan) + "</i>")
+        satir.append("<i>Ağırlıklar: bot %40 · siteler %30 · video %10 · Instagram %8 · YT yorum %7 · sohbet %5 "
+                     "(veri gelmeyen kaynak çıkarılır). Oy veren kaynaklar az oyla uca kaçmasın diye bota doğru "
+                     "yumuşatılır. Bahis tavsiyesi değildir. 18+</i>")
+        telegram.mesaj("\n".join(satir))
+        kayit.append({"mac_id": m["id"], "ev": ev, "dep": dep, "spor": m.get("spor", "futbol"),
+                      "baslama": m["baslama"], "kaynaklar": kaynak, "genel": genel, "ortak": ortak})
+    if eksikler or ig_hata:
+        telegram.mesaj("ℹ️ Kullanılamayan kaynaklar: " + "; ".join(eksikler + ([f"Instagram: {ig_hata}"] if ig_hata else [])))
+    gun = datetime.now(TR).date().isoformat()
+    try:
+        yol = os.path.join(KAYIT, f"hepsi_{gun}.json")
+        eski = json.load(open(yol, encoding="utf-8")) if os.path.exists(yol) else {"kayitlar": []}
+        eski["kayitlar"] += [dict(k, zaman=simd.isoformat()) for k in kayit]
+        with open(yol, "w", encoding="utf-8") as fh:
+            json.dump(eski, fh, ensure_ascii=False, indent=1)
+        git_kaydet(f"Hepsi analizi {gun}")
+    except Exception as e:
+        print("hepsi kayıt hatası:", e, file=sys.stderr)
 
 
 

@@ -178,3 +178,15 @@ Kişisel hesaplar okunamaz (API izin vermez).
   bir komutta en fazla 25 yeni gönderi. Takip listesi kayitlar/insta_takip.json.
 - Karşılaştırma Analizlia'nın kendi ihtimaliyle (futbol: video.futbol_ihtimal, basketbol: video.basket_ihtimal);
   2+ sayfanın aynı tahmini "ortak görüş" olarak gösterilir.
+
+## /hepsi [takım|basketbol] – tüm kaynaklar tek ortalama (Aralık 2026)
+`hepsi.py` + `canli.hepsi_komutu`. Takım verilmezse kupon liglerinden ilk 3 futbol maçı; `basketbol` → ilk 2.
+Kaynaklar ve ağırlıklar (veri gelmeyen çıkarılır, kalanlar yeniden normalize):
+Analizlia 0,40 · Siteler (Polymarket+ClubElo / basketbolda Polymarket) 0,30 · Video (Gemini) 0,10 ·
+Instagram 0,08 · YouTube yorumları 0,07 · Chatango sohbeti (son 1 saat, sadece futbol) 0,05.
+- İhtimal veren kaynaklar doğrudan; oy veren kaynaklar (video, Instagram, yorum, sohbet) yumuşatılmış oy:
+  p = (oy + K·p_bot)/(toplam oy + K), K=2. Video güveni: yüksek 1, orta 0,7, düşük 0,4; Gemini'nin ürettiği
+  tahmin "düşük". Skor tahmini gol pazarlarına yarım oy.
+- Birleştirme log havuz; genel tahmin %58-92 tekil pazar (yoksa çifte şans), "x/y kaynak aynı yönde".
+- Basketbol oranları yalnızca `basketbol` istenirse ya da takım futbolda yoksa çekilir (oran hakkı).
+- Kayıt: kayitlar/hepsi_GÜN.json.

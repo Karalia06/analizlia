@@ -162,8 +162,10 @@ def takim_anahtarlari(ad):
     for tam, takma in TAKMA.items():
         if tam in n:
             out.update(takma)
-    for w in n.split():
+    for i, w in enumerate(n.split()):
         if len(w) >= 4 and w not in GENEL:
+            out.add(w)
+        elif i == 0 and len(w) == 3 and w not in GENEL:   # AEK, PSV, LASK gibi kısaltma adlar (tam eşleşme)
             out.add(w)
     return out
 
