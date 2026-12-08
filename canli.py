@@ -612,6 +612,7 @@ YARDIM = ("🤖 <b>Analizlia komutları</b>\n"
           "/tenis – aktif ATP/WTA turnuvalarının tahminleri\n"
           "/canlitahmin – şu an oynanan maçlardan en güvenilir canlı tahminler\n"
           "/canli – şu an takip edilen maçlar ve açık canlı tahminler\n"
+          "/videoanaliz [takım|basketbol] – maçın analiz videosunu Gemini izler; tahminler botla karşılaştırılır\n"
           "/yenidenbaslat – botu kapatıp yeniden başlat (yeni anahtarları yükler)\n"
           "/yorumlar [takım] – YouTube yorumlarındaki taraftar tahminleri ve karşılaştırma "
           "(/yorumlar basketbol: NBA/Euroleague)\n"
@@ -1177,6 +1178,8 @@ def komut(metin, durum):
         YENIDEN_BASLAT = True
         telegram.mesaj("🔄 Bot kapanıp yeniden başlıyor (yeni GitHub anahtarları da yüklenecek). "
                        "Birkaç dakika içinde tekrar hazır olur; sabah analizi ve takipteki tahminler korunur.")
+    elif k in ("/videoanaliz", "/video", "/videolar"):
+        video_analiz_komutu(metin)
     elif k in ("/yorumlar", "/taraftar", "/yorum"):
         yorumlar_komutu(metin)
     elif k in ("/ortalama", "/ortalamatahmin", "/konsensus"):
@@ -1571,6 +1574,151 @@ def yorumlar_basket(maclar):
             satir.append("<i>Uyarı: " + _h.escape("; ".join(t["hatalar"])) + "</i>")
         satir.append("<i>Taraftar satırı ortalamaya katılmaz; yalnızca karşılaştırma içindir. 18+</i>")
         telegram.mesaj("\n".join(satir))
+
+
+def video_analiz_komutu(metin):
+    """/videoanaliz [takım|basketbol]: maçın analiz videolarını Gemini'ye izletip tahminleri botla karşılaştır."""
+    import html as _h
+    import konsensus
+    import sosyal
+    import video
+    eksik = video.hazir_mi()
+    if eksik:
+        ad = {"youtube": "<code>YOUTUBE_API_KEY</code>", "gemini": "<code>GEMINI_API_KEY</code>"}
+        telegram.mesaj("🔑 Eksik anahtar: " + ", ".join(ad[e] for e in eksik) + "\n"
+                       "Gemini anahtarı: aistudio.google.com → Get API key → Create API key (ücretsiz). "
+                       "GitHub → analizlia → Settings → Secrets and variables → Actions → New repository secret "
+                       "ile ekle, sonra /yenidenbaslat yaz.")
+        return
+    arg = " ".join(metin.split()[1:]).strip()
+    simd = simdi()
+    gun = datetime.now(TR).date().isoformat()
+    futbol, basket = [], []
+    yol = os.path.join(KAYIT, f"{gun}.json")
+    if os.path.exists(yol):
+        with open(yol, encoding="utf-8") as fh:
+            futbol = [m for m in json.load(fh).get("tum", []) if m.get("spor", "futbol") == "futbol"
+                      and m.get("p") and zaman(m["baslama"]) > simd - timedelta(hours=1)]
+    if arg.lower().startswith("basket") or (arg and not any(
+            sosyal._gecer(arg, m["ev"] + " " + m["dep"]) or max(sonuc.benzerlik(arg, m["ev"]), sonuc.benzerlik(arg, m["dep"])) >= 0.7
+            for m in futbol)):
+        basket = [m for m in spor_verisi("basketbol", sessiz=True) if m.get("p_ev") is not None
+                  and zaman(m["baslama"]) > simd - timedelta(hours=1)]
+    if arg.lower().startswith("basket"):
+        hedef = [("basketbol", m) for m in sorted(basket, key=lambda m: m["baslama"])[:3]]
+    elif arg:
+        uy = lambda m: (sosyal._gecer(arg, m["ev"] + " " + m["dep"]) or sosyal._bahsediyor(m["ev"], arg)
+                        or sosyal._bahsediyor(m["dep"], arg)
+                        or max(sonuc.benzerlik(arg, m["ev"]), sonuc.benzerlik(arg, m["dep"])) >= 0.7)
+        hedef = [("futbol", m) for m in futbol if uy(m)][:2] + [("basketbol", m) for m in basket if uy(m)][:2]
+    else:
+        hedef = [("futbol", m) for m in futbol if m.get("lig_kodu") in kupon.KUPON_LIGLERI][:3]
+    if not hedef:
+        telegram.mesaj("Video analizi için uygun maç bulunamadı" +
+                       (" (bugünün futbol analizi henüz yok)." if not futbol and not arg else ".") +
+                       "\nÖrnek: /videoanaliz galatasaray · /videoanaliz basketbol")
+        return
+    telegram.mesaj(f"🎬 {len(hedef)} maç için analiz videoları bulunuyor ve Gemini'ye izletiliyor… "
+                   "(maç başına 1-2 dk sürebilir)")
+    try:
+        poly = konsensus.polymarket([m.get("lig_kodu") for s_, m in hedef if s_ == "futbol"])
+        elo = konsensus.clubelo() if any(s_ == "futbol" for s_, _ in hedef) else []
+        poly_b = konsensus.polymarket_basket([m.get("lig_kodu") for s_, m in hedef if s_ == "basketbol"])
+    except Exception:
+        poly, elo, poly_b = [], [], []
+    kayit = []
+    for spor, m in hedef:
+        bas = zaman(m["baslama"])
+        try:
+            vids = video.videolari_bul(m["ev"], m["dep"], bas, spor)
+        except Exception as e:
+            telegram.mesaj(f"YouTube araması başarısız: {_h.escape(str(e)[:120])}")
+            return
+        saat = bas.astimezone(TR)
+        simge = "🏀" if spor == "basketbol" else "⚽"
+        if not vids:
+            telegram.mesaj(f"{simge} {_h.escape(m['ev'])} – {_h.escape(m['dep'])}: son 3 günde 25 dk'dan kısa "
+                           "analiz videosu bulunamadı.")
+            continue
+        # botun ihtimalleri
+        if spor == "futbol":
+            k = konsensus.analiz_et(m, poly, elo)
+            ort = k["ortak"] if k else {"p": m["p"], "ust": m.get("pazarlar", {}).get("2,5 Üst"),
+                                        "kg": m.get("pazarlar", {}).get("KG Var")}
+            bot_sec = (k or {}).get("ortak_tahmin") or {"metin": m.get("secim_metin") or m.get("secim"),
+                                                       "p": m.get("ihtimal")}
+            ihtimal = lambda t: video.futbol_ihtimal(t, ort, m["ev"], m["dep"])
+            cizgi = None
+        else:
+            import basketbol
+            k = konsensus.analiz_et_basket(m, poly_b)
+            sig = basketbol.LIG.get(m.get("lig_kodu"), ("", 12, 17))[2]
+            cizgi = m.get("toplam_cizgi") or m.get("toplam_ort")
+            p_ev = k["ortak"]["ev"] if k else m["p_ev"]
+            bot_sec = (k or {}).get("ortak_tahmin") or {"metin": m.get("secim_metin"), "p": m.get("ihtimal")}
+            ihtimal = lambda t: video.basket_ihtimal(t, m["ev"], m["dep"], p_ev, m["toplam_ort"], sig, cizgi)
+        for v in vids:
+            r = video.izle(v["url"], m["ev"], m["dep"], spor, cizgi)
+            satir = [f"🎬 {simge} <b>{_h.escape(m['ev'])} – {_h.escape(m['dep'])}</b> · {saat:%H:%M}",
+                     f"📺 <a href=\"{v['url']}\">{_h.escape(v['baslik'][:80])}</a> · {_h.escape(v['kanal'])} · "
+                     f"{v['sure_dk']:.0f} dk"]
+            if r.get("hata"):
+                satir.append(f"⚠️ Video izlenemedi: {_h.escape(r['hata'])}")
+                telegram.mesaj("\n".join(satir))
+                if "kota" in r["hata"]:
+                    return
+                continue
+            if r.get("mac_ile_ilgili") is False:
+                satir.append("<i>Gemini bu videonun bu maçla ilgili olmadığını söyledi, atlandı.</i>")
+                telegram.mesaj("\n".join(satir))
+                continue
+            if r.get("ozet"):
+                satir.append(f"📝 <b>Özet:</b> {_h.escape(str(r['ozet'])[:500])}")
+            bilgiler = [str(x) for x in (r.get("onemli_bilgiler") or []) if x][:5]
+            if bilgiler:
+                satir.append("ℹ️ " + " · ".join(_h.escape(x[:90]) for x in bilgiler))
+            tahminler = [t for t in (r.get("videodaki_tahminler") or []) if isinstance(t, dict)]
+            kayit_t = []
+            if tahminler:
+                satir.append("\n🎙 <b>Videodaki tahminler → bot karşılaştırması</b>")
+                for t in tahminler[:5]:
+                    ad, p = ihtimal(t)
+                    zm = f" ({_h.escape(str(t.get('zaman')))})" if t.get("zaman") else ""
+                    satir.append(f"• <b>{_h.escape(ad)}</b>{zm} · video güveni: {_h.escape(str(t.get('guven', '?')))} · "
+                                 + (f"bot %{p * 100:.0f} " if p is not None else "") + video.yorumla(p))
+                    if t.get("gerekce"):
+                        satir.append(f"   <i>{_h.escape(str(t['gerekce'])[:160])}</i>")
+                    kayit_t.append({"metin": ad, "p_bot": p, "guven": t.get("guven"), "kaynak": "video"})
+            else:
+                u = r.get("uretilen_tahmin")
+                if isinstance(u, dict) and u.get("pazar"):
+                    ad, p = ihtimal(u)
+                    satir.append("\n🤖 <b>Videoda net tahmin yok</b>; videodaki analize göre üretilen tahmin:")
+                    satir.append(f"• <b>{_h.escape(ad)}</b> · " + (f"bot %{p * 100:.0f} " if p is not None else "")
+                                 + video.yorumla(p))
+                    if u.get("gerekce"):
+                        satir.append(f"   <i>{_h.escape(str(u['gerekce'])[:200])}</i>")
+                    kayit_t.append({"metin": ad, "p_bot": p, "kaynak": "uretilen"})
+                else:
+                    satir.append("Videoda tahmin yok ve analizden net bir tahmin çıkmadı.")
+            if bot_sec and bot_sec.get("metin"):
+                satir.append(f"\n★ <b>Botun tahmini:</b> {_h.escape(str(bot_sec['metin']))}"
+                             + (f" · %{bot_sec['p'] * 100:.0f}" if bot_sec.get("p") else ""))
+            uyum = [x for x in kayit_t if x["p_bot"] is not None]
+            if uyum:
+                ort_p = sum(x["p_bot"] for x in uyum) / len(uyum)
+                satir.append("⚖️ Sonuç: " + ("video ve bot büyük ölçüde aynı görüşte." if ort_p >= 0.6 else
+                                             "video ile bot kısmen ayrışıyor." if ort_p >= 0.45 else
+                                             "video, botun zayıf gördüğü tarafa oynuyor; dikkatli ol."))
+            satir.append("<i>Video yorumu kişisel görüştür; bahis tavsiyesi değildir. 18+</i>")
+            telegram.mesaj("\n".join(satir))
+            kayit.append({"mac_id": m["id"], "spor": spor, "ev": m["ev"], "dep": m["dep"], "baslama": m["baslama"],
+                          "video_id": v["id"], "kanal": v["kanal"], "baslik": v["baslik"],
+                          "tahminler": kayit_t, "bilgiler": bilgiler, "model": r.get("model")})
+    if kayit:
+        video.kaydet(gun, kayit)
+        git_kaydet(f"Video analizi {gun}")
+
 
 
 def yorumlar_komutu(metin):

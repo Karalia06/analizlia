@@ -151,3 +151,16 @@ Son 15 dk'da sohbette en az 3 mesajla konuşulan, şu an oynanan (bizim liglerde
 - `/yorumlar basketbol` (ilk 5 maç) veya `/yorumlar celtics`: YouTube yorumlarından skor tahmini (60-170 arası; tek takım adı
   geçiyorsa yüksek skor o takıma), "X kazanır / wins", "220.5 üst / over 220.5" (Analizlia çizgisine ±3). Türkçe aramada
   2'den az video çıkarsa İngilizce "EV vs DEP prediction" araması da yapılır (futbolda da).
+
+## /videoanaliz [takım|basketbol] – analiz videolarını Gemini izler (Aralık 2026)
+`video.py`. YouTube Data API ile son 3 günün ≤25 dk analiz/tahmin videoları bulunur (Türkçe + İngilizce arama,
+en çok izlenen 2). Video linki Gemini API'ye (`GEMINI_API_KEY`, aistudio.google.com, ücretsiz kota) verilir:
+Gemini herkese açık YouTube videosunu link üzerinden izler (görüntü+ses); indirme/altyazı yok.
+- JSON çıktı: mac_ile_ilgili, ozet, onemli_bilgiler, videodaki_tahminler (pazar/secim/cizgi/guven/gerekce/zaman),
+  uretilen_tahmin (videoda tahmin yoksa, analize dayalı).
+- Karşılaştırma: futbolda ortalama (Analizlia ⊕ Polymarket/ClubElo) ihtimali; basketbolda Analizlia ⊕ Polymarket
+  kazanan + normal dağılımla toplam. ✅ ≥%60, 🟡 %45-60, ❌ <%45.
+- Model sırası: GEMINI_MODEL ortam değişkeni, gemini-3.5-flash, gemini-3.6-flash, gemini-2.5-flash (404 → sıradaki).
+  429 = günlük ücretsiz kota doldu.
+- Kayıt: kayitlar/video_GÜN.json (kanal karnesi için ileride).
+- Takım verilmezse kupon liglerinden ilk 3 futbol maçı; YouTube kotası: maç başına ≈200 birim.
