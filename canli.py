@@ -612,6 +612,7 @@ YARDIM = ("🤖 <b>Analizlia komutları</b>\n"
           "/tenis – aktif ATP/WTA turnuvalarının tahminleri\n"
           "/canlitahmin – şu an oynanan maçlardan en güvenilir canlı tahminler\n"
           "/canli – şu an takip edilen maçlar ve açık canlı tahminler\n"
+          "/yenidenbaslat – botu kapatıp yeniden başlat (yeni anahtarları yükler)\n"
           "/yorumlar [takım] – YouTube/Reddit yorumlarındaki taraftar tahminleri ve karşılaştırma\n"
           "/ortalama – tahmin siteleri (Polymarket, ClubElo) ile Analizlia'nın ortalaması + kupon\n"
           "/sohbettahmin – sohbette konuşulan canlı maçlar için tahmin + gerekçe\n"
@@ -1161,6 +1162,11 @@ def komut(metin, durum):
         canli_basketbol_komutu(durum)
     elif k in ("/canlitahmin", "/canli_tahmin", "/ct"):
         canli_tahmin_komutu(durum)
+    elif k in ("/yenidenbaslat", "/yeniden_baslat", "/restart"):
+        global YENIDEN_BASLAT
+        YENIDEN_BASLAT = True
+        telegram.mesaj("🔄 Bot kapanıp yeniden başlıyor (yeni GitHub anahtarları da yüklenecek). "
+                       "Birkaç dakika içinde tekrar hazır olur; sabah analizi ve takipteki tahminler korunur.")
     elif k in ("/yorumlar", "/taraftar", "/yorum"):
         yorumlar_komutu(metin)
     elif k in ("/ortalama", "/ortalamatahmin", "/konsensus"):
@@ -1584,6 +1590,10 @@ def komutlari_dinle(sure, durum, ofset):
                         komut(msg["text"], durum)
                     except Exception as e:
                         print("komut hatası:", e, file=sys.stderr)
+            if YENIDEN_BASLAT:
+                # komutu Telegram'a "okundu" bildir; yoksa yeni görev aynı komutu tekrar görür
+                requests.get(f"{telegram.URL}/getUpdates", params={"offset": ofset, "timeout": 0}, timeout=15)
+                return ofset
         except Exception as e:
             print("telegram dinleme hatası:", e, file=sys.stderr)
             time.sleep(5)
@@ -1880,6 +1890,9 @@ def ice_aktar(gun, durum):
     return True
 
 
+YENIDEN_BASLAT = False
+
+
 def kod_guncellendi_mi():
     """Depoya yeni kod geldiyse True: görev kapanır, sıradaki görev yeni kodla hemen başlar."""
     if not os.environ.get("GITHUB_ACTIONS"):
@@ -1954,6 +1967,15 @@ def main():
         except Exception as e:
             print("dinleme hatası:", e, file=sys.stderr)
             time.sleep(30)
+        if YENIDEN_BASLAT:
+            # Görevi bitir: sırada bekleyen görev (yarım saatlik zamanlayıcı) güncel sırlarla hemen başlar
+            try:
+                durum_kaydet(gun, durum)
+                git_kaydet(f"Yeniden başlatma {gun}")
+            except Exception as e:
+                print("yeniden başlatma kaydı hatası:", e, file=sys.stderr)
+            print("kullanıcı isteğiyle yeniden başlatılıyor")
+            return
 
 
 if __name__ == "__main__":
