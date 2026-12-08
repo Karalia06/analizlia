@@ -920,10 +920,12 @@
     "korner_alt",
     12
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-08T14:26:39.775514+00:00",
    "kategori": "korner",
-   "sohbet_carpan": 1.0
+   "sohbet_carpan": 1.0,
+   "bitis_skor": "1-4",
+   "bildirildi": true
   },
   {
    "anahtar": "ba59a38c920baa3a944056d346f645ba#s1426akart35",
@@ -938,7 +940,7 @@
     "kart_alt",
     6
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-08T14:26:39.775514+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -949,7 +951,9 @@
     "lig_kodu": "soccer_italy_serie_b",
     "baslama": "2026-12-08T14:00:00Z"
    },
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "1-4",
+   "bildirildi": true
   },
   {
    "anahtar": "ba59a38c920baa3a944056d346f645ba#s1426agol36",
@@ -964,7 +968,7 @@
     "alt",
     4
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-08T14:26:39.775514+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -976,7 +980,9 @@
     "baslama": "2026-12-08T14:00:00Z"
    },
    "kategori": "gol",
-   "tur": "yuksek"
+   "tur": "yuksek",
+   "bitis_skor": "1-4",
+   "bildirildi": true
   },
   {
    "anahtar": "ba59a38c920baa3a944056d346f645ba#s1426agol37",
@@ -991,7 +997,7 @@
     "gol",
     5
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-08T14:26:39.775514+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1003,7 +1009,9 @@
     "baslama": "2026-12-08T14:00:00Z"
    },
    "kategori": "gol",
-   "tur": "sistem"
+   "tur": "sistem",
+   "bitis_skor": "1-4",
+   "bildirildi": true
   },
   {
    "anahtar": "ba59a38c920baa3a944056d346f645ba#s1426akorner38",
@@ -1018,7 +1026,7 @@
     "korner_ust",
     13
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-08T14:26:39.775514+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1030,7 +1038,9 @@
     "baslama": "2026-12-08T14:00:00Z"
    },
    "kategori": "korner",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "1-4",
+   "bildirildi": true
   },
   {
    "anahtar": "5b4e1e4f77c3839a764c7143d4b87b00#1",
@@ -1170,10 +1180,12 @@
     "korner_ust",
     11
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-08T15:15:05.941294+00:00",
    "kategori": "korner",
-   "sohbet_carpan": 1.0
+   "sohbet_carpan": 1.0,
+   "bitis_skor": "1-4",
+   "bildirildi": true
   },
   {
    "anahtar": "ba59a38c920baa3a944056d346f645ba#s1515akorner45",
@@ -1188,7 +1200,7 @@
     "korner_ust",
     12
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-08T15:15:05.941294+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1200,7 +1212,9 @@
     "baslama": "2026-12-08T14:00:00Z"
    },
    "kategori": "korner",
-   "tur": "yuksek"
+   "tur": "yuksek",
+   "bitis_skor": "1-4",
+   "bildirildi": true
   },
   {
    "anahtar": "ba59a38c920baa3a944056d346f645ba#s1515akorner46",
@@ -1215,7 +1229,7 @@
     "korner_alt",
     11
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-08T15:15:05.941294+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1227,7 +1241,9 @@
     "baslama": "2026-12-08T14:00:00Z"
    },
    "kategori": "korner",
-   "tur": "sistem"
+   "tur": "sistem",
+   "bitis_skor": "1-4",
+   "bildirildi": true
   },
   {
    "anahtar": "ba59a38c920baa3a944056d346f645ba#s1515akorner47",
@@ -1242,7 +1258,7 @@
     "korner_alt",
     10
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-08T15:15:05.941294+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1254,7 +1270,9 @@
     "baslama": "2026-12-08T14:00:00Z"
    },
    "kategori": "korner",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "1-4",
+   "bildirildi": true
   }
  ],
  "bildirilen_sonuclar": [
@@ -1299,6 +1317,12 @@
    1,
    1,
    1
+  ],
+  "ba59a38c920baa3a944056d346f645ba": [
+   1,
+   4,
+   0,
+   4
   ]
  },
  "mac_sonuc": {
