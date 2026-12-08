@@ -1031,6 +1031,230 @@
    },
    "kategori": "korner",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "5b4e1e4f77c3839a764c7143d4b87b00#1",
+   "mac_id": "5b4e1e4f77c3839a764c7143d4b87b00",
+   "ev": "Carrarese",
+   "dep": "Pisa",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Korner 13,5 Alt (şu an 7)",
+   "ihtimal": 0.749,
+   "kural": [
+    "korner_alt",
+    13
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T15:15:05.941294+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "5b4e1e4f77c3839a764c7143d4b87b00#s1515asonuc40",
+   "mac_id": "5b4e1e4f77c3839a764c7143d4b87b00",
+   "ev": "Carrarese",
+   "dep": "Pisa",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Carrarese kazanır",
+   "ihtimal": 0.744,
+   "kural": [
+    "kazanir",
+    "ev"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T15:15:05.941294+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "5b4e1e4f77c3839a764c7143d4b87b00",
+    "ev": "Carrarese",
+    "dep": "Pisa",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-08T14:00:00Z"
+   },
+   "kategori": "sonuc"
+  },
+  {
+   "anahtar": "5b4e1e4f77c3839a764c7143d4b87b00#s1515akorner41",
+   "mac_id": "5b4e1e4f77c3839a764c7143d4b87b00",
+   "ev": "Carrarese",
+   "dep": "Pisa",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Korner 11,5 Üst (şu an 7)",
+   "ihtimal": 0.538,
+   "kural": [
+    "korner_ust",
+    12
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T15:15:05.941294+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "5b4e1e4f77c3839a764c7143d4b87b00",
+    "ev": "Carrarese",
+    "dep": "Pisa",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-08T14:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "5b4e1e4f77c3839a764c7143d4b87b00#s1515akorner42",
+   "mac_id": "5b4e1e4f77c3839a764c7143d4b87b00",
+   "ev": "Carrarese",
+   "dep": "Pisa",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Korner 11,5 Alt (şu an 7)",
+   "ihtimal": 0.462,
+   "kural": [
+    "korner_alt",
+    11
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T15:15:05.941294+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "5b4e1e4f77c3839a764c7143d4b87b00",
+    "ev": "Carrarese",
+    "dep": "Pisa",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-08T14:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "5b4e1e4f77c3839a764c7143d4b87b00#s1515asonuc43",
+   "mac_id": "5b4e1e4f77c3839a764c7143d4b87b00",
+   "ev": "Carrarese",
+   "dep": "Pisa",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Beraberlik (MS X)",
+   "ihtimal": 0.199,
+   "kural": [
+    "ms_x",
+    null
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T15:15:05.941294+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "5b4e1e4f77c3839a764c7143d4b87b00",
+    "ev": "Carrarese",
+    "dep": "Pisa",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-08T14:00:00Z"
+   },
+   "kategori": "sonuc",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "ba59a38c920baa3a944056d346f645ba#1",
+   "mac_id": "ba59a38c920baa3a944056d346f645ba",
+   "ev": "Vicenza",
+   "dep": "Mantova",
+   "dakika": 57,
+   "skor": "0-4",
+   "metin": "Korner 10,5 Üst (şu an 8)",
+   "ihtimal": 0.753,
+   "kural": [
+    "korner_ust",
+    11
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T15:15:05.941294+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "ba59a38c920baa3a944056d346f645ba#s1515akorner45",
+   "mac_id": "ba59a38c920baa3a944056d346f645ba",
+   "ev": "Vicenza",
+   "dep": "Mantova",
+   "dakika": 57,
+   "skor": "0-4",
+   "metin": "Korner 11,5 Üst (şu an 8)",
+   "ihtimal": 0.576,
+   "kural": [
+    "korner_ust",
+    12
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T15:15:05.941294+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "ba59a38c920baa3a944056d346f645ba",
+    "ev": "Vicenza",
+    "dep": "Mantova",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-08T14:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "ba59a38c920baa3a944056d346f645ba#s1515akorner46",
+   "mac_id": "ba59a38c920baa3a944056d346f645ba",
+   "ev": "Vicenza",
+   "dep": "Mantova",
+   "dakika": 57,
+   "skor": "0-4",
+   "metin": "Korner 11,5 Alt (şu an 8)",
+   "ihtimal": 0.424,
+   "kural": [
+    "korner_alt",
+    11
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T15:15:05.941294+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "ba59a38c920baa3a944056d346f645ba",
+    "ev": "Vicenza",
+    "dep": "Mantova",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-08T14:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "ba59a38c920baa3a944056d346f645ba#s1515akorner47",
+   "mac_id": "ba59a38c920baa3a944056d346f645ba",
+   "ev": "Vicenza",
+   "dep": "Mantova",
+   "dakika": 57,
+   "skor": "0-4",
+   "metin": "Korner 10,5 Alt (şu an 8)",
+   "ihtimal": 0.247,
+   "kural": [
+    "korner_alt",
+    10
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T15:15:05.941294+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "ba59a38c920baa3a944056d346f645ba",
+    "ev": "Vicenza",
+    "dep": "Mantova",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-08T14:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
