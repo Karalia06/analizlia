@@ -613,7 +613,7 @@ YARDIM = ("🤖 <b>Analizlia komutları</b>\n"
           "/canlitahmin – şu an oynanan maçlardan en güvenilir canlı tahminler\n"
           "/canli – şu an takip edilen maçlar ve açık canlı tahminler\n"
           "/yenidenbaslat – botu kapatıp yeniden başlat (yeni anahtarları yükler)\n"
-          "/yorumlar [takım] – YouTube/Reddit yorumlarındaki taraftar tahminleri ve karşılaştırma\n"
+          "/yorumlar [takım] – YouTube yorumlarındaki taraftar tahminleri ve karşılaştırma\n"
           "/ortalama – tahmin siteleri (Polymarket, ClubElo) ile Analizlia'nın ortalaması + kupon\n"
           "/sohbettahmin – sohbette konuşulan canlı maçlar için tahmin + gerekçe\n"
           "/sohbet – Chatango sohbetinin özeti, en çok konuşulan maçlar, son mesajlar "
@@ -1477,16 +1477,16 @@ def ortalama_komutu():
 
 
 def yorumlar_komutu(metin):
-    """/yorumlar [takım]: YouTube + Reddit yorumlarındaki taraftar tahminleri, ortalama ile karşılaştırma."""
+    """/yorumlar [takım]: YouTube yorumlarındaki taraftar tahminleri, ortalama ile karşılaştırma."""
     import html as _h
     import json as _j
     import konsensus
     import sosyal
     var = sosyal.anahtarlar_var()
     if not any(var.values()):
-        telegram.mesaj("🔑 YouTube/Reddit anahtarları henüz eklenmemiş.\n"
-                       "GitHub → analizlia → Settings → Secrets and variables → Actions → New repository secret:\n"
-                       "• <code>YOUTUBE_API_KEY</code>\n• <code>REDDIT_CLIENT_ID</code> ve <code>REDDIT_CLIENT_SECRET</code>\n"
+        telegram.mesaj("🔑 YouTube anahtarı bota ulaşmamış.\n"
+                       "GitHub → analizlia → Settings → Secrets and variables → Actions → New repository secret: "
+                       "<code>YOUTUBE_API_KEY</code>\n"
                        f"Bu bot turu {BASLAMA_TR:%d.%m %H:%M}'de açıldı ve anahtarları açılışta okur. Anahtarı "
                        "bu saatten sonra eklediysen /yenidenbaslat yaz, 3-5 dk sonra /yorumlar ile tekrar dene. "
                        "Hâlâ bu mesaj gelirse secret adı tam olarak YOUTUBE_API_KEY değildir ya da içi boş kaydedilmiştir.")
@@ -1512,7 +1512,7 @@ def yorumlar_komutu(metin):
     if not secilen:
         telegram.mesaj("Yorum taranacak uygun maç yok.")
         return
-    telegram.mesaj(f"⏳ {len(secilen)} maç için YouTube/Reddit yorumları ve tahmin siteleri taranıyor…")
+    telegram.mesaj(f"⏳ {len(secilen)} maç için YouTube yorumları ve tahmin siteleri taranıyor…")
     try:
         poly = konsensus.polymarket([m.get("lig_kodu") for m in secilen])
         elo = konsensus.clubelo()

@@ -1,10 +1,8 @@
-"""YouTube ve Reddit yorumlarından taraftar tahminleri (/yorumlar).
+"""YouTube yorumlarından taraftar tahminleri (/yorumlar).
 
 Resmi API'lerle, herkese açık içerik okunur:
   • YouTube Data API v3 (YOUTUBE_API_KEY): maç önü / tahmin videoları ve yorumları.
     Kota: günlük 10.000 birim; video araması 100, yorum sayfası 1 birim. Maç başına ≈ 105 birim.
-  • Reddit API (REDDIT_CLIENT_ID, REDDIT_CLIENT_SECRET; "script" türü uygulama, salt okuma):
-    r/superlig, r/soccer ve takım subredditlerindeki maç konuları.
 Instagram/Facebook kullanılmıyor: Meta API'si başka hesapların gönderi yorumlarına erişim vermiyor,
 kazıma kullanım koşullarına aykırı.
 
@@ -15,7 +13,6 @@ oy verir); /ortalama'ya katılmaz, yanında karşılaştırma olarak gösterilir
 import os
 import re
 import sys
-import time
 from datetime import datetime, timedelta, timezone
 
 import requests
@@ -24,9 +21,6 @@ import sohbet
 import sonuc
 
 YT_ANAHTAR = os.environ.get("YOUTUBE_API_KEY", "")
-RD_ID = os.environ.get("REDDIT_CLIENT_ID", "")
-RD_SIR = os.environ.get("REDDIT_CLIENT_SECRET", "")
-RD_UA = "python:analizlia:1.0 (Telegram tahmin botu, salt okuma)"
 YT_VIDEO, YT_SAYFA = 3, 2           # maç başına en fazla 3 video × 2 sayfa (200) yorum
 SUBLAR_GENEL = ["superlig", "soccer"]
 TAKIM_SUB = {"galatasaray": "galatasaray", "fenerbahce": "fenerbahce", "besiktas": "besiktas",
@@ -37,7 +31,7 @@ TAKIM_SUB = {"galatasaray": "galatasaray", "fenerbahce": "fenerbahce", "besiktas
 
 
 def anahtarlar_var():
-    return {"youtube": bool(YT_ANAHTAR), "reddit": bool(RD_ID and RD_SIR)}
+    return {"youtube": bool(YT_ANAHTAR)}
 
 
 # ------------------------------------------------------------------ YouTube
@@ -90,62 +84,6 @@ def youtube_yorumlari(ev, dep, baslama):
 def _gecer(takim, metin):
     w = sohbet.kelimeler(metin)
     return any(sohbet._gecer_mi(k, w) for k in sohbet.takim_anahtarlari(takim))
-
-
-# ------------------------------------------------------------------ Reddit
-_rd_token = {"t": "", "bitis": 0}
-
-
-def _rd_tok():
-    if time.time() < _rd_token["bitis"] - 60:
-        return _rd_token["t"]
-    r = requests.post("https://www.reddit.com/api/v1/access_token", auth=(RD_ID, RD_SIR),
-                      data={"grant_type": "client_credentials"}, headers={"User-Agent": RD_UA}, timeout=20)
-    r.raise_for_status()
-    d = r.json()
-    _rd_token.update(t=d["access_token"], bitis=time.time() + d.get("expires_in", 3600))
-    return _rd_token["t"]
-
-
-def _rd(yol, **p):
-    r = requests.get(f"https://oauth.reddit.com{yol}", params=p, timeout=20,
-                     headers={"User-Agent": RD_UA, "Authorization": f"bearer {_rd_tok()}"})
-    r.raise_for_status()
-    return r.json()
-
-
-def reddit_yorumlari(ev, dep, baslama):
-    if not (RD_ID and RD_SIR):
-        return [], []
-    sublar = list(SUBLAR_GENEL)
-    for ad in (ev, dep):
-        n = sohbet.norm(ad)
-        sublar += [s for k, s in TAKIM_SUB.items() if k in n]
-    konular, yorumlar = [], []
-    for sub in dict.fromkeys(sublar):
-        try:
-            d = _rd(f"/r/{sub}/search", q=f"{sohbet.norm(ev).split()[0]} {sohbet.norm(dep).split()[0]}",
-                    restrict_sr=1, sort="new", t="week", limit=10)
-        except requests.HTTPError:
-            continue
-        for p in d.get("data", {}).get("children", []):
-            p = p["data"]
-            baslik = p.get("title", "")
-            if not (_gecer(ev, baslik) and _gecer(dep, baslik)):
-                continue
-            konular.append((sub, p["id"], baslik))
-            break
-    for sub, pid, baslik in konular[:3]:
-        try:
-            d = _rd(f"/r/{sub}/comments/{pid}", limit=300, depth=1, sort="top")
-        except requests.HTTPError:
-            continue
-        for c in d[1]["data"]["children"] if len(d) > 1 else []:
-            c = c.get("data", {})
-            if c.get("body"):
-                yorumlar.append({"kim": "rd:" + c.get("author", ""), "metin": c["body"],
-                                 "kaynak": "Reddit", "begeni": c.get("score", 0)})
-    return yorumlar, [f"r/{s}: {b}" for s, _, b in konular[:3]]
 
 
 # ------------------------------------------------------------------ tahmin çıkarma
@@ -206,7 +144,7 @@ def oylar(yorumlar, ev, dep):
 def taraftar_gorusu(ev, dep, baslama):
     """{'p': [..] veya None, 'ust', 'kg', 'n_sonuc', 'n_ust', 'n_kg', 'en_cok_skor', 'kaynaklar', 'yorum_sayisi'}"""
     yorumlar, kaynaklar, hatalar = [], [], []
-    for f in (youtube_yorumlari, reddit_yorumlari):
+    for f in (youtube_yorumlari,):
         try:
             y, k = f(ev, dep, baslama)
             yorumlar += y
