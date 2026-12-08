@@ -1528,6 +1528,131 @@
    },
    "kategori": "sonuc",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "275521b30cc4a1ffe23c19a8eb9788de#1",
+   "mac_id": "275521b30cc4a1ffe23c19a8eb9788de",
+   "ev": "Ascoli",
+   "dep": "Juve Stabia",
+   "dakika": 57,
+   "skor": "1-2",
+   "metin": "Korner 17,5 Alt (şu an 10)",
+   "ihtimal": 0.725,
+   "kural": [
+    "korner_alt",
+    17
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T17:29:49.031498+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "275521b30cc4a1ffe23c19a8eb9788de#s1729agol58",
+   "mac_id": "275521b30cc4a1ffe23c19a8eb9788de",
+   "ev": "Ascoli",
+   "dep": "Juve Stabia",
+   "dakika": 57,
+   "skor": "1-2",
+   "metin": "MS 3,5 Üst",
+   "ihtimal": 0.685,
+   "kural": [
+    "gol",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T17:29:49.031498+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "275521b30cc4a1ffe23c19a8eb9788de",
+    "ev": "Ascoli",
+    "dep": "Juve Stabia",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-08T16:15:00Z"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "275521b30cc4a1ffe23c19a8eb9788de#s1729akorner59",
+   "mac_id": "275521b30cc4a1ffe23c19a8eb9788de",
+   "ev": "Ascoli",
+   "dep": "Juve Stabia",
+   "dakika": 57,
+   "skor": "1-2",
+   "metin": "Korner 15,5 Üst (şu an 10)",
+   "ihtimal": 0.543,
+   "kural": [
+    "korner_ust",
+    16
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T17:29:49.031498+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "275521b30cc4a1ffe23c19a8eb9788de",
+    "ev": "Ascoli",
+    "dep": "Juve Stabia",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-08T16:15:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "275521b30cc4a1ffe23c19a8eb9788de#s1729akorner60",
+   "mac_id": "275521b30cc4a1ffe23c19a8eb9788de",
+   "ev": "Ascoli",
+   "dep": "Juve Stabia",
+   "dakika": 57,
+   "skor": "1-2",
+   "metin": "Korner 15,5 Alt (şu an 10)",
+   "ihtimal": 0.457,
+   "kural": [
+    "korner_alt",
+    15
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T17:29:49.031498+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "275521b30cc4a1ffe23c19a8eb9788de",
+    "ev": "Ascoli",
+    "dep": "Juve Stabia",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-08T16:15:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "275521b30cc4a1ffe23c19a8eb9788de#s1729asonuc61",
+   "mac_id": "275521b30cc4a1ffe23c19a8eb9788de",
+   "ev": "Ascoli",
+   "dep": "Juve Stabia",
+   "dakika": 57,
+   "skor": "1-2",
+   "metin": "Beraberlik (MS X)",
+   "ihtimal": 0.234,
+   "kural": [
+    "ms_x",
+    null
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T17:29:49.031498+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "275521b30cc4a1ffe23c19a8eb9788de",
+    "ev": "Ascoli",
+    "dep": "Juve Stabia",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-08T16:15:00Z"
+   },
+   "kategori": "sonuc",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
