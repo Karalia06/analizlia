@@ -1539,6 +1539,131 @@
    },
    "kategori": "korner",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "9aeb221243f84003c1857479e76c7c09#1",
+   "mac_id": "9aeb221243f84003c1857479e76c7c09",
+   "ev": "AEK Athens",
+   "dep": "Galatasaray",
+   "dakika": 56,
+   "skor": "1-2",
+   "metin": "Korner 13,5 Alt (şu an 7)",
+   "ihtimal": 0.749,
+   "kural": [
+    "korner_alt",
+    13
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T21:18:41.274775+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.019
+  },
+  {
+   "anahtar": "9aeb221243f84003c1857479e76c7c09#s2118agol63",
+   "mac_id": "9aeb221243f84003c1857479e76c7c09",
+   "ev": "AEK Athens",
+   "dep": "Galatasaray",
+   "dakika": 56,
+   "skor": "1-2",
+   "metin": "MS 3,5 Üst",
+   "ihtimal": 0.767,
+   "kural": [
+    "gol",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T21:18:41.274775+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "9aeb221243f84003c1857479e76c7c09",
+    "ev": "AEK Athens",
+    "dep": "Galatasaray",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-08T20:00:00Z"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "9aeb221243f84003c1857479e76c7c09#s2118agol64",
+   "mac_id": "9aeb221243f84003c1857479e76c7c09",
+   "ev": "AEK Athens",
+   "dep": "Galatasaray",
+   "dakika": 56,
+   "skor": "1-2",
+   "metin": "MS 4,5 Alt",
+   "ihtimal": 0.573,
+   "kural": [
+    "alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T21:18:41.274775+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "9aeb221243f84003c1857479e76c7c09",
+    "ev": "AEK Athens",
+    "dep": "Galatasaray",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-08T20:00:00Z"
+   },
+   "kategori": "gol",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "9aeb221243f84003c1857479e76c7c09#s2118agol65",
+   "mac_id": "9aeb221243f84003c1857479e76c7c09",
+   "ev": "AEK Athens",
+   "dep": "Galatasaray",
+   "dakika": 56,
+   "skor": "1-2",
+   "metin": "MS 4,5 Üst",
+   "ihtimal": 0.427,
+   "kural": [
+    "gol",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T21:18:41.274775+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "9aeb221243f84003c1857479e76c7c09",
+    "ev": "AEK Athens",
+    "dep": "Galatasaray",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-08T20:00:00Z"
+   },
+   "kategori": "gol",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "9aeb221243f84003c1857479e76c7c09#s2118agol66",
+   "mac_id": "9aeb221243f84003c1857479e76c7c09",
+   "ev": "AEK Athens",
+   "dep": "Galatasaray",
+   "dakika": 56,
+   "skor": "1-2",
+   "metin": "MS 3,5 Alt",
+   "ihtimal": 0.233,
+   "kural": [
+    "alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T21:18:41.274775+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "9aeb221243f84003c1857479e76c7c09",
+    "ev": "AEK Athens",
+    "dep": "Galatasaray",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-08T20:00:00Z"
+   },
+   "kategori": "gol",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": []
