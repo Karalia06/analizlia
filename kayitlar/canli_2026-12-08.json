@@ -666,6 +666,105 @@
    },
    "kategori": "kart",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "0da97ff00aab5214a380b8f0b487e59f#1",
+   "mac_id": "0da97ff00aab5214a380b8f0b487e59f",
+   "ev": "Benevento",
+   "dep": "Padova",
+   "dakika": 56,
+   "skor": "2-1",
+   "metin": "Benevento kazanır",
+   "ihtimal": 0.877,
+   "kural": [
+    "kazanir",
+    "ev"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T12:49:36.685566+00:00",
+   "kategori": "sonuc",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "0da97ff00aab5214a380b8f0b487e59f#s1249akart26",
+   "mac_id": "0da97ff00aab5214a380b8f0b487e59f",
+   "ev": "Benevento",
+   "dep": "Padova",
+   "dakika": 56,
+   "skor": "2-1",
+   "metin": "Kart 4,5 Üst (şu an 3)",
+   "ihtimal": 0.576,
+   "kural": [
+    "kart_ust",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T12:49:36.685566+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "0da97ff00aab5214a380b8f0b487e59f",
+    "ev": "Benevento",
+    "dep": "Padova",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-08T11:30:00Z"
+   },
+   "kategori": "kart",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "0da97ff00aab5214a380b8f0b487e59f#s1249akart27",
+   "mac_id": "0da97ff00aab5214a380b8f0b487e59f",
+   "ev": "Benevento",
+   "dep": "Padova",
+   "dakika": 56,
+   "skor": "2-1",
+   "metin": "Kart 4,5 Alt (şu an 3)",
+   "ihtimal": 0.424,
+   "kural": [
+    "kart_alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T12:49:36.685566+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "0da97ff00aab5214a380b8f0b487e59f",
+    "ev": "Benevento",
+    "dep": "Padova",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-08T11:30:00Z"
+   },
+   "kategori": "kart",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "0da97ff00aab5214a380b8f0b487e59f#s1249akorner28",
+   "mac_id": "0da97ff00aab5214a380b8f0b487e59f",
+   "ev": "Benevento",
+   "dep": "Padova",
+   "dakika": 56,
+   "skor": "2-1",
+   "metin": "Korner 8,5 Alt (şu an 6)",
+   "ihtimal": 0.199,
+   "kural": [
+    "korner_alt",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-08T12:49:36.685566+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "0da97ff00aab5214a380b8f0b487e59f",
+    "ev": "Benevento",
+    "dep": "Padova",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-08T11:30:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
