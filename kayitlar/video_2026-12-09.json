@@ -1,0 +1,66 @@
+{
+ "videolar": [
+  {
+   "mac_id": "c3b57d1696c9a70238a581ec77f73205",
+   "spor": "basketbol",
+   "ev": "Memphis Grizzlies",
+   "dep": "San Antonio Spurs",
+   "baslama": "2026-12-09T02:40:00Z",
+   "video_id": "131VRiCDyL8",
+   "kanal": "Cash Out Sports Picks",
+   "baslik": "Spurs vs Grizzlies NBA Picks Today Tuesday 12/8/26 | NBA Cup Predictions and Best Bets (2/2)",
+   "tahminler": [
+    {
+     "metin": "Memphis Grizzlies kazanır",
+     "p_bot": 0.21590110641895963,
+     "guven": "yuksek",
+     "kaynak": "video"
+    },
+    {
+     "metin": "Toplam 219,0 Üst",
+     "p_bot": 0.4648448330259948,
+     "guven": "yuksek",
+     "kaynak": "video"
+    }
+   ],
+   "bilgiler": [
+    "San Antonio Spurs 19-5 derecesine rağmen handikaplı bahislerde 9-15 ATS durumunda.",
+    "Spurs maça 3 gün dinlenerek çıkarken Grizzlies 2 gün dinlenmiş durumda.",
+    "Memphis Grizzlies'te Cameron Boozer sakatlığı nedeniyle yok, Ty Jerome şüpheli.",
+    "Memphis ligin en az üçlük yiyen takımı ve %83.8 ile ligin en iyi serbest atış atan ekibi.",
+    "San Antonio maç başına 117.8 sayı ile lig üçüncüsü, Memphis ise 115.8 sayı ile lig altıncısı."
+   ],
+   "model": "gemini-3.5-flash"
+  },
+  {
+   "mac_id": "c3b57d1696c9a70238a581ec77f73205",
+   "spor": "basketbol",
+   "ev": "Memphis Grizzlies",
+   "dep": "San Antonio Spurs",
+   "baslama": "2026-12-09T02:40:00Z",
+   "video_id": "dHYBR4FdyMY",
+   "kanal": "WagerTalk TV: Sports Picks and Betting Tips",
+   "baslik": "Daily Double: NBA Cup Semifinals BEST Bets! Celtics vs Hawks | Spurs vs Grizzlies | Teddy Covers",
+   "tahminler": [
+    {
+     "metin": "San Antonio Spurs kazanır",
+     "p_bot": 0.7840988935810403,
+     "guven": "yuksek",
+     "kaynak": "video"
+    },
+    {
+     "metin": "Toplam 219,0 Alt",
+     "p_bot": 0.5351551669740052,
+     "guven": "yuksek",
+     "kaynak": "video"
+    }
+   ],
+   "bilgiler": [
+    "Memphis Grizzlies'te Ty Jerome, Coward, Jerami Grant, Scottie Pippen Jr. ve GG Jackson gibi oyuncuların sakatlık veya eksiklik durumları kadro istikrarını bozuyor.",
+    "San Antonio Spurs son maçlarında handikap olarak formsuz olsa da kadro olarak daha sağlıklı durumda.",
+    "NBA Kupası eleme maçlarında playoff seviyesinde savunma sertliği ve düşük tempo beklenmektedir."
+   ],
+   "model": "gemini-3.5-flash"
+  }
+ ]
+}
