@@ -6371,7 +6371,7 @@
     "iy_ust",
     2
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-08T20:43:48.265454+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -6383,7 +6383,8 @@
     "baslama": "2026-12-08T20:00:00Z"
    },
    "kategori": "iy",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "1-0"
   },
   {
    "anahtar": "be2b45def43d95fa2344420b4290e22c#s2043kart239",
