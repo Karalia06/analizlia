@@ -412,13 +412,13 @@
    "dep": "Detroit Red Wings",
    "baslama": "2026-12-10T00:10:00Z",
    "p": [
-    0.6673414895137673,
-    0.3326585104862326
+    0.6302451189667677,
+    0.3697548810332324
    ],
-   "pay": 0.008978777435153296,
+   "pay": 0.006045720763272033,
    "en_iyi_oran": {
-    "MS 1": 1.49,
-    "MS 2": 2.96
+    "MS 1": 1.58,
+    "MS 2": 2.75
    },
    "buro_sayisi": 11,
    "spor": "hokey",
@@ -426,13 +426,13 @@
    "lig_kodu": "icehockey_nhl",
    "secim": "MS 1",
    "secim_metin": "New Jersey Devils kazanır",
-   "ihtimal": 0.6673,
-   "en_dusuk_oran": 1.5,
-   "piyasa_oran": 1.49,
+   "ihtimal": 0.6302,
+   "en_dusuk_oran": 1.59,
+   "piyasa_oran": 1.58,
    "guven": "ORTA",
    "pazarlar": {
-    "MS 1": 0.6673,
-    "MS 2": 0.3327
+    "MS 1": 0.6302,
+    "MS 2": 0.3698
    }
   },
   {
@@ -441,10 +441,10 @@
    "dep": "Toronto Maple Leafs",
    "baslama": "2026-12-10T00:40:00Z",
    "p": [
-    0.6370956575619364,
-    0.3629043424380636
+    0.6420135669696557,
+    0.3579864330303444
    ],
-   "pay": 0.02813852813852824,
+   "pay": 0.026729099600038886,
    "en_iyi_oran": {
     "MS 1": 1.56,
     "MS 2": 2.74
@@ -455,13 +455,13 @@
    "lig_kodu": "icehockey_nhl",
    "secim": "MS 1",
    "secim_metin": "Dallas Stars kazanır",
-   "ihtimal": 0.6371,
-   "en_dusuk_oran": 1.57,
+   "ihtimal": 0.642,
+   "en_dusuk_oran": 1.56,
    "piyasa_oran": 1.56,
    "guven": "ORTA",
    "pazarlar": {
-    "MS 1": 0.6371,
-    "MS 2": 0.3629
+    "MS 1": 0.642,
+    "MS 2": 0.358
    }
   },
   {
@@ -470,13 +470,13 @@
    "dep": "San Jose Sharks",
    "baslama": "2026-12-10T02:40:00Z",
    "p": [
-    0.665378532721138,
-    0.3346214672788621
+    0.6592268210605093,
+    0.3407731789394908
    ],
-   "pay": 0.013606693021972927,
+   "pay": 0.007079241836035699,
    "en_iyi_oran": {
-    "MS 1": 1.5,
-    "MS 2": 2.92
+    "MS 1": 1.51,
+    "MS 2": 2.9
    },
    "buro_sayisi": 11,
    "spor": "hokey",
@@ -484,13 +484,13 @@
    "lig_kodu": "icehockey_nhl",
    "secim": "MS 1",
    "secim_metin": "Los Angeles Kings kazanır",
-   "ihtimal": 0.6654,
-   "en_dusuk_oran": 1.51,
-   "piyasa_oran": 1.5,
+   "ihtimal": 0.6592,
+   "en_dusuk_oran": 1.52,
+   "piyasa_oran": 1.51,
    "guven": "ORTA",
    "pazarlar": {
-    "MS 1": 0.6654,
-    "MS 2": 0.3346
+    "MS 1": 0.6592,
+    "MS 2": 0.3408
    }
   },
   {
@@ -683,7 +683,7 @@
  ],
  "cekilis": {
   "basketbol": "2026-12-09T19:05:27.599958+00:00",
-  "hokey": "2026-12-09T09:33:06.085705+00:00",
+  "hokey": "2026-12-09T19:07:54.199527+00:00",
   "tenis": "2026-12-08T22:57:28.614613+00:00"
  }
 }
