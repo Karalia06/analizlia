@@ -2397,6 +2397,105 @@
    },
    "kategori": "korner",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "c72f172e46ac68493438b53f78b525aa#1",
+   "mac_id": "c72f172e46ac68493438b53f78b525aa",
+   "ev": "Hellas Verona",
+   "dep": "Avellino",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "MS 1,5 Üst",
+   "ihtimal": 0.72,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T19:16:24.455509+00:00",
+   "kategori": "gol",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "c72f172e46ac68493438b53f78b525aa#s1916akart92",
+   "mac_id": "c72f172e46ac68493438b53f78b525aa",
+   "ev": "Hellas Verona",
+   "dep": "Avellino",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Kart 2,5 Alt (şu an 1)",
+   "ihtimal": 0.598,
+   "kural": [
+    "kart_alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T19:16:24.455509+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "c72f172e46ac68493438b53f78b525aa",
+    "ev": "Hellas Verona",
+    "dep": "Avellino",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-09T18:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "c72f172e46ac68493438b53f78b525aa#s1916akart93",
+   "mac_id": "c72f172e46ac68493438b53f78b525aa",
+   "ev": "Hellas Verona",
+   "dep": "Avellino",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Kart 2,5 Üst (şu an 1)",
+   "ihtimal": 0.402,
+   "kural": [
+    "kart_ust",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T19:16:24.455509+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "c72f172e46ac68493438b53f78b525aa",
+    "ev": "Hellas Verona",
+    "dep": "Avellino",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-09T18:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "c72f172e46ac68493438b53f78b525aa#s1916akart94",
+   "mac_id": "c72f172e46ac68493438b53f78b525aa",
+   "ev": "Hellas Verona",
+   "dep": "Avellino",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Kart 3,5 Üst (şu an 1)",
+   "ihtimal": 0.196,
+   "kural": [
+    "kart_ust",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T19:16:24.455509+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "c72f172e46ac68493438b53f78b525aa",
+    "ev": "Hellas Verona",
+    "dep": "Avellino",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-09T18:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
