@@ -2496,6 +2496,506 @@
    },
    "kategori": "kart",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "56f5a7eabe081a91d1aff21c7c1d257d#0",
+   "mac_id": "56f5a7eabe081a91d1aff21c7c1d257d",
+   "ev": "Arezzo",
+   "dep": "Cesena FC",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Korner 12,5 Alt (şu an 3)",
+   "ihtimal": 0.778,
+   "kural": [
+    "korner_alt",
+    12
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T19:28:34.422629+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "56f5a7eabe081a91d1aff21c7c1d257d#s1928akart96",
+   "mac_id": "56f5a7eabe081a91d1aff21c7c1d257d",
+   "ev": "Arezzo",
+   "dep": "Cesena FC",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Kart 3,5 Alt (şu an 0)",
+   "ihtimal": 0.816,
+   "kural": [
+    "kart_alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T19:28:34.422629+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "56f5a7eabe081a91d1aff21c7c1d257d",
+    "ev": "Arezzo",
+    "dep": "Cesena FC",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-09T19:00:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "56f5a7eabe081a91d1aff21c7c1d257d#s1928akorner97",
+   "mac_id": "56f5a7eabe081a91d1aff21c7c1d257d",
+   "ev": "Arezzo",
+   "dep": "Cesena FC",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Korner 9,5 Üst (şu an 3)",
+   "ihtimal": 0.575,
+   "kural": [
+    "korner_ust",
+    10
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T19:28:34.422629+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "56f5a7eabe081a91d1aff21c7c1d257d",
+    "ev": "Arezzo",
+    "dep": "Cesena FC",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-09T19:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "56f5a7eabe081a91d1aff21c7c1d257d#s1928akorner98",
+   "mac_id": "56f5a7eabe081a91d1aff21c7c1d257d",
+   "ev": "Arezzo",
+   "dep": "Cesena FC",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Korner 9,5 Alt (şu an 3)",
+   "ihtimal": 0.425,
+   "kural": [
+    "korner_alt",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T19:28:34.422629+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "56f5a7eabe081a91d1aff21c7c1d257d",
+    "ev": "Arezzo",
+    "dep": "Cesena FC",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-09T19:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "56f5a7eabe081a91d1aff21c7c1d257d#s1928akorner99",
+   "mac_id": "56f5a7eabe081a91d1aff21c7c1d257d",
+   "ev": "Arezzo",
+   "dep": "Cesena FC",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Korner 12,5 Üst (şu an 3)",
+   "ihtimal": 0.222,
+   "kural": [
+    "korner_ust",
+    13
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T19:28:34.422629+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "56f5a7eabe081a91d1aff21c7c1d257d",
+    "ev": "Arezzo",
+    "dep": "Cesena FC",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-09T19:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "506b207669844dfdb9c24db7921e4c55#0",
+   "mac_id": "506b207669844dfdb9c24db7921e4c55",
+   "ev": "Palermo",
+   "dep": "Cremonese",
+   "dakika": 27,
+   "skor": "1-1",
+   "metin": "Korner 4,5 Üst (şu an 1)",
+   "ihtimal": 0.757,
+   "kural": [
+    "korner_ust",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T19:28:34.422629+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "506b207669844dfdb9c24db7921e4c55#s1928agol101",
+   "mac_id": "506b207669844dfdb9c24db7921e4c55",
+   "ev": "Palermo",
+   "dep": "Cremonese",
+   "dakika": 27,
+   "skor": "1-1",
+   "metin": "MS 3,5 Üst",
+   "ihtimal": 0.728,
+   "kural": [
+    "gol",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T19:28:34.422629+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "506b207669844dfdb9c24db7921e4c55",
+    "ev": "Palermo",
+    "dep": "Cremonese",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-09T19:00:00Z"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "506b207669844dfdb9c24db7921e4c55#s1928akorner102",
+   "mac_id": "506b207669844dfdb9c24db7921e4c55",
+   "ev": "Palermo",
+   "dep": "Cremonese",
+   "dakika": 27,
+   "skor": "1-1",
+   "metin": "Korner 6,5 Alt (şu an 1)",
+   "ihtimal": 0.551,
+   "kural": [
+    "korner_alt",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T19:28:34.422629+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "506b207669844dfdb9c24db7921e4c55",
+    "ev": "Palermo",
+    "dep": "Cremonese",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-09T19:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "506b207669844dfdb9c24db7921e4c55#s1928akorner103",
+   "mac_id": "506b207669844dfdb9c24db7921e4c55",
+   "ev": "Palermo",
+   "dep": "Cremonese",
+   "dakika": 27,
+   "skor": "1-1",
+   "metin": "Korner 6,5 Üst (şu an 1)",
+   "ihtimal": 0.449,
+   "kural": [
+    "korner_ust",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T19:28:34.422629+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "506b207669844dfdb9c24db7921e4c55",
+    "ev": "Palermo",
+    "dep": "Cremonese",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-09T19:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "506b207669844dfdb9c24db7921e4c55#s1928akart104",
+   "mac_id": "506b207669844dfdb9c24db7921e4c55",
+   "ev": "Palermo",
+   "dep": "Cremonese",
+   "dakika": 27,
+   "skor": "1-1",
+   "metin": "Kart 3,5 Üst (şu an 0)",
+   "ihtimal": 0.216,
+   "kural": [
+    "kart_ust",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T19:28:34.422629+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "506b207669844dfdb9c24db7921e4c55",
+    "ev": "Palermo",
+    "dep": "Cremonese",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-09T19:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "f7673435cdb3937617979d5c19766268#0",
+   "mac_id": "f7673435cdb3937617979d5c19766268",
+   "ev": "Empoli",
+   "dep": "Südtirol",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Korner 6,5 Üst (şu an 2)",
+   "ihtimal": 0.73,
+   "kural": [
+    "korner_ust",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T19:28:34.422629+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "f7673435cdb3937617979d5c19766268#s1928agol106",
+   "mac_id": "f7673435cdb3937617979d5c19766268",
+   "ev": "Empoli",
+   "dep": "Südtirol",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "MS 0,5 Üst",
+   "ihtimal": 0.78,
+   "kural": [
+    "gol",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T19:28:34.422629+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "f7673435cdb3937617979d5c19766268",
+    "ev": "Empoli",
+    "dep": "Südtirol",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-09T19:00:00Z"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "f7673435cdb3937617979d5c19766268#s1928akorner107",
+   "mac_id": "f7673435cdb3937617979d5c19766268",
+   "ev": "Empoli",
+   "dep": "Südtirol",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Korner 8,5 Alt (şu an 2)",
+   "ihtimal": 0.554,
+   "kural": [
+    "korner_alt",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T19:28:34.422629+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "f7673435cdb3937617979d5c19766268",
+    "ev": "Empoli",
+    "dep": "Südtirol",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-09T19:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "f7673435cdb3937617979d5c19766268#s1928akorner108",
+   "mac_id": "f7673435cdb3937617979d5c19766268",
+   "ev": "Empoli",
+   "dep": "Südtirol",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Korner 8,5 Üst (şu an 2)",
+   "ihtimal": 0.446,
+   "kural": [
+    "korner_ust",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T19:28:34.422629+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "f7673435cdb3937617979d5c19766268",
+    "ev": "Empoli",
+    "dep": "Südtirol",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-09T19:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "f7673435cdb3937617979d5c19766268#s1928agol109",
+   "mac_id": "f7673435cdb3937617979d5c19766268",
+   "ev": "Empoli",
+   "dep": "Südtirol",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "MS 0,5 Alt",
+   "ihtimal": 0.22,
+   "kural": [
+    "alt",
+    0
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T19:28:34.422629+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "f7673435cdb3937617979d5c19766268",
+    "ev": "Empoli",
+    "dep": "Südtirol",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-09T19:00:00Z"
+   },
+   "kategori": "gol",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "66d437be213c9d1ccfa3835bc6d17231#0",
+   "mac_id": "66d437be213c9d1ccfa3835bc6d17231",
+   "ev": "US Catanzaro 1929",
+   "dep": "Virtus Entella",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "MS 2,5 Alt",
+   "ihtimal": 0.753,
+   "kural": [
+    "alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T19:28:34.422629+00:00",
+   "kategori": "gol",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "66d437be213c9d1ccfa3835bc6d17231#s1928akorner111",
+   "mac_id": "66d437be213c9d1ccfa3835bc6d17231",
+   "ev": "US Catanzaro 1929",
+   "dep": "Virtus Entella",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Korner 4,5 Üst (şu an 1)",
+   "ihtimal": 0.757,
+   "kural": [
+    "korner_ust",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T19:28:34.422629+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "66d437be213c9d1ccfa3835bc6d17231",
+    "ev": "US Catanzaro 1929",
+    "dep": "Virtus Entella",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-09T19:00:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "66d437be213c9d1ccfa3835bc6d17231#s1928akorner112",
+   "mac_id": "66d437be213c9d1ccfa3835bc6d17231",
+   "ev": "US Catanzaro 1929",
+   "dep": "Virtus Entella",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Korner 6,5 Alt (şu an 1)",
+   "ihtimal": 0.551,
+   "kural": [
+    "korner_alt",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T19:28:34.422629+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "66d437be213c9d1ccfa3835bc6d17231",
+    "ev": "US Catanzaro 1929",
+    "dep": "Virtus Entella",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-09T19:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "66d437be213c9d1ccfa3835bc6d17231#s1928akorner113",
+   "mac_id": "66d437be213c9d1ccfa3835bc6d17231",
+   "ev": "US Catanzaro 1929",
+   "dep": "Virtus Entella",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Korner 6,5 Üst (şu an 1)",
+   "ihtimal": 0.449,
+   "kural": [
+    "korner_ust",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T19:28:34.422629+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "66d437be213c9d1ccfa3835bc6d17231",
+    "ev": "US Catanzaro 1929",
+    "dep": "Virtus Entella",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-09T19:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "66d437be213c9d1ccfa3835bc6d17231#s1928asonuc114",
+   "mac_id": "66d437be213c9d1ccfa3835bc6d17231",
+   "ev": "US Catanzaro 1929",
+   "dep": "Virtus Entella",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Virtus Entella kazanır",
+   "ihtimal": 0.22,
+   "kural": [
+    "kazanir",
+    "dep"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T19:28:34.422629+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "66d437be213c9d1ccfa3835bc6d17231",
+    "ev": "US Catanzaro 1929",
+    "dep": "Virtus Entella",
+    "lig": "İtalya Serie B",
+    "lig_kodu": "soccer_italy_serie_b",
+    "baslama": "2026-12-09T19:00:00Z"
+   },
+   "kategori": "sonuc",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
