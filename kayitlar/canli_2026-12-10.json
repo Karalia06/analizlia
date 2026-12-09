@@ -374,6 +374,381 @@
    },
    "kategori": "korner",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "1acb765b628f5ee04071df556d5fe842#1",
+   "mac_id": "1acb765b628f5ee04071df556d5fe842",
+   "ev": "LASK",
+   "dep": "Fenerbahce",
+   "dakika": 55,
+   "skor": "0-1",
+   "metin": "MS 1,5 Üst",
+   "ihtimal": 0.758,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:12:57.235320+00:00",
+   "kategori": "gol",
+   "sohbet_carpan": 1.025
+  },
+  {
+   "anahtar": "1acb765b628f5ee04071df556d5fe842#s2112asonuc16",
+   "mac_id": "1acb765b628f5ee04071df556d5fe842",
+   "ev": "LASK",
+   "dep": "Fenerbahce",
+   "dakika": 55,
+   "skor": "0-1",
+   "metin": "Fenerbahce kazanır",
+   "ihtimal": 0.74,
+   "kural": [
+    "kazanir",
+    "dep"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:12:57.235320+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "1acb765b628f5ee04071df556d5fe842",
+    "ev": "LASK",
+    "dep": "Fenerbahce",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "sonuc"
+  },
+  {
+   "anahtar": "1acb765b628f5ee04071df556d5fe842#s2112akorner17",
+   "mac_id": "1acb765b628f5ee04071df556d5fe842",
+   "ev": "LASK",
+   "dep": "Fenerbahce",
+   "dakika": 55,
+   "skor": "0-1",
+   "metin": "Korner 9,5 Alt (şu an 5)",
+   "ihtimal": 0.58,
+   "kural": [
+    "korner_alt",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:12:57.235320+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "1acb765b628f5ee04071df556d5fe842",
+    "ev": "LASK",
+    "dep": "Fenerbahce",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "1acb765b628f5ee04071df556d5fe842#s2112akorner18",
+   "mac_id": "1acb765b628f5ee04071df556d5fe842",
+   "ev": "LASK",
+   "dep": "Fenerbahce",
+   "dakika": 55,
+   "skor": "0-1",
+   "metin": "Korner 9,5 Üst (şu an 5)",
+   "ihtimal": 0.42,
+   "kural": [
+    "korner_ust",
+    10
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:12:57.235320+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "1acb765b628f5ee04071df556d5fe842",
+    "ev": "LASK",
+    "dep": "Fenerbahce",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "1acb765b628f5ee04071df556d5fe842#s2112akorner19",
+   "mac_id": "1acb765b628f5ee04071df556d5fe842",
+   "ev": "LASK",
+   "dep": "Fenerbahce",
+   "dakika": 55,
+   "skor": "0-1",
+   "metin": "Korner 7,5 Alt (şu an 5)",
+   "ihtimal": 0.232,
+   "kural": [
+    "korner_alt",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:12:57.235320+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "1acb765b628f5ee04071df556d5fe842",
+    "ev": "LASK",
+    "dep": "Fenerbahce",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "2de9daab886f1298c62e23c7439b5a81#1",
+   "mac_id": "2de9daab886f1298c62e23c7439b5a81",
+   "ev": "VfB Stuttgart",
+   "dep": "Lille",
+   "dakika": 56,
+   "skor": "0-1",
+   "metin": "Korner 10,5 Alt (şu an 5)",
+   "ihtimal": 0.749,
+   "kural": [
+    "korner_alt",
+    10
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:12:57.235320+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "2de9daab886f1298c62e23c7439b5a81#s2112agol21",
+   "mac_id": "2de9daab886f1298c62e23c7439b5a81",
+   "ev": "VfB Stuttgart",
+   "dep": "Lille",
+   "dakika": 56,
+   "skor": "0-1",
+   "metin": "MS 1,5 Üst",
+   "ihtimal": 0.736,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:12:57.235320+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "2de9daab886f1298c62e23c7439b5a81",
+    "ev": "VfB Stuttgart",
+    "dep": "Lille",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "2de9daab886f1298c62e23c7439b5a81#s2112akorner22",
+   "mac_id": "2de9daab886f1298c62e23c7439b5a81",
+   "ev": "VfB Stuttgart",
+   "dep": "Lille",
+   "dakika": 56,
+   "skor": "0-1",
+   "metin": "Korner 8,5 Üst (şu an 5)",
+   "ihtimal": 0.569,
+   "kural": [
+    "korner_ust",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:12:57.235320+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "2de9daab886f1298c62e23c7439b5a81",
+    "ev": "VfB Stuttgart",
+    "dep": "Lille",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "2de9daab886f1298c62e23c7439b5a81#s2112akorner23",
+   "mac_id": "2de9daab886f1298c62e23c7439b5a81",
+   "ev": "VfB Stuttgart",
+   "dep": "Lille",
+   "dakika": 56,
+   "skor": "0-1",
+   "metin": "Korner 8,5 Alt (şu an 5)",
+   "ihtimal": 0.431,
+   "kural": [
+    "korner_alt",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:12:57.235320+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "2de9daab886f1298c62e23c7439b5a81",
+    "ev": "VfB Stuttgart",
+    "dep": "Lille",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "2de9daab886f1298c62e23c7439b5a81#s2112asonuc24",
+   "mac_id": "2de9daab886f1298c62e23c7439b5a81",
+   "ev": "VfB Stuttgart",
+   "dep": "Lille",
+   "dakika": 56,
+   "skor": "0-1",
+   "metin": "Beraberlik (MS X)",
+   "ihtimal": 0.223,
+   "kural": [
+    "ms_x",
+    null
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:12:57.235320+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "2de9daab886f1298c62e23c7439b5a81",
+    "ev": "VfB Stuttgart",
+    "dep": "Lille",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "sonuc",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "ee045bffefafab558d9717376f658ba9#1",
+   "mac_id": "ee045bffefafab558d9717376f658ba9",
+   "ev": "Granada CF",
+   "dep": "Tenerife",
+   "dakika": 55,
+   "skor": "0-2",
+   "metin": "Kart 6,5 Alt (şu an 3)",
+   "ihtimal": 0.75,
+   "kural": [
+    "kart_alt",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:12:57.235320+00:00",
+   "kategori": "kart",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "ee045bffefafab558d9717376f658ba9#s2112akorner26",
+   "mac_id": "ee045bffefafab558d9717376f658ba9",
+   "ev": "Granada CF",
+   "dep": "Tenerife",
+   "dakika": 55,
+   "skor": "0-2",
+   "metin": "Korner 8,5 Üst (şu an 6)",
+   "ihtimal": 0.769,
+   "kural": [
+    "korner_ust",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:12:57.235320+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "ee045bffefafab558d9717376f658ba9",
+    "ev": "Granada CF",
+    "dep": "Tenerife",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "ee045bffefafab558d9717376f658ba9#s2112akart27",
+   "mac_id": "ee045bffefafab558d9717376f658ba9",
+   "ev": "Granada CF",
+   "dep": "Tenerife",
+   "dakika": 55,
+   "skor": "0-2",
+   "metin": "Kart 5,5 Alt (şu an 3)",
+   "ihtimal": 0.57,
+   "kural": [
+    "kart_alt",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:12:57.235320+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "ee045bffefafab558d9717376f658ba9",
+    "ev": "Granada CF",
+    "dep": "Tenerife",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "ee045bffefafab558d9717376f658ba9#s2112akart28",
+   "mac_id": "ee045bffefafab558d9717376f658ba9",
+   "ev": "Granada CF",
+   "dep": "Tenerife",
+   "dakika": 55,
+   "skor": "0-2",
+   "metin": "Kart 5,5 Üst (şu an 3)",
+   "ihtimal": 0.43,
+   "kural": [
+    "kart_ust",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:12:57.235320+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "ee045bffefafab558d9717376f658ba9",
+    "ev": "Granada CF",
+    "dep": "Tenerife",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "ee045bffefafab558d9717376f658ba9#s2112akorner29",
+   "mac_id": "ee045bffefafab558d9717376f658ba9",
+   "ev": "Granada CF",
+   "dep": "Tenerife",
+   "dakika": 55,
+   "skor": "0-2",
+   "metin": "Korner 8,5 Alt (şu an 6)",
+   "ihtimal": 0.231,
+   "kural": [
+    "korner_alt",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:12:57.235320+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "ee045bffefafab558d9717376f658ba9",
+    "ev": "Granada CF",
+    "dep": "Tenerife",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": []
