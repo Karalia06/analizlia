@@ -405,18 +405,108 @@
     "MS 1": 0.573,
     "MS 2": 0.427
    }
+  },
+  {
+   "id": "1d1338a5a4c07d81b0447543512eebc0",
+   "ev": "New Jersey Devils",
+   "dep": "Detroit Red Wings",
+   "baslama": "2026-12-10T00:10:00Z",
+   "p": [
+    0.6673414895137673,
+    0.3326585104862326
+   ],
+   "pay": 0.008978777435153296,
+   "en_iyi_oran": {
+    "MS 1": 1.49,
+    "MS 2": 2.96
+   },
+   "buro_sayisi": 11,
+   "spor": "hokey",
+   "lig": "NHL",
+   "lig_kodu": "icehockey_nhl",
+   "secim": "MS 1",
+   "secim_metin": "New Jersey Devils kazanır",
+   "ihtimal": 0.6673,
+   "en_dusuk_oran": 1.5,
+   "piyasa_oran": 1.49,
+   "guven": "ORTA",
+   "pazarlar": {
+    "MS 1": 0.6673,
+    "MS 2": 0.3327
+   }
+  },
+  {
+   "id": "7d0518c089c23ed9ebc53e6595221fd4",
+   "ev": "Dallas Stars",
+   "dep": "Toronto Maple Leafs",
+   "baslama": "2026-12-10T00:40:00Z",
+   "p": [
+    0.6370956575619364,
+    0.3629043424380636
+   ],
+   "pay": 0.02813852813852824,
+   "en_iyi_oran": {
+    "MS 1": 1.56,
+    "MS 2": 2.74
+   },
+   "buro_sayisi": 11,
+   "spor": "hokey",
+   "lig": "NHL",
+   "lig_kodu": "icehockey_nhl",
+   "secim": "MS 1",
+   "secim_metin": "Dallas Stars kazanır",
+   "ihtimal": 0.6371,
+   "en_dusuk_oran": 1.57,
+   "piyasa_oran": 1.56,
+   "guven": "ORTA",
+   "pazarlar": {
+    "MS 1": 0.6371,
+    "MS 2": 0.3629
+   }
+  },
+  {
+   "id": "9d1fd3f54c81ab258ef6e2ffb752b346",
+   "ev": "Los Angeles Kings",
+   "dep": "San Jose Sharks",
+   "baslama": "2026-12-10T02:40:00Z",
+   "p": [
+    0.665378532721138,
+    0.3346214672788621
+   ],
+   "pay": 0.013606693021972927,
+   "en_iyi_oran": {
+    "MS 1": 1.5,
+    "MS 2": 2.92
+   },
+   "buro_sayisi": 11,
+   "spor": "hokey",
+   "lig": "NHL",
+   "lig_kodu": "icehockey_nhl",
+   "secim": "MS 1",
+   "secim_metin": "Los Angeles Kings kazanır",
+   "ihtimal": 0.6654,
+   "en_dusuk_oran": 1.51,
+   "piyasa_oran": 1.5,
+   "guven": "ORTA",
+   "pazarlar": {
+    "MS 1": 0.6654,
+    "MS 2": 0.3346
+   }
   }
  ],
  "secilen": [
+  "1d1338a5a4c07d81b0447543512eebc0",
   "682ca3a3a3b46db5ab6ffa4da19bf056",
   "76e070f14b38ca2efb76f51e4b074571",
+  "7d0518c089c23ed9ebc53e6595221fd4",
+  "9d1fd3f54c81ab258ef6e2ffb752b346",
   "c3b57d1696c9a70238a581ec77f73205",
   "d227a4aed470de9d15141e0e5fd3191e",
   "ff2137dfd6aad32ac9b777e5ae5fafad"
  ],
  "cekilis": {
   "basketbol": "2026-12-09T09:32:36.389380+00:00",
-  "hokey": "2026-12-08T22:53:59.400985+00:00",
+  "hokey": "2026-12-09T09:33:06.085705+00:00",
   "tenis": "2026-12-08T22:57:28.614613+00:00"
  }
 }
