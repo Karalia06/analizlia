@@ -1499,6 +1499,256 @@
    },
    "kategori": "kart",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "035ff956c73ea2a9700fef5aaa880268#1",
+   "mac_id": "035ff956c73ea2a9700fef5aaa880268",
+   "ev": "Borussia Dortmund",
+   "dep": "Inter Milan",
+   "dakika": 57,
+   "skor": "0-1",
+   "metin": "Korner 10,5 Alt (şu an 5)",
+   "ihtimal": 0.77,
+   "kural": [
+    "korner_alt",
+    10
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:19:14.626723+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "035ff956c73ea2a9700fef5aaa880268#s2119agol61",
+   "mac_id": "035ff956c73ea2a9700fef5aaa880268",
+   "ev": "Borussia Dortmund",
+   "dep": "Inter Milan",
+   "dakika": 57,
+   "skor": "0-1",
+   "metin": "MS 1,5 Üst",
+   "ihtimal": 0.716,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:19:14.626723+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "035ff956c73ea2a9700fef5aaa880268",
+    "ev": "Borussia Dortmund",
+    "dep": "Inter Milan",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "035ff956c73ea2a9700fef5aaa880268#s2119akart62",
+   "mac_id": "035ff956c73ea2a9700fef5aaa880268",
+   "ev": "Borussia Dortmund",
+   "dep": "Inter Milan",
+   "dakika": 57,
+   "skor": "0-1",
+   "metin": "Kart 3,5 Alt (şu an 2)",
+   "ihtimal": 0.593,
+   "kural": [
+    "kart_alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:19:14.626723+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "035ff956c73ea2a9700fef5aaa880268",
+    "ev": "Borussia Dortmund",
+    "dep": "Inter Milan",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "035ff956c73ea2a9700fef5aaa880268#s2119akart63",
+   "mac_id": "035ff956c73ea2a9700fef5aaa880268",
+   "ev": "Borussia Dortmund",
+   "dep": "Inter Milan",
+   "dakika": 57,
+   "skor": "0-1",
+   "metin": "Kart 3,5 Üst (şu an 2)",
+   "ihtimal": 0.407,
+   "kural": [
+    "kart_ust",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:19:14.626723+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "035ff956c73ea2a9700fef5aaa880268",
+    "ev": "Borussia Dortmund",
+    "dep": "Inter Milan",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "035ff956c73ea2a9700fef5aaa880268#s2119asonuc64",
+   "mac_id": "035ff956c73ea2a9700fef5aaa880268",
+   "ev": "Borussia Dortmund",
+   "dep": "Inter Milan",
+   "dakika": 57,
+   "skor": "0-1",
+   "metin": "Beraberlik (MS X)",
+   "ihtimal": 0.218,
+   "kural": [
+    "ms_x",
+    null
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:19:14.626723+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "035ff956c73ea2a9700fef5aaa880268",
+    "ev": "Borussia Dortmund",
+    "dep": "Inter Milan",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "sonuc",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "4b57693f7dc96b6d9400cf9146d085e5#1",
+   "mac_id": "4b57693f7dc96b6d9400cf9146d085e5",
+   "ev": "CD Castellón",
+   "dep": "SD Eibar",
+   "dakika": 56,
+   "skor": "2-0",
+   "metin": "Korner 8,5 Alt (şu an 4)",
+   "ihtimal": 0.737,
+   "kural": [
+    "korner_alt",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:19:14.626723+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "4b57693f7dc96b6d9400cf9146d085e5#s2119akart66",
+   "mac_id": "4b57693f7dc96b6d9400cf9146d085e5",
+   "ev": "CD Castellón",
+   "dep": "SD Eibar",
+   "dakika": 56,
+   "skor": "2-0",
+   "metin": "Kart 4,5 Alt (şu an 2)",
+   "ihtimal": 0.73,
+   "kural": [
+    "kart_alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:19:14.626723+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "4b57693f7dc96b6d9400cf9146d085e5",
+    "ev": "CD Castellón",
+    "dep": "SD Eibar",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "4b57693f7dc96b6d9400cf9146d085e5#s2119akorner67",
+   "mac_id": "4b57693f7dc96b6d9400cf9146d085e5",
+   "ev": "CD Castellón",
+   "dep": "SD Eibar",
+   "dakika": 56,
+   "skor": "2-0",
+   "metin": "Korner 7,5 Alt (şu an 4)",
+   "ihtimal": 0.573,
+   "kural": [
+    "korner_alt",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:19:14.626723+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "4b57693f7dc96b6d9400cf9146d085e5",
+    "ev": "CD Castellón",
+    "dep": "SD Eibar",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "4b57693f7dc96b6d9400cf9146d085e5#s2119akorner68",
+   "mac_id": "4b57693f7dc96b6d9400cf9146d085e5",
+   "ev": "CD Castellón",
+   "dep": "SD Eibar",
+   "dakika": 56,
+   "skor": "2-0",
+   "metin": "Korner 7,5 Üst (şu an 4)",
+   "ihtimal": 0.427,
+   "kural": [
+    "korner_ust",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:19:14.626723+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "4b57693f7dc96b6d9400cf9146d085e5",
+    "ev": "CD Castellón",
+    "dep": "SD Eibar",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "4b57693f7dc96b6d9400cf9146d085e5#s2119akart69",
+   "mac_id": "4b57693f7dc96b6d9400cf9146d085e5",
+   "ev": "CD Castellón",
+   "dep": "SD Eibar",
+   "dakika": 56,
+   "skor": "2-0",
+   "metin": "Kart 2,5 Alt (şu an 2)",
+   "ihtimal": 0.217,
+   "kural": [
+    "kart_alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:19:14.626723+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "4b57693f7dc96b6d9400cf9146d085e5",
+    "ev": "CD Castellón",
+    "dep": "SD Eibar",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": []
