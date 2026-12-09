@@ -274,6 +274,58 @@
     "p": 0.645341030812818
    },
    "zaman": "2026-12-09T07:09:42.434949+00:00"
+  },
+  {
+   "mac_id": "1d1338a5a4c07d81b0447543512eebc0",
+   "ev": "New Jersey Devils",
+   "dep": "Detroit Red Wings",
+   "spor": "hokey",
+   "baslama": "2026-12-10T00:10:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.6673414895137673,
+     "ust": null
+    },
+    "siteler": {
+     "ev": 0.665,
+     "ust": null
+    }
+   },
+   "genel": {
+    "ev": 0.6661717689269261,
+    "ust": null
+   },
+   "ortak": {
+    "metin": "New Jersey Devils kazanır",
+    "p": 0.6661717689269261
+   },
+   "zaman": "2026-12-09T09:33:06.084941+00:00"
+  },
+  {
+   "mac_id": "7d0518c089c23ed9ebc53e6595221fd4",
+   "ev": "Dallas Stars",
+   "dep": "Toronto Maple Leafs",
+   "spor": "hokey",
+   "baslama": "2026-12-10T00:40:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.6370956575619364,
+     "ust": null
+    },
+    "siteler": {
+     "ev": 0.635,
+     "ust": null
+    }
+   },
+   "genel": {
+    "ev": 0.6360484740493675,
+    "ust": null
+   },
+   "ortak": {
+    "metin": "Dallas Stars kazanır",
+    "p": 0.6360484740493675
+   },
+   "zaman": "2026-12-09T09:33:06.084941+00:00"
   }
  ]
 }
