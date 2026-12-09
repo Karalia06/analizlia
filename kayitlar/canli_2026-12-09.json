@@ -2173,6 +2173,230 @@
    },
    "kategori": "sonuc",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "8742d72bd33f03a724809542a766f7d4#1",
+   "mac_id": "8742d72bd33f03a724809542a766f7d4",
+   "ev": "Real Betis",
+   "dep": "Como",
+   "dakika": 56,
+   "skor": "0-0",
+   "metin": "MS 0,5 Üst",
+   "ihtimal": 0.695,
+   "kural": [
+    "gol",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T18:58:01.112720+00:00",
+   "kategori": "gol",
+   "sohbet_carpan": 1.025
+  },
+  {
+   "anahtar": "8742d72bd33f03a724809542a766f7d4#s1858akorner83",
+   "mac_id": "8742d72bd33f03a724809542a766f7d4",
+   "ev": "Real Betis",
+   "dep": "Como",
+   "dakika": 56,
+   "skor": "0-0",
+   "metin": "Korner 4,5 Alt (şu an 2)",
+   "ihtimal": 0.535,
+   "kural": [
+    "korner_alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T18:58:01.112720+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "8742d72bd33f03a724809542a766f7d4",
+    "ev": "Real Betis",
+    "dep": "Como",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T17:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "8742d72bd33f03a724809542a766f7d4#s1858asonuc84",
+   "mac_id": "8742d72bd33f03a724809542a766f7d4",
+   "ev": "Real Betis",
+   "dep": "Como",
+   "dakika": 56,
+   "skor": "0-0",
+   "metin": "Beraberlik (MS X)",
+   "ihtimal": 0.422,
+   "kural": [
+    "ms_x",
+    null
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T18:58:01.112720+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "8742d72bd33f03a724809542a766f7d4",
+    "ev": "Real Betis",
+    "dep": "Como",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T17:45:00Z"
+   },
+   "kategori": "sonuc",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "8742d72bd33f03a724809542a766f7d4#s1858akart85",
+   "mac_id": "8742d72bd33f03a724809542a766f7d4",
+   "ev": "Real Betis",
+   "dep": "Como",
+   "dakika": 56,
+   "skor": "0-0",
+   "metin": "Kart 2,5 Alt (şu an 2)",
+   "ihtimal": 0.239,
+   "kural": [
+    "kart_alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T18:58:01.112720+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "8742d72bd33f03a724809542a766f7d4",
+    "ev": "Real Betis",
+    "dep": "Como",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T17:45:00Z"
+   },
+   "kategori": "kart",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "02ef18ded1d7ed2c53c83802f1b260a4#1",
+   "mac_id": "02ef18ded1d7ed2c53c83802f1b260a4",
+   "ev": "ŠK Slovan Bratislava",
+   "dep": "Shakhtar Donetsk",
+   "dakika": 56,
+   "skor": "0-2",
+   "metin": "MS 2,5 Üst",
+   "ihtimal": 0.74,
+   "kural": [
+    "gol",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T18:58:01.112720+00:00",
+   "kategori": "gol",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "02ef18ded1d7ed2c53c83802f1b260a4#s1858akg87",
+   "mac_id": "02ef18ded1d7ed2c53c83802f1b260a4",
+   "ev": "ŠK Slovan Bratislava",
+   "dep": "Shakhtar Donetsk",
+   "dakika": 56,
+   "skor": "0-2",
+   "metin": "KG Yok",
+   "ihtimal": 0.684,
+   "kural": [
+    "kg",
+    false
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T18:58:01.112720+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "02ef18ded1d7ed2c53c83802f1b260a4",
+    "ev": "ŠK Slovan Bratislava",
+    "dep": "Shakhtar Donetsk",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T17:45:00Z"
+   },
+   "kategori": "kg"
+  },
+  {
+   "anahtar": "02ef18ded1d7ed2c53c83802f1b260a4#s1858akorner88",
+   "mac_id": "02ef18ded1d7ed2c53c83802f1b260a4",
+   "ev": "ŠK Slovan Bratislava",
+   "dep": "Shakhtar Donetsk",
+   "dakika": 56,
+   "skor": "0-2",
+   "metin": "Korner 5,5 Üst (şu an 3)",
+   "ihtimal": 0.55,
+   "kural": [
+    "korner_ust",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T18:58:01.112720+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "02ef18ded1d7ed2c53c83802f1b260a4",
+    "ev": "ŠK Slovan Bratislava",
+    "dep": "Shakhtar Donetsk",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T17:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "02ef18ded1d7ed2c53c83802f1b260a4#s1858akorner89",
+   "mac_id": "02ef18ded1d7ed2c53c83802f1b260a4",
+   "ev": "ŠK Slovan Bratislava",
+   "dep": "Shakhtar Donetsk",
+   "dakika": 56,
+   "skor": "0-2",
+   "metin": "Korner 5,5 Alt (şu an 3)",
+   "ihtimal": 0.45,
+   "kural": [
+    "korner_alt",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T18:58:01.112720+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "02ef18ded1d7ed2c53c83802f1b260a4",
+    "ev": "ŠK Slovan Bratislava",
+    "dep": "Shakhtar Donetsk",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T17:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "02ef18ded1d7ed2c53c83802f1b260a4#s1858akorner90",
+   "mac_id": "02ef18ded1d7ed2c53c83802f1b260a4",
+   "ev": "ŠK Slovan Bratislava",
+   "dep": "Shakhtar Donetsk",
+   "dakika": 56,
+   "skor": "0-2",
+   "metin": "Korner 4,5 Alt (şu an 3)",
+   "ihtimal": 0.235,
+   "kural": [
+    "korner_alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T18:58:01.112720+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "02ef18ded1d7ed2c53c83802f1b260a4",
+    "ev": "ŠK Slovan Bratislava",
+    "dep": "Shakhtar Donetsk",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T17:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
