@@ -56,7 +56,25 @@
      "iddaa": 4.05,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    97,
+    111
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Atlanta Hawks",
+    "dep": "Boston Celtics",
+    "secim": "MS 2",
+    "secim_metin": "Boston Celtics kazanır",
+    "spor": "basketbol",
+    "lig": "NBA",
+    "guven": "ORTA",
+    "ihtimal": 0.6598,
+    "skor": "97-111",
+    "tuttu": true
+   }
   },
   {
    "id": "c3b57d1696c9a70238a581ec77f73205",
@@ -114,7 +132,25 @@
      "iddaa": 4.05,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    91,
+    109
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Memphis Grizzlies",
+    "dep": "San Antonio Spurs",
+    "secim": "MS 2",
+    "secim_metin": "San Antonio Spurs kazanır",
+    "spor": "basketbol",
+    "lig": "NBA",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.7764,
+    "skor": "91-109",
+    "tuttu": true
+   }
   },
   {
    "id": "682ca3a3a3b46db5ab6ffa4da19bf056",
@@ -143,6 +179,24 @@
    "pazarlar": {
     "MS 1": 0.7897,
     "MS 2": 0.2103
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    6,
+    0
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Carolina Hurricanes",
+    "dep": "New York Rangers",
+    "secim": "MS 1",
+    "secim_metin": "Carolina Hurricanes kazanır",
+    "spor": "hokey",
+    "lig": "NHL",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.7897,
+    "skor": "6-0",
+    "tuttu": true
    }
   },
   {
@@ -230,6 +284,24 @@
    "pazarlar": {
     "MS 1": 0.6426,
     "MS 2": 0.3574
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    6,
+    1
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Ottawa Senators",
+    "dep": "Anaheim Ducks",
+    "secim": "MS 1",
+    "secim_metin": "Ottawa Senators kazanır",
+    "spor": "hokey",
+    "lig": "NHL",
+    "guven": "ORTA",
+    "ihtimal": 0.6426,
+    "skor": "6-1",
+    "tuttu": true
    }
   },
   {
@@ -288,6 +360,24 @@
    "pazarlar": {
     "MS 1": 0.674,
     "MS 2": 0.326
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    5,
+    3
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Pittsburgh Penguins",
+    "dep": "Chicago Blackhawks",
+    "secim": "MS 1",
+    "secim_metin": "Pittsburgh Penguins kazanır",
+    "spor": "hokey",
+    "lig": "NHL",
+    "guven": "ORTA",
+    "ihtimal": 0.674,
+    "skor": "5-3",
+    "tuttu": true
    }
   },
   {

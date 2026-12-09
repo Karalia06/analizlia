@@ -89,7 +89,25 @@
      "iddaa": 4.09,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    3,
+    1
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Benevento",
+    "dep": "Padova",
+    "secim": "MS 1",
+    "secim_metin": "MS 1",
+    "spor": "futbol",
+    "lig": "İtalya Serie B",
+    "guven": "ORTA",
+    "ihtimal": 0.635,
+    "skor": "3-1",
+    "tuttu": true
+   }
   },
   {
    "id": "5b4e1e4f77c3839a764c7143d4b87b00",
@@ -457,7 +475,25 @@
      "iddaa": 3.9,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    3,
+    2
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Viking FK",
+    "dep": "Feyenoord",
+    "secim": "2,5 Üst",
+    "secim_metin": "2,5 Üst",
+    "spor": "futbol",
+    "lig": "Şampiyonlar Ligi",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.7244,
+    "skor": "3-2",
+    "tuttu": true
+   }
   },
   {
    "id": "0e4ac9baa85b97d437b08b2f6a66e633",
@@ -547,7 +583,25 @@
      "iddaa": 4.19,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    4,
+    2
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Villarreal",
+    "dep": "Sabah FK",
+    "secim": "MS 1",
+    "secim_metin": "MS 1",
+    "spor": "futbol",
+    "lig": "Şampiyonlar Ligi",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.8446,
+    "skor": "4-2",
+    "tuttu": true
+   }
   },
   {
    "id": "c864cc38ea603d8823b22046dbe99870",
@@ -927,7 +981,25 @@
      "iddaa": 4.2,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    1,
+    1
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "West Bromwich Albion",
+    "dep": "Cardiff City",
+    "secim": "2,5 Üst",
+    "secim_metin": "2,5 Üst",
+    "spor": "futbol",
+    "lig": "İngiltere Championship",
+    "guven": "ORTA",
+    "ihtimal": 0.6384,
+    "skor": "1-1",
+    "tuttu": false
+   }
   },
   {
    "id": "2015587e6e21c65fdda2bdf16ffe276b",
@@ -1297,7 +1369,25 @@
      "iddaa": 4.3,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    3,
+    3
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "AEK Athens",
+    "dep": "Galatasaray",
+    "secim": "KG Var",
+    "secim_metin": "KG Var",
+    "spor": "futbol",
+    "lig": "Şampiyonlar Ligi",
+    "guven": "ORTA",
+    "ihtimal": 0.6257,
+    "skor": "3-3",
+    "tuttu": true
+   }
   },
   {
    "id": "c9c3058395e023c35505d79c505f7c23",
@@ -1397,7 +1487,25 @@
      "iddaa": 4.54,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    0,
+    0
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "AS Roma",
+    "dep": "Sporting Lisbon",
+    "secim": "2,5 Üst",
+    "secim_metin": "2,5 Üst",
+    "spor": "futbol",
+    "lig": "Şampiyonlar Ligi",
+    "guven": "ORTA",
+    "ihtimal": 0.6768,
+    "skor": "0-0",
+    "tuttu": false
+   }
   },
   {
    "id": "c37eddcccf96c6e365db48d92361243e",
@@ -1492,7 +1600,25 @@
      "iddaa": 3.75,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    1,
+    1
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Aston Villa",
+    "dep": "Paris Saint Germain",
+    "secim": "2,5 Üst",
+    "secim_metin": "2,5 Üst",
+    "spor": "futbol",
+    "lig": "Şampiyonlar Ligi",
+    "guven": "ORTA",
+    "ihtimal": 0.6585,
+    "skor": "1-1",
+    "tuttu": false
+   }
   },
   {
    "id": "2f13c5da1a2d2a94e4ceb59feca66992",
@@ -1587,7 +1713,25 @@
      "iddaa": 4.07,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    2,
+    1
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Barcelona",
+    "dep": "Manchester City",
+    "secim": "2,5 Üst",
+    "secim_metin": "2,5 Üst",
+    "spor": "futbol",
+    "lig": "Şampiyonlar Ligi",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.7521,
+    "skor": "2-1",
+    "tuttu": true
+   }
   },
   {
    "id": "87632464088d5ba058a6778feb2dc1a7",
@@ -1677,7 +1821,25 @@
      "iddaa": 4.05,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    3,
+    5
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Bayern Munich",
+    "dep": "Slavia Praha",
+    "secim": "MS 1",
+    "secim_metin": "MS 1",
+    "spor": "futbol",
+    "lig": "Şampiyonlar Ligi",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.8235,
+    "skor": "3-5",
+    "tuttu": false
+   }
   },
   {
    "id": "be2b45def43d95fa2344420b4290e22c",
@@ -1765,7 +1927,25 @@
      "iddaa": 4.08,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    2,
+    1
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Napoli",
+    "dep": "Club Brugge",
+    "secim": "2,5 Üst",
+    "secim_metin": "2,5 Üst",
+    "spor": "futbol",
+    "lig": "Şampiyonlar Ligi",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.7238,
+    "skor": "2-1",
+    "tuttu": true
+   }
   },
   {
    "id": "afc6d69dfe736e86d3cab235f91c2c27",
@@ -1860,7 +2040,25 @@
      "iddaa": 3.96,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    1,
+    1
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Manchester United",
+    "dep": "RB Leipzig",
+    "secim": "2,5 Üst",
+    "secim_metin": "2,5 Üst",
+    "spor": "futbol",
+    "lig": "Şampiyonlar Ligi",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.7352,
+    "skor": "1-1",
+    "tuttu": false
+   }
   },
   {
    "id": "3bda297b51104eabf24efdd5e7760345",
@@ -1950,7 +2148,25 @@
      "iddaa": 4.41,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    3,
+    3
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Birmingham City",
+    "dep": "Watford",
+    "secim": "MS 1",
+    "secim_metin": "MS 1",
+    "spor": "futbol",
+    "lig": "İngiltere Championship",
+    "guven": "ORTA",
+    "ihtimal": 0.6677,
+    "skor": "3-3",
+    "tuttu": false
+   }
   },
   {
    "id": "2d1a4524f5a01ba0fc111de996203378",
@@ -2045,7 +2261,25 @@
      "iddaa": 4.44,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    0,
+    2
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "West Ham United",
+    "dep": "Middlesbrough",
+    "secim": "KG Var",
+    "secim_metin": "KG Var",
+    "spor": "futbol",
+    "lig": "İngiltere Championship",
+    "guven": "ORTA",
+    "ihtimal": 0.625,
+    "skor": "0-2",
+    "tuttu": false
+   }
   }
  ],
  "secilen": [
