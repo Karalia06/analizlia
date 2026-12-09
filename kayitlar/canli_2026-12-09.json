@@ -2816,10 +2816,12 @@
     "korner_ust",
     7
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-09T19:28:34.422629+00:00",
    "kategori": "korner",
-   "sohbet_carpan": 1.0
+   "sohbet_carpan": 1.0,
+   "bitis_skor": "0-2",
+   "bildirildi": true
   },
   {
    "anahtar": "f7673435cdb3937617979d5c19766268#s1928agol106",
@@ -2834,7 +2836,7 @@
     "gol",
     1
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-09T19:28:34.422629+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2845,7 +2847,9 @@
     "lig_kodu": "soccer_italy_serie_b",
     "baslama": "2026-12-09T19:00:00Z"
    },
-   "kategori": "gol"
+   "kategori": "gol",
+   "bitis_skor": "0-2",
+   "bildirildi": true
   },
   {
    "anahtar": "f7673435cdb3937617979d5c19766268#s1928akorner107",
@@ -2860,7 +2864,7 @@
     "korner_alt",
     8
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-09T19:28:34.422629+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2872,7 +2876,9 @@
     "baslama": "2026-12-09T19:00:00Z"
    },
    "kategori": "korner",
-   "tur": "yuksek"
+   "tur": "yuksek",
+   "bitis_skor": "0-2",
+   "bildirildi": true
   },
   {
    "anahtar": "f7673435cdb3937617979d5c19766268#s1928akorner108",
@@ -2887,7 +2893,7 @@
     "korner_ust",
     9
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-09T19:28:34.422629+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2899,7 +2905,9 @@
     "baslama": "2026-12-09T19:00:00Z"
    },
    "kategori": "korner",
-   "tur": "sistem"
+   "tur": "sistem",
+   "bitis_skor": "0-2",
+   "bildirildi": true
   },
   {
    "anahtar": "f7673435cdb3937617979d5c19766268#s1928agol109",
@@ -2914,7 +2922,7 @@
     "alt",
     0
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-09T19:28:34.422629+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2926,7 +2934,9 @@
     "baslama": "2026-12-09T19:00:00Z"
    },
    "kategori": "gol",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "0-2",
+   "bildirildi": true
   },
   {
    "anahtar": "66d437be213c9d1ccfa3835bc6d17231#0",
@@ -2941,10 +2951,12 @@
     "alt",
     2
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-09T19:28:34.422629+00:00",
    "kategori": "gol",
-   "sohbet_carpan": 1.0
+   "sohbet_carpan": 1.0,
+   "bitis_skor": "3-1",
+   "bildirildi": true
   },
   {
    "anahtar": "66d437be213c9d1ccfa3835bc6d17231#s1928akorner111",
@@ -2959,7 +2971,7 @@
     "korner_ust",
     5
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-09T19:28:34.422629+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2970,7 +2982,9 @@
     "lig_kodu": "soccer_italy_serie_b",
     "baslama": "2026-12-09T19:00:00Z"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "3-1",
+   "bildirildi": true
   },
   {
    "anahtar": "66d437be213c9d1ccfa3835bc6d17231#s1928akorner112",
@@ -2985,7 +2999,7 @@
     "korner_alt",
     6
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-09T19:28:34.422629+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2997,7 +3011,9 @@
     "baslama": "2026-12-09T19:00:00Z"
    },
    "kategori": "korner",
-   "tur": "yuksek"
+   "tur": "yuksek",
+   "bitis_skor": "3-1",
+   "bildirildi": true
   },
   {
    "anahtar": "66d437be213c9d1ccfa3835bc6d17231#s1928akorner113",
@@ -3012,7 +3028,7 @@
     "korner_ust",
     7
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-09T19:28:34.422629+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -3024,7 +3040,9 @@
     "baslama": "2026-12-09T19:00:00Z"
    },
    "kategori": "korner",
-   "tur": "sistem"
+   "tur": "sistem",
+   "bitis_skor": "3-1",
+   "bildirildi": true
   },
   {
    "anahtar": "66d437be213c9d1ccfa3835bc6d17231#s1928asonuc114",
@@ -3039,7 +3057,7 @@
     "kazanir",
     "dep"
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-09T19:28:34.422629+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -3051,7 +3069,9 @@
     "baslama": "2026-12-09T19:00:00Z"
    },
    "kategori": "sonuc",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "3-1",
+   "bildirildi": true
   }
  ],
  "bildirilen_sonuclar": [
@@ -3199,6 +3219,18 @@
    1,
    0,
    1,
+   0
+  ],
+  "f7673435cdb3937617979d5c19766268": [
+   0,
+   2,
+   0,
+   0
+  ],
+  "66d437be213c9d1ccfa3835bc6d17231": [
+   3,
+   1,
+   0,
    0
   ]
  },
