@@ -749,6 +749,756 @@
    },
    "kategori": "korner",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "90941f0ac4b961cf3e119d5dce65ccfa#1",
+   "mac_id": "90941f0ac4b961cf3e119d5dce65ccfa",
+   "ev": "Arsenal",
+   "dep": "Real Madrid",
+   "dakika": 56,
+   "skor": "2-4",
+   "metin": "MS 6,5 Üst",
+   "ihtimal": 0.761,
+   "kural": [
+    "gol",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kategori": "gol",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "90941f0ac4b961cf3e119d5dce65ccfa#s2116akart31",
+   "mac_id": "90941f0ac4b961cf3e119d5dce65ccfa",
+   "ev": "Arsenal",
+   "dep": "Real Madrid",
+   "dakika": 56,
+   "skor": "2-4",
+   "metin": "Kart 2,5 Üst (şu an 2)",
+   "ihtimal": 0.728,
+   "kural": [
+    "kart_ust",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "90941f0ac4b961cf3e119d5dce65ccfa",
+    "ev": "Arsenal",
+    "dep": "Real Madrid",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "90941f0ac4b961cf3e119d5dce65ccfa#s2116akart32",
+   "mac_id": "90941f0ac4b961cf3e119d5dce65ccfa",
+   "ev": "Arsenal",
+   "dep": "Real Madrid",
+   "dakika": 56,
+   "skor": "2-4",
+   "metin": "Kart 3,5 Alt (şu an 2)",
+   "ihtimal": 0.578,
+   "kural": [
+    "kart_alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "90941f0ac4b961cf3e119d5dce65ccfa",
+    "ev": "Arsenal",
+    "dep": "Real Madrid",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "90941f0ac4b961cf3e119d5dce65ccfa#s2116akart33",
+   "mac_id": "90941f0ac4b961cf3e119d5dce65ccfa",
+   "ev": "Arsenal",
+   "dep": "Real Madrid",
+   "dakika": 56,
+   "skor": "2-4",
+   "metin": "Kart 3,5 Üst (şu an 2)",
+   "ihtimal": 0.422,
+   "kural": [
+    "kart_ust",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "90941f0ac4b961cf3e119d5dce65ccfa",
+    "ev": "Arsenal",
+    "dep": "Real Madrid",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "90941f0ac4b961cf3e119d5dce65ccfa#s2116akart34",
+   "mac_id": "90941f0ac4b961cf3e119d5dce65ccfa",
+   "ev": "Arsenal",
+   "dep": "Real Madrid",
+   "dakika": 56,
+   "skor": "2-4",
+   "metin": "Kart 4,5 Üst (şu an 2)",
+   "ihtimal": 0.211,
+   "kural": [
+    "kart_ust",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "90941f0ac4b961cf3e119d5dce65ccfa",
+    "ev": "Arsenal",
+    "dep": "Real Madrid",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "30e99708798a975dc6d3c7ae8f72062f#1",
+   "mac_id": "30e99708798a975dc6d3c7ae8f72062f",
+   "ev": "PSV Eindhoven",
+   "dep": "Atlético Madrid",
+   "dakika": 56,
+   "skor": "0-1",
+   "metin": "MS 1,5 Üst",
+   "ihtimal": 0.749,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kategori": "gol",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "30e99708798a975dc6d3c7ae8f72062f#s2116akorner36",
+   "mac_id": "30e99708798a975dc6d3c7ae8f72062f",
+   "ev": "PSV Eindhoven",
+   "dep": "Atlético Madrid",
+   "dakika": 56,
+   "skor": "0-1",
+   "metin": "Korner 7,5 Alt (şu an 3)",
+   "ihtimal": 0.752,
+   "kural": [
+    "korner_alt",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "30e99708798a975dc6d3c7ae8f72062f",
+    "ev": "PSV Eindhoven",
+    "dep": "Atlético Madrid",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "30e99708798a975dc6d3c7ae8f72062f#s2116akart37",
+   "mac_id": "30e99708798a975dc6d3c7ae8f72062f",
+   "ev": "PSV Eindhoven",
+   "dep": "Atlético Madrid",
+   "dakika": 56,
+   "skor": "0-1",
+   "metin": "Kart 3,5 Alt (şu an 2)",
+   "ihtimal": 0.578,
+   "kural": [
+    "kart_alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "30e99708798a975dc6d3c7ae8f72062f",
+    "ev": "PSV Eindhoven",
+    "dep": "Atlético Madrid",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "30e99708798a975dc6d3c7ae8f72062f#s2116akart38",
+   "mac_id": "30e99708798a975dc6d3c7ae8f72062f",
+   "ev": "PSV Eindhoven",
+   "dep": "Atlético Madrid",
+   "dakika": 56,
+   "skor": "0-1",
+   "metin": "Kart 3,5 Üst (şu an 2)",
+   "ihtimal": 0.422,
+   "kural": [
+    "kart_ust",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "30e99708798a975dc6d3c7ae8f72062f",
+    "ev": "PSV Eindhoven",
+    "dep": "Atlético Madrid",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "30e99708798a975dc6d3c7ae8f72062f#s2116akart39",
+   "mac_id": "30e99708798a975dc6d3c7ae8f72062f",
+   "ev": "PSV Eindhoven",
+   "dep": "Atlético Madrid",
+   "dakika": 56,
+   "skor": "0-1",
+   "metin": "Kart 4,5 Üst (şu an 2)",
+   "ihtimal": 0.211,
+   "kural": [
+    "kart_ust",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "30e99708798a975dc6d3c7ae8f72062f",
+    "ev": "PSV Eindhoven",
+    "dep": "Atlético Madrid",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "a0b196dc9126e2ff5b24e07f0b7cbad1#1",
+   "mac_id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
+   "ev": "RC Lens",
+   "dep": "Bodø/Glimt",
+   "dakika": 57,
+   "skor": "2-0",
+   "metin": "MS 2,5 Üst",
+   "ihtimal": 0.783,
+   "kural": [
+    "gol",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kategori": "gol",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "a0b196dc9126e2ff5b24e07f0b7cbad1#s2116akart41",
+   "mac_id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
+   "ev": "RC Lens",
+   "dep": "Bodø/Glimt",
+   "dakika": 57,
+   "skor": "2-0",
+   "metin": "Kart 2,5 Alt (şu an 1)",
+   "ihtimal": 0.709,
+   "kural": [
+    "kart_alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
+    "ev": "RC Lens",
+    "dep": "Bodø/Glimt",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "a0b196dc9126e2ff5b24e07f0b7cbad1#s2116agol42",
+   "mac_id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
+   "ev": "RC Lens",
+   "dep": "Bodø/Glimt",
+   "dakika": 57,
+   "skor": "2-0",
+   "metin": "MS 3,5 Alt",
+   "ihtimal": 0.548,
+   "kural": [
+    "alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
+    "ev": "RC Lens",
+    "dep": "Bodø/Glimt",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "gol",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "a0b196dc9126e2ff5b24e07f0b7cbad1#s2116agol43",
+   "mac_id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
+   "ev": "RC Lens",
+   "dep": "Bodø/Glimt",
+   "dakika": 57,
+   "skor": "2-0",
+   "metin": "MS 3,5 Üst",
+   "ihtimal": 0.452,
+   "kural": [
+    "gol",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
+    "ev": "RC Lens",
+    "dep": "Bodø/Glimt",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "gol",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "a0b196dc9126e2ff5b24e07f0b7cbad1#s2116agol44",
+   "mac_id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
+   "ev": "RC Lens",
+   "dep": "Bodø/Glimt",
+   "dakika": 57,
+   "skor": "2-0",
+   "metin": "MS 2,5 Alt",
+   "ihtimal": 0.217,
+   "kural": [
+    "alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
+    "ev": "RC Lens",
+    "dep": "Bodø/Glimt",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "gol",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "d4ac366d8f949adc772695474ea5487e#1",
+   "mac_id": "d4ac366d8f949adc772695474ea5487e",
+   "ev": "Liverpool",
+   "dep": "Porto",
+   "dakika": 57,
+   "skor": "0-0",
+   "metin": "Korner 11,5 Alt (şu an 6)",
+   "ihtimal": 0.769,
+   "kural": [
+    "korner_alt",
+    11
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "d4ac366d8f949adc772695474ea5487e#s2116agol46",
+   "mac_id": "d4ac366d8f949adc772695474ea5487e",
+   "ev": "Liverpool",
+   "dep": "Porto",
+   "dakika": 57,
+   "skor": "0-0",
+   "metin": "MS 2,5 Alt",
+   "ihtimal": 0.782,
+   "kural": [
+    "alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "d4ac366d8f949adc772695474ea5487e",
+    "ev": "Liverpool",
+    "dep": "Porto",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "d4ac366d8f949adc772695474ea5487e#s2116asonuc47",
+   "mac_id": "d4ac366d8f949adc772695474ea5487e",
+   "ev": "Liverpool",
+   "dep": "Porto",
+   "dakika": 57,
+   "skor": "0-0",
+   "metin": "Liverpool kazanır",
+   "ihtimal": 0.592,
+   "kural": [
+    "kazanir",
+    "ev"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "d4ac366d8f949adc772695474ea5487e",
+    "ev": "Liverpool",
+    "dep": "Porto",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "sonuc",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "d4ac366d8f949adc772695474ea5487e#s2116akart48",
+   "mac_id": "d4ac366d8f949adc772695474ea5487e",
+   "ev": "Liverpool",
+   "dep": "Porto",
+   "dakika": 57,
+   "skor": "0-0",
+   "metin": "Kart 3,5 Üst (şu an 2)",
+   "ihtimal": 0.407,
+   "kural": [
+    "kart_ust",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "d4ac366d8f949adc772695474ea5487e",
+    "ev": "Liverpool",
+    "dep": "Porto",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "d4ac366d8f949adc772695474ea5487e#s2116agol49",
+   "mac_id": "d4ac366d8f949adc772695474ea5487e",
+   "ev": "Liverpool",
+   "dep": "Porto",
+   "dakika": 57,
+   "skor": "0-0",
+   "metin": "MS 2,5 Üst",
+   "ihtimal": 0.218,
+   "kural": [
+    "gol",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "d4ac366d8f949adc772695474ea5487e",
+    "ev": "Liverpool",
+    "dep": "Porto",
+    "lig": "Şampiyonlar Ligi",
+    "lig_kodu": "soccer_uefa_champs_league",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "gol",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "2135c982bba3ab1c80689ae647fdd117#1",
+   "mac_id": "2135c982bba3ab1c80689ae647fdd117",
+   "ev": "Southampton",
+   "dep": "Burnley",
+   "dakika": 57,
+   "skor": "0-0",
+   "metin": "Korner 11,5 Alt (şu an 6)",
+   "ihtimal": 0.753,
+   "kural": [
+    "korner_alt",
+    11
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "2135c982bba3ab1c80689ae647fdd117#s2116agol51",
+   "mac_id": "2135c982bba3ab1c80689ae647fdd117",
+   "ev": "Southampton",
+   "dep": "Burnley",
+   "dakika": 57,
+   "skor": "0-0",
+   "metin": "MS 0,5 Üst",
+   "ihtimal": 0.733,
+   "kural": [
+    "gol",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "2135c982bba3ab1c80689ae647fdd117",
+    "ev": "Southampton",
+    "dep": "Burnley",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "2135c982bba3ab1c80689ae647fdd117#s2116akorner52",
+   "mac_id": "2135c982bba3ab1c80689ae647fdd117",
+   "ev": "Southampton",
+   "dep": "Burnley",
+   "dakika": 57,
+   "skor": "0-0",
+   "metin": "Korner 9,5 Üst (şu an 6)",
+   "ihtimal": 0.564,
+   "kural": [
+    "korner_ust",
+    10
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "2135c982bba3ab1c80689ae647fdd117",
+    "ev": "Southampton",
+    "dep": "Burnley",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "2135c982bba3ab1c80689ae647fdd117#s2116akorner53",
+   "mac_id": "2135c982bba3ab1c80689ae647fdd117",
+   "ev": "Southampton",
+   "dep": "Burnley",
+   "dakika": 57,
+   "skor": "0-0",
+   "metin": "Korner 9,5 Alt (şu an 6)",
+   "ihtimal": 0.436,
+   "kural": [
+    "korner_alt",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "2135c982bba3ab1c80689ae647fdd117",
+    "ev": "Southampton",
+    "dep": "Burnley",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "2135c982bba3ab1c80689ae647fdd117#s2116akg54",
+   "mac_id": "2135c982bba3ab1c80689ae647fdd117",
+   "ev": "Southampton",
+   "dep": "Burnley",
+   "dakika": 57,
+   "skor": "0-0",
+   "metin": "KG Var",
+   "ihtimal": 0.226,
+   "kural": [
+    "kg",
+    true
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "2135c982bba3ab1c80689ae647fdd117",
+    "ev": "Southampton",
+    "dep": "Burnley",
+    "lig": "İngiltere Championship",
+    "lig_kodu": "soccer_efl_champ",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "kg",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "6ddce5902e5c5ac846dabd4f66559755#1",
+   "mac_id": "6ddce5902e5c5ac846dabd4f66559755",
+   "ev": "Andorra CF",
+   "dep": "Mallorca",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Korner 3,5 Üst (şu an 2)",
+   "ihtimal": 0.745,
+   "kural": [
+    "korner_ust",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "6ddce5902e5c5ac846dabd4f66559755#s2116akart56",
+   "mac_id": "6ddce5902e5c5ac846dabd4f66559755",
+   "ev": "Andorra CF",
+   "dep": "Mallorca",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Kart 6,5 Üst (şu an 5)",
+   "ihtimal": 0.744,
+   "kural": [
+    "kart_ust",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "6ddce5902e5c5ac846dabd4f66559755",
+    "ev": "Andorra CF",
+    "dep": "Mallorca",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "6ddce5902e5c5ac846dabd4f66559755#s2116akart57",
+   "mac_id": "6ddce5902e5c5ac846dabd4f66559755",
+   "ev": "Andorra CF",
+   "dep": "Mallorca",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Kart 7,5 Üst (şu an 5)",
+   "ihtimal": 0.531,
+   "kural": [
+    "kart_ust",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "6ddce5902e5c5ac846dabd4f66559755",
+    "ev": "Andorra CF",
+    "dep": "Mallorca",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "6ddce5902e5c5ac846dabd4f66559755#s2116akart58",
+   "mac_id": "6ddce5902e5c5ac846dabd4f66559755",
+   "ev": "Andorra CF",
+   "dep": "Mallorca",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Kart 7,5 Alt (şu an 5)",
+   "ihtimal": 0.469,
+   "kural": [
+    "kart_alt",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "6ddce5902e5c5ac846dabd4f66559755",
+    "ev": "Andorra CF",
+    "dep": "Mallorca",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "6ddce5902e5c5ac846dabd4f66559755#s2116akart59",
+   "mac_id": "6ddce5902e5c5ac846dabd4f66559755",
+   "ev": "Andorra CF",
+   "dep": "Mallorca",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Kart 9,5 Üst (şu an 5)",
+   "ihtimal": 0.198,
+   "kural": [
+    "kart_ust",
+    10
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-09T21:16:02.724018+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "6ddce5902e5c5ac846dabd4f66559755",
+    "ev": "Andorra CF",
+    "dep": "Mallorca",
+    "lig": "İspanya La Liga 2",
+    "lig_kodu": "soccer_spain_segunda_division",
+    "baslama": "2026-12-09T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": []
