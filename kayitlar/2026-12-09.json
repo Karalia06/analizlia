@@ -94,7 +94,25 @@
      "iddaa": 4.09,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    0,
+    0
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Real Betis",
+    "dep": "Como",
+    "secim": "KG Var",
+    "secim_metin": "KG Var",
+    "spor": "futbol",
+    "lig": "Şampiyonlar Ligi",
+    "guven": "ORTA",
+    "ihtimal": 0.6542,
+    "skor": "0-0",
+    "tuttu": false
+   }
   },
   {
    "id": "02ef18ded1d7ed2c53c83802f1b260a4",
@@ -1134,7 +1152,25 @@
      "iddaa": 4.01,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    1,
+    1
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "PSV Eindhoven",
+    "dep": "Atlético Madrid",
+    "secim": "2,5 Üst",
+    "secim_metin": "2,5 Üst",
+    "spor": "futbol",
+    "lig": "Şampiyonlar Ligi",
+    "guven": "ORTA",
+    "ihtimal": 0.6651,
+    "skor": "1-1",
+    "tuttu": false
+   }
   },
   {
    "id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
@@ -1229,7 +1265,25 @@
      "iddaa": 3.8,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    4,
+    0
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "RC Lens",
+    "dep": "Bodø/Glimt",
+    "secim": "KG Var",
+    "secim_metin": "KG Var",
+    "spor": "futbol",
+    "lig": "Şampiyonlar Ligi",
+    "guven": "ORTA",
+    "ihtimal": 0.6848,
+    "skor": "4-0",
+    "tuttu": false
+   }
   },
   {
    "id": "035ff956c73ea2a9700fef5aaa880268",
@@ -1324,7 +1378,25 @@
      "iddaa": 4.02,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    2,
+    1
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Borussia Dortmund",
+    "dep": "Inter Milan",
+    "secim": "KG Var",
+    "secim_metin": "KG Var",
+    "spor": "futbol",
+    "lig": "Şampiyonlar Ligi",
+    "guven": "ORTA",
+    "ihtimal": 0.6725,
+    "skor": "2-1",
+    "tuttu": true
+   }
   },
   {
    "id": "1acb765b628f5ee04071df556d5fe842",
@@ -1419,7 +1491,25 @@
      "iddaa": 3.83,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    2,
+    2
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "LASK",
+    "dep": "Fenerbahce",
+    "secim": "KG Var",
+    "secim_metin": "KG Var",
+    "spor": "futbol",
+    "lig": "Şampiyonlar Ligi",
+    "guven": "ORTA",
+    "ihtimal": 0.6729,
+    "skor": "2-2",
+    "tuttu": true
+   }
   },
   {
    "id": "2de9daab886f1298c62e23c7439b5a81",
@@ -1514,7 +1604,25 @@
      "iddaa": 3.78,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    0,
+    1
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "VfB Stuttgart",
+    "dep": "Lille",
+    "secim": "KG Var",
+    "secim_metin": "KG Var",
+    "spor": "futbol",
+    "lig": "Şampiyonlar Ligi",
+    "guven": "ORTA",
+    "ihtimal": 0.6446,
+    "skor": "0-1",
+    "tuttu": false
+   }
   },
   {
    "id": "d4ac366d8f949adc772695474ea5487e",
@@ -1604,7 +1712,25 @@
      "iddaa": 4.01,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    1,
+    2
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Liverpool",
+    "dep": "Porto",
+    "secim": "MS 1",
+    "secim_metin": "MS 1",
+    "spor": "futbol",
+    "lig": "Şampiyonlar Ligi",
+    "guven": "ORTA",
+    "ihtimal": 0.6602,
+    "skor": "1-2",
+    "tuttu": false
+   }
   },
   {
    "id": "2135c982bba3ab1c80689ae647fdd117",
@@ -1699,7 +1825,25 @@
      "iddaa": 4.12,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    1,
+    1
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Southampton",
+    "dep": "Burnley",
+    "secim": "2,5 Üst",
+    "secim_metin": "2,5 Üst",
+    "spor": "futbol",
+    "lig": "İngiltere Championship",
+    "guven": "ORTA",
+    "ihtimal": 0.6168,
+    "skor": "1-1",
+    "tuttu": false
+   }
   },
   {
    "id": "6ddce5902e5c5ac846dabd4f66559755",
@@ -1889,7 +2033,25 @@
      "iddaa": 4.1,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    2,
+    0
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "CD Castellón",
+    "dep": "SD Eibar",
+    "secim": "MS 1",
+    "secim_metin": "MS 1",
+    "spor": "futbol",
+    "lig": "İspanya La Liga 2",
+    "guven": "ORTA",
+    "ihtimal": 0.6083,
+    "skor": "2-0",
+    "tuttu": true
+   }
   },
   {
    "id": "ee045bffefafab558d9717376f658ba9",
