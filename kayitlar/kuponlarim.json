@@ -1,0 +1,150 @@
+{
+ "sayac": 1,
+ "kuponlar": [
+  {
+   "no": 1,
+   "eklendi": "2026-12-10T18:22:41.233624+00:00",
+   "tip": "sistem",
+   "sistem": "5/7",
+   "toplam_oran": 6.002,
+   "ayaklar": [
+    {
+     "ev": "FC Kairat Almaty",
+     "dep": "Universitatea Craiova",
+     "secim": "2,5 Alt",
+     "ham": "Alt (2.5)",
+     "oran": 1.67,
+     "spor": "futbol",
+     "olay_id": "401915737",
+     "son_durum": "yatti",
+     "gun": "20261210",
+     "baslama": "2026-12-10T15:30Z",
+     "ters": false,
+     "espn_ev": "Kairat Almaty",
+     "espn_dep": "Universitatea Craiova",
+     "skor": [
+      0,
+      3
+     ],
+     "asama": "post",
+     "kirmizi": 0,
+     "gol": 3,
+     "period": 2
+    },
+    {
+     "ev": "AZ Alkmaar",
+     "dep": "SK Sturm Graz",
+     "secim": "MS 1",
+     "ham": "AZ Alkmaar",
+     "oran": 1.44,
+     "spor": "futbol",
+     "olay_id": "401915494",
+     "son_durum": "tutmuyor",
+     "gun": "20261210",
+     "baslama": "2026-12-10T17:45Z",
+     "ters": false,
+     "espn_ev": "AZ Alkmaar",
+     "espn_dep": "SK Sturm Graz",
+     "skor": [
+      0,
+      0
+     ],
+     "asama": "in",
+     "kirmizi": 0,
+     "gol": 0,
+     "period": 1
+    },
+    {
+     "ev": "RSC Anderlecht",
+     "dep": "TSG 1899 Hoffenheim",
+     "secim": "KG Var",
+     "ham": "Evet",
+     "oran": 1.43,
+     "spor": "futbol",
+     "olay_id": "401915511",
+     "son_durum": "tutmuyor",
+     "gun": "20261210",
+     "baslama": "2026-12-10T17:45Z",
+     "ters": false,
+     "espn_ev": "Anderlecht",
+     "espn_dep": "TSG Hoffenheim",
+     "skor": [
+      0,
+      2
+     ],
+     "asama": "in",
+     "kirmizi": 0,
+     "gol": 2,
+     "period": 1
+    },
+    {
+     "ev": "Fenerbahçe",
+     "dep": "Anadolu Efes SK",
+     "secim": "MS 1",
+     "ham": "Fenerbahçe",
+     "oran": 1.25,
+     "spor": "basketbol",
+     "olay_id": null,
+     "son_durum": null
+    },
+    {
+     "ev": "Zalgiris Kaunas",
+     "dep": "Laboral Kutxa Baskonia",
+     "secim": "MS 1",
+     "ham": "Zalgiris Kaunas",
+     "oran": 1.18,
+     "spor": "basketbol",
+     "olay_id": null,
+     "son_durum": null
+    },
+    {
+     "ev": "Anaheim Ducks",
+     "dep": "Montreal Canadiens",
+     "secim": "MS 2",
+     "ham": "Montreal Canadiens",
+     "oran": 1.52,
+     "spor": "hokey",
+     "olay_id": "401892895",
+     "son_durum": "bekliyor",
+     "gun": "20261211",
+     "baslama": "2026-12-11T00:00Z",
+     "ters": true,
+     "espn_ev": "Montreal Canadiens",
+     "espn_dep": "Anaheim Ducks",
+     "skor": [
+      0,
+      0
+     ],
+     "asama": "pre",
+     "kirmizi": 0,
+     "gol": 0,
+     "period": 0
+    },
+    {
+     "ev": "Boston Bruins",
+     "dep": "Tampa Bay Lightning",
+     "secim": "MS 2",
+     "ham": "Tampa Bay Lightning",
+     "oran": 1.57,
+     "spor": "hokey",
+     "olay_id": "401892897",
+     "son_durum": "bekliyor",
+     "gun": "20261211",
+     "baslama": "2026-12-11T00:00Z",
+     "ters": true,
+     "espn_ev": "Tampa Bay Lightning",
+     "espn_dep": "Boston Bruins",
+     "skor": [
+      0,
+      0
+     ],
+     "asama": "pre",
+     "kirmizi": 0,
+     "gol": 0,
+     "period": 0
+    }
+   ],
+   "bitti": false
+  }
+ ]
+}
