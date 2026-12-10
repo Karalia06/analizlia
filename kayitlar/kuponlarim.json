@@ -50,9 +50,9 @@
       0
      ],
      "asama": "in",
-     "kirmizi": 0,
+     "kirmizi": 1,
      "gol": 0,
-     "period": 1
+     "period": 2
     },
     {
      "ev": "RSC Anderlecht",
@@ -75,7 +75,7 @@
      "asama": "in",
      "kirmizi": 0,
      "gol": 3,
-     "period": 1
+     "period": 2
     },
     {
      "ev": "Fenerbahçe",
@@ -192,9 +192,9 @@
       0
      ],
      "asama": "in",
-     "kirmizi": 0,
+     "kirmizi": 1,
      "gol": 0,
-     "period": 1
+     "period": 2
     }
    ],
    "bitti": false
