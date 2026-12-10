@@ -2824,6 +2824,506 @@
    },
    "kategori": "sonuc",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "29b7977e60b22e9a6f53559a55d5c4e9#0",
+   "mac_id": "29b7977e60b22e9a6f53559a55d5c4e9",
+   "ev": "AZ Alkmaar",
+   "dep": "SK Sturm Graz",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Korner 6,5 Üst (şu an 2)",
+   "ihtimal": 0.73,
+   "kural": [
+    "korner_ust",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T18:12:32.144305+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "29b7977e60b22e9a6f53559a55d5c4e9#s1812akart106",
+   "mac_id": "29b7977e60b22e9a6f53559a55d5c4e9",
+   "ev": "AZ Alkmaar",
+   "dep": "SK Sturm Graz",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Kart 3,5 Alt (şu an 0)",
+   "ihtimal": 0.788,
+   "kural": [
+    "kart_alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T18:12:32.144305+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "29b7977e60b22e9a6f53559a55d5c4e9",
+    "ev": "AZ Alkmaar",
+    "dep": "SK Sturm Graz",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T17:45:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "29b7977e60b22e9a6f53559a55d5c4e9#s1812akorner107",
+   "mac_id": "29b7977e60b22e9a6f53559a55d5c4e9",
+   "ev": "AZ Alkmaar",
+   "dep": "SK Sturm Graz",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Korner 8,5 Alt (şu an 2)",
+   "ihtimal": 0.554,
+   "kural": [
+    "korner_alt",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T18:12:32.144305+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "29b7977e60b22e9a6f53559a55d5c4e9",
+    "ev": "AZ Alkmaar",
+    "dep": "SK Sturm Graz",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T17:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "29b7977e60b22e9a6f53559a55d5c4e9#s1812akorner108",
+   "mac_id": "29b7977e60b22e9a6f53559a55d5c4e9",
+   "ev": "AZ Alkmaar",
+   "dep": "SK Sturm Graz",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Korner 8,5 Üst (şu an 2)",
+   "ihtimal": 0.446,
+   "kural": [
+    "korner_ust",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T18:12:32.144305+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "29b7977e60b22e9a6f53559a55d5c4e9",
+    "ev": "AZ Alkmaar",
+    "dep": "SK Sturm Graz",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T17:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "29b7977e60b22e9a6f53559a55d5c4e9#s1812akorner109",
+   "mac_id": "29b7977e60b22e9a6f53559a55d5c4e9",
+   "ev": "AZ Alkmaar",
+   "dep": "SK Sturm Graz",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Korner 10,5 Üst (şu an 2)",
+   "ihtimal": 0.212,
+   "kural": [
+    "korner_ust",
+    11
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T18:12:32.144305+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "29b7977e60b22e9a6f53559a55d5c4e9",
+    "ev": "AZ Alkmaar",
+    "dep": "SK Sturm Graz",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T17:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "62756acb4634f1b47e135cca1ca7f96e#0",
+   "mac_id": "62756acb4634f1b47e135cca1ca7f96e",
+   "ev": "Anderlecht",
+   "dep": "TSG Hoffenheim",
+   "dakika": 27,
+   "skor": "0-1",
+   "metin": "Kart 2,5 Üst (şu an 1)",
+   "ihtimal": 0.754,
+   "kural": [
+    "kart_ust",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T18:12:32.144305+00:00",
+   "kategori": "kart",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "62756acb4634f1b47e135cca1ca7f96e#s1812akorner111",
+   "mac_id": "62756acb4634f1b47e135cca1ca7f96e",
+   "ev": "Anderlecht",
+   "dep": "TSG Hoffenheim",
+   "dakika": 27,
+   "skor": "0-1",
+   "metin": "Korner 4,5 Üst (şu an 1)",
+   "ihtimal": 0.757,
+   "kural": [
+    "korner_ust",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T18:12:32.144305+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "62756acb4634f1b47e135cca1ca7f96e",
+    "ev": "Anderlecht",
+    "dep": "TSG Hoffenheim",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T17:45:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "62756acb4634f1b47e135cca1ca7f96e#s1812akorner112",
+   "mac_id": "62756acb4634f1b47e135cca1ca7f96e",
+   "ev": "Anderlecht",
+   "dep": "TSG Hoffenheim",
+   "dakika": 27,
+   "skor": "0-1",
+   "metin": "Korner 6,5 Alt (şu an 1)",
+   "ihtimal": 0.551,
+   "kural": [
+    "korner_alt",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T18:12:32.144305+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "62756acb4634f1b47e135cca1ca7f96e",
+    "ev": "Anderlecht",
+    "dep": "TSG Hoffenheim",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T17:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "62756acb4634f1b47e135cca1ca7f96e#s1812akorner113",
+   "mac_id": "62756acb4634f1b47e135cca1ca7f96e",
+   "ev": "Anderlecht",
+   "dep": "TSG Hoffenheim",
+   "dakika": 27,
+   "skor": "0-1",
+   "metin": "Korner 6,5 Üst (şu an 1)",
+   "ihtimal": 0.449,
+   "kural": [
+    "korner_ust",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T18:12:32.144305+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "62756acb4634f1b47e135cca1ca7f96e",
+    "ev": "Anderlecht",
+    "dep": "TSG Hoffenheim",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T17:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "62756acb4634f1b47e135cca1ca7f96e#s1812akart114",
+   "mac_id": "62756acb4634f1b47e135cca1ca7f96e",
+   "ev": "Anderlecht",
+   "dep": "TSG Hoffenheim",
+   "dakika": 27,
+   "skor": "0-1",
+   "metin": "Kart 5,5 Üst (şu an 1)",
+   "ihtimal": 0.207,
+   "kural": [
+    "kart_ust",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T18:12:32.144305+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "62756acb4634f1b47e135cca1ca7f96e",
+    "ev": "Anderlecht",
+    "dep": "TSG Hoffenheim",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T17:45:00Z"
+   },
+   "kategori": "kart",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "2e5ea90c709ce99730ba75eede871274#0",
+   "mac_id": "2e5ea90c709ce99730ba75eede871274",
+   "ev": "Marseille",
+   "dep": "Celta Vigo",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "Korner 6,5 Alt (şu an 0)",
+   "ihtimal": 0.798,
+   "kural": [
+    "korner_alt",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T18:12:32.144305+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "2e5ea90c709ce99730ba75eede871274#s1812agol116",
+   "mac_id": "2e5ea90c709ce99730ba75eede871274",
+   "ev": "Marseille",
+   "dep": "Celta Vigo",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "MS 2,5 Alt",
+   "ihtimal": 0.697,
+   "kural": [
+    "alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T18:12:32.144305+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "2e5ea90c709ce99730ba75eede871274",
+    "ev": "Marseille",
+    "dep": "Celta Vigo",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T17:45:00Z"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "2e5ea90c709ce99730ba75eede871274#s1812agol117",
+   "mac_id": "2e5ea90c709ce99730ba75eede871274",
+   "ev": "Marseille",
+   "dep": "Celta Vigo",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "MS 1,5 Üst",
+   "ihtimal": 0.573,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T18:12:32.144305+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "2e5ea90c709ce99730ba75eede871274",
+    "ev": "Marseille",
+    "dep": "Celta Vigo",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T17:45:00Z"
+   },
+   "kategori": "gol",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "2e5ea90c709ce99730ba75eede871274#s1812agol118",
+   "mac_id": "2e5ea90c709ce99730ba75eede871274",
+   "ev": "Marseille",
+   "dep": "Celta Vigo",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "MS 1,5 Alt",
+   "ihtimal": 0.427,
+   "kural": [
+    "alt",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T18:12:32.144305+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "2e5ea90c709ce99730ba75eede871274",
+    "ev": "Marseille",
+    "dep": "Celta Vigo",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T17:45:00Z"
+   },
+   "kategori": "gol",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "2e5ea90c709ce99730ba75eede871274#s1812akorner119",
+   "mac_id": "2e5ea90c709ce99730ba75eede871274",
+   "ev": "Marseille",
+   "dep": "Celta Vigo",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "Korner 6,5 Üst (şu an 0)",
+   "ihtimal": 0.202,
+   "kural": [
+    "korner_ust",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T18:12:32.144305+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "2e5ea90c709ce99730ba75eede871274",
+    "ev": "Marseille",
+    "dep": "Celta Vigo",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T17:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "b6223a8630a2bb549b8b0b92db3a673d#0",
+   "mac_id": "b6223a8630a2bb549b8b0b92db3a673d",
+   "ev": "Omonoia FC",
+   "dep": "Celtic",
+   "dakika": 27,
+   "skor": "1-1",
+   "metin": "Korner 4,5 Üst (şu an 1)",
+   "ihtimal": 0.757,
+   "kural": [
+    "korner_ust",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T18:12:32.144305+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "b6223a8630a2bb549b8b0b92db3a673d#s1812agol121",
+   "mac_id": "b6223a8630a2bb549b8b0b92db3a673d",
+   "ev": "Omonoia FC",
+   "dep": "Celtic",
+   "dakika": 27,
+   "skor": "1-1",
+   "metin": "MS 3,5 Üst",
+   "ihtimal": 0.723,
+   "kural": [
+    "gol",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T18:12:32.144305+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "b6223a8630a2bb549b8b0b92db3a673d",
+    "ev": "Omonoia FC",
+    "dep": "Celtic",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T17:45:00Z"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "b6223a8630a2bb549b8b0b92db3a673d#s1812akorner122",
+   "mac_id": "b6223a8630a2bb549b8b0b92db3a673d",
+   "ev": "Omonoia FC",
+   "dep": "Celtic",
+   "dakika": 27,
+   "skor": "1-1",
+   "metin": "Korner 6,5 Alt (şu an 1)",
+   "ihtimal": 0.551,
+   "kural": [
+    "korner_alt",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T18:12:32.144305+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "b6223a8630a2bb549b8b0b92db3a673d",
+    "ev": "Omonoia FC",
+    "dep": "Celtic",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T17:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "b6223a8630a2bb549b8b0b92db3a673d#s1812akorner123",
+   "mac_id": "b6223a8630a2bb549b8b0b92db3a673d",
+   "ev": "Omonoia FC",
+   "dep": "Celtic",
+   "dakika": 27,
+   "skor": "1-1",
+   "metin": "Korner 6,5 Üst (şu an 1)",
+   "ihtimal": 0.449,
+   "kural": [
+    "korner_ust",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T18:12:32.144305+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "b6223a8630a2bb549b8b0b92db3a673d",
+    "ev": "Omonoia FC",
+    "dep": "Celtic",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T17:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "b6223a8630a2bb549b8b0b92db3a673d#s1812akorner124",
+   "mac_id": "b6223a8630a2bb549b8b0b92db3a673d",
+   "ev": "Omonoia FC",
+   "dep": "Celtic",
+   "dakika": 27,
+   "skor": "1-1",
+   "metin": "Korner 8,5 Üst (şu an 1)",
+   "ihtimal": 0.201,
+   "kural": [
+    "korner_ust",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T18:12:32.144305+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "b6223a8630a2bb549b8b0b92db3a673d",
+    "ev": "Omonoia FC",
+    "dep": "Celtic",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T17:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
