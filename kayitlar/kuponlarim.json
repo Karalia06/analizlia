@@ -39,14 +39,14 @@
      "oran": 1.44,
      "spor": "futbol",
      "olay_id": "401915494",
-     "son_durum": "tutmuyor",
+     "son_durum": "tutuyor",
      "gun": "20261210",
      "baslama": "2026-12-10T17:45Z",
      "ters": false,
      "espn_ev": "AZ Alkmaar",
      "espn_dep": "SK Sturm Graz",
      "skor": [
-      0,
+      1,
       0
      ],
      "asama": "in",
@@ -62,19 +62,19 @@
      "oran": 1.43,
      "spor": "futbol",
      "olay_id": "401915511",
-     "son_durum": "tutmuyor",
+     "son_durum": "tuttu",
      "gun": "20261210",
      "baslama": "2026-12-10T17:45Z",
      "ters": false,
      "espn_ev": "Anderlecht",
      "espn_dep": "TSG Hoffenheim",
      "skor": [
-      0,
+      1,
       4
      ],
      "asama": "in",
      "kirmizi": 0,
-     "gol": 4,
+     "gol": 5,
      "period": 2
     },
     {
@@ -181,14 +181,14 @@
      "oran": 1.44,
      "spor": "futbol",
      "olay_id": "401915494",
-     "son_durum": "tutmuyor",
+     "son_durum": "tutuyor",
      "gun": "20261210",
      "baslama": "2026-12-10T17:45Z",
      "ters": false,
      "espn_ev": "AZ Alkmaar",
      "espn_dep": "SK Sturm Graz",
      "skor": [
-      0,
+      1,
       0
      ],
      "asama": "in",
