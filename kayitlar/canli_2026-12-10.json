@@ -2713,10 +2713,12 @@
     "cs",
     "dep"
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-10T17:57:04.042180+00:00",
    "kategori": "sonuc",
-   "sohbet_carpan": 1.0
+   "sohbet_carpan": 1.0,
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "d115e2ef1c31b1cda93b3381fede1184#s1757akorner101",
@@ -2731,7 +2733,7 @@
     "korner_alt",
     6
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-10T17:57:04.042180+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2742,7 +2744,9 @@
     "lig_kodu": "soccer_saudi_arabia_pro_league",
     "baslama": "2026-12-10T17:30:00Z"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "d115e2ef1c31b1cda93b3381fede1184#s1757agol102",
@@ -2757,7 +2761,7 @@
     "gol",
     3
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-10T17:57:04.042180+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2769,7 +2773,9 @@
     "baslama": "2026-12-10T17:30:00Z"
    },
    "kategori": "gol",
-   "tur": "yuksek"
+   "tur": "yuksek",
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "d115e2ef1c31b1cda93b3381fede1184#s1757agol103",
@@ -2784,7 +2790,7 @@
     "alt",
     2
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-10T17:57:04.042180+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2796,7 +2802,9 @@
     "baslama": "2026-12-10T17:30:00Z"
    },
    "kategori": "gol",
-   "tur": "sistem"
+   "tur": "sistem",
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "d115e2ef1c31b1cda93b3381fede1184#s1757asonuc104",
@@ -2811,7 +2819,7 @@
     "kazanir",
     "ev"
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-10T17:57:04.042180+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2823,7 +2831,9 @@
     "baslama": "2026-12-10T17:30:00Z"
    },
    "kategori": "sonuc",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "1-1",
+   "bildirildi": true
   },
   {
    "anahtar": "29b7977e60b22e9a6f53559a55d5c4e9#0",
@@ -3453,6 +3463,12 @@
    3,
    0,
    2
+  ],
+  "d115e2ef1c31b1cda93b3381fede1184": [
+   1,
+   1,
+   1,
+   1
   ]
  },
  "mac_sonuc": {
