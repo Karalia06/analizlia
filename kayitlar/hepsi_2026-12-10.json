@@ -663,6 +663,39 @@
     "p": 0.7546284608771139
    },
    "zaman": "2026-12-10T20:07:37.618367+00:00"
+  },
+  {
+   "mac_id": "08522dc3db2b639b91f104d6bfb17fc4",
+   "ev": "Orlando Magic",
+   "dep": "Chicago Bulls",
+   "spor": "basketbol",
+   "lig_kodu": "basketball_nba",
+   "bot_metin": "Orlando Magic kazanır",
+   "baslama": "2026-12-11T00:10:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.7547010857568043,
+     "ust": 0.5
+    },
+    "siteler": {
+     "ev": 0.755,
+     "ust": 0.505
+    },
+    "video": {
+     "ev": 0.6289175714640036,
+     "ust": null,
+     "n": 1
+    }
+   },
+   "genel": {
+    "ev": 0.7161871727152793,
+    "ust": 0.5025000625031252
+   },
+   "ortak": {
+    "metin": "Orlando Magic kazanır",
+    "p": 0.7161871727152793
+   },
+   "zaman": "2026-12-10T20:15:11.096842+00:00"
   }
  ]
 }
