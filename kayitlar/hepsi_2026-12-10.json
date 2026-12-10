@@ -696,6 +696,39 @@
     "p": 0.7161871727152793
    },
    "zaman": "2026-12-10T20:15:11.096842+00:00"
+  },
+  {
+   "mac_id": "90fc937b955e4c01e41b871f73b867df",
+   "ev": "Milwaukee Bucks",
+   "dep": "Toronto Raptors",
+   "spor": "basketbol",
+   "lig_kodu": "basketball_nba",
+   "bot_metin": "Toronto Raptors kazanır",
+   "baslama": "2026-12-11T01:10:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.289091424750291,
+     "ust": 0.5050466006255698
+    },
+    "siteler": {
+     "ev": 0.29500000000000004,
+     "ust": 0.5150000000000001
+    },
+    "video": {
+     "ev": 0.4734010553705859,
+     "ust": 0.5875388338546416,
+     "n": 2
+    }
+   },
+   "genel": {
+    "ev": 0.34845443194982145,
+    "ust": 0.5361041686423799
+   },
+   "ortak": {
+    "metin": "Toronto Raptors kazanır",
+    "p": 0.6515455680501785
+   },
+   "zaman": "2026-12-10T20:18:18.489598+00:00"
   }
  ]
 }
