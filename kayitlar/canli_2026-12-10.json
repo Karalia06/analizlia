@@ -2014,6 +2014,131 @@
    },
    "kategori": "korner",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "b3f4039b0bac5f0400daf22d80df8cd6#1",
+   "mac_id": "b3f4039b0bac5f0400daf22d80df8cd6",
+   "ev": "Abha Club",
+   "dep": "Al-Riyadh",
+   "dakika": 57,
+   "skor": "0-0",
+   "metin": "Kart 5,5 Alt (şu an 3)",
+   "ihtimal": 0.731,
+   "kural": [
+    "kart_alt",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T13:51:36.391086+00:00",
+   "kategori": "kart",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "b3f4039b0bac5f0400daf22d80df8cd6#s1351akg76",
+   "mac_id": "b3f4039b0bac5f0400daf22d80df8cd6",
+   "ev": "Abha Club",
+   "dep": "Al-Riyadh",
+   "dakika": 57,
+   "skor": "0-0",
+   "metin": "KG Yok",
+   "ihtimal": 0.843,
+   "kural": [
+    "kg",
+    false
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T13:51:36.391086+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "b3f4039b0bac5f0400daf22d80df8cd6",
+    "ev": "Abha Club",
+    "dep": "Al-Riyadh",
+    "lig": "Suudi Arabistan Pro Lig",
+    "lig_kodu": "soccer_saudi_arabia_pro_league",
+    "baslama": "2026-12-10T12:30:00Z"
+   },
+   "kategori": "kg"
+  },
+  {
+   "anahtar": "b3f4039b0bac5f0400daf22d80df8cd6#s1351akorner77",
+   "mac_id": "b3f4039b0bac5f0400daf22d80df8cd6",
+   "ev": "Abha Club",
+   "dep": "Al-Riyadh",
+   "dakika": 57,
+   "skor": "0-0",
+   "metin": "Korner 16,5 Üst (şu an 11)",
+   "ihtimal": 0.517,
+   "kural": [
+    "korner_ust",
+    17
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T13:51:36.391086+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "b3f4039b0bac5f0400daf22d80df8cd6",
+    "ev": "Abha Club",
+    "dep": "Al-Riyadh",
+    "lig": "Suudi Arabistan Pro Lig",
+    "lig_kodu": "soccer_saudi_arabia_pro_league",
+    "baslama": "2026-12-10T12:30:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "b3f4039b0bac5f0400daf22d80df8cd6#s1351asonuc78",
+   "mac_id": "b3f4039b0bac5f0400daf22d80df8cd6",
+   "ev": "Abha Club",
+   "dep": "Al-Riyadh",
+   "dakika": 57,
+   "skor": "0-0",
+   "metin": "Abha Club kazanır",
+   "ihtimal": 0.424,
+   "kural": [
+    "kazanir",
+    "ev"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T13:51:36.391086+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "b3f4039b0bac5f0400daf22d80df8cd6",
+    "ev": "Abha Club",
+    "dep": "Al-Riyadh",
+    "lig": "Suudi Arabistan Pro Lig",
+    "lig_kodu": "soccer_saudi_arabia_pro_league",
+    "baslama": "2026-12-10T12:30:00Z"
+   },
+   "kategori": "sonuc",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "b3f4039b0bac5f0400daf22d80df8cd6#s1351akart79",
+   "mac_id": "b3f4039b0bac5f0400daf22d80df8cd6",
+   "ev": "Abha Club",
+   "dep": "Al-Riyadh",
+   "dakika": 57,
+   "skor": "0-0",
+   "metin": "Kart 3,5 Alt (şu an 3)",
+   "ihtimal": 0.218,
+   "kural": [
+    "kart_alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T13:51:36.391086+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "b3f4039b0bac5f0400daf22d80df8cd6",
+    "ev": "Abha Club",
+    "dep": "Al-Riyadh",
+    "lig": "Suudi Arabistan Pro Lig",
+    "lig_kodu": "soccer_saudi_arabia_pro_league",
+    "baslama": "2026-12-10T12:30:00Z"
+   },
+   "kategori": "kart",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
