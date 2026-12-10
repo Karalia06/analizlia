@@ -14,10 +14,10 @@ Ağırlıklar: tüm kaynaklar eşit.
 import konsensus
 
 # Kullanıcı isteği: tüm kaynaklar eşit ağırlıklı (veri gelmeyen kaynak çıkarılır, kalanlar eşit bölünür)
-AGIRLIK = {"analizlia": 1, "siteler": 1, "video": 1, "insta": 1, "yorum": 1, "sohbet": 1}
+AGIRLIK = {"analizlia": 1, "siteler": 1, "video": 1, "insta": 1, "telegram": 1, "yorum": 1, "sohbet": 1}
 K = 2.0                      # büzme gücü (sanal oy)
 GUVEN_AGIRLIK = {"yuksek": 1.0, "orta": 0.7, "dusuk": 0.4}
-ETIKET = {"analizlia": "Analizlia", "siteler": "Siteler", "video": "Video", "insta": "Instagram",
+ETIKET = {"analizlia": "Analizlia", "siteler": "Siteler", "video": "Video", "insta": "Instagram", "telegram": "Telegram",
           "yorum": "YT yorum", "sohbet": "Sohbet"}
 
 
