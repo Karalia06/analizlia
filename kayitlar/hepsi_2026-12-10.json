@@ -785,6 +785,36 @@
     "p": 0.7794865946702466
    },
    "zaman": "2026-12-10T20:32:51.763746+00:00"
+  },
+  {
+   "mac_id": "88c22bc043ecfdd25c812ef826078964",
+   "ev": "Phoenix Suns",
+   "dep": "Oklahoma City Thunder",
+   "spor": "basketbol",
+   "lig_kodu": "basketball_nba",
+   "bot_metin": "Oklahoma City Thunder kazanır",
+   "baslama": "2026-12-11T02:10:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.40362088163686205,
+     "ust": 0.5
+    },
+    "siteler": {
+     "ev": 0.405,
+     "ust": 0.505
+    },
+    "video": {
+     "ev": 0.6024139210912414,
+     "ust": null,
+     "n": 1
+    }
+   },
+   "genel": {
+    "ev": 0.47007401469905574,
+    "ust": 0.5025000625031252
+   },
+   "ortak": null,
+   "zaman": "2026-12-10T20:39:19.688747+00:00"
   }
  ]
 }
