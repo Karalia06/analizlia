@@ -2387,21 +2387,12 @@ def tg_komutu(metin):
             if not k:
                 sorun.append(f"{x}: geçersiz kanal adı")
                 continue
-            try:
-                uygun, neden, baslik = tgkanal.kanal_kontrol(k)
-            except Exception as e:
-                sorun.append(f"@{k}: okunamadı ({str(e)[:60]})")
-                continue
-            if not uygun:
-                sorun.append(f"@{k}" + (f" ({baslik})" if baslik else "") + f": {neden}")
-                continue
             liste.append(k)
-            eklenen.append(f"@{k} ({baslik})")
+            eklenen.append(f"@{k}")
         tgkanal.takip_yaz(liste)
         git_kaydet("Telegram kanal listesi")
         telegram.mesaj((("✅ Takibe alındı: " + ", ".join(_h.escape(x) for x in eklenen)) if eklenen else "")
-                       + ("\n🚫 " + "\n🚫 ".join(_h.escape(x, quote=False) for x in sorun) if sorun else "")
-                       + ("\n<i>Reklam/bahis sitesi kanalları güvenlik için eklenmez.</i>" if sorun else ""))
+                       + ("\n⚠️ " + "\n⚠️ ".join(_h.escape(x, quote=False) for x in sorun) if sorun else ""))
         return
     if alt in ("sil", "cikar", "çıkar", "kaldir", "kaldır"):
         sil = {tgkanal.kanal_adi(x) for x in p[2:]}

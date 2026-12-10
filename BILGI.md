@@ -233,9 +233,9 @@ Dolan (anahtar, model) çiftleri gün boyu hatırlanır. Not: aynı Google proje
 
 ## /tg – herkese açık Telegram kanalları (Aralık 2026)
 `tgkanal.py`. Okuma t.me/s/<kanal> web görünümünden (giriş/oturum yok); gruplar ve özel kanallar okunamaz.
-- /tg ekle (ad ya da t.me linki): son ~20 mesaj taranır; mesajların %35'inden fazlası reklam (bonus, giriş adresi,
-  casino, "üye ol", "bet" markaları, şike, ücretli…) ya da başlıkta bu sözler varsa REDDEDİLİR; 30 günden eski kanal da.
+- /tg ekle (ad ya da t.me linki): KONTROLSÜZ eklenir (kullanıcı isteği, Aralık 2026). Reklamlı mesajlar da okunur;
+  Gemini istemi site adı/bonus/link yazmamasını söyler.
   Not: t.me/nesine, t.me/misli, t.me/sporx, t.me/mackolik resmi değil; kaçak bahis/sahte tipster kanalları (Aralık 2026).
-- /tg [takım]: son 36 saatin reklam olmayan mesajları (metin + en fazla 3 foto) Gemini'ye (insta._istem), tahminler
+- /tg [takım]: son 36 saatin mesajları (metin + en fazla 3 foto) Gemini'ye (insta._istem), tahminler
   _mac_bul ile eşleşir, botla karşılaştırılır. Önbellek kayitlar/tg_GÜN.json, takip kayitlar/tg_takip.json.
 - /hepsi'de "Telegram" kaynağı olarak eşit ağırlıkla ortalamaya girer.

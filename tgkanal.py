@@ -4,9 +4,9 @@ Telegram her açık kanalın son mesajlarını giriş gerektirmeyen https://t.me
 bot buradan okur (hesap/oturum gerekmez). Özel kanallar ve gruplar bu yolla okunamaz.
 Mesaj metni + fotoğraflar (kupon görselleri) Gemini'ye verilir (insta.py ile aynı istem ve JSON biçimi).
 
-Güvenlik: Türk Telegram'ındaki "tahmin" kanallarının çoğu yasa dışı bahis reklamı. Bilinen marka adları
-bile kaçak bahis kanallarınca kapılmış (ör. t.me/nesine, t.me/misli). Bu yüzden eklenirken kanalın son
-mesajları taranır; reklam/bonus/giriş linki oranı yüksekse kanal eklenmez. Okunan reklam mesajları atlanır.
+Kullanıcı isteğiyle kanallar kontrolsüz eklenir ve reklamlı mesajlar da okunur. Gemini istemi bahis sitesi adı,
+bonus kodu ve link yazmamasını söyler; bot mesajlarına yalnızca maç/seçim/oran taşınır.
+(kanal_kontrol() artık kullanılmıyor; istenirse tek kanal için elle çağrılabilir.)
 """
 import base64
 import html
@@ -102,7 +102,8 @@ def kanal_kontrol(kanal):
 def yeni_mesajlar(kanal, saat=36):
     _, ms = mesajlar(kanal)
     sinir = datetime.now(timezone.utc) - timedelta(hours=saat)
-    return [m for m in ms if m["zaman"] >= sinir and not reklam_mi(m) and (m["metin"] or m["fotolar"])]
+    # kullanıcı isteği: reklam içeren mesajlar da okunur (Gemini yalnızca tahminleri çıkarır, link/site adı taşımaz)
+    return [m for m in ms if m["zaman"] >= sinir and (m["metin"] or m["fotolar"])]
 
 
 def mesaji_oku(m, maclar):
