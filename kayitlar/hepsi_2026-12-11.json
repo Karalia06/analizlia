@@ -57,6 +57,39 @@
     "p": 0.6054065731032845
    },
    "zaman": "2026-12-10T21:02:24.198169+00:00"
+  },
+  {
+   "mac_id": "456ee3d3fa53a44da6a036690af83fd9",
+   "ev": "Vancouver Canucks",
+   "dep": "Nashville Predators",
+   "spor": "hokey",
+   "lig_kodu": "icehockey_nhl",
+   "bot_metin": "Nashville Predators kazanır",
+   "baslama": "2026-12-11T02:10:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.27554220777302635,
+     "ust": null
+    },
+    "siteler": {
+     "ev": 0.28500000000000003,
+     "ust": null
+    },
+    "video": {
+     "ev": 0.18369480518201756,
+     "ust": null,
+     "n": 1
+    }
+   },
+   "genel": {
+    "ev": 0.24490074288288874,
+    "ust": null
+   },
+   "ortak": {
+    "metin": "Nashville Predators kazanır",
+    "p": 0.7550992571171112
+   },
+   "zaman": "2026-12-10T21:05:15.216022+00:00"
   }
  ]
 }
