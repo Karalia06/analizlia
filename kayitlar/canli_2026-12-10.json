@@ -2159,6 +2159,131 @@
    "tur": "surpriz",
    "bitis_skor": "0-0",
    "bildirildi": true
+  },
+  {
+   "anahtar": "23101ed4cd6c3b550acd301eae463335#0",
+   "mac_id": "23101ed4cd6c3b550acd301eae463335",
+   "ev": "Al-Faisaly KSA FC",
+   "dep": "Al-Khaleej",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Korner 12,5 Alt (şu an 3)",
+   "ihtimal": 0.778,
+   "kural": [
+    "korner_alt",
+    12
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T15:12:09.562861+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "23101ed4cd6c3b550acd301eae463335#s1512akart81",
+   "mac_id": "23101ed4cd6c3b550acd301eae463335",
+   "ev": "Al-Faisaly KSA FC",
+   "dep": "Al-Khaleej",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Kart 2,5 Alt (şu an 0)",
+   "ihtimal": 0.704,
+   "kural": [
+    "kart_alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T15:12:09.562861+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "23101ed4cd6c3b550acd301eae463335",
+    "ev": "Al-Faisaly KSA FC",
+    "dep": "Al-Khaleej",
+    "lig": "Suudi Arabistan Pro Lig",
+    "lig_kodu": "soccer_saudi_arabia_pro_league",
+    "baslama": "2026-12-10T14:45:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "23101ed4cd6c3b550acd301eae463335#s1512akorner82",
+   "mac_id": "23101ed4cd6c3b550acd301eae463335",
+   "ev": "Al-Faisaly KSA FC",
+   "dep": "Al-Khaleej",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Korner 9,5 Üst (şu an 3)",
+   "ihtimal": 0.575,
+   "kural": [
+    "korner_ust",
+    10
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T15:12:09.562861+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "23101ed4cd6c3b550acd301eae463335",
+    "ev": "Al-Faisaly KSA FC",
+    "dep": "Al-Khaleej",
+    "lig": "Suudi Arabistan Pro Lig",
+    "lig_kodu": "soccer_saudi_arabia_pro_league",
+    "baslama": "2026-12-10T14:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "23101ed4cd6c3b550acd301eae463335#s1512akorner83",
+   "mac_id": "23101ed4cd6c3b550acd301eae463335",
+   "ev": "Al-Faisaly KSA FC",
+   "dep": "Al-Khaleej",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Korner 9,5 Alt (şu an 3)",
+   "ihtimal": 0.425,
+   "kural": [
+    "korner_alt",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T15:12:09.562861+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "23101ed4cd6c3b550acd301eae463335",
+    "ev": "Al-Faisaly KSA FC",
+    "dep": "Al-Khaleej",
+    "lig": "Suudi Arabistan Pro Lig",
+    "lig_kodu": "soccer_saudi_arabia_pro_league",
+    "baslama": "2026-12-10T14:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "23101ed4cd6c3b550acd301eae463335#s1512akorner84",
+   "mac_id": "23101ed4cd6c3b550acd301eae463335",
+   "ev": "Al-Faisaly KSA FC",
+   "dep": "Al-Khaleej",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Korner 12,5 Üst (şu an 3)",
+   "ihtimal": 0.222,
+   "kural": [
+    "korner_ust",
+    13
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T15:12:09.562861+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "23101ed4cd6c3b550acd301eae463335",
+    "ev": "Al-Faisaly KSA FC",
+    "dep": "Al-Khaleej",
+    "lig": "Suudi Arabistan Pro Lig",
+    "lig_kodu": "soccer_saudi_arabia_pro_league",
+    "baslama": "2026-12-10T14:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
