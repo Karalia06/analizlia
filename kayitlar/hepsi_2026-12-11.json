@@ -184,6 +184,34 @@
     "p": 0.7280339667651549
    },
    "zaman": "2026-12-10T21:14:12.795173+00:00"
+  },
+  {
+   "mac_id": "b62920451369fd2629189d8714720a53",
+   "ev": "Florida Panthers",
+   "dep": "Pittsburgh Penguins",
+   "spor": "hokey",
+   "lig_kodu": "icehockey_nhl",
+   "bot_metin": "Florida Panthers kazanır",
+   "baslama": "2026-12-11T00:10:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.6517160153546007,
+     "ust": null
+    },
+    "siteler": {
+     "ev": 0.645,
+     "ust": null
+    }
+   },
+   "genel": {
+    "ev": 0.6483653457549859,
+    "ust": null
+   },
+   "ortak": {
+    "metin": "Florida Panthers kazanır",
+    "p": 0.6483653457549859
+   },
+   "zaman": "2026-12-10T21:17:21.034381+00:00"
   }
  ]
 }
