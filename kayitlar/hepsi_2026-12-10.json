@@ -155,6 +155,58 @@
     "p": 0.673075147646096
    },
    "zaman": "2026-12-10T13:57:49.045535+00:00"
+  },
+  {
+   "mac_id": "14507e7f008c4d7cab952aec7dc9d90c",
+   "ev": "Fenerbahce SK",
+   "dep": "Anadolu Efes",
+   "spor": "basketbol",
+   "baslama": "2026-12-10T17:45:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.7439523888112534,
+     "ust": 0.5
+    },
+    "siteler": {
+     "ev": 0.74,
+     "ust": 0.5285548184105523
+    }
+   },
+   "genel": {
+    "ev": 0.741981130617522,
+    "ust": 0.514289069708899
+   },
+   "ortak": {
+    "metin": "Fenerbahce SK kazanır",
+    "p": 0.741981130617522
+   },
+   "zaman": "2026-12-10T14:03:26.231244+00:00"
+  },
+  {
+   "mac_id": "3ab90ad5d7e19cb05ef9bbe7e4e095f3",
+   "ev": "Žalgiris",
+   "dep": "Saski Baskonia",
+   "spor": "basketbol",
+   "baslama": "2026-12-10T18:00:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.7954629827563989,
+     "ust": 0.5
+    },
+    "siteler": {
+     "ev": 0.795,
+     "ust": 0.5019830838928425
+    }
+   },
+   "genel": {
+    "ev": 0.7952315885355814,
+    "ust": 0.5009915458458114
+   },
+   "ortak": {
+    "metin": "Žalgiris kazanır",
+    "p": 0.7952315885355814
+   },
+   "zaman": "2026-12-10T14:03:26.231244+00:00"
   }
  ]
 }
