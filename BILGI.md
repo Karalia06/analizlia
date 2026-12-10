@@ -220,3 +220,13 @@ NBA/Euroleague, NHL, tenis. Diğer sporların analizi `spor_verisi` (2 saat önb
 sırayla; her anahtarda modeller sırayla (3.5-flash, 3.6-flash, 2.5-flash, 3.5-flash-lite, 2.5-flash-lite).
 429 → aynı anahtarda sıradaki model, hepsi dolunca sıradaki anahtar; 403/API_KEY_INVALID → anahtar atlanır.
 Dolan (anahtar, model) çiftleri gün boyu hatırlanır. Not: aynı Google projesindeki anahtarlar kotayı paylaşır.
+
+## Kupon takibi: ekran görüntüsü → canlı bildirim (Aralık 2026)
+`kuponum.py` + canli.kupon_foto_ekle / kupon_takip / kuponlarim_komutu.
+- Bota atılan her fotoğraf (ya da görsel dosya) kupon olarak okunur: Gemini (video.gemini_istek) JSON verir; seçimler
+  standart yazıma çevrilir (MS 1/X/2, ÇŞ, x,5 Üst/Alt, KG Var/Yok, İY …, Toplam x,5 Üst/Alt).
+- Maçlar ESPN'de eşleşir: futbol `soccer/all` (tek istek, ESPN'in tüm ligleri), basketbol NBA, hokey NHL; ters sıra da.
+- komutlari_dinle döngüsünde dakikada bir kupon_takip: başlama, gol (anlık skorla), kırmızı kart, basketbolda çeyrek sonu,
+  seçimin kesinleşmesi, maç sonu, iptal; kupon yattı/tuttu (sistem k/n destekli). Kupon başına tek toplu mesaj.
+- Gizlilik: yatırım/olası kazanç KAYDEDİLMEZ (repo herkese açık); kayitlar/kuponlarim.json'da yalnızca maç/seçim/oran.
+- Komutlar: /kuponlarim, /kuponsil N|hepsi. İY skoru gol dakikalarından (≤45) hesaplanır.

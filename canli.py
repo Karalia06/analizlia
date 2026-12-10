@@ -613,6 +613,8 @@ YARDIM = ("🤖 <b>Analizlia komutları</b>\n"
           "/tenis – aktif ATP/WTA turnuvalarının tahminleri\n"
           "/canlitahmin – şu an oynanan maçlardan en güvenilir canlı tahminler\n"
           "/canli – şu an takip edilen maçlar ve açık canlı tahminler\n"
+          "📸 Oynadığın kuponun ekran görüntüsünü at → canlı takibe alınır (gol, kart, sonuç bildirimi)\n"
+          "/kuponlarim – takipteki kuponların · /kuponsil numara|hepsi\n"
           "/karne [gün] – /hepsi, /ortalama ve kupon tahminlerinin kaçı tuttu/yattı (varsayılan 30 gün)\n"
           "/hepsikupon [2|3|4] – güncel /hepsi tahminlerinden birbiriyle maç paylaşmayan kuponlar\n"
           "/kuponolustur [bütçe] – günün tüm maçlarından kombine + sistem kuponları (bütçe yazarsan dağıtım önerisi)\n"
@@ -1184,6 +1186,8 @@ def komut(metin, durum):
         YENIDEN_BASLAT = True
         telegram.mesaj("🔄 Bot kapanıp yeniden başlıyor (yeni GitHub anahtarları da yüklenecek). "
                        "Birkaç dakika içinde tekrar hazır olur; sabah analizi ve takipteki tahminler korunur.")
+    elif k in ("/kuponlarim", "/kuponlarım", "/kuponsil", "/kupon_sil"):
+        kuponlarim_komutu(metin)
     elif k in ("/karne", "/rapor"):
         karne_komutu(metin)
     elif k in ("/hepsikupon", "/hepsi_kupon", "/hk"):
@@ -2455,6 +2459,206 @@ def yorumlar_komutu(metin):
         telegram.mesaj("\n".join(satir))
 
 
+# ---------------------------------------------------------------- kullanıcının kuponları (ekran görüntüsü)
+_kupon_t = {"kontrol": 0, "git": 0, "degisti": False}
+
+
+def kupon_foto_ekle(msg):
+    """Bota atılan kupon ekran görüntüsünü oku, maçları ESPN'de bul, takibe al."""
+    import html as _h
+    import kuponum as K
+    import video
+    if not video.GEMINI_ANAHTAR:
+        telegram.mesaj("🔑 Kupon görselini okumak için GEMINI_API_KEY gerekiyor (aistudio.google.com, ücretsiz).")
+        return
+    foto = (msg.get("photo") or [None])[-1] or msg.get("document")
+    try:
+        f = requests.get(f"{telegram.URL}/getFile", params={"file_id": foto["file_id"]}, timeout=20).json()["result"]
+        resim = requests.get(f"https://api.telegram.org/file/bot{telegram.TOKEN}/{f['file_path']}", timeout=40).content
+    except Exception as e:
+        telegram.mesaj(f"Görsel indirilemedi: {_h.escape(str(e)[:100])}")
+        return
+    telegram.mesaj("🔎 Kupon okunuyor…")
+    r = K.oku(resim, (msg.get("document") or {}).get("mime_type", "image/jpeg"))
+    if r.get("hata"):
+        telegram.mesaj(f"⚠️ {_h.escape(r['hata'])}")
+        return
+    if not r.get("kupon_mu") or not r.get("ayaklar"):
+        telegram.mesaj("Bu görselde bir kupon bulamadım. Kuponun tamamı görünecek şekilde ekran görüntüsü at.")
+        return
+    bugun = datetime.now(timezone.utc).date()
+    ayaklar = []
+    for a in r["ayaklar"]:
+        spor = (a.get("spor") or "futbol").lower()
+        spor = spor if spor in K.SPOR_ESPN else ("futbol" if spor not in ("tenis", "diger") else spor)
+        try:
+            g0 = datetime.fromisoformat(a["tarih"]).date() if a.get("tarih") else bugun
+        except ValueError:
+            g0 = bugun
+        gunler = [(g0 + timedelta(days=i)).strftime("%Y%m%d") for i in (-1, 0, 1)]
+        o = K.eslestir(a, K.espn_olaylari(spor, gunler)) if spor in K.SPOR_ESPN else None
+        kayit = {"ev": a.get("ev") or "?", "dep": a.get("dep") or "?", "secim": a.get("secim") or a.get("ham") or "?",
+                 "ham": a.get("ham"), "oran": a.get("oran"), "spor": spor, "olay_id": None, "son_durum": None}
+        if o:
+            s_ = K.durum(o)
+            ters = sonuc.benzerlik(kayit["ev"], s_["dep_ad"]) > sonuc.benzerlik(kayit["ev"], s_["ev_ad"])
+            kayit.update(olay_id=o["id"], gun=o["date"][:10].replace("-", ""), baslama=o["date"], ters=ters,
+                         espn_ev=s_["ev_ad"], espn_dep=s_["dep_ad"], skor=[s_["ev"], s_["dep"]],
+                         asama=s_["asama"], kirmizi=len(s_["kirmizi"]), gol=len(s_["goller"]), period=s_["period"])
+            kayit["son_durum"] = K.degerlendir(kayit["secim"], s_, ters)
+        ayaklar.append(kayit)
+    d = K.yukle()
+    d["sayac"] += 1
+    kupon_ = {"no": d["sayac"], "eklendi": simdi().isoformat(), "tip": r.get("kupon_tipi"), "sistem": r.get("sistem"),
+              "toplam_oran": r.get("toplam_oran"), "ayaklar": ayaklar, "bitti": False}
+    d["kuponlar"].append(kupon_)
+    K.yaz(d)
+    git_kaydet(f"Kupon #{kupon_['no']} takibe alındı")
+    sat = [f"🎫 <b>Kupon #{kupon_['no']}</b> takibe alındı · {len(ayaklar)} maç"
+           + (f" · sistem {_h.escape(str(r['sistem']))}" if r.get("sistem") else "")
+           + (f" · toplam oran {r['toplam_oran']}" if r.get("toplam_oran") else "")]
+    if r.get("yatirim") or r.get("olasi_kazanc"):
+        sat.append(f"<i>Yatırım {r.get('yatirim') or '?'} TL → olası kazanç {r.get('olasi_kazanc') or '?'} TL "
+                   "(gizlilik için kaydedilmedi)</i>")
+    for a in ayaklar:
+        if a["olay_id"]:
+            bas = datetime.fromisoformat(a["baslama"].replace("Z", "+00:00")).astimezone(TR)
+            ek = f" · {a['skor'][0]}-{a['skor'][1]}" if a["asama"] != "pre" else f" · {bas:%d.%m %H:%M}"
+            sat.append(f"{K.SIMGE.get(a['son_durum'], '❔')} {_h.escape(a['ev'])} – {_h.escape(a['dep'])}{ek} · "
+                       f"<b>{_h.escape(a['secim'])}</b>" + (f" ({a['oran']})" if a.get("oran") else "")
+                       + ("" if a["son_durum"] is not None else " · <i>bu seçim otomatik değerlendirilemiyor</i>"))
+        else:
+            sat.append(f"⚠️ {_h.escape(a['ev'])} – {_h.escape(a['dep'])} · <b>{_h.escape(a['secim'])}</b> · "
+                       "<i>maç ESPN'de bulunamadı, takip edilemiyor</i>")
+    sat.append("\nGol, kırmızı kart, seçimin durumu değişince ve kupon sonuçlanınca anında haber veririm. "
+               "/kuponlarim · /kuponsil numara")
+    telegram.mesaj("\n".join(sat))
+
+
+def kupon_takip():
+    """Dakikada bir: takipteki kuponların maçlarını kontrol et, değişiklikleri bildir."""
+    import html as _h
+    import kuponum as K
+    if time.time() - _kupon_t["kontrol"] < 60:
+        return
+    _kupon_t["kontrol"] = time.time()
+    d = K.yukle()
+    aktif = [k for k in d["kuponlar"] if not k.get("bitti")]
+    if not aktif:
+        return
+    simd = datetime.now(timezone.utc)
+    for k in aktif:
+        satir = []
+        for a in k["ayaklar"]:
+            if not a.get("olay_id") or a.get("son_durum") in ("tuttu", "yatti", "iptal") and a.get("asama") == "post":
+                continue
+            bas = datetime.fromisoformat(a["baslama"].replace("Z", "+00:00"))
+            if bas - simd > timedelta(minutes=5):
+                continue                      # henüz başlamadı
+            o = next((x for x in K.espn_olaylari(a["spor"], [a["gun"]]) if x["id"] == a["olay_id"]), None)
+            if not o:
+                continue
+            s_ = K.durum(o)
+            yeni = K.degerlendir(a["secim"], s_, a.get("ters"))
+            mac = f"{_h.escape(a['ev'])} – {_h.escape(a['dep'])}"
+            skor = f"{s_['ev']}-{s_['dep']}" if not a.get("ters") else f"{s_['dep']}-{s_['ev']}"
+            sec = f"<b>{_h.escape(a['secim'])}</b>"
+            dk = f"{s_['dk']}" if s_["asama"] == "in" else ""
+            if a.get("asama") == "pre" and s_["asama"] == "in":
+                satir.append(f"▶️ {mac} başladı · {sec}")
+            if a["spor"] == "futbol" or a["spor"] == "hokey":
+                ae, ad_ = (a.get("skor") or [0, 0]) if a.get("asama") != "pre" else (0, 0)
+                yeni_goller = s_["goller"][a.get("gol", 0):]
+                for i_g, (gdk, taraf) in enumerate(yeni_goller):
+                    takim = s_["ev_ad"] if taraf == "ev" else s_["dep_ad"]
+                    if taraf == "ev":
+                        ae += 1
+                    else:
+                        ad_ += 1
+                    an = f"{ae}-{ad_}" if not a.get("ters") else f"{ad_}-{ae}"
+                    if i_g == len(yeni_goller) - 1:
+                        an = skor                      # son golde ESPN'in güncel skoru
+                    satir.append(f"⚽ GOL {gdk} {_h.escape(takim)} · {mac} <b>{an}</b> → {sec} "
+                                 f"{K.SIMGE.get(yeni, '❔')} {dict(tutuyor='şu an tutuyor', tutmuyor='şu an tutmuyor', tuttu='TUTTU', yatti='YATTI').get(yeni, '')}")
+                if a["spor"] == "hokey" and not s_["goller"] and [s_["ev"], s_["dep"]] != a.get("skor"):
+                    satir.append(f"🏒 Skor değişti · {mac} <b>{skor}</b> → {sec} {K.SIMGE.get(yeni, '❔')}")
+                for kdk, taraf in s_["kirmizi"][a.get("kirmizi", 0):]:
+                    takim = s_["ev_ad"] if taraf == "ev" else s_["dep_ad"]
+                    satir.append(f"🟥 KIRMIZI KART {kdk} {_h.escape(takim)} · {mac} {skor} · {sec}")
+            elif a["spor"] == "basketbol" and s_["period"] != a.get("period") and s_["asama"] == "in":
+                satir.append(f"🏀 {s_['period'] - 1}. çeyrek bitti · {mac} <b>{skor}</b> → {sec} {K.SIMGE.get(yeni, '❔')}")
+            if yeni != a.get("son_durum") and yeni in ("tuttu", "yatti") and s_["asama"] != "post":
+                satir.append(f"{K.SIMGE[yeni]} {mac} · {sec} {'kesinleşti, TUTTU' if yeni == 'tuttu' else 'artık tutamaz, YATTI'}")
+            if s_["asama"] == "post" and a.get("asama") != "post":
+                satir.append(f"🏁 Maç bitti · {mac} <b>{skor}</b> · {sec} {K.SIMGE.get(yeni, '❔')} "
+                             f"{'tuttu' if yeni == 'tuttu' else 'yattı' if yeni == 'yatti' else ''}")
+            if s_["asama"] == "iptal" and a.get("asama") != "iptal":
+                satir.append(f"➖ {mac} ertelendi/iptal · {sec} kupondan düşer")
+            a.update(skor=[s_["ev"], s_["dep"]], asama=s_["asama"], son_durum=yeni, gol=len(s_["goller"]),
+                     kirmizi=len(s_["kirmizi"]), period=s_["period"])
+        if not satir:
+            continue
+        _kupon_t["degisti"] = True
+        sonuc_k = K.kupon_sonucu(k)
+        ozet = " · ".join(f"{n} {K.SIMGE[t]}" for t in ("tuttu", "tutuyor", "tutmuyor", "bekliyor", "yatti")
+                          if (n := sum(1 for a in k["ayaklar"] if a.get("son_durum") == t)))
+        mesaj_ = [f"🎫 <b>Kupon #{k['no']}</b> · {ozet}"] + satir
+        if sonuc_k == "yatti":
+            mesaj_.append(f"❌ <b>Kupon #{k['no']} yattı.</b> Kaybı yeni kuponla kovalama. 18+ · YEDAM 115")
+            k["bitti"] = True
+        elif sonuc_k == "tuttu" and all(a.get("son_durum") in ("tuttu", "yatti", "iptal", None) or not a.get("olay_id")
+                                        for a in k["ayaklar"]):
+            mesaj_.append(f"🎉 <b>Kupon #{k['no']} TUTTU!</b>" + (f" Toplam oran {k['toplam_oran']}." if k.get("toplam_oran") else ""))
+            k["bitti"] = True
+        elif sonuc_k == "tuttu" and k.get("sistem") and not k.get("sistem_bildirildi"):
+            mesaj_.append(f"🎉 Sistem kuponunun asgari şartı tuttu; kalan maçlar kazancı artırabilir.")
+            k["sistem_bildirildi"] = True
+        telegram.mesaj("\n".join(mesaj_))
+    K.yaz(d)
+    if _kupon_t["degisti"] and (time.time() - _kupon_t["git"] > 600 or any(k.get("bitti") for k in aktif)):
+        git_kaydet("Kupon takibi")
+        _kupon_t.update(git=time.time(), degisti=False)
+
+
+def kuponlarim_komutu(metin):
+    import html as _h
+    import kuponum as K
+    d = K.yukle()
+    p = metin.split()
+    if p[0].lower() in ("/kuponsil", "/kupon_sil"):
+        hedef = p[1] if len(p) > 1 else ""
+        once = len(d["kuponlar"])
+        if hedef in ("hepsi", "tum", "tümü"):
+            d["kuponlar"] = []
+        elif hedef.lstrip("#").isdigit():
+            d["kuponlar"] = [k for k in d["kuponlar"] if k["no"] != int(hedef.lstrip("#"))]
+        else:
+            telegram.mesaj("Örnek: /kuponsil 3 · /kuponsil hepsi")
+            return
+        K.yaz(d)
+        git_kaydet("Kupon silindi")
+        telegram.mesaj(f"🗑 {once - len(d['kuponlar'])} kupon silindi.")
+        return
+    aktif = [k for k in d["kuponlar"] if not k.get("bitti")]
+    biten = [k for k in d["kuponlar"] if k.get("bitti")][-5:]
+    if not aktif and not biten:
+        telegram.mesaj("Takipte kupon yok. Oynadığın kuponun ekran görüntüsünü buraya at, takibe alayım.")
+        return
+    sat = []
+    for k in aktif + biten:
+        sk = K.kupon_sonucu(k)
+        bas = {"tuttu": "🎉 tuttu", "yatti": "❌ yattı", "devam": "⏳ devam ediyor"}[sk]
+        sat.append(f"\n🎫 <b>Kupon #{k['no']}</b> · {bas}" + (f" · oran {k['toplam_oran']}" if k.get("toplam_oran") else ""))
+        for a in k["ayaklar"]:
+            sk_ = f" {a['skor'][0]}-{a['skor'][1]}" if a.get("skor") and a.get("asama") != "pre" else ""
+            if a.get("ters") and sk_:
+                sk_ = f" {a['skor'][1]}-{a['skor'][0]}"
+            sat.append(f"{K.SIMGE.get(a.get('son_durum'), '❔') if a.get('olay_id') else '⚠️'} "
+                       f"{_h.escape(a['ev'])} – {_h.escape(a['dep'])}{sk_} · {_h.escape(a['secim'])}")
+    telegram.mesaj("📋 <b>KUPONLARIM</b>" + "\n".join(sat))
+
+
+
 def komutlari_dinle(sure, durum, ofset):
     """`sure` saniye boyunca Telegram mesajlarını bekle ve cevapla."""
     bitis = time.time() + sure
@@ -2463,6 +2667,10 @@ def komutlari_dinle(sure, durum, ofset):
             sohbet_kontrol(durum)
         except Exception as e:
             print("sohbet kontrol hatası:", e, file=sys.stderr)
+        try:
+            kupon_takip()
+        except Exception as e:
+            print("kupon takip hatası:", e, file=sys.stderr)
         bekle = int(min(20, max(1, bitis - time.time())))
         try:
             r = requests.get(f"{telegram.URL}/getUpdates",
@@ -2477,6 +2685,14 @@ def komutlari_dinle(sure, durum, ofset):
                 msg = u.get("message") or {}
                 if str(msg.get("chat", {}).get("id")) != str(telegram.CHAT_ID):
                     continue  # sadece sahibine cevap ver
+                belge = msg.get("document") or {}
+                if msg.get("photo") or str(belge.get("mime_type", "")).startswith("image/"):
+                    try:
+                        kupon_foto_ekle(msg)
+                    except Exception as e:
+                        print("kupon foto hatası:", e, file=sys.stderr)
+                        telegram.mesaj("Kupon okunurken hata oluştu, tekrar dener misin?")
+                    continue
                 if msg.get("text", "").startswith("/"):
                     try:
                         komut(msg["text"], durum)
