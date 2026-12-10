@@ -1,0 +1,1353 @@
+{
+ "tahminler": [
+  {
+   "anahtar": "1d860010d70f018a5ea87b50f00d44de#1",
+   "mac_id": "1d860010d70f018a5ea87b50f00d44de",
+   "ev": "Benfica",
+   "dep": "OFI Crete",
+   "dakika": 55,
+   "skor": "5-0",
+   "metin": "KG Yok",
+   "ihtimal": 0.738,
+   "kural": [
+    "kg",
+    false
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kategori": "kg",
+   "sohbet_carpan": 1.012
+  },
+  {
+   "anahtar": "1d860010d70f018a5ea87b50f00d44de#s2113akorner1",
+   "mac_id": "1d860010d70f018a5ea87b50f00d44de",
+   "ev": "Benfica",
+   "dep": "OFI Crete",
+   "dakika": 55,
+   "skor": "5-0",
+   "metin": "Korner 4,5 Üst (şu an 3)",
+   "ihtimal": 0.721,
+   "kural": [
+    "korner_ust",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "1d860010d70f018a5ea87b50f00d44de",
+    "ev": "Benfica",
+    "dep": "OFI Crete",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "1d860010d70f018a5ea87b50f00d44de#s2113akorner2",
+   "mac_id": "1d860010d70f018a5ea87b50f00d44de",
+   "ev": "Benfica",
+   "dep": "OFI Crete",
+   "dakika": 55,
+   "skor": "5-0",
+   "metin": "Korner 5,5 Alt (şu an 3)",
+   "ihtimal": 0.507,
+   "kural": [
+    "korner_alt",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "1d860010d70f018a5ea87b50f00d44de",
+    "ev": "Benfica",
+    "dep": "OFI Crete",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "1d860010d70f018a5ea87b50f00d44de#s2113akg3",
+   "mac_id": "1d860010d70f018a5ea87b50f00d44de",
+   "ev": "Benfica",
+   "dep": "OFI Crete",
+   "dakika": 55,
+   "skor": "5-0",
+   "metin": "KG Var",
+   "ihtimal": 0.262,
+   "kural": [
+    "kg",
+    true
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "1d860010d70f018a5ea87b50f00d44de",
+    "ev": "Benfica",
+    "dep": "OFI Crete",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "kg",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "d62405187df08a62c8248b1e99618f92#1",
+   "mac_id": "d62405187df08a62c8248b1e99618f92",
+   "ev": "Bournemouth",
+   "dep": "Viktoria Plzeň",
+   "dakika": 56,
+   "skor": "2-2",
+   "metin": "Korner 8,5 Alt (şu an 4)",
+   "ihtimal": 0.737,
+   "kural": [
+    "korner_alt",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "d62405187df08a62c8248b1e99618f92#s2113agol5",
+   "mac_id": "d62405187df08a62c8248b1e99618f92",
+   "ev": "Bournemouth",
+   "dep": "Viktoria Plzeň",
+   "dakika": 56,
+   "skor": "2-2",
+   "metin": "MS 4,5 Üst",
+   "ihtimal": 0.787,
+   "kural": [
+    "gol",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "d62405187df08a62c8248b1e99618f92",
+    "ev": "Bournemouth",
+    "dep": "Viktoria Plzeň",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "d62405187df08a62c8248b1e99618f92#s2113akorner6",
+   "mac_id": "d62405187df08a62c8248b1e99618f92",
+   "ev": "Bournemouth",
+   "dep": "Viktoria Plzeň",
+   "dakika": 56,
+   "skor": "2-2",
+   "metin": "Korner 7,5 Alt (şu an 4)",
+   "ihtimal": 0.573,
+   "kural": [
+    "korner_alt",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "d62405187df08a62c8248b1e99618f92",
+    "ev": "Bournemouth",
+    "dep": "Viktoria Plzeň",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "d62405187df08a62c8248b1e99618f92#s2113akorner7",
+   "mac_id": "d62405187df08a62c8248b1e99618f92",
+   "ev": "Bournemouth",
+   "dep": "Viktoria Plzeň",
+   "dakika": 56,
+   "skor": "2-2",
+   "metin": "Korner 7,5 Üst (şu an 4)",
+   "ihtimal": 0.427,
+   "kural": [
+    "korner_ust",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "d62405187df08a62c8248b1e99618f92",
+    "ev": "Bournemouth",
+    "dep": "Viktoria Plzeň",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "d62405187df08a62c8248b1e99618f92#s2113agol8",
+   "mac_id": "d62405187df08a62c8248b1e99618f92",
+   "ev": "Bournemouth",
+   "dep": "Viktoria Plzeň",
+   "dakika": 56,
+   "skor": "2-2",
+   "metin": "MS 4,5 Alt",
+   "ihtimal": 0.213,
+   "kural": [
+    "alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "d62405187df08a62c8248b1e99618f92",
+    "ev": "Bournemouth",
+    "dep": "Viktoria Plzeň",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "gol",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "6c9201a6b009c1ef18018ccbaf9c8e58#1",
+   "mac_id": "6c9201a6b009c1ef18018ccbaf9c8e58",
+   "ev": "Lech Poznań",
+   "dep": "Ferencváros TC",
+   "dakika": 57,
+   "skor": "1-1",
+   "metin": "MS 2,5 Üst",
+   "ihtimal": 0.742,
+   "kural": [
+    "gol",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kategori": "gol",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "6c9201a6b009c1ef18018ccbaf9c8e58#s2113akorner10",
+   "mac_id": "6c9201a6b009c1ef18018ccbaf9c8e58",
+   "ev": "Lech Poznań",
+   "dep": "Ferencváros TC",
+   "dakika": 57,
+   "skor": "1-1",
+   "metin": "Korner 9,5 Alt (şu an 5)",
+   "ihtimal": 0.694,
+   "kural": [
+    "korner_alt",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "6c9201a6b009c1ef18018ccbaf9c8e58",
+    "ev": "Lech Poznań",
+    "dep": "Ferencváros TC",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "6c9201a6b009c1ef18018ccbaf9c8e58#s2113akorner11",
+   "mac_id": "6c9201a6b009c1ef18018ccbaf9c8e58",
+   "ev": "Lech Poznań",
+   "dep": "Ferencváros TC",
+   "dakika": 57,
+   "skor": "1-1",
+   "metin": "Korner 8,5 Alt (şu an 5)",
+   "ihtimal": 0.524,
+   "kural": [
+    "korner_alt",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "6c9201a6b009c1ef18018ccbaf9c8e58",
+    "ev": "Lech Poznań",
+    "dep": "Ferencváros TC",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "6c9201a6b009c1ef18018ccbaf9c8e58#s2113asonuc12",
+   "mac_id": "6c9201a6b009c1ef18018ccbaf9c8e58",
+   "ev": "Lech Poznań",
+   "dep": "Ferencváros TC",
+   "dakika": 57,
+   "skor": "1-1",
+   "metin": "Ferencváros TC kazanır",
+   "ihtimal": 0.399,
+   "kural": [
+    "kazanir",
+    "dep"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "6c9201a6b009c1ef18018ccbaf9c8e58",
+    "ev": "Lech Poznań",
+    "dep": "Ferencváros TC",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "sonuc",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "6c9201a6b009c1ef18018ccbaf9c8e58#s2113asonuc13",
+   "mac_id": "6c9201a6b009c1ef18018ccbaf9c8e58",
+   "ev": "Lech Poznań",
+   "dep": "Ferencváros TC",
+   "dakika": 57,
+   "skor": "1-1",
+   "metin": "Lech Poznań kazanır",
+   "ihtimal": 0.217,
+   "kural": [
+    "kazanir",
+    "ev"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "6c9201a6b009c1ef18018ccbaf9c8e58",
+    "ev": "Lech Poznań",
+    "dep": "Ferencváros TC",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "sonuc",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "6e75fd0183488ce2a880e4f6d750f38a#1",
+   "mac_id": "6e75fd0183488ce2a880e4f6d750f38a",
+   "ev": "PFC Levski Sofia",
+   "dep": "Lillestrom",
+   "dakika": 55,
+   "skor": "2-1",
+   "metin": "Korner 3,5 Üst (şu an 2)",
+   "ihtimal": 0.761,
+   "kural": [
+    "korner_ust",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "6e75fd0183488ce2a880e4f6d750f38a#s2113agol15",
+   "mac_id": "6e75fd0183488ce2a880e4f6d750f38a",
+   "ev": "PFC Levski Sofia",
+   "dep": "Lillestrom",
+   "dakika": 55,
+   "skor": "2-1",
+   "metin": "MS 3,5 Üst",
+   "ihtimal": 0.726,
+   "kural": [
+    "gol",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "6e75fd0183488ce2a880e4f6d750f38a",
+    "ev": "PFC Levski Sofia",
+    "dep": "Lillestrom",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "6e75fd0183488ce2a880e4f6d750f38a#s2113akorner16",
+   "mac_id": "6e75fd0183488ce2a880e4f6d750f38a",
+   "ev": "PFC Levski Sofia",
+   "dep": "Lillestrom",
+   "dakika": 55,
+   "skor": "2-1",
+   "metin": "Korner 4,5 Üst (şu an 2)",
+   "ihtimal": 0.545,
+   "kural": [
+    "korner_ust",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "6e75fd0183488ce2a880e4f6d750f38a",
+    "ev": "PFC Levski Sofia",
+    "dep": "Lillestrom",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "6e75fd0183488ce2a880e4f6d750f38a#s2113akorner17",
+   "mac_id": "6e75fd0183488ce2a880e4f6d750f38a",
+   "ev": "PFC Levski Sofia",
+   "dep": "Lillestrom",
+   "dakika": 55,
+   "skor": "2-1",
+   "metin": "Korner 4,5 Alt (şu an 2)",
+   "ihtimal": 0.455,
+   "kural": [
+    "korner_alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "6e75fd0183488ce2a880e4f6d750f38a",
+    "ev": "PFC Levski Sofia",
+    "dep": "Lillestrom",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "6e75fd0183488ce2a880e4f6d750f38a#s2113akart18",
+   "mac_id": "6e75fd0183488ce2a880e4f6d750f38a",
+   "ev": "PFC Levski Sofia",
+   "dep": "Lillestrom",
+   "dakika": 55,
+   "skor": "2-1",
+   "metin": "Kart 2,5 Alt (şu an 2)",
+   "ihtimal": 0.207,
+   "kural": [
+    "kart_alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "6e75fd0183488ce2a880e4f6d750f38a",
+    "ev": "PFC Levski Sofia",
+    "dep": "Lillestrom",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "e0e928315b7daa85f25d40219a120598#1",
+   "mac_id": "e0e928315b7daa85f25d40219a120598",
+   "ev": "Real Sociedad",
+   "dep": "Torreense",
+   "dakika": 55,
+   "skor": "0-1",
+   "metin": "Korner 10,5 Üst (şu an 7)",
+   "ihtimal": 0.726,
+   "kural": [
+    "korner_ust",
+    11
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "e0e928315b7daa85f25d40219a120598#s2113akg20",
+   "mac_id": "e0e928315b7daa85f25d40219a120598",
+   "ev": "Real Sociedad",
+   "dep": "Torreense",
+   "dakika": 55,
+   "skor": "0-1",
+   "metin": "KG Var",
+   "ihtimal": 0.718,
+   "kural": [
+    "kg",
+    true
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "e0e928315b7daa85f25d40219a120598",
+    "ev": "Real Sociedad",
+    "dep": "Torreense",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "kg"
+  },
+  {
+   "anahtar": "e0e928315b7daa85f25d40219a120598#s2113akorner21",
+   "mac_id": "e0e928315b7daa85f25d40219a120598",
+   "ev": "Real Sociedad",
+   "dep": "Torreense",
+   "dakika": 55,
+   "skor": "0-1",
+   "metin": "Korner 11,5 Üst (şu an 7)",
+   "ihtimal": 0.566,
+   "kural": [
+    "korner_ust",
+    12
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "e0e928315b7daa85f25d40219a120598",
+    "ev": "Real Sociedad",
+    "dep": "Torreense",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "e0e928315b7daa85f25d40219a120598#s2113akorner22",
+   "mac_id": "e0e928315b7daa85f25d40219a120598",
+   "ev": "Real Sociedad",
+   "dep": "Torreense",
+   "dakika": 55,
+   "skor": "0-1",
+   "metin": "Korner 11,5 Alt (şu an 7)",
+   "ihtimal": 0.434,
+   "kural": [
+    "korner_alt",
+    11
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "e0e928315b7daa85f25d40219a120598",
+    "ev": "Real Sociedad",
+    "dep": "Torreense",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "e0e928315b7daa85f25d40219a120598#s2113agol23",
+   "mac_id": "e0e928315b7daa85f25d40219a120598",
+   "ev": "Real Sociedad",
+   "dep": "Torreense",
+   "dakika": 55,
+   "skor": "0-1",
+   "metin": "MS 1,5 Alt",
+   "ihtimal": 0.217,
+   "kural": [
+    "alt",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "e0e928315b7daa85f25d40219a120598",
+    "ev": "Real Sociedad",
+    "dep": "Torreense",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "gol",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "ab3c975c1f43f7ba6b479dc06b2d2394#1",
+   "mac_id": "ab3c975c1f43f7ba6b479dc06b2d2394",
+   "ev": "Salzburg",
+   "dep": "Sparta Prague",
+   "dakika": 55,
+   "skor": "1-0",
+   "metin": "MS 3,5 Alt",
+   "ihtimal": 0.737,
+   "kural": [
+    "alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kategori": "gol",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "ab3c975c1f43f7ba6b479dc06b2d2394#s2113akorner25",
+   "mac_id": "ab3c975c1f43f7ba6b479dc06b2d2394",
+   "ev": "Salzburg",
+   "dep": "Sparta Prague",
+   "dakika": 55,
+   "skor": "1-0",
+   "metin": "Korner 7,5 Üst (şu an 5)",
+   "ihtimal": 0.768,
+   "kural": [
+    "korner_ust",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "ab3c975c1f43f7ba6b479dc06b2d2394",
+    "ev": "Salzburg",
+    "dep": "Sparta Prague",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "ab3c975c1f43f7ba6b479dc06b2d2394#s2113akorner26",
+   "mac_id": "ab3c975c1f43f7ba6b479dc06b2d2394",
+   "ev": "Salzburg",
+   "dep": "Sparta Prague",
+   "dakika": 55,
+   "skor": "1-0",
+   "metin": "Korner 9,5 Alt (şu an 5)",
+   "ihtimal": 0.58,
+   "kural": [
+    "korner_alt",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "ab3c975c1f43f7ba6b479dc06b2d2394",
+    "ev": "Salzburg",
+    "dep": "Sparta Prague",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "ab3c975c1f43f7ba6b479dc06b2d2394#s2113akorner27",
+   "mac_id": "ab3c975c1f43f7ba6b479dc06b2d2394",
+   "ev": "Salzburg",
+   "dep": "Sparta Prague",
+   "dakika": 55,
+   "skor": "1-0",
+   "metin": "Korner 9,5 Üst (şu an 5)",
+   "ihtimal": 0.42,
+   "kural": [
+    "korner_ust",
+    10
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "ab3c975c1f43f7ba6b479dc06b2d2394",
+    "ev": "Salzburg",
+    "dep": "Sparta Prague",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "ab3c975c1f43f7ba6b479dc06b2d2394#s2113akorner28",
+   "mac_id": "ab3c975c1f43f7ba6b479dc06b2d2394",
+   "ev": "Salzburg",
+   "dep": "Sparta Prague",
+   "dakika": 55,
+   "skor": "1-0",
+   "metin": "Korner 7,5 Alt (şu an 5)",
+   "ihtimal": 0.232,
+   "kural": [
+    "korner_alt",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "ab3c975c1f43f7ba6b479dc06b2d2394",
+    "ev": "Salzburg",
+    "dep": "Sparta Prague",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "53c0f3973337086defe6726f48f1cd98#1",
+   "mac_id": "53c0f3973337086defe6726f48f1cd98",
+   "ev": "AGF Aarhus",
+   "dep": "FC Twente Enschede",
+   "dakika": 56,
+   "skor": "0-0",
+   "metin": "Korner 8,5 Üst (şu an 6)",
+   "ihtimal": 0.749,
+   "kural": [
+    "korner_ust",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "53c0f3973337086defe6726f48f1cd98#s2113akart30",
+   "mac_id": "53c0f3973337086defe6726f48f1cd98",
+   "ev": "AGF Aarhus",
+   "dep": "FC Twente Enschede",
+   "dakika": 56,
+   "skor": "0-0",
+   "metin": "Kart 2,5 Üst (şu an 2)",
+   "ihtimal": 0.749,
+   "kural": [
+    "kart_ust",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "53c0f3973337086defe6726f48f1cd98",
+    "ev": "AGF Aarhus",
+    "dep": "FC Twente Enschede",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "53c0f3973337086defe6726f48f1cd98#s2113akorner31",
+   "mac_id": "53c0f3973337086defe6726f48f1cd98",
+   "ev": "AGF Aarhus",
+   "dep": "FC Twente Enschede",
+   "dakika": 56,
+   "skor": "0-0",
+   "metin": "Korner 9,5 Üst (şu an 6)",
+   "ihtimal": 0.571,
+   "kural": [
+    "korner_ust",
+    10
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "53c0f3973337086defe6726f48f1cd98",
+    "ev": "AGF Aarhus",
+    "dep": "FC Twente Enschede",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "53c0f3973337086defe6726f48f1cd98#s2113akorner32",
+   "mac_id": "53c0f3973337086defe6726f48f1cd98",
+   "ev": "AGF Aarhus",
+   "dep": "FC Twente Enschede",
+   "dakika": 56,
+   "skor": "0-0",
+   "metin": "Korner 9,5 Alt (şu an 6)",
+   "ihtimal": 0.429,
+   "kural": [
+    "korner_alt",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "53c0f3973337086defe6726f48f1cd98",
+    "ev": "AGF Aarhus",
+    "dep": "FC Twente Enschede",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "53c0f3973337086defe6726f48f1cd98#s2113akart33",
+   "mac_id": "53c0f3973337086defe6726f48f1cd98",
+   "ev": "AGF Aarhus",
+   "dep": "FC Twente Enschede",
+   "dakika": 56,
+   "skor": "0-0",
+   "metin": "Kart 4,5 Üst (şu an 2)",
+   "ihtimal": 0.232,
+   "kural": [
+    "kart_ust",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "53c0f3973337086defe6726f48f1cd98",
+    "ev": "AGF Aarhus",
+    "dep": "FC Twente Enschede",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "a2614561a38a29c8859dcae8f942833f#1",
+   "mac_id": "a2614561a38a29c8859dcae8f942833f",
+   "ev": "Sint Truiden",
+   "dep": "Ajax",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Kart 2,5 Üst (şu an 2)",
+   "ihtimal": 0.749,
+   "kural": [
+    "kart_ust",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kategori": "kart",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "a2614561a38a29c8859dcae8f942833f#s2113agol35",
+   "mac_id": "a2614561a38a29c8859dcae8f942833f",
+   "ev": "Sint Truiden",
+   "dep": "Ajax",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "MS 1,5 Üst",
+   "ihtimal": 0.758,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "a2614561a38a29c8859dcae8f942833f",
+    "ev": "Sint Truiden",
+    "dep": "Ajax",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "a2614561a38a29c8859dcae8f942833f#s2113akorner36",
+   "mac_id": "a2614561a38a29c8859dcae8f942833f",
+   "ev": "Sint Truiden",
+   "dep": "Ajax",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Korner 3,5 Alt (şu an 1)",
+   "ihtimal": 0.573,
+   "kural": [
+    "korner_alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "a2614561a38a29c8859dcae8f942833f",
+    "ev": "Sint Truiden",
+    "dep": "Ajax",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "a2614561a38a29c8859dcae8f942833f#s2113akorner37",
+   "mac_id": "a2614561a38a29c8859dcae8f942833f",
+   "ev": "Sint Truiden",
+   "dep": "Ajax",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Korner 3,5 Üst (şu an 1)",
+   "ihtimal": 0.427,
+   "kural": [
+    "korner_ust",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "a2614561a38a29c8859dcae8f942833f",
+    "ev": "Sint Truiden",
+    "dep": "Ajax",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "a2614561a38a29c8859dcae8f942833f#s2113asonuc38",
+   "mac_id": "a2614561a38a29c8859dcae8f942833f",
+   "ev": "Sint Truiden",
+   "dep": "Ajax",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Beraberlik (MS X)",
+   "ihtimal": 0.22,
+   "kural": [
+    "ms_x",
+    null
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "a2614561a38a29c8859dcae8f942833f",
+    "ev": "Sint Truiden",
+    "dep": "Ajax",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "sonuc",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "e0d66b08ece6e41c8f1ee2690db3947f#1",
+   "mac_id": "e0d66b08ece6e41c8f1ee2690db3947f",
+   "ev": "FC Thun",
+   "dep": "Gent",
+   "dakika": 55,
+   "skor": "2-2",
+   "metin": "MS 6,5 Alt",
+   "ihtimal": 0.775,
+   "kural": [
+    "alt",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kategori": "gol",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "e0d66b08ece6e41c8f1ee2690db3947f#s2113akorner40",
+   "mac_id": "e0d66b08ece6e41c8f1ee2690db3947f",
+   "ev": "FC Thun",
+   "dep": "Gent",
+   "dakika": 55,
+   "skor": "2-2",
+   "metin": "Korner 4,5 Üst (şu an 3)",
+   "ihtimal": 0.781,
+   "kural": [
+    "korner_ust",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "e0d66b08ece6e41c8f1ee2690db3947f",
+    "ev": "FC Thun",
+    "dep": "Gent",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "e0d66b08ece6e41c8f1ee2690db3947f#s2113akorner41",
+   "mac_id": "e0d66b08ece6e41c8f1ee2690db3947f",
+   "ev": "FC Thun",
+   "dep": "Gent",
+   "dakika": 55,
+   "skor": "2-2",
+   "metin": "Korner 5,5 Üst (şu an 3)",
+   "ihtimal": 0.572,
+   "kural": [
+    "korner_ust",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "e0d66b08ece6e41c8f1ee2690db3947f",
+    "ev": "FC Thun",
+    "dep": "Gent",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "e0d66b08ece6e41c8f1ee2690db3947f#s2113akorner42",
+   "mac_id": "e0d66b08ece6e41c8f1ee2690db3947f",
+   "ev": "FC Thun",
+   "dep": "Gent",
+   "dakika": 55,
+   "skor": "2-2",
+   "metin": "Korner 5,5 Alt (şu an 3)",
+   "ihtimal": 0.428,
+   "kural": [
+    "korner_alt",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "e0d66b08ece6e41c8f1ee2690db3947f",
+    "ev": "FC Thun",
+    "dep": "Gent",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "e0d66b08ece6e41c8f1ee2690db3947f#s2113akorner43",
+   "mac_id": "e0d66b08ece6e41c8f1ee2690db3947f",
+   "ev": "FC Thun",
+   "dep": "Gent",
+   "dakika": 55,
+   "skor": "2-2",
+   "metin": "Korner 4,5 Alt (şu an 3)",
+   "ihtimal": 0.219,
+   "kural": [
+    "korner_alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "e0d66b08ece6e41c8f1ee2690db3947f",
+    "ev": "FC Thun",
+    "dep": "Gent",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "c636bad74fdae8e9249d04dff17986f7#1",
+   "mac_id": "c636bad74fdae8e9249d04dff17986f7",
+   "ev": "KF Egnatia",
+   "dep": "FK Kauno Žalgiris",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "KG Yok",
+   "ihtimal": 0.752,
+   "kural": [
+    "kg",
+    false
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kategori": "kg",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "c636bad74fdae8e9249d04dff17986f7#s2113akart45",
+   "mac_id": "c636bad74fdae8e9249d04dff17986f7",
+   "ev": "KF Egnatia",
+   "dep": "FK Kauno Žalgiris",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Kart 7,5 Alt (şu an 4)",
+   "ihtimal": 0.766,
+   "kural": [
+    "kart_alt",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "c636bad74fdae8e9249d04dff17986f7",
+    "ev": "KF Egnatia",
+    "dep": "FK Kauno Žalgiris",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "c636bad74fdae8e9249d04dff17986f7#s2113akart46",
+   "mac_id": "c636bad74fdae8e9249d04dff17986f7",
+   "ev": "KF Egnatia",
+   "dep": "FK Kauno Žalgiris",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Kart 6,5 Alt (şu an 4)",
+   "ihtimal": 0.589,
+   "kural": [
+    "kart_alt",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "c636bad74fdae8e9249d04dff17986f7",
+    "ev": "KF Egnatia",
+    "dep": "FK Kauno Žalgiris",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "c636bad74fdae8e9249d04dff17986f7#s2113akart47",
+   "mac_id": "c636bad74fdae8e9249d04dff17986f7",
+   "ev": "KF Egnatia",
+   "dep": "FK Kauno Žalgiris",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Kart 6,5 Üst (şu an 4)",
+   "ihtimal": 0.411,
+   "kural": [
+    "kart_ust",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "c636bad74fdae8e9249d04dff17986f7",
+    "ev": "KF Egnatia",
+    "dep": "FK Kauno Žalgiris",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "c636bad74fdae8e9249d04dff17986f7#s2113akart48",
+   "mac_id": "c636bad74fdae8e9249d04dff17986f7",
+   "ev": "KF Egnatia",
+   "dep": "FK Kauno Žalgiris",
+   "dakika": 56,
+   "skor": "1-0",
+   "metin": "Kart 7,5 Üst (şu an 4)",
+   "ihtimal": 0.234,
+   "kural": [
+    "kart_ust",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "c636bad74fdae8e9249d04dff17986f7",
+    "ev": "KF Egnatia",
+    "dep": "FK Kauno Žalgiris",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "487f146cdc481d4c4c0c0673d4d419a1#1",
+   "mac_id": "487f146cdc481d4c4c0c0673d4d419a1",
+   "ev": "Mjällby AIF",
+   "dep": "Pafos FC",
+   "dakika": 55,
+   "skor": "0-1",
+   "metin": "Pafos FC kazanır",
+   "ihtimal": 0.74,
+   "kural": [
+    "kazanir",
+    "dep"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kategori": "sonuc",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "487f146cdc481d4c4c0c0673d4d419a1#s2113akorner50",
+   "mac_id": "487f146cdc481d4c4c0c0673d4d419a1",
+   "ev": "Mjällby AIF",
+   "dep": "Pafos FC",
+   "dakika": 55,
+   "skor": "0-1",
+   "metin": "Korner 10,5 Üst (şu an 7)",
+   "ihtimal": 0.726,
+   "kural": [
+    "korner_ust",
+    11
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "487f146cdc481d4c4c0c0673d4d419a1",
+    "ev": "Mjällby AIF",
+    "dep": "Pafos FC",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "487f146cdc481d4c4c0c0673d4d419a1#s2113akart51",
+   "mac_id": "487f146cdc481d4c4c0c0673d4d419a1",
+   "ev": "Mjällby AIF",
+   "dep": "Pafos FC",
+   "dakika": 55,
+   "skor": "0-1",
+   "metin": "Kart 4,5 Üst (şu an 3)",
+   "ihtimal": 0.571,
+   "kural": [
+    "kart_ust",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "487f146cdc481d4c4c0c0673d4d419a1",
+    "ev": "Mjällby AIF",
+    "dep": "Pafos FC",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "487f146cdc481d4c4c0c0673d4d419a1#s2113akart52",
+   "mac_id": "487f146cdc481d4c4c0c0673d4d419a1",
+   "ev": "Mjällby AIF",
+   "dep": "Pafos FC",
+   "dakika": 55,
+   "skor": "0-1",
+   "metin": "Kart 4,5 Alt (şu an 3)",
+   "ihtimal": 0.429,
+   "kural": [
+    "kart_alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "487f146cdc481d4c4c0c0673d4d419a1",
+    "ev": "Mjällby AIF",
+    "dep": "Pafos FC",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "487f146cdc481d4c4c0c0673d4d419a1#s2113asonuc53",
+   "mac_id": "487f146cdc481d4c4c0c0673d4d419a1",
+   "ev": "Mjällby AIF",
+   "dep": "Pafos FC",
+   "dakika": 55,
+   "skor": "0-1",
+   "metin": "Beraberlik (MS X)",
+   "ihtimal": 0.202,
+   "kural": [
+    "ms_x",
+    null
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:13:49.813513+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "487f146cdc481d4c4c0c0673d4d419a1",
+    "ev": "Mjällby AIF",
+    "dep": "Pafos FC",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "sonuc",
+   "tur": "surpriz"
+  }
+ ],
+ "bildirilen_sonuclar": []
+}
