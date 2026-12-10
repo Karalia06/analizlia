@@ -1,0 +1,194 @@
+{
+ "kuponlar": [
+  {
+   "ihtimal": 0.616,
+   "ayaklar": [
+    {
+     "id": "ab300cf206757206cdec046fb0c4c002",
+     "mac_id": "ab300cf206757206cdec046fb0c4c002",
+     "ev": "Sacramento Kings",
+     "dep": "Minnesota Timberwolves",
+     "baslama": "2026-12-11T03:10:00Z",
+     "spor": "basketbol",
+     "lig_kodu": "basketball_nba",
+     "metin": "Minnesota Timberwolves kazanır",
+     "secim": "Minnesota Timberwolves kazanır",
+     "secim_metin": "Minnesota Timberwolves kazanır",
+     "p": 0.790279421562681,
+     "ihtimal": 0.7903,
+     "guven": "GÜÇLÜ",
+     "pay": null
+    },
+    {
+     "id": "34ff61dda661c447d568b9cfa765c26d",
+     "mac_id": "34ff61dda661c447d568b9cfa765c26d",
+     "ev": "Los Angeles Clippers",
+     "dep": "Houston Rockets",
+     "baslama": "2026-12-11T03:40:00Z",
+     "spor": "basketbol",
+     "lig_kodu": "basketball_nba",
+     "metin": "Houston Rockets kazanır",
+     "secim": "Houston Rockets kazanır",
+     "secim_metin": "Houston Rockets kazanır",
+     "p": 0.7794865946702466,
+     "ihtimal": 0.7795,
+     "guven": "GÜÇLÜ",
+     "pay": null
+    }
+   ],
+   "zaman": "2026-12-10T21:24:59.160940+00:00"
+  },
+  {
+   "ihtimal": 0.5497,
+   "ayaklar": [
+    {
+     "id": "6dacdae4979ae754c7a39c8bde25ff46",
+     "mac_id": "6dacdae4979ae754c7a39c8bde25ff46",
+     "ev": "Winnipeg Jets",
+     "dep": "Chicago Blackhawks",
+     "baslama": "2026-12-11T00:10:00Z",
+     "spor": "hokey",
+     "lig_kodu": "icehockey_nhl",
+     "metin": "Winnipeg Jets kazanır",
+     "secim": "Winnipeg Jets kazanır",
+     "secim_metin": "Winnipeg Jets kazanır",
+     "p": 0.7280339667651549,
+     "ihtimal": 0.728,
+     "guven": "GÜÇLÜ",
+     "pay": null
+    },
+    {
+     "id": "456ee3d3fa53a44da6a036690af83fd9",
+     "mac_id": "456ee3d3fa53a44da6a036690af83fd9",
+     "ev": "Vancouver Canucks",
+     "dep": "Nashville Predators",
+     "baslama": "2026-12-11T02:10:00Z",
+     "spor": "hokey",
+     "lig_kodu": "icehockey_nhl",
+     "metin": "Nashville Predators kazanır",
+     "secim": "Nashville Predators kazanır",
+     "secim_metin": "Nashville Predators kazanır",
+     "p": 0.7550992571171112,
+     "ihtimal": 0.7551,
+     "guven": "GÜÇLÜ",
+     "pay": null
+    }
+   ],
+   "zaman": "2026-12-10T21:24:59.160950+00:00"
+  },
+  {
+   "ihtimal": 0.4512,
+   "ayaklar": [
+    {
+     "id": "08522dc3db2b639b91f104d6bfb17fc4",
+     "mac_id": "08522dc3db2b639b91f104d6bfb17fc4",
+     "ev": "Orlando Magic",
+     "dep": "Chicago Bulls",
+     "baslama": "2026-12-11T00:10:00Z",
+     "spor": "basketbol",
+     "lig_kodu": "basketball_nba",
+     "metin": "Orlando Magic kazanır",
+     "secim": "Orlando Magic kazanır",
+     "secim_metin": "Orlando Magic kazanır",
+     "p": 0.6925414711967032,
+     "ihtimal": 0.6925,
+     "guven": "ORTA",
+     "pay": null
+    },
+    {
+     "id": "90fc937b955e4c01e41b871f73b867df",
+     "mac_id": "90fc937b955e4c01e41b871f73b867df",
+     "ev": "Milwaukee Bucks",
+     "dep": "Toronto Raptors",
+     "baslama": "2026-12-11T01:10:00Z",
+     "spor": "basketbol",
+     "lig_kodu": "basketball_nba",
+     "metin": "Toronto Raptors kazanır",
+     "secim": "Toronto Raptors kazanır",
+     "secim_metin": "Toronto Raptors kazanır",
+     "p": 0.6515455680501785,
+     "ihtimal": 0.6515,
+     "guven": "ORTA",
+     "pay": null
+    }
+   ],
+   "zaman": "2026-12-10T21:24:59.160953+00:00"
+  },
+  {
+   "ihtimal": 0.4174,
+   "ayaklar": [
+    {
+     "id": "b62920451369fd2629189d8714720a53",
+     "mac_id": "b62920451369fd2629189d8714720a53",
+     "ev": "Florida Panthers",
+     "dep": "Pittsburgh Penguins",
+     "baslama": "2026-12-11T00:10:00Z",
+     "spor": "hokey",
+     "lig_kodu": "icehockey_nhl",
+     "metin": "Florida Panthers kazanır",
+     "secim": "Florida Panthers kazanır",
+     "secim_metin": "Florida Panthers kazanır",
+     "p": 0.6483653457549859,
+     "ihtimal": 0.6484,
+     "guven": "ORTA",
+     "pay": null
+    },
+    {
+     "id": "35dddd31c396b6cd5573b92259be43a0",
+     "mac_id": "35dddd31c396b6cd5573b92259be43a0",
+     "ev": "Seattle Kraken",
+     "dep": "Washington Capitals",
+     "baslama": "2026-12-11T02:40:00Z",
+     "spor": "hokey",
+     "lig_kodu": "icehockey_nhl",
+     "metin": "Washington Capitals kazanır",
+     "secim": "Washington Capitals kazanır",
+     "secim_metin": "Washington Capitals kazanır",
+     "p": 0.6438100053214004,
+     "ihtimal": 0.6438,
+     "guven": "ORTA",
+     "pay": null
+    }
+   ],
+   "zaman": "2026-12-10T21:24:59.160956+00:00"
+  },
+  {
+   "ihtimal": 0.3796,
+   "ayaklar": [
+    {
+     "id": "f5f6ac810876c8f95af2db0717fdce20",
+     "mac_id": "f5f6ac810876c8f95af2db0717fdce20",
+     "ev": "New York Islanders",
+     "dep": "Calgary Flames",
+     "baslama": "2026-12-11T00:10:00Z",
+     "spor": "hokey",
+     "lig_kodu": "icehockey_nhl",
+     "metin": "New York Islanders kazanır",
+     "secim": "New York Islanders kazanır",
+     "secim_metin": "New York Islanders kazanır",
+     "p": 0.627054248239858,
+     "ihtimal": 0.6271,
+     "guven": "ORTA",
+     "pay": null
+    },
+    {
+     "id": "ef46f626f7ee0898f088da67257069b8",
+     "mac_id": "ef46f626f7ee0898f088da67257069b8",
+     "ev": "Tampa Bay Lightning",
+     "dep": "Boston Bruins",
+     "baslama": "2026-12-11T00:10:00Z",
+     "spor": "hokey",
+     "lig_kodu": "icehockey_nhl",
+     "metin": "Tampa Bay Lightning kazanır",
+     "secim": "Tampa Bay Lightning kazanır",
+     "secim_metin": "Tampa Bay Lightning kazanır",
+     "p": 0.6054065731032845,
+     "ihtimal": 0.6054,
+     "guven": "ORTA",
+     "pay": null
+    }
+   ],
+   "zaman": "2026-12-10T21:24:59.160958+00:00"
+  }
+ ]
+}
