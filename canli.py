@@ -613,6 +613,8 @@ YARDIM = ("🤖 <b>Analizlia komutları</b>\n"
           "/tenis – aktif ATP/WTA turnuvalarının tahminleri\n"
           "/canlitahmin – şu an oynanan maçlardan en güvenilir canlı tahminler\n"
           "/canli – şu an takip edilen maçlar ve açık canlı tahminler\n"
+          "/karne [gün] – /hepsi, /ortalama ve kupon tahminlerinin kaçı tuttu/yattı (varsayılan 30 gün)\n"
+          "/hepsikupon [2|3|4] – güncel /hepsi tahminlerinden birbiriyle maç paylaşmayan kuponlar\n"
           "/kuponolustur [bütçe] – günün tüm maçlarından kombine + sistem kuponları (bütçe yazarsan dağıtım önerisi)\n"
           "/hepsi [takım|basketbol|hokey|tenis] – bot + siteler + video + Instagram + YouTube yorum + sohbet: tek ortalama tahmin\n"
           "/insta ekle|sil|liste <sayfa> · /insta [takım] – takip edilen Instagram tahmin sayfalarının tahminleri vs bot\n"
@@ -1182,6 +1184,10 @@ def komut(metin, durum):
         YENIDEN_BASLAT = True
         telegram.mesaj("🔄 Bot kapanıp yeniden başlıyor (yeni GitHub anahtarları da yüklenecek). "
                        "Birkaç dakika içinde tekrar hazır olur; sabah analizi ve takipteki tahminler korunur.")
+    elif k in ("/karne", "/rapor"):
+        karne_komutu(metin)
+    elif k in ("/hepsikupon", "/hepsi_kupon", "/hk"):
+        hepsikupon_komutu(metin)
     elif k in ("/kuponolustur", "/kupon_olustur", "/kuponoluştur", "/ko"):
         kupon_olustur_komutu(metin)
     elif k in ("/hepsi", "/tumu", "/tümü", "/genel"):
@@ -2136,7 +2142,8 @@ def hepsi_komutu(metin):
                      "Oy veren kaynaklar az oyla uca kaçmasın diye bota doğru yumuşatılır. "
                      "Bahis tavsiyesi değildir. 18+</i>")
         telegram.mesaj("\n".join(satir))
-        kayit.append({"mac_id": m["id"], "ev": ev, "dep": dep, "spor": spor,
+        kayit.append({"mac_id": m["id"], "ev": ev, "dep": dep, "spor": spor, "lig_kodu": m.get("lig_kodu"),
+                      "bot_metin": m.get("secim_metin") or m.get("secim"),
                       "baslama": m["baslama"], "kaynaklar": kaynak, "genel": genel, "ortak": ortak})
     if eksikler or ig_hata:
         telegram.mesaj("ℹ️ Kullanılamayan kaynaklar: " + "; ".join(eksikler + ([f"Instagram: {ig_hata}"] if ig_hata else [])))
@@ -2282,6 +2289,62 @@ def kupon_olustur_komutu(metin):
         git_kaydet(f"Kupon oluştur {gun}")
     except Exception as e:
         print("kuponolustur kayıt:", e, file=sys.stderr)
+
+
+
+def karne_komutu(metin):
+    """/karne [gün]: /hepsi, /ortalama, /kuponolustur ve /hepsikupon tahminlerinin sonuçları."""
+    import hepsikarne
+    a = (metin.split()[1:] or ["30"])[0]
+    gun = int(a) if a.isdigit() else 30
+    telegram.mesaj("⏳ Sonuçlar kontrol ediliyor…")
+    try:
+        k = hepsikarne.karne(gun)
+    except Exception as e:
+        print("karne hatası:", e, file=sys.stderr)
+        telegram.mesaj("Karne hazırlanamadı, biraz sonra tekrar dene.")
+        return
+    if not k["detay"] and not k["kuponlar"]:
+        telegram.mesaj(f"Son {gun} günde /hepsi, /ortalama ya da /kuponolustur tahmini yok.")
+        return
+    telegram.mesaj(hepsikarne.mesajlar(k))
+    git_kaydet("Karne sonuç önbelleği")
+
+
+def hepsikupon_komutu(metin):
+    """/hepsikupon [2|3|4]: güncel /hepsi tahminlerinden birbiriyle maç paylaşmayan kuponlar."""
+    import html as _h
+    import hepsikarne
+    a = (metin.split()[1:] or [""])[0]
+    boyut = int(a) if a.isdigit() and 2 <= int(a) <= 6 else None
+    kayit = hepsikarne.guncel_hepsi()
+    if len(kayit) < 2:
+        telegram.mesaj(f"Kupon için başlamamış en az 2 /hepsi tahmini gerekiyor (şu an {len(kayit)}).\n"
+                       "Önce /hepsi, /hepsi basketbol, /hepsi hokey ya da /hepsi takım yaz.")
+        return
+    kuponlar, ayaklar = hepsikarne.bagimsiz_kuponlar(kayit, boyut)
+    tek = [k for k in kuponlar if k["boyut"] == 1]
+    coklu = [k for k in kuponlar if k["boyut"] >= 2]
+    if coklu:
+        telegram.gorsel(kart.kuponlar(coklu, ayaklar, baslik="/HEPSİ · BAĞIMSIZ KUPONLAR"),
+                        f"🎟 <b>Bağımsız kuponlar</b>: {len(ayaklar)} güncel /hepsi tahmini, birbiriyle maç paylaşmayan "
+                        f"{len(coklu)} kupona bölündü; bir kupon yatsa diğerlerini etkilemez. En güvenli tahminler ilk kupondadır.\n"
+                        "<i>Güven yüzdeleri /hepsi'nin ortalamasından. Bahis tavsiyesi değildir. 18+ · YEDAM 115</i>")
+    if tek:
+        a = tek[0]["ayaklar"][0]
+        telegram.mesaj(f"Tek kalan tahmin (tekli): {_h.escape(a['ev'])} – {_h.escape(a['dep'])} · "
+                       f"<b>{_h.escape(a['metin'])}</b> · %{a['p'] * 100:.0f}")
+    gun = datetime.now(TR).date().isoformat()
+    yol = os.path.join(KAYIT, f"hepsikupon_{gun}.json")
+    try:
+        eski = json.load(open(yol, encoding="utf-8")) if os.path.exists(yol) else {"kuponlar": []}
+        eski["kuponlar"] += [{"ihtimal": k["ihtimal"], "ayaklar": k["ayaklar"], "zaman": simdi().isoformat()}
+                             for k in coklu]
+        with open(yol, "w", encoding="utf-8") as fh:
+            json.dump(eski, fh, ensure_ascii=False, indent=1)
+        git_kaydet(f"Hepsi kuponları {gun}")
+    except Exception as e:
+        print("hepsikupon kayıt:", e, file=sys.stderr)
 
 
 

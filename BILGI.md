@@ -205,3 +205,12 @@ NBA/Euroleague, NHL, tenis. Diğer sporların analizi `spor_verisi` (2 saat önb
 - Bütçe: günlük risk %5 (pozitif BD'li kupon varsa %10); kuponlara tutma ihtimali × (1+BD) ağırlığıyla, 4-5'li
   yarı ağırlık, 5 TL'ye yuvarlı. Etiketler: ✅ mantıklı (BD>%2) · 🟡 en güvenli · 🟠 orta risk · 🔴 eğlence.
   Mesajda kaybı kovalamama ve YEDAM 115 uyarısı var. Kayıt: kayitlar/kuponolustur_GÜN.json.
+
+## /karne [gün] ve /hepsikupon [2|3|4] (Aralık 2026)
+`hepsikarne.py` (sabah karnesi `karne.py` AYRI, ona dokunma).
+- /karne: son N gün (varsayılan 30) /hepsi ve /ortalama tahminleri (maç başına komut başına son tahmin) +
+  /kuponolustur kombineleri + /hepsikupon kuponları. Sonuç `sonuc.sonucu_bul`, değerlendirme `sonuc.secenek_tuttu`.
+  Biten maçlar kayitlar/karne_sonuclar.json önbelleğinde. /hepsi için aynı maçlarda botun kendi tahmini de sayılır.
+  Eski /hepsi kayıtlarında lig kodu yok → günün analiz dosyalarından bulunur; yenilerde lig_kodu ve bot_metin var.
+- /hepsikupon: bugün/dün çalıştırılmış, başlamamış maçların son /hepsi tahminleri; güvene göre sıralanıp
+  ardışık gruplara bölünür (varsayılan 2'li). Kuponlar birbiriyle maç paylaşmaz. Kayıt: kayitlar/hepsikupon_GÜN.json.
