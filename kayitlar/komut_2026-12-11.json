@@ -318,18 +318,1017 @@
     "MS 1": 0.3574,
     "MS 2": 0.6426
    }
+  },
+  {
+   "id": "9cfc9baa9752f981c0113b26b79b944b",
+   "ev": "Charlotte Hornets",
+   "dep": "New York Knicks",
+   "baslama": "2026-12-11T00:10:00Z",
+   "p_ev": 0.3744890017385476,
+   "fark_ort": -4.5,
+   "toplam_ort": 207.61638291097933,
+   "toplam_cizgi": 207.5,
+   "lig_kodu": "basketball_nba",
+   "lig": "NBA",
+   "spor": "basketbol",
+   "secim": "MS 2",
+   "secim_metin": "New York Knicks kazanır",
+   "ihtimal": 0.6406,
+   "en_dusuk_oran": 1.57,
+   "guven": "ORTA",
+   "pazarlar": {
+    "MS 1": 0.3594,
+    "MS 2": 0.6406
+   },
+   "secenekler": [
+    {
+     "metin": "New York Knicks kazanır",
+     "p": 0.6406,
+     "en_dusuk": 1.57
+    },
+    {
+     "metin": "Handikap: Charlotte Hornets +11,5",
+     "p": 0.7123,
+     "en_dusuk": 1.41
+    },
+    {
+     "metin": "Toplam 198,5 Üst",
+     "p": 0.7041,
+     "en_dusuk": 1.43
+    },
+    {
+     "metin": "Toplam 216,5 Alt",
+     "p": 0.6994,
+     "en_dusuk": 1.43
+    },
+    {
+     "metin": "Toplam 210,5 Üst",
+     "p": 0.4327,
+     "en_dusuk": 2.32,
+     "iddaa": 2.08,
+     "sistem": true
+    },
+    {
+     "metin": "Toplam 194,5 Alt",
+     "p": 0.2202,
+     "en_dusuk": 4.55,
+     "iddaa": 4.09,
+     "surpriz": true
+    }
+   ]
+  },
+  {
+   "id": "08522dc3db2b639b91f104d6bfb17fc4",
+   "ev": "Orlando Magic",
+   "dep": "Chicago Bulls",
+   "baslama": "2026-12-11T00:10:00Z",
+   "p_ev": 0.7583341049085159,
+   "fark_ort": 8.5,
+   "toplam_ort": 221.5,
+   "toplam_cizgi": 221.5,
+   "lig_kodu": "basketball_nba",
+   "lig": "NBA",
+   "spor": "basketbol",
+   "secim": "MS 1",
+   "secim_metin": "Orlando Magic kazanır",
+   "ihtimal": 0.7517,
+   "en_dusuk_oran": 1.34,
+   "guven": "GÜÇLÜ",
+   "pazarlar": {
+    "MS 1": 0.7517,
+    "MS 2": 0.2483
+   },
+   "secenekler": [
+    {
+     "metin": "Orlando Magic kazanır",
+     "p": 0.7517,
+     "en_dusuk": 1.34
+    },
+    {
+     "metin": "Handikap: Orlando Magic -1,5",
+     "p": 0.7123,
+     "en_dusuk": 1.41
+    },
+    {
+     "metin": "Handikap: Chicago Bulls +15,5",
+     "p": 0.7123,
+     "en_dusuk": 1.41
+    },
+    {
+     "metin": "Toplam 212,5 Üst",
+     "p": 0.7017,
+     "en_dusuk": 1.43
+    },
+    {
+     "metin": "Toplam 224,5 Üst",
+     "p": 0.43,
+     "en_dusuk": 2.33,
+     "iddaa": 2.09,
+     "sistem": true
+    },
+    {
+     "metin": "Toplam 234,5 Üst",
+     "p": 0.2222,
+     "en_dusuk": 4.5,
+     "iddaa": 4.05,
+     "surpriz": true
+    }
+   ]
+  },
+  {
+   "id": "0127f11f2b5ec6f56a381eb4782930f2",
+   "ev": "Philadelphia 76ers",
+   "dep": "Detroit Pistons",
+   "baslama": "2026-12-11T00:10:00Z",
+   "p_ev": 0.6302451189667677,
+   "fark_ort": 4.5,
+   "toplam_ort": 213.9948681890865,
+   "toplam_cizgi": 214.5,
+   "lig_kodu": "basketball_nba",
+   "lig": "NBA",
+   "spor": "basketbol",
+   "secim": "MS 1",
+   "secim_metin": "Philadelphia 76ers kazanır",
+   "ihtimal": 0.6406,
+   "en_dusuk_oran": 1.57,
+   "guven": "ORTA",
+   "pazarlar": {
+    "MS 1": 0.6406,
+    "MS 2": 0.3594
+   },
+   "secenekler": [
+    {
+     "metin": "Philadelphia 76ers kazanır",
+     "p": 0.6406,
+     "en_dusuk": 1.57
+    },
+    {
+     "metin": "Handikap: Detroit Pistons +11,5",
+     "p": 0.7123,
+     "en_dusuk": 1.41
+    },
+    {
+     "metin": "Toplam 222,5 Alt",
+     "p": 0.6916,
+     "en_dusuk": 1.45
+    },
+    {
+     "metin": "Toplam 205,5 Üst",
+     "p": 0.6914,
+     "en_dusuk": 1.45
+    },
+    {
+     "metin": "Handikap: Philadelphia 76ers -6,5",
+     "p": 0.4364,
+     "en_dusuk": 2.3,
+     "iddaa": 2.06,
+     "sistem": true
+    },
+    {
+     "metin": "Toplam 200,5 Alt",
+     "p": 0.2137,
+     "en_dusuk": 4.69,
+     "iddaa": 4.21,
+     "surpriz": true
+    }
+   ]
+  },
+  {
+   "id": "97c753cd144d320869fe16855811442c",
+   "ev": "Washington Wizards",
+   "dep": "Indiana Pacers",
+   "baslama": "2026-12-11T00:10:00Z",
+   "p_ev": 0.3488667364946151,
+   "fark_ort": -5.5,
+   "toplam_ort": 232.84621420022486,
+   "toplam_cizgi": 232.5,
+   "lig_kodu": "basketball_nba",
+   "lig": "NBA",
+   "spor": "basketbol",
+   "secim": "MS 2",
+   "secim_metin": "Indiana Pacers kazanır",
+   "ihtimal": 0.67,
+   "en_dusuk_oran": 1.5,
+   "guven": "ORTA",
+   "pazarlar": {
+    "MS 1": 0.33,
+    "MS 2": 0.67
+   },
+   "secenekler": [
+    {
+     "metin": "Indiana Pacers kazanır",
+     "p": 0.67,
+     "en_dusuk": 1.5
+    },
+    {
+     "metin": "Handikap: Washington Wizards +12,5",
+     "p": 0.7123,
+     "en_dusuk": 1.41
+    },
+    {
+     "metin": "Toplam 223,5 Üst",
+     "p": 0.7088,
+     "en_dusuk": 1.42
+    },
+    {
+     "metin": "Toplam 241,5 Alt",
+     "p": 0.6946,
+     "en_dusuk": 1.44
+    },
+    {
+     "metin": "Handikap: Indiana Pacers -7,5",
+     "p": 0.4364,
+     "en_dusuk": 2.3,
+     "iddaa": 2.06,
+     "sistem": true
+    },
+    {
+     "metin": "Toplam 219,5 Alt",
+     "p": 0.2162,
+     "en_dusuk": 4.63,
+     "iddaa": 4.16,
+     "surpriz": true
+    }
+   ]
+  },
+  {
+   "id": "b7805ab7469f9b223ebcc6617187b894",
+   "ev": "Brooklyn Nets",
+   "dep": "New Orleans Pelicans",
+   "baslama": "2026-12-11T00:40:00Z",
+   "p_ev": 0.49617985706072454,
+   "fark_ort": 0.4603806448454034,
+   "toplam_ort": 229.5,
+   "toplam_cizgi": 229.5,
+   "lig_kodu": "basketball_nba",
+   "lig": "NBA",
+   "spor": "basketbol",
+   "secim": "MS 1",
+   "secim_metin": "Brooklyn Nets kazanır",
+   "ihtimal": 0.5147,
+   "en_dusuk_oran": 1.95,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.5147,
+    "MS 2": 0.4853
+   },
+   "secenekler": [
+    {
+     "metin": "Brooklyn Nets kazanır",
+     "p": 0.5147,
+     "en_dusuk": 1.95
+    },
+    {
+     "metin": "Handikap: New Orleans Pelicans +7,5",
+     "p": 0.7133,
+     "en_dusuk": 1.41
+    },
+    {
+     "metin": "Toplam 220,5 Üst",
+     "p": 0.7017,
+     "en_dusuk": 1.43
+    },
+    {
+     "metin": "Toplam 238,5 Alt",
+     "p": 0.7017,
+     "en_dusuk": 1.43
+    },
+    {
+     "metin": "Toplam 232,5 Üst",
+     "p": 0.43,
+     "en_dusuk": 2.33,
+     "iddaa": 2.09,
+     "sistem": true
+    },
+    {
+     "metin": "Toplam 242,5 Üst",
+     "p": 0.2222,
+     "en_dusuk": 4.5,
+     "iddaa": 4.05,
+     "surpriz": true
+    }
+   ]
+  },
+  {
+   "id": "8f37fc98874409376b3906a21cdd96fe",
+   "ev": "Miami Heat",
+   "dep": "Cleveland Cavaliers",
+   "baslama": "2026-12-11T00:40:00Z",
+   "p_ev": 0.5265177059408007,
+   "fark_ort": 1.5,
+   "toplam_ort": 233.2828298505352,
+   "toplam_cizgi": 233.5,
+   "lig_kodu": "basketball_nba",
+   "lig": "NBA",
+   "spor": "basketbol",
+   "secim": "MS 1",
+   "secim_metin": "Miami Heat kazanır",
+   "ihtimal": 0.5478,
+   "en_dusuk_oran": 1.83,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.5478,
+    "MS 2": 0.4522
+   },
+   "secenekler": [
+    {
+     "metin": "Miami Heat kazanır",
+     "p": 0.5478,
+     "en_dusuk": 1.83
+    },
+    {
+     "metin": "Handikap: Cleveland Cavaliers +8,5",
+     "p": 0.7123,
+     "en_dusuk": 1.41
+    },
+    {
+     "metin": "Toplam 242,5 Alt",
+     "p": 0.7062,
+     "en_dusuk": 1.42
+    },
+    {
+     "metin": "Toplam 224,5 Üst",
+     "p": 0.6973,
+     "en_dusuk": 1.44
+    },
+    {
+     "metin": "Toplam 230,5 Alt",
+     "p": 0.435,
+     "en_dusuk": 2.3,
+     "iddaa": 2.07,
+     "sistem": true
+    },
+    {
+     "metin": "Toplam 246,5 Üst",
+     "p": 0.2184,
+     "en_dusuk": 4.58,
+     "iddaa": 4.12,
+     "surpriz": true
+    }
+   ]
+  },
+  {
+   "id": "947a00c94af0d88d060932f54c5feddc",
+   "ev": "Dallas Mavericks",
+   "dep": "Portland Trail Blazers",
+   "baslama": "2026-12-11T01:10:00Z",
+   "p_ev": 0.5250906213160279,
+   "fark_ort": 1.5,
+   "toplam_ort": 225.86346983611693,
+   "toplam_cizgi": 225.5,
+   "lig_kodu": "basketball_nba",
+   "lig": "NBA",
+   "spor": "basketbol",
+   "secim": "MS 1",
+   "secim_metin": "Dallas Mavericks kazanır",
+   "ihtimal": 0.5478,
+   "en_dusuk_oran": 1.83,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.5478,
+    "MS 2": 0.4522
+   },
+   "secenekler": [
+    {
+     "metin": "Dallas Mavericks kazanır",
+     "p": 0.5478,
+     "en_dusuk": 1.83
+    },
+    {
+     "metin": "Handikap: Portland Trail Blazers +8,5",
+     "p": 0.7123,
+     "en_dusuk": 1.41
+    },
+    {
+     "metin": "Toplam 216,5 Üst",
+     "p": 0.7091,
+     "en_dusuk": 1.42
+    },
+    {
+     "metin": "Toplam 234,5 Alt",
+     "p": 0.6943,
+     "en_dusuk": 1.45
+    },
+    {
+     "metin": "Handikap: Dallas Mavericks -3,5",
+     "p": 0.4364,
+     "en_dusuk": 2.3,
+     "iddaa": 2.06,
+     "sistem": true
+    },
+    {
+     "metin": "Toplam 212,5 Alt",
+     "p": 0.2159,
+     "en_dusuk": 4.64,
+     "iddaa": 4.17,
+     "surpriz": true
+    }
+   ]
+  },
+  {
+   "id": "90fc937b955e4c01e41b871f73b867df",
+   "ev": "Milwaukee Bucks",
+   "dep": "Toronto Raptors",
+   "baslama": "2026-12-11T01:10:00Z",
+   "p_ev": 0.289091424750291,
+   "fark_ort": -6.756827199479715,
+   "toplam_ort": 227.71505491664882,
+   "toplam_cizgi": 227.5,
+   "lig_kodu": "basketball_nba",
+   "lig": "NBA",
+   "spor": "basketbol",
+   "secim": "MS 2",
+   "secim_metin": "Toronto Raptors kazanır",
+   "ihtimal": 0.7056,
+   "en_dusuk_oran": 1.42,
+   "guven": "GÜÇLÜ",
+   "pazarlar": {
+    "MS 1": 0.2944,
+    "MS 2": 0.7056
+   },
+   "secenekler": [
+    {
+     "metin": "Toronto Raptors kazanır",
+     "p": 0.7056,
+     "en_dusuk": 1.42
+    },
+    {
+     "metin": "Toplam 218,5 Üst",
+     "p": 0.7061,
+     "en_dusuk": 1.42
+    },
+    {
+     "metin": "Handikap: Milwaukee Bucks +13,5",
+     "p": 0.7052,
+     "en_dusuk": 1.42
+    },
+    {
+     "metin": "Toplam 236,5 Alt",
+     "p": 0.6973,
+     "en_dusuk": 1.44
+    },
+    {
+     "metin": "Handikap: Milwaukee Bucks +4,5",
+     "p": 0.4284,
+     "en_dusuk": 2.34,
+     "iddaa": 2.1,
+     "sistem": true
+    },
+    {
+     "metin": "Toplam 214,5 Alt",
+     "p": 0.2185,
+     "en_dusuk": 4.58,
+     "iddaa": 4.12,
+     "surpriz": true
+    }
+   ]
+  },
+  {
+   "id": "88c22bc043ecfdd25c812ef826078964",
+   "ev": "Phoenix Suns",
+   "dep": "Oklahoma City Thunder",
+   "baslama": "2026-12-11T02:10:00Z",
+   "p_ev": 0.40362088163686205,
+   "fark_ort": -3.77880828054023,
+   "toplam_ort": 222.6669118403328,
+   "toplam_cizgi": 222.5,
+   "lig_kodu": "basketball_nba",
+   "lig": "NBA",
+   "spor": "basketbol",
+   "secim": "MS 2",
+   "secim_metin": "Oklahoma City Thunder kazanır",
+   "ihtimal": 0.6188,
+   "en_dusuk_oran": 1.62,
+   "guven": "ORTA",
+   "pazarlar": {
+    "MS 1": 0.3812,
+    "MS 2": 0.6188
+   },
+   "secenekler": [
+    {
+     "metin": "Oklahoma City Thunder kazanır",
+     "p": 0.6188,
+     "en_dusuk": 1.62
+    },
+    {
+     "metin": "Toplam 213,5 Üst",
+     "p": 0.7051,
+     "en_dusuk": 1.42
+    },
+    {
+     "metin": "Handikap: Phoenix Suns +10,5",
+     "p": 0.7046,
+     "en_dusuk": 1.42
+    },
+    {
+     "metin": "Toplam 231,5 Alt",
+     "p": 0.6983,
+     "en_dusuk": 1.44
+    },
+    {
+     "metin": "Handikap: Phoenix Suns +1,5",
+     "p": 0.4277,
+     "en_dusuk": 2.34,
+     "iddaa": 2.1,
+     "sistem": true
+    },
+    {
+     "metin": "Toplam 209,5 Alt",
+     "p": 0.2193,
+     "en_dusuk": 4.56,
+     "iddaa": 4.1,
+     "surpriz": true
+    }
+   ]
+  },
+  {
+   "id": "082229b34046755cce9df8b6652744d5",
+   "ev": "Golden State Warriors",
+   "dep": "Denver Nuggets",
+   "baslama": "2026-12-11T03:10:00Z",
+   "p_ev": 0.4596258776596086,
+   "fark_ort": -1.5,
+   "toplam_ort": 232.98550181047457,
+   "toplam_cizgi": 232.5,
+   "lig_kodu": "basketball_nba",
+   "lig": "NBA",
+   "spor": "basketbol",
+   "secim": "MS 2",
+   "secim_metin": "Denver Nuggets kazanır",
+   "ihtimal": 0.5478,
+   "en_dusuk_oran": 1.83,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.4522,
+    "MS 2": 0.5478
+   },
+   "secenekler": [
+    {
+     "metin": "Denver Nuggets kazanır",
+     "p": 0.5478,
+     "en_dusuk": 1.83
+    },
+    {
+     "metin": "Handikap: Golden State Warriors +8,5",
+     "p": 0.7123,
+     "en_dusuk": 1.41
+    },
+    {
+     "metin": "Toplam 241,5 Alt",
+     "p": 0.6918,
+     "en_dusuk": 1.45
+    },
+    {
+     "metin": "Toplam 224,5 Üst",
+     "p": 0.6912,
+     "en_dusuk": 1.45
+    },
+    {
+     "metin": "Handikap: Denver Nuggets -3,5",
+     "p": 0.4364,
+     "en_dusuk": 2.3,
+     "iddaa": 2.06,
+     "sistem": true
+    },
+    {
+     "metin": "Toplam 219,5 Alt",
+     "p": 0.2138,
+     "en_dusuk": 4.68,
+     "iddaa": 4.21,
+     "surpriz": true
+    }
+   ]
+  },
+  {
+   "id": "478c873076947541deaa246014de6935",
+   "ev": "Los Angeles Lakers",
+   "dep": "Utah Jazz",
+   "baslama": "2026-12-11T03:10:00Z",
+   "p_ev": 0.6915854307537704,
+   "fark_ort": 6.416609680267205,
+   "toplam_ort": 222.5,
+   "toplam_cizgi": 222.5,
+   "lig_kodu": "basketball_nba",
+   "lig": "NBA",
+   "spor": "basketbol",
+   "secim": "MS 1",
+   "secim_metin": "Los Angeles Lakers kazanır",
+   "ihtimal": 0.6961,
+   "en_dusuk_oran": 1.44,
+   "guven": "ORTA",
+   "pazarlar": {
+    "MS 1": 0.6961,
+    "MS 2": 0.3039
+   },
+   "secenekler": [
+    {
+     "metin": "Los Angeles Lakers kazanır",
+     "p": 0.6961,
+     "en_dusuk": 1.44
+    },
+    {
+     "metin": "Toplam 213,5 Üst",
+     "p": 0.7017,
+     "en_dusuk": 1.43
+    },
+    {
+     "metin": "Toplam 231,5 Alt",
+     "p": 0.7017,
+     "en_dusuk": 1.43
+    },
+    {
+     "metin": "Handikap: Utah Jazz +12,5",
+     "p": 0.6868,
+     "en_dusuk": 1.46
+    },
+    {
+     "metin": "Toplam 225,5 Üst",
+     "p": 0.43,
+     "en_dusuk": 2.33,
+     "iddaa": 2.09,
+     "sistem": true
+    },
+    {
+     "metin": "Toplam 235,5 Üst",
+     "p": 0.2222,
+     "en_dusuk": 4.5,
+     "iddaa": 4.05,
+     "surpriz": true
+    }
+   ]
+  },
+  {
+   "id": "ab300cf206757206cdec046fb0c4c002",
+   "ev": "Sacramento Kings",
+   "dep": "Minnesota Timberwolves",
+   "baslama": "2026-12-11T03:10:00Z",
+   "p_ev": 0.2014542116549292,
+   "fark_ort": -10.232742767561074,
+   "toplam_ort": 216.5,
+   "toplam_cizgi": 216.5,
+   "lig_kodu": "basketball_nba",
+   "lig": "NBA",
+   "spor": "basketbol",
+   "secim": "MS 2",
+   "secim_metin": "Minnesota Timberwolves kazanır",
+   "ihtimal": 0.7935,
+   "en_dusuk_oran": 1.27,
+   "guven": "GÜÇLÜ",
+   "pazarlar": {
+    "MS 1": 0.2065,
+    "MS 2": 0.7935
+   },
+   "secenekler": [
+    {
+     "metin": "Minnesota Timberwolves kazanır",
+     "p": 0.7935,
+     "en_dusuk": 1.27
+    },
+    {
+     "metin": "Handikap: Minnesota Timberwolves -3,5",
+     "p": 0.7049,
+     "en_dusuk": 1.42
+    },
+    {
+     "metin": "Toplam 207,5 Üst",
+     "p": 0.7017,
+     "en_dusuk": 1.43
+    },
+    {
+     "metin": "Toplam 225,5 Alt",
+     "p": 0.7017,
+     "en_dusuk": 1.43
+    },
+    {
+     "metin": "Toplam 219,5 Üst",
+     "p": 0.43,
+     "en_dusuk": 2.33,
+     "iddaa": 2.09,
+     "sistem": true
+    },
+    {
+     "metin": "Handikap: Sacramento Kings +0,5",
+     "p": 0.2181,
+     "en_dusuk": 4.59,
+     "iddaa": 4.13,
+     "surpriz": true
+    }
+   ]
+  },
+  {
+   "id": "34ff61dda661c447d568b9cfa765c26d",
+   "ev": "Los Angeles Clippers",
+   "dep": "Houston Rockets",
+   "baslama": "2026-12-11T03:40:00Z",
+   "p_ev": 0.21609133005625888,
+   "fark_ort": -9.351723520304684,
+   "toplam_ort": 221.25106616296065,
+   "toplam_cizgi": 221.5,
+   "lig_kodu": "basketball_nba",
+   "lig": "NBA",
+   "spor": "basketbol",
+   "secim": "MS 2",
+   "secim_metin": "Houston Rockets kazanır",
+   "ihtimal": 0.7728,
+   "en_dusuk_oran": 1.3,
+   "guven": "GÜÇLÜ",
+   "pazarlar": {
+    "MS 1": 0.2272,
+    "MS 2": 0.7728
+   },
+   "secenekler": [
+    {
+     "metin": "Houston Rockets kazanır",
+     "p": 0.7728,
+     "en_dusuk": 1.3
+    },
+    {
+     "metin": "Handikap: Houston Rockets -2,5",
+     "p": 0.7082,
+     "en_dusuk": 1.42
+    },
+    {
+     "metin": "Toplam 230,5 Alt",
+     "p": 0.7068,
+     "en_dusuk": 1.42
+    },
+    {
+     "metin": "Toplam 212,5 Üst",
+     "p": 0.6966,
+     "en_dusuk": 1.44
+    },
+    {
+     "metin": "Handikap: Houston Rockets -11,5",
+     "p": 0.4318,
+     "en_dusuk": 2.32,
+     "iddaa": 2.08,
+     "sistem": true
+    },
+    {
+     "metin": "Toplam 234,5 Üst",
+     "p": 0.2179,
+     "en_dusuk": 4.59,
+     "iddaa": 4.13,
+     "surpriz": true
+    }
+   ]
+  },
+  {
+   "id": "1af300143fbee13bca5263988e896a0a",
+   "ev": "Dubai Basketball",
+   "dep": "Beşiktaş J.K.",
+   "baslama": "2026-12-11T16:00:00Z",
+   "p_ev": 0.7879546203139886,
+   "fark_ort": 8.64062927229485,
+   "toplam_ort": 172.5,
+   "toplam_cizgi": 172.5,
+   "lig_kodu": "basketball_euroleague",
+   "lig": "Euroleague",
+   "spor": "basketbol",
+   "secim": "MS 1",
+   "secim_metin": "Dubai Basketball kazanır",
+   "ihtimal": 0.7839,
+   "en_dusuk_oran": 1.28,
+   "guven": "GÜÇLÜ",
+   "pazarlar": {
+    "MS 1": 0.7839,
+    "MS 2": 0.2161
+   },
+   "secenekler": [
+    {
+     "metin": "Dubai Basketball kazanır",
+     "p": 0.7839,
+     "en_dusuk": 1.28
+    },
+    {
+     "metin": "Handikap: Dubai Basketball -2,5",
+     "p": 0.7117,
+     "en_dusuk": 1.41
+    },
+    {
+     "metin": "Toplam 164,5 Üst",
+     "p": 0.7031,
+     "en_dusuk": 1.43
+    },
+    {
+     "metin": "Toplam 180,5 Alt",
+     "p": 0.7031,
+     "en_dusuk": 1.43
+    },
+    {
+     "metin": "Handikap: Dubai Basketball -10,5",
+     "p": 0.4329,
+     "en_dusuk": 2.32,
+     "iddaa": 2.08,
+     "sistem": true
+    },
+    {
+     "metin": "Beşiktaş J.K. kazanır",
+     "p": 0.2161,
+     "en_dusuk": 4.63,
+     "iddaa": 4.17,
+     "surpriz": true
+    }
+   ]
+  },
+  {
+   "id": "b60dd9f33901146263a76930d4ba6f92",
+   "ev": "Panathinaikos",
+   "dep": "Olympiacos",
+   "baslama": "2026-12-11T19:15:00Z",
+   "p_ev": 0.5862390766462743,
+   "fark_ort": 2.5,
+   "toplam_ort": 164.5,
+   "toplam_cizgi": 164.5,
+   "lig_kodu": "basketball_euroleague",
+   "lig": "Euroleague",
+   "spor": "basketbol",
+   "secim": "MS 1",
+   "secim_metin": "Panathinaikos kazanır",
+   "ihtimal": 0.5899,
+   "en_dusuk_oran": 1.7,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.5899,
+    "MS 2": 0.4101
+   },
+   "secenekler": [
+    {
+     "metin": "Panathinaikos kazanır",
+     "p": 0.5899,
+     "en_dusuk": 1.7
+    },
+    {
+     "metin": "Handikap: Olympiacos +8,5",
+     "p": 0.7073,
+     "en_dusuk": 1.42
+    },
+    {
+     "metin": "Toplam 156,5 Üst",
+     "p": 0.7031,
+     "en_dusuk": 1.43
+    },
+    {
+     "metin": "Toplam 172,5 Alt",
+     "p": 0.7031,
+     "en_dusuk": 1.43
+    },
+    {
+     "metin": "Handikap: Panathinaikos -4,5",
+     "p": 0.4279,
+     "en_dusuk": 2.34,
+     "iddaa": 2.1,
+     "sistem": true
+    },
+    {
+     "metin": "Toplam 176,5 Üst",
+     "p": 0.2119,
+     "en_dusuk": 4.73,
+     "iddaa": 4.25,
+     "surpriz": true
+    }
+   ]
+  },
+  {
+   "id": "70acad8bcc786172093f1a1b865bd80a",
+   "ev": "Virtus Segafredo Bologna",
+   "dep": "Maccabi Tel Aviv",
+   "baslama": "2026-12-11T19:30:00Z",
+   "p_ev": 0.6432179817457182,
+   "fark_ort": 3.9593450796089007,
+   "toplam_ort": 176.0497428194992,
+   "toplam_cizgi": 175.5,
+   "lig_kodu": "basketball_euroleague",
+   "lig": "Euroleague",
+   "spor": "basketbol",
+   "secim": "MS 1",
+   "secim_metin": "Virtus Segafredo Bologna kazanır",
+   "ihtimal": 0.6406,
+   "en_dusuk_oran": 1.57,
+   "guven": "ORTA",
+   "pazarlar": {
+    "MS 1": 0.6406,
+    "MS 2": 0.3594
+   },
+   "secenekler": [
+    {
+     "metin": "Virtus Segafredo Bologna kazanır",
+     "p": 0.6406,
+     "en_dusuk": 1.57
+    },
+    {
+     "metin": "Handikap: Maccabi Tel Aviv +9,5",
+     "p": 0.6928,
+     "en_dusuk": 1.45
+    },
+    {
+     "metin": "Toplam 168,5 Üst",
+     "p": 0.6926,
+     "en_dusuk": 1.45
+    },
+    {
+     "metin": "Toplam 183,5 Alt",
+     "p": 0.6903,
+     "en_dusuk": 1.45
+    },
+    {
+     "metin": "Toplam 173,5 Alt",
+     "p": 0.4325,
+     "en_dusuk": 2.32,
+     "iddaa": 2.08,
+     "sistem": true
+    },
+    {
+     "metin": "Toplam 164,5 Alt",
+     "p": 0.2207,
+     "en_dusuk": 4.54,
+     "iddaa": 4.08,
+     "surpriz": true
+    }
+   ]
+  },
+  {
+   "id": "e550e0b7b0826a1e9635c986954bf4f8",
+   "ev": "KK Partizan NIS",
+   "dep": "FC Barcelona Bàsquet",
+   "baslama": "2026-12-11T19:45:00Z",
+   "p_ev": 0.6993742928913738,
+   "fark_ort": 5.903144734299411,
+   "toplam_ort": 166.5,
+   "toplam_cizgi": 166.5,
+   "lig_kodu": "basketball_euroleague",
+   "lig": "Euroleague",
+   "spor": "basketbol",
+   "secim": "MS 1",
+   "secim_metin": "KK Partizan NIS kazanır",
+   "ihtimal": 0.7042,
+   "en_dusuk_oran": 1.42,
+   "guven": "GÜÇLÜ",
+   "pazarlar": {
+    "MS 1": 0.7042,
+    "MS 2": 0.2958
+   },
+   "secenekler": [
+    {
+     "metin": "KK Partizan NIS kazanır",
+     "p": 0.7042,
+     "en_dusuk": 1.42
+    },
+    {
+     "metin": "Toplam 158,5 Üst",
+     "p": 0.7031,
+     "en_dusuk": 1.43
+    },
+    {
+     "metin": "Toplam 174,5 Alt",
+     "p": 0.7031,
+     "en_dusuk": 1.43
+    },
+    {
+     "metin": "Handikap: FC Barcelona Bàsquet +11,5",
+     "p": 0.6946,
+     "en_dusuk": 1.44
+    },
+    {
+     "metin": "Toplam 169,5 Üst",
+     "p": 0.4207,
+     "en_dusuk": 2.38,
+     "iddaa": 2.14,
+     "sistem": true
+    },
+    {
+     "metin": "Handikap: KK Partizan NIS -14,5",
+     "p": 0.2172,
+     "en_dusuk": 4.61,
+     "iddaa": 4.14,
+     "surpriz": true
+    }
+   ]
   }
  ],
  "secilen": [
+  "0127f11f2b5ec6f56a381eb4782930f2",
+  "08522dc3db2b639b91f104d6bfb17fc4",
+  "1af300143fbee13bca5263988e896a0a",
+  "34ff61dda661c447d568b9cfa765c26d",
   "35dddd31c396b6cd5573b92259be43a0",
   "456ee3d3fa53a44da6a036690af83fd9",
+  "478c873076947541deaa246014de6935",
   "6dacdae4979ae754c7a39c8bde25ff46",
+  "70acad8bcc786172093f1a1b865bd80a",
+  "88c22bc043ecfdd25c812ef826078964",
+  "90fc937b955e4c01e41b871f73b867df",
+  "97c753cd144d320869fe16855811442c",
+  "9cfc9baa9752f981c0113b26b79b944b",
+  "ab300cf206757206cdec046fb0c4c002",
   "b62920451369fd2629189d8714720a53",
+  "e550e0b7b0826a1e9635c986954bf4f8",
   "ef46f626f7ee0898f088da67257069b8",
   "f5f6ac810876c8f95af2db0717fdce20",
   "fdc77c491b14b9cce2d565849c6b7bf9"
  ],
  "cekilis": {
-  "hokey": "2026-12-10T21:02:24.198269+00:00"
+  "hokey": "2026-12-10T21:02:24.198269+00:00",
+  "basketbol": "2026-12-10T21:05:15.216335+00:00"
  }
 }
