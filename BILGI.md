@@ -214,3 +214,9 @@ NBA/Euroleague, NHL, tenis. Diğer sporların analizi `spor_verisi` (2 saat önb
   Eski /hepsi kayıtlarında lig kodu yok → günün analiz dosyalarından bulunur; yenilerde lig_kodu ve bot_metin var.
 - /hepsikupon: bugün/dün çalıştırılmış, başlamamış maçların son /hepsi tahminleri; güvene göre sıralanıp
   ardışık gruplara bölünür (varsayılan 2'li). Kuponlar birbiriyle maç paylaşmaz. Kayıt: kayitlar/hepsikupon_GÜN.json.
+
+## Gemini yedek anahtar/model (Aralık 2026)
+`video.gemini_istek` (video.izle ve insta.gonderiyi_oku bunu kullanır): anahtarlar GEMINI_API_KEY, GEMINI_API_KEY_2…_5
+sırayla; her anahtarda modeller sırayla (3.5-flash, 3.6-flash, 2.5-flash, 3.5-flash-lite, 2.5-flash-lite).
+429 → aynı anahtarda sıradaki model, hepsi dolunca sıradaki anahtar; 403/API_KEY_INVALID → anahtar atlanır.
+Dolan (anahtar, model) çiftleri gün boyu hatırlanır. Not: aynı Google projesindeki anahtarlar kotayı paylaşır.

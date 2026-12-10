@@ -18,9 +18,69 @@ import requests
 import sohbet
 import sosyal
 
-GEMINI_ANAHTAR = os.environ.get("GEMINI_API_KEY", "")
+# Birden fazla anahtar: GEMINI_API_KEY, GEMINI_API_KEY_2 … GEMINI_API_KEY_5. Biri dolunca/geçersizse sıradaki.
+ANAHTARLAR = [k for k in [os.environ.get("GEMINI_API_KEY", "")] +
+              [os.environ.get(f"GEMINI_API_KEY_{i}", "") for i in range(2, 6)] if k]
+GEMINI_ANAHTAR = ANAHTARLAR[0] if ANAHTARLAR else ""
+# Ücretsiz kota model başınadır: bir model dolarsa aynı anahtarla sıradaki (daha hafif) model denenir.
 MODELLER = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-3.5-flash", "gemini-3.6-flash",
-                        "gemini-2.5-flash"] if m]
+                        "gemini-2.5-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash-lite"] if m]
+_dolu = {"gun": "", "anahtar_model": set(), "anahtar": set()}   # bugün kotası dolan (anahtar, model) / geçersiz anahtar
+
+
+def _bugun():
+    from datetime import datetime, timezone
+    return datetime.now(timezone.utc).strftime("%Y-%m-%d")      # Gemini kotası UTC değil PT'de sıfırlanır; yaklaşık
+
+
+def gemini_istek(govde, timeout=240):
+    """Anahtar × model sırasıyla dener. Başarılıysa (metin, model, anahtar_no), değilse (None, hata, None).
+    429 → aynı anahtarda sıradaki model, modeller bitince sıradaki anahtar. 400 API_KEY_INVALID/403 → sıradaki anahtar."""
+    if _dolu["gun"] != _bugun():
+        _dolu.update(gun=_bugun(), anahtar_model=set(), anahtar=set())
+    if not ANAHTARLAR:
+        return None, "GEMINI_API_KEY yok", None
+    son, kota = "", False
+    for no, anahtar in enumerate(ANAHTARLAR, 1):
+        if no in _dolu["anahtar"]:
+            continue
+        for model in MODELLER:
+            if (no, model) in _dolu["anahtar_model"]:
+                continue
+            try:
+                r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                                  headers={"x-goog-api-key": anahtar, "Content-Type": "application/json"},
+                                  json=govde, timeout=timeout)
+            except requests.RequestException as e:
+                son = f"bağlantı: {e}"[:150]
+                continue
+            if r.status_code == 404:                       # model yok/eskimiş
+                _dolu["anahtar_model"].add((no, model))
+                continue
+            if r.status_code == 429:                       # bu anahtarda bu modelin kotası doldu
+                _dolu["anahtar_model"].add((no, model))
+                kota = True
+                print(f"gemini: {no}. anahtar {model} kotası doldu, sıradakine geçiliyor", file=sys.stderr)
+                continue
+            try:
+                hata = r.json().get("error", {}) if r.status_code >= 400 else {}
+            except ValueError:
+                hata = {"message": r.text[:200]}
+            if r.status_code == 403 or "API_KEY_INVALID" in str(hata) or "API key not valid" in str(hata):
+                _dolu["anahtar"].add(no)
+                son = f"{no}. Gemini anahtarı geçersiz"
+                print("gemini:", son, file=sys.stderr)
+                break
+            if r.status_code >= 400:
+                son = str(hata.get("message", r.text))[:200]
+                continue                                    # ör. bu model video linkini desteklemiyor
+            try:
+                return r.json()["candidates"][0]["content"]["parts"][0]["text"], model, no
+            except (KeyError, IndexError, ValueError) as e:
+                son = f"yanıt okunamadı: {e}"[:150]
+    if kota and not son.startswith("yanıt"):
+        return None, f"Gemini günlük ücretsiz kotası doldu ({len(ANAHTARLAR)} anahtarın hepsinde), yarın tekrar dene", None
+    return None, son or "Gemini yanıt vermedi", None
 EN_UZUN_DK = 25          # daha uzun videolar atlanır (kota ve süre)
 KAYIT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "kayitlar")
 
@@ -112,35 +172,15 @@ def izle(url, ev, dep, spor="futbol", cizgi=None):
     govde = {"contents": [{"parts": [{"fileData": {"fileUri": url}},
                                      {"text": _istem(ev, dep, spor, cizgi)}]}],
              "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}
-    son_hata = ""
-    for model in MODELLER:
-        try:
-            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                              headers={"x-goog-api-key": GEMINI_ANAHTAR, "Content-Type": "application/json"},
-                              json=govde, timeout=240)
-        except requests.RequestException as e:
-            son_hata = f"bağlantı: {e}"[:150]
-            continue
-        if r.status_code == 404:          # model adı yok/eskimiş: sıradakini dene
-            son_hata = f"{model} bulunamadı"
-            continue
-        if r.status_code == 429:
-            return {"hata": "Gemini günlük ücretsiz kotası doldu, yarın tekrar dene"}
-        if r.status_code >= 400:
-            try:
-                son_hata = r.json().get("error", {}).get("message", r.text)[:200]
-            except ValueError:
-                son_hata = r.text[:200]
-            continue
-        try:
-            metin = r.json()["candidates"][0]["content"]["parts"][0]["text"]
-            metin = re.sub(r"^```(?:json)?|```$", "", metin.strip()).strip()
-            sonuc = json.loads(metin)
-            sonuc["model"] = model
-            return sonuc
-        except (KeyError, IndexError, ValueError) as e:
-            son_hata = f"yanıt okunamadı: {e}"[:150]
-    return {"hata": son_hata or "Gemini yanıt vermedi"}
+    metin, model, no = gemini_istek(govde, 240)
+    if metin is None:
+        return {"hata": model}
+    try:
+        sonuc = json.loads(re.sub(r"^```(?:json)?|```$", "", metin.strip()).strip())
+    except ValueError as e:
+        return {"hata": f"yanıt okunamadı: {e}"[:150]}
+    sonuc["model"] = f"{model} · anahtar {no}"
+    return sonuc
 
 
 # ------------------------------------------------------------------ bot ihtimaliyle eşleştirme

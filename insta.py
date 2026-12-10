@@ -187,27 +187,13 @@ def gonderiyi_oku(g, maclar):
     parcalar = _medya_parcalari(g) + [{"text": _istem(maclar, g.get("caption"))}]
     govde = {"contents": [{"parts": parcalar}],
              "generationConfig": {"responseMimeType": "application/json", "temperature": 0.1}}
-    son = ""
-    for model in video.MODELLER:
-        try:
-            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                              headers={"x-goog-api-key": video.GEMINI_ANAHTAR}, json=govde, timeout=180)
-        except requests.RequestException as e:
-            son = str(e)[:120]
-            continue
-        if r.status_code == 404:
-            continue
-        if r.status_code == 429:
-            return {"hata": "Gemini günlük ücretsiz kotası doldu"}
-        if r.status_code >= 400:
-            son = r.text[:160]
-            continue
-        try:
-            metin = r.json()["candidates"][0]["content"]["parts"][0]["text"]
-            return json.loads(re.sub(r"^```(?:json)?|```$", "", metin.strip()).strip())
-        except (KeyError, IndexError, ValueError) as e:
-            son = f"yanıt okunamadı: {e}"
-    return {"hata": son or "Gemini yanıt vermedi"}
+    metin, model, no = video.gemini_istek(govde, 180)
+    if metin is None:
+        return {"hata": model}
+    try:
+        return json.loads(re.sub(r"^```(?:json)?|```$", "", metin.strip()).strip())
+    except ValueError as e:
+        return {"hata": f"yanıt okunamadı: {e}"}
 
 
 def kaydet(gun, kayitlar):
