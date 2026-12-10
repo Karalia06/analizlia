@@ -607,6 +607,62 @@
     "p": 0.7351446549927352
    },
    "zaman": "2026-12-10T16:29:37.760613+00:00"
+  },
+  {
+   "mac_id": "e45866f913af7b16fe532f2605b0cc00",
+   "ev": "Pallacanestro Olimpia Milano",
+   "dep": "FC Bayern München",
+   "spor": "basketbol",
+   "lig_kodu": "basketball_euroleague",
+   "bot_metin": "Pallacanestro Olimpia Milano kazanır",
+   "baslama": "2026-12-10T19:30:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.6944682176080949,
+     "ust": 0.5
+    },
+    "siteler": {
+     "ev": 0.865,
+     "ust": 0.5030606497561598
+    }
+   },
+   "genel": {
+    "ev": 0.7923704696709213,
+    "ust": 0.5015303392137845
+   },
+   "ortak": {
+    "metin": "Pallacanestro Olimpia Milano kazanır",
+    "p": 0.7923704696709213
+   },
+   "zaman": "2026-12-10T20:07:37.618367+00:00"
+  },
+  {
+   "mac_id": "cc6df016593afc509d9caad02982ca59",
+   "ev": "Valencia Basket",
+   "dep": "KK Crvena zvezda",
+   "spor": "basketbol",
+   "lig_kodu": "basketball_euroleague",
+   "bot_metin": "Valencia Basket kazanır",
+   "baslama": "2026-12-10T19:30:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.7439523888112534,
+     "ust": 0.5
+    },
+    "siteler": {
+     "ev": 0.765,
+     "ust": 0.5842635847601303
+    }
+   },
+   "genel": {
+    "ev": 0.7546284608771139,
+    "ust": 0.5424352680127994
+   },
+   "ortak": {
+    "metin": "Valencia Basket kazanır",
+    "p": 0.7546284608771139
+   },
+   "zaman": "2026-12-10T20:07:37.618367+00:00"
   }
  ]
 }
