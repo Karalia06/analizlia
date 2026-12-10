@@ -1871,6 +1871,391 @@
     },
     "yorum_ozeti": "Gönderide Kristal Jackpot'un 35 milyon TL'yi aşması duyurulmakta ve Anında Kazan oyunları için teşvikte bulunulmaktadır."
    }
+  },
+  {
+   "gonderi_id": "17966988483254530",
+   "sayfa": "mislicom",
+   "link": "https://www.instagram.com/p/DgwyUQ3I-8H/",
+   "zaman": "2026-12-10T09:02:54+00:00",
+   "sonuc": {
+    "tahmin_iceriyor": false,
+    "tahminler": [],
+    "kupon": {
+     "var_mi": false,
+     "toplam_oran": null
+    },
+    "yorum_ozeti": "EuroLeague'de Fenerbahçe ve Anadolu Efes arasında oynanacak Türk derbisinin heyecanı vurgulanmıştır."
+   }
+  },
+  {
+   "gonderi_id": "18052472723819438",
+   "sayfa": "mislicom",
+   "link": "https://www.instagram.com/reel/Dgwu1zcoa4b/",
+   "zaman": "2026-12-10T08:32:44+00:00",
+   "sonuc": {
+    "tahmin_iceriyor": true,
+    "tahminler": [
+     {
+      "mac": "Real Madrid - Juventus",
+      "pazar": "ust_alt",
+      "secim": "Ust",
+      "cizgi": 2.5,
+      "oran": 1.8,
+      "gerekce": "Real Madrid son 3 maçta 10 gol attı."
+     },
+     {
+      "mac": "Real Madrid - Juventus",
+      "pazar": "diger",
+      "secim": "Evet",
+      "cizgi": null,
+      "oran": 1.3,
+      "gerekce": "Arda Güler asist yapar"
+     },
+     {
+      "mac": "Real Madrid - Juventus",
+      "pazar": "ms",
+      "secim": "1",
+      "cizgi": null,
+      "oran": 1.57,
+      "gerekce": "Real Madrid 3 maçtır kazanıyor."
+     }
+    ],
+    "kupon": {
+     "var_mi": false,
+     "toplam_oran": null
+    },
+    "yorum_ozeti": "Misli'nin sunduğu yapay zeka destekli tüyolarla Real Madrid - Juventus maçı için alt/üst, Arda Güler asist ve maç sonucu tahminleri paylaşılmıştır."
+   }
+  },
+  {
+   "gonderi_id": "17938490724145124",
+   "sayfa": "mislicom",
+   "link": "https://www.instagram.com/p/Dgwn-k-ongE/",
+   "zaman": "2026-12-10T07:32:38+00:00",
+   "sonuc": {
+    "tahmin_iceriyor": false,
+    "tahminler": [],
+    "kupon": {
+     "var_mi": false,
+     "toplam_oran": null
+    },
+    "yorum_ozeti": "Beşiktaş ve Trabzonspor'un UEFA turnuvalarındaki maç programları paylaşılmıştır."
+   }
+  },
+  {
+   "gonderi_id": "17998873038111700",
+   "sayfa": "mislicom",
+   "link": "https://www.instagram.com/p/DgupeF_Ijq3/",
+   "zaman": "2026-12-09T13:07:10+00:00",
+   "sonuc": {
+    "tahmin_iceriyor": true,
+    "tahminler": [
+     {
+      "mac": "Fenerbahçe – LASK",
+      "pazar": "diger",
+      "secim": "Vedat Muriqi Kafa İle Gol Atar",
+      "cizgi": null,
+      "oran": 4.5,
+      "gerekce": "Vedat Muriqi kafa ile gol atar özel oyunu."
+     },
+     {
+      "mac": "Fenerbahçe – LASK",
+      "pazar": "diger",
+      "secim": "Mason Greenwood Ceza Sahası Dışından Atar",
+      "cizgi": null,
+      "oran": 7.2,
+      "gerekce": "Mason Greenwood ceza sahası dışından atar özel oyunu."
+     },
+     {
+      "mac": "Fenerbahçe – LASK",
+      "pazar": "toplam",
+      "secim": "Kerem Aktürkoğlu 4+ Şut Çeker",
+      "cizgi": 4.0,
+      "oran": 2.04,
+      "gerekce": "Kerem Aktürkoğlu 4+ şut çeker özel oyunu."
+     }
+    ],
+    "kupon": {
+     "var_mi": false,
+     "toplam_oran": null
+    },
+    "yorum_ozeti": "Fenerbahçe'nin LASK deplasmanı maçı öncesinde Vedat Muriqi, Mason Greenwood ve Kerem Aktürkoğlu için özel oranlı bahis seçenekleri sunulmuştur."
+   }
+  },
+  {
+   "gonderi_id": "18137531419703495",
+   "sayfa": "nesine_com",
+   "link": "https://www.instagram.com/reel/DgxbUZbunYo/",
+   "zaman": "2026-12-10T15:00:07+00:00",
+   "sonuc": {
+    "tahmin_iceriyor": true,
+    "tahminler": [
+     {
+      "mac": "Bayer Leverkusen – Beşiktaş",
+      "pazar": "diger",
+      "secim": "Ev sahibi iki yarı da gol atar",
+      "cizgi": null,
+      "oran": 1.73,
+      "gerekce": "Beşiktaş'ta çok eksik var ve rotasyon yapabilir; hücumda çok etkili Leverkusen'in iki yarıda da gol atacağını düşünüyorum."
+     },
+     {
+      "mac": "Trabzonspor – Jablonec",
+      "pazar": "ms",
+      "secim": "1",
+      "cizgi": null,
+      "oran": 1.27,
+      "gerekce": "Trabzonspor ilk sekiz hedefi için kazanmayı hedefleyecek ve rakibinden çok daha kaliteli bir takım."
+     },
+     {
+      "mac": "Marsilya – Celta Vigo",
+      "pazar": "kg",
+      "secim": "var",
+      "cizgi": null,
+      "oran": 1.45,
+      "gerekce": "Marsilya toparlandı ancak son maçlarda zor rakiplerle oynayan Celta'nın da Marsilya'ya gol atacağını düşünüyorum."
+     }
+    ],
+    "kupon": {
+     "var_mi": true,
+     "toplam_oran": null
+    },
+    "yorum_ozeti": "Can Önduygu, Leverkusen-Beşiktaş maçında ev sahibinin iki yarıda da gol atacağını, Trabzonspor'un Jablonec'i yeneceğini ve Marsilya-Celta Vigo karşılaşmasında karşılıklı gol olacağını öngörüyor."
+   }
+  },
+  {
+   "gonderi_id": "18115433603226003",
+   "sayfa": "nesine_com",
+   "link": "https://www.instagram.com/reel/DgxNl5AOkyl/",
+   "zaman": "2026-12-10T13:00:06+00:00",
+   "sonuc": {
+    "tahmin_iceriyor": true,
+    "tahminler": [
+     {
+      "mac": "Fenerbahçe – Anadolu Efes",
+      "pazar": "ust_alt",
+      "secim": "üst",
+      "cizgi": 167.5,
+      "oran": 1.84,
+      "gerekce": "Fenerbahçe Tarfin'in temposuna ayak uydurup skor anlamında yüksek tempoya yakın durarak barajı geçebileceğini düşünüyor."
+     },
+     {
+      "mac": "Fenerbahçe – Anadolu Efes",
+      "pazar": "kazanan",
+      "secim": "1",
+      "cizgi": null,
+      "oran": 1.85,
+      "gerekce": "Fenerbahçe Tarfin'in galibiyetini üst ile birlikte tercih ediyor."
+     },
+     {
+      "mac": "Fenerbahçe – Anadolu Efes",
+      "pazar": "diger",
+      "secim": "2/1",
+      "cizgi": null,
+      "oran": 4.65,
+      "gerekce": "Efes'in maçın ilk yarısını kazanabileceğini ve maç sonunu Fenerbahçe'nin alabileceğini düşünüyor."
+     }
+    ],
+    "kupon": {
+     "var_mi": false,
+     "toplam_oran": null
+    },
+    "yorum_ozeti": "Ali Konaviç, EuroLeague'deki Fenerbahçe - Anadolu Efes Türk derbisinde ev sahibini favori görüyor, ilk yarıyı Efes'in alabileceğini ancak maç sonunu ve üst seçeneğini Fenerbahçe'nin kazanacağını tahmin ediyor."
+   }
+  },
+  {
+   "gonderi_id": "17925343959532215",
+   "sayfa": "nesine_com",
+   "link": "https://www.instagram.com/p/Dgw_xPMKgH5/",
+   "zaman": "2026-12-10T11:00:07+00:00",
+   "sonuc": {
+    "tahmin_iceriyor": false,
+    "tahminler": [],
+    "kupon": {
+     "var_mi": false,
+     "toplam_oran": null
+    },
+    "yorum_ozeti": "Euroleague'de Fenerbahçe ile Anadolu Efes derbide karşı karşıya geliyor, maç Nesine'de canlı oyna ve canlı izle servisleriyle sunuluyor."
+   }
+  },
+  {
+   "gonderi_id": "17966546342997754",
+   "sayfa": "nesine_com",
+   "link": "https://www.instagram.com/p/DgwyJuPhLkV/",
+   "zaman": "2026-12-10T09:01:07+00:00",
+   "sonuc": {
+    "tahmin_iceriyor": false,
+    "tahminler": [],
+    "kupon": {
+     "var_mi": false,
+     "toplam_oran": null
+    },
+    "yorum_ozeti": "UEFA Avrupa Ligi'nde Beşiktaş, B. Leverkusen deplasmanına konuk oluyor ve mücadele Nesine'de canlı iddaa seçeneğiyle yer alıyor."
+   }
+  },
+  {
+   "gonderi_id": "18052771430821498",
+   "sayfa": "nesine_com",
+   "link": "https://www.instagram.com/p/Dgwk1HyKTiu/",
+   "zaman": "2026-12-10T07:04:43+00:00",
+   "sonuc": {
+    "tahmin_iceriyor": false,
+    "tahminler": [],
+    "kupon": {
+     "var_mi": false,
+     "toplam_oran": null
+    },
+    "yorum_ozeti": "Gönderide Trabzonspor'un UEFA Konferans Ligi'nde Jablonec ile yapacağı kritik karşılaşma duyurulmaktadır."
+   }
+  },
+  {
+   "gonderi_id": "17900084760614445",
+   "sayfa": "nesine_com",
+   "link": "https://www.instagram.com/p/Dgum29EF9z4/",
+   "zaman": "2026-12-09T12:43:55+00:00",
+   "sonuc": {
+    "tahmin_iceriyor": false,
+    "tahminler": [],
+    "kupon": {
+     "var_mi": false,
+     "toplam_oran": null
+    },
+    "yorum_ozeti": "Gönderide LASK ve Fenerbahçe maçı için Mason Greenwood özel oyunları, Oğuz Aydın özel oyunları, karşılaşma özel oyunları ve kombo bahis oranları paylaşılmıştır, doğrudan maç sonucu tahmini içermemektedir."
+   }
+  },
+  {
+   "gonderi_id": "18157786135550534",
+   "sayfa": "oleycom",
+   "link": "https://www.instagram.com/reel/DgyAAgrIB66/",
+   "zaman": "2026-12-10T20:21:44+00:00",
+   "sonuc": {
+    "tahmin_iceriyor": false,
+    "tahminler": [],
+    "kupon": {
+     "var_mi": false,
+     "toplam_oran": null
+    },
+    "yorum_ozeti": "Thomas Reis, oyuncunun sakatlığına ilişkin açıklamalarda bulunarak durumunu değerlendireceklerini belirtti."
+   }
+  },
+  {
+   "gonderi_id": "17935913631161520",
+   "sayfa": "oleycom",
+   "link": "https://www.instagram.com/reel/Dgx_sXAIXOz/",
+   "zaman": "2026-12-10T20:18:54+00:00",
+   "sonuc": {
+    "tahmin_iceriyor": false,
+    "tahminler": [],
+    "kupon": {
+     "var_mi": false,
+     "toplam_oran": null
+    },
+    "yorum_ozeti": "Trabzonsporlu futbolcu Paul Onuachu, galibiyetin önemli olduğunu ve takım olarak iyi bir seride olduklarını belirtti."
+   }
+  },
+  {
+   "gonderi_id": "18142327462726382",
+   "sayfa": "oleycom",
+   "link": "https://www.instagram.com/reel/Dgx7WJOoL2S/",
+   "zaman": "2026-12-10T19:40:54+00:00",
+   "sonuc": {
+    "tahmin_iceriyor": false,
+    "tahminler": [],
+    "kupon": {
+     "var_mi": false,
+     "toplam_oran": null
+    },
+    "yorum_ozeti": "Trabzonspor, UEFA Konferans Ligi'nin 5. haftasında sahasında Jablonec'i 34. dakikada Paul Onuachu ve 90+2. dakikada Fabinho'nun penaltı golüyle 2-0 mağlup etti."
+   }
+  },
+  {
+   "gonderi_id": "18402457555167185",
+   "sayfa": "oleycom",
+   "link": "https://www.instagram.com/reel/Dgxx8bioBP4/",
+   "zaman": "2026-12-10T18:18:45+00:00",
+   "sonuc": {
+    "tahmin_iceriyor": false,
+    "tahminler": [],
+    "kupon": {
+     "var_mi": false,
+     "toplam_oran": null
+    },
+    "yorum_ozeti": "Thomas Reis, oyuncusunun büyük tecrübesine, sahadaki yönlendirici rolüne ve her maçı oynamak isteyen çalışma disiplinine övgüde bulunmuştur."
+   }
+  },
+  {
+   "gonderi_id": "18103616666447967",
+   "sayfa": "oleycom",
+   "link": "https://www.instagram.com/reel/DgxkQFyIzkB/",
+   "zaman": "2026-12-10T16:19:07+00:00",
+   "sonuc": {
+    "tahmin_iceriyor": false,
+    "tahminler": [],
+    "kupon": {
+     "var_mi": false,
+     "toplam_oran": null
+    },
+    "yorum_ozeti": "Nenad Bjelica, görüştükleri oyuncular olduğunu ve transferlerin bir an önce takıma katılmasının önemini vurguluyor."
+   }
+  },
+  {
+   "gonderi_id": "18121050685825972",
+   "sayfa": "oleycom",
+   "link": "https://www.instagram.com/p/DgxXQXmSgLy/",
+   "zaman": "2026-12-10T14:25:22+00:00",
+   "sonuc": {
+    "tahmin_iceriyor": false,
+    "tahminler": [],
+    "kupon": {
+     "var_mi": false,
+     "toplam_oran": null
+    },
+    "yorum_ozeti": "Trabzonspor ile Jablonec arasında oynanacak UEFA Konferans Ligi maçı için +0.20 yüksek oranlar duyurulmuştur."
+   }
+  },
+  {
+   "gonderi_id": "17883478359564108",
+   "sayfa": "oleycom",
+   "link": "https://www.instagram.com/p/DgxWEqByENY/",
+   "zaman": "2026-12-10T14:15:02+00:00",
+   "sonuc": {
+    "tahmin_iceriyor": false,
+    "tahminler": [],
+    "kupon": {
+     "var_mi": false,
+     "toplam_oran": null
+    },
+    "yorum_ozeti": "Avrupa Ligi'nde Beşiktaş, Leverkusen deplasmanına çıkıyor ve Oley.com'da yüksek oranlarla maça ortak olunabileceği belirtiliyor."
+   }
+  },
+  {
+   "gonderi_id": "17918865513556401",
+   "sayfa": "oleycom",
+   "link": "https://www.instagram.com/reel/DgxV12KI0FJ/",
+   "zaman": "2026-12-10T14:13:14+00:00",
+   "sonuc": {
+    "tahmin_iceriyor": false,
+    "tahminler": [],
+    "kupon": {
+     "var_mi": false,
+     "toplam_oran": null
+    },
+    "yorum_ozeti": "Vincenzo Italiano'nun doğum gününde oyuncularına yönelik duygusal bir mesajı paylaşılmıştır."
+   }
+  },
+  {
+   "gonderi_id": "18402248398164954",
+   "sayfa": "oleycom",
+   "link": "https://www.instagram.com/p/DgxPhKby3L5/",
+   "zaman": "2026-12-10T13:17:45+00:00",
+   "sonuc": {
+    "tahmin_iceriyor": false,
+    "tahminler": [],
+    "kupon": {
+     "var_mi": false,
+     "toplam_oran": null
+    },
+    "yorum_ozeti": "Beşiktaş ve Trabzonspor'un Avrupa kupalarındaki maçları Oley.com'da yüksek oranlarla yer alıyor."
+   }
   }
  ]
 }

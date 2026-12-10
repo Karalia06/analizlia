@@ -212,6 +212,34 @@
     "p": 0.6483653457549859
    },
    "zaman": "2026-12-10T21:17:21.034381+00:00"
+  },
+  {
+   "mac_id": "35dddd31c396b6cd5573b92259be43a0",
+   "ev": "Seattle Kraken",
+   "dep": "Washington Capitals",
+   "spor": "hokey",
+   "lig_kodu": "icehockey_nhl",
+   "bot_metin": "Washington Capitals kazanır",
+   "baslama": "2026-12-11T02:40:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.35738176812141137,
+     "ust": null
+    },
+    "siteler": {
+     "ev": 0.355,
+     "ust": null
+    }
+   },
+   "genel": {
+    "ev": 0.3561899946785995,
+    "ust": null
+   },
+   "ortak": {
+    "metin": "Washington Capitals kazanır",
+    "p": 0.6438100053214004
+   },
+   "zaman": "2026-12-10T21:20:16.105417+00:00"
   }
  ]
 }
