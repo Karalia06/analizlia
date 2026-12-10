@@ -1847,6 +1847,131 @@
    },
    "kategori": "korner",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "125a811d4892638eccd0ef01051664c9#1",
+   "mac_id": "125a811d4892638eccd0ef01051664c9",
+   "ev": "Bayer Leverkusen",
+   "dep": "Besiktas JK",
+   "dakika": 55,
+   "skor": "1-0",
+   "metin": "MS 1,5 Üst",
+   "ihtimal": 0.752,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:27:57.375070+00:00",
+   "kategori": "gol",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "125a811d4892638eccd0ef01051664c9#s2127akart75",
+   "mac_id": "125a811d4892638eccd0ef01051664c9",
+   "ev": "Bayer Leverkusen",
+   "dep": "Besiktas JK",
+   "dakika": 55,
+   "skor": "1-0",
+   "metin": "Kart 2,5 Üst (şu an 2)",
+   "ihtimal": 0.732,
+   "kural": [
+    "kart_ust",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:27:57.375070+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "125a811d4892638eccd0ef01051664c9",
+    "ev": "Bayer Leverkusen",
+    "dep": "Besiktas JK",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "125a811d4892638eccd0ef01051664c9#s2127akart76",
+   "mac_id": "125a811d4892638eccd0ef01051664c9",
+   "ev": "Bayer Leverkusen",
+   "dep": "Besiktas JK",
+   "dakika": 55,
+   "skor": "1-0",
+   "metin": "Kart 3,5 Alt (şu an 2)",
+   "ihtimal": 0.572,
+   "kural": [
+    "kart_alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:27:57.375070+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "125a811d4892638eccd0ef01051664c9",
+    "ev": "Bayer Leverkusen",
+    "dep": "Besiktas JK",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "125a811d4892638eccd0ef01051664c9#s2127akart77",
+   "mac_id": "125a811d4892638eccd0ef01051664c9",
+   "ev": "Bayer Leverkusen",
+   "dep": "Besiktas JK",
+   "dakika": 55,
+   "skor": "1-0",
+   "metin": "Kart 3,5 Üst (şu an 2)",
+   "ihtimal": 0.428,
+   "kural": [
+    "kart_ust",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:27:57.375070+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "125a811d4892638eccd0ef01051664c9",
+    "ev": "Bayer Leverkusen",
+    "dep": "Besiktas JK",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "125a811d4892638eccd0ef01051664c9#s2127akorner78",
+   "mac_id": "125a811d4892638eccd0ef01051664c9",
+   "ev": "Bayer Leverkusen",
+   "dep": "Besiktas JK",
+   "dakika": 55,
+   "skor": "1-0",
+   "metin": "Korner 11,5 Alt (şu an 8)",
+   "ihtimal": 0.222,
+   "kural": [
+    "korner_alt",
+    11
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:27:57.375070+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "125a811d4892638eccd0ef01051664c9",
+    "ev": "Bayer Leverkusen",
+    "dep": "Besiktas JK",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": []
