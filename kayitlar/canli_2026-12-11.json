@@ -1722,6 +1722,131 @@
    },
    "kategori": "kart",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "53e8fe5cddc0274fa5b093aa1c31b239#1",
+   "mac_id": "53e8fe5cddc0274fa5b093aa1c31b239",
+   "ev": "AC Milan",
+   "dep": "Sunderland",
+   "dakika": 59,
+   "skor": "3-0",
+   "metin": "Korner 6,5 Üst (şu an 5)",
+   "ihtimal": 0.761,
+   "kural": [
+    "korner_ust",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:21:44.562651+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "53e8fe5cddc0274fa5b093aa1c31b239#s2121agol70",
+   "mac_id": "53e8fe5cddc0274fa5b093aa1c31b239",
+   "ev": "AC Milan",
+   "dep": "Sunderland",
+   "dakika": 59,
+   "skor": "3-0",
+   "metin": "MS 3,5 Üst",
+   "ihtimal": 0.714,
+   "kural": [
+    "gol",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:21:44.562651+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "53e8fe5cddc0274fa5b093aa1c31b239",
+    "ev": "AC Milan",
+    "dep": "Sunderland",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "53e8fe5cddc0274fa5b093aa1c31b239#s2121akart71",
+   "mac_id": "53e8fe5cddc0274fa5b093aa1c31b239",
+   "ev": "AC Milan",
+   "dep": "Sunderland",
+   "dakika": 59,
+   "skor": "3-0",
+   "metin": "Kart 0,5 Alt (şu an 0)",
+   "ihtimal": 0.566,
+   "kural": [
+    "kart_alt",
+    0
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:21:44.562651+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "53e8fe5cddc0274fa5b093aa1c31b239",
+    "ev": "AC Milan",
+    "dep": "Sunderland",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "53e8fe5cddc0274fa5b093aa1c31b239#s2121akorner72",
+   "mac_id": "53e8fe5cddc0274fa5b093aa1c31b239",
+   "ev": "AC Milan",
+   "dep": "Sunderland",
+   "dakika": 59,
+   "skor": "3-0",
+   "metin": "Korner 7,5 Alt (şu an 5)",
+   "ihtimal": 0.455,
+   "kural": [
+    "korner_alt",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:21:44.562651+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "53e8fe5cddc0274fa5b093aa1c31b239",
+    "ev": "AC Milan",
+    "dep": "Sunderland",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "53e8fe5cddc0274fa5b093aa1c31b239#s2121akorner73",
+   "mac_id": "53e8fe5cddc0274fa5b093aa1c31b239",
+   "ev": "AC Milan",
+   "dep": "Sunderland",
+   "dakika": 59,
+   "skor": "3-0",
+   "metin": "Korner 6,5 Alt (şu an 5)",
+   "ihtimal": 0.239,
+   "kural": [
+    "korner_alt",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:21:44.562651+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "53e8fe5cddc0274fa5b093aa1c31b239",
+    "ev": "AC Milan",
+    "dep": "Sunderland",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": []
