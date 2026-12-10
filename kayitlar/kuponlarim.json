@@ -1,5 +1,5 @@
 {
- "sayac": 1,
+ "sayac": 2,
  "kuponlar": [
   {
    "no": 1,
@@ -142,6 +142,59 @@
      "kirmizi": 0,
      "gol": 0,
      "period": 0
+    }
+   ],
+   "bitti": false
+  },
+  {
+   "no": 2,
+   "eklendi": "2026-12-10T18:24:35.542972+00:00",
+   "tip": "kombine",
+   "sistem": null,
+   "toplam_oran": 2.124,
+   "ayaklar": [
+    {
+     "ev": "Zalgiris Kaunas",
+     "dep": "Laboral Kutxa Baskonia",
+     "secim": "MS 1",
+     "ham": "Maç Kazananı Seçim: Zalgiris Kaunas",
+     "oran": 1.18,
+     "spor": "basketbol",
+     "olay_id": null,
+     "son_durum": null
+    },
+    {
+     "ev": "Fenerbahçe",
+     "dep": "Anadolu Efes SK",
+     "secim": "MS 1",
+     "ham": "Maç Kazananı Seçim: Fenerbahçe",
+     "oran": 1.25,
+     "spor": "basketbol",
+     "olay_id": null,
+     "son_durum": null
+    },
+    {
+     "ev": "AZ Alkmaar",
+     "dep": "SK Sturm Graz",
+     "secim": "MS 1",
+     "ham": "Maç Sonucu Seçim: AZ Alkmaar",
+     "oran": 1.44,
+     "spor": "futbol",
+     "olay_id": "401915494",
+     "son_durum": "tutmuyor",
+     "gun": "20261210",
+     "baslama": "2026-12-10T17:45Z",
+     "ters": false,
+     "espn_ev": "AZ Alkmaar",
+     "espn_dep": "SK Sturm Graz",
+     "skor": [
+      0,
+      0
+     ],
+     "asama": "in",
+     "kirmizi": 0,
+     "gol": 0,
+     "period": 1
     }
    ],
    "bitti": false
