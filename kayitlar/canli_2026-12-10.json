@@ -2699,6 +2699,131 @@
    "tur": "surpriz",
    "bitis_skor": "0-3",
    "bildirildi": true
+  },
+  {
+   "anahtar": "d115e2ef1c31b1cda93b3381fede1184#0",
+   "mac_id": "d115e2ef1c31b1cda93b3381fede1184",
+   "ev": "Diriyah Club",
+   "dep": "Al-Fayha",
+   "dakika": 26,
+   "skor": "0-1",
+   "metin": "Çifte Şans: Al-Fayha kaybetmez",
+   "ihtimal": 0.791,
+   "kural": [
+    "cs",
+    "dep"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T17:57:04.042180+00:00",
+   "kategori": "sonuc",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "d115e2ef1c31b1cda93b3381fede1184#s1757akorner101",
+   "mac_id": "d115e2ef1c31b1cda93b3381fede1184",
+   "ev": "Diriyah Club",
+   "dep": "Al-Fayha",
+   "dakika": 26,
+   "skor": "0-1",
+   "metin": "Korner 6,5 Alt (şu an 0)",
+   "ihtimal": 0.798,
+   "kural": [
+    "korner_alt",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T17:57:04.042180+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "d115e2ef1c31b1cda93b3381fede1184",
+    "ev": "Diriyah Club",
+    "dep": "Al-Fayha",
+    "lig": "Suudi Arabistan Pro Lig",
+    "lig_kodu": "soccer_saudi_arabia_pro_league",
+    "baslama": "2026-12-10T17:30:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "d115e2ef1c31b1cda93b3381fede1184#s1757agol102",
+   "mac_id": "d115e2ef1c31b1cda93b3381fede1184",
+   "ev": "Diriyah Club",
+   "dep": "Al-Fayha",
+   "dakika": 26,
+   "skor": "0-1",
+   "metin": "MS 2,5 Üst",
+   "ihtimal": 0.578,
+   "kural": [
+    "gol",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T17:57:04.042180+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "d115e2ef1c31b1cda93b3381fede1184",
+    "ev": "Diriyah Club",
+    "dep": "Al-Fayha",
+    "lig": "Suudi Arabistan Pro Lig",
+    "lig_kodu": "soccer_saudi_arabia_pro_league",
+    "baslama": "2026-12-10T17:30:00Z"
+   },
+   "kategori": "gol",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "d115e2ef1c31b1cda93b3381fede1184#s1757agol103",
+   "mac_id": "d115e2ef1c31b1cda93b3381fede1184",
+   "ev": "Diriyah Club",
+   "dep": "Al-Fayha",
+   "dakika": 26,
+   "skor": "0-1",
+   "metin": "MS 2,5 Alt",
+   "ihtimal": 0.422,
+   "kural": [
+    "alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T17:57:04.042180+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "d115e2ef1c31b1cda93b3381fede1184",
+    "ev": "Diriyah Club",
+    "dep": "Al-Fayha",
+    "lig": "Suudi Arabistan Pro Lig",
+    "lig_kodu": "soccer_saudi_arabia_pro_league",
+    "baslama": "2026-12-10T17:30:00Z"
+   },
+   "kategori": "gol",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "d115e2ef1c31b1cda93b3381fede1184#s1757asonuc104",
+   "mac_id": "d115e2ef1c31b1cda93b3381fede1184",
+   "ev": "Diriyah Club",
+   "dep": "Al-Fayha",
+   "dakika": 26,
+   "skor": "0-1",
+   "metin": "Diriyah Club kazanır",
+   "ihtimal": 0.209,
+   "kural": [
+    "kazanir",
+    "ev"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T17:57:04.042180+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "d115e2ef1c31b1cda93b3381fede1184",
+    "ev": "Diriyah Club",
+    "dep": "Al-Fayha",
+    "lig": "Suudi Arabistan Pro Lig",
+    "lig_kodu": "soccer_saudi_arabia_pro_league",
+    "baslama": "2026-12-10T17:30:00Z"
+   },
+   "kategori": "sonuc",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
