@@ -757,6 +757,34 @@
     "p": 0.790279421562681
    },
    "zaman": "2026-12-10T20:30:30.594965+00:00"
+  },
+  {
+   "mac_id": "34ff61dda661c447d568b9cfa765c26d",
+   "ev": "Los Angeles Clippers",
+   "dep": "Houston Rockets",
+   "spor": "basketbol",
+   "lig_kodu": "basketball_nba",
+   "bot_metin": "Houston Rockets kazanır",
+   "baslama": "2026-12-11T03:40:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.21609133005625888,
+     "ust": 0.4941584303719794
+    },
+    "siteler": {
+     "ev": 0.22499999999999998,
+     "ust": 0.47499999999999964
+    }
+   },
+   "genel": {
+    "ev": 0.2205134053297534,
+    "ust": 0.48457354758373555
+   },
+   "ortak": {
+    "metin": "Houston Rockets kazanır",
+    "p": 0.7794865946702466
+   },
+   "zaman": "2026-12-10T20:32:51.763746+00:00"
   }
  ]
 }
