@@ -848,6 +848,64 @@
     "p": 0.5900976160323081
    },
    "zaman": "2026-12-10T20:48:22.672294+00:00"
+  },
+  {
+   "mac_id": "fdc77c491b14b9cce2d565849c6b7bf9",
+   "ev": "Montréal Canadiens",
+   "dep": "Anaheim Ducks",
+   "spor": "hokey",
+   "lig_kodu": "icehockey_nhl",
+   "bot_metin": "Montréal Canadiens kazanır",
+   "baslama": "2026-12-11T00:10:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.6181670957403376,
+     "ust": null
+    },
+    "siteler": {
+     "ev": 0.615,
+     "ust": null
+    },
+    "video": {
+     "ev": 0.45790155240025004,
+     "ust": null,
+     "n": 1
+    }
+   },
+   "genel": {
+    "ev": 0.5647478289960581,
+    "ust": null
+   },
+   "ortak": null,
+   "zaman": "2026-12-10T20:52:25.511022+00:00"
+  },
+  {
+   "mac_id": "ef46f626f7ee0898f088da67257069b8",
+   "ev": "Tampa Bay Lightning",
+   "dep": "Boston Bruins",
+   "spor": "hokey",
+   "lig_kodu": "icehockey_nhl",
+   "bot_metin": "Tampa Bay Lightning kazanır",
+   "baslama": "2026-12-11T00:10:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.6058130003848519,
+     "ust": null
+    },
+    "siteler": {
+     "ev": 0.605,
+     "ust": null
+    }
+   },
+   "genel": {
+    "ev": 0.6054065731032845,
+    "ust": null
+   },
+   "ortak": {
+    "metin": "Tampa Bay Lightning kazanır",
+    "p": 0.6054065731032845
+   },
+   "zaman": "2026-12-10T20:52:25.511022+00:00"
   }
  ]
 }
