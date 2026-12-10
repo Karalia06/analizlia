@@ -2009,10 +2009,12 @@
     "gol",
     2
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-10T21:27:57.375070+00:00",
    "kategori": "gol",
-   "sohbet_carpan": 1.0
+   "sohbet_carpan": 1.0,
+   "bitis_skor": "4-0",
+   "bildirildi": true
   },
   {
    "anahtar": "125a811d4892638eccd0ef01051664c9#s2127akart75",
@@ -2027,7 +2029,7 @@
     "kart_ust",
     3
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-10T21:27:57.375070+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2038,7 +2040,9 @@
     "lig_kodu": "soccer_uefa_europa_league",
     "baslama": "2026-12-10T20:00:00Z"
    },
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "4-0",
+   "bildirildi": true
   },
   {
    "anahtar": "125a811d4892638eccd0ef01051664c9#s2127akart76",
@@ -2053,7 +2057,7 @@
     "kart_alt",
     3
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-10T21:27:57.375070+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2065,7 +2069,9 @@
     "baslama": "2026-12-10T20:00:00Z"
    },
    "kategori": "kart",
-   "tur": "yuksek"
+   "tur": "yuksek",
+   "bitis_skor": "4-0",
+   "bildirildi": true
   },
   {
    "anahtar": "125a811d4892638eccd0ef01051664c9#s2127akart77",
@@ -2080,7 +2086,7 @@
     "kart_ust",
     4
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-10T21:27:57.375070+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2092,7 +2098,9 @@
     "baslama": "2026-12-10T20:00:00Z"
    },
    "kategori": "kart",
-   "tur": "sistem"
+   "tur": "sistem",
+   "bitis_skor": "4-0",
+   "bildirildi": true
   },
   {
    "anahtar": "125a811d4892638eccd0ef01051664c9#s2127akorner78",
@@ -2107,7 +2115,7 @@
     "korner_alt",
     11
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-10T21:27:57.375070+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2119,7 +2127,9 @@
     "baslama": "2026-12-10T20:00:00Z"
    },
    "kategori": "korner",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "4-0",
+   "bildirildi": true
   }
  ],
  "bildirilen_sonuclar": [
@@ -2129,7 +2139,8 @@
   "ab3c975c1f43f7ba6b479dc06b2d2394",
   "4251855bfa310239e70cc7bfd980448e",
   "a2614561a38a29c8859dcae8f942833f",
-  "d62405187df08a62c8248b1e99618f92"
+  "d62405187df08a62c8248b1e99618f92",
+  "125a811d4892638eccd0ef01051664c9"
  ],
  "mac_skor": {
   "1d860010d70f018a5ea87b50f00d44de": [
@@ -2221,6 +2232,12 @@
    3,
    2,
    1
+  ],
+  "125a811d4892638eccd0ef01051664c9": [
+   4,
+   0,
+   1,
+   0
   ]
  },
  "mac_sonuc": {
@@ -2230,7 +2247,8 @@
   "ab3c975c1f43f7ba6b479dc06b2d2394": false,
   "4251855bfa310239e70cc7bfd980448e": false,
   "a2614561a38a29c8859dcae8f942833f": false,
-  "d62405187df08a62c8248b1e99618f92": false
+  "d62405187df08a62c8248b1e99618f92": false,
+  "125a811d4892638eccd0ef01051664c9": true
  },
  "bildirilen_kuponlar": [
   "2026-12-10#2",
