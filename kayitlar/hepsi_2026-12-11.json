@@ -151,6 +151,39 @@
     "p": 0.6925414711967032
    },
    "zaman": "2026-12-10T21:11:27.363747+00:00"
+  },
+  {
+   "mac_id": "6dacdae4979ae754c7a39c8bde25ff46",
+   "ev": "Winnipeg Jets",
+   "dep": "Chicago Blackhawks",
+   "spor": "hokey",
+   "lig_kodu": "icehockey_nhl",
+   "bot_metin": "Winnipeg Jets kazanır",
+   "baslama": "2026-12-11T00:10:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.6739789693673728,
+     "ust": null
+    },
+    "siteler": {
+     "ev": 0.665,
+     "ust": null
+    },
+    "video": {
+     "ev": 0.8237724158742554,
+     "ust": null,
+     "n": 2
+    }
+   },
+   "genel": {
+    "ev": 0.7280339667651549,
+    "ust": null
+   },
+   "ortak": {
+    "metin": "Winnipeg Jets kazanır",
+    "p": 0.7280339667651549
+   },
+   "zaman": "2026-12-10T21:14:12.795173+00:00"
   }
  ]
 }
