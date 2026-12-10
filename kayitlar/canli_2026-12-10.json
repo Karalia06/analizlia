@@ -3395,7 +3395,10 @@
   "d53edd76832cb10e01dc73412241d3f4",
   "23d7ab98be2847a627ca6657665ce228",
   "d7f2662c36686eba478012abd04ebb5d",
-  "e318db33dadbd04eb494dc55eb3b9765"
+  "e318db33dadbd04eb494dc55eb3b9765",
+  "edbdd61fe8779811320eb3fccbaa7c04",
+  "9ed3808ef7c272c73b32dd262d26ce22",
+  "161d35ff6d6df7a6b38137769b10291a"
  ],
  "mac_skor": {
   "bdd5511f130bf459ee4a74d191392b99": [
@@ -3583,6 +3586,30 @@
    0,
    0,
    0
+  ],
+  "edbdd61fe8779811320eb3fccbaa7c04": [
+   2,
+   3,
+   2,
+   1
+  ],
+  "9ed3808ef7c272c73b32dd262d26ce22": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "161d35ff6d6df7a6b38137769b10291a": [
+   2,
+   0,
+   1,
+   0
+  ],
+  "5b40390c4ab04aac6ef0c8d56c7ea3e8": [
+   0,
+   1,
+   0,
+   1
   ]
  },
  "mac_sonuc": {
@@ -3604,7 +3631,10 @@
   "d53edd76832cb10e01dc73412241d3f4": false,
   "23d7ab98be2847a627ca6657665ce228": true,
   "d7f2662c36686eba478012abd04ebb5d": true,
-  "e318db33dadbd04eb494dc55eb3b9765": true
+  "e318db33dadbd04eb494dc55eb3b9765": true,
+  "edbdd61fe8779811320eb3fccbaa7c04": true,
+  "9ed3808ef7c272c73b32dd262d26ce22": true,
+  "161d35ff6d6df7a6b38137769b10291a": true
  },
  "bildirilen_kuponlar": [
   "2026-12-09#2",
@@ -3617,6 +3647,7 @@
   "2026-12-09#SİSTEM 3-4/5",
   "2026-12-09#SİSTEM 2/3",
   "2026-12-10#SİSTEM 2/3",
-  "2026-12-10#SİSTEM 3/4"
+  "2026-12-10#SİSTEM 3/4",
+  "2026-12-10#SİSTEM 3-4/5"
  ]
 }
