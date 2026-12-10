@@ -815,6 +815,39 @@
    },
    "ortak": null,
    "zaman": "2026-12-10T20:39:19.688747+00:00"
+  },
+  {
+   "mac_id": "082229b34046755cce9df8b6652744d5",
+   "ev": "Golden State Warriors",
+   "dep": "Denver Nuggets",
+   "spor": "basketbol",
+   "lig_kodu": "basketball_nba",
+   "bot_metin": "Denver Nuggets kazanır",
+   "baslama": "2026-12-11T03:10:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.4632454310280944,
+     "ust": 0.5131497941876807
+    },
+    "siteler": {
+     "ev": 0.46499999999999997,
+     "ust": 0.5115762019810679
+    },
+    "video": {
+     "ev": 0.3088302873520629,
+     "ust": null,
+     "n": 1
+    }
+   },
+   "genel": {
+    "ev": 0.4099023839676918,
+    "ust": 0.5123630287163401
+   },
+   "ortak": {
+    "metin": "Denver Nuggets kazanır",
+    "p": 0.5900976160323081
+   },
+   "zaman": "2026-12-10T20:48:22.672294+00:00"
   }
  ]
 }
