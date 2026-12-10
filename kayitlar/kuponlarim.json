@@ -39,7 +39,7 @@
      "oran": 1.44,
      "spor": "futbol",
      "olay_id": "401915494",
-     "son_durum": "tutuyor",
+     "son_durum": "tuttu",
      "gun": "20261210",
      "baslama": "2026-12-10T17:45Z",
      "ters": false,
@@ -49,7 +49,7 @@
       1,
       0
      ],
-     "asama": "in",
+     "asama": "post",
      "kirmizi": 1,
      "gol": 1,
      "period": 2
@@ -72,7 +72,7 @@
       1,
       4
      ],
-     "asama": "in",
+     "asama": "post",
      "kirmizi": 0,
      "gol": 5,
      "period": 2
@@ -181,7 +181,7 @@
      "oran": 1.44,
      "spor": "futbol",
      "olay_id": "401915494",
-     "son_durum": "tutuyor",
+     "son_durum": "tuttu",
      "gun": "20261210",
      "baslama": "2026-12-10T17:45Z",
      "ters": false,
@@ -191,7 +191,7 @@
       1,
       0
      ],
-     "asama": "in",
+     "asama": "post",
      "kirmizi": 1,
      "gol": 1,
      "period": 2
