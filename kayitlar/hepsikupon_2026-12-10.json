@@ -1,0 +1,232 @@
+{
+ "kuponlar": [
+  {
+   "ihtimal": 0.59,
+   "ayaklar": [
+    {
+     "id": "14507e7f008c4d7cab952aec7dc9d90c",
+     "mac_id": "14507e7f008c4d7cab952aec7dc9d90c",
+     "ev": "Fenerbahce SK",
+     "dep": "Anadolu Efes",
+     "baslama": "2026-12-10T17:45:00Z",
+     "spor": "basketbol",
+     "lig_kodu": null,
+     "metin": "Fenerbahce SK kazanır",
+     "secim": "Fenerbahce SK kazanır",
+     "secim_metin": "Fenerbahce SK kazanır",
+     "p": 0.741981130617522,
+     "ihtimal": 0.742,
+     "guven": "GÜÇLÜ",
+     "pay": null
+    },
+    {
+     "id": "3ab90ad5d7e19cb05ef9bbe7e4e095f3",
+     "mac_id": "3ab90ad5d7e19cb05ef9bbe7e4e095f3",
+     "ev": "Žalgiris",
+     "dep": "Saski Baskonia",
+     "baslama": "2026-12-10T18:00:00Z",
+     "spor": "basketbol",
+     "lig_kodu": null,
+     "metin": "Žalgiris kazanır",
+     "secim": "Žalgiris kazanır",
+     "secim_metin": "Žalgiris kazanır",
+     "p": 0.7952315885355814,
+     "ihtimal": 0.7952,
+     "guven": "GÜÇLÜ",
+     "pay": null
+    }
+   ],
+   "zaman": "2026-12-10T14:45:03.156950+00:00"
+  },
+  {
+   "ihtimal": 0.5313,
+   "ayaklar": [
+    {
+     "id": "29b7977e60b22e9a6f53559a55d5c4e9",
+     "mac_id": "29b7977e60b22e9a6f53559a55d5c4e9",
+     "ev": "AZ Alkmaar",
+     "dep": "SK Sturm Graz",
+     "baslama": "2026-12-10T17:45:00Z",
+     "spor": "futbol",
+     "lig_kodu": null,
+     "metin": "MS 1",
+     "secim": "MS 1",
+     "secim_metin": "MS 1",
+     "p": 0.7358734154716395,
+     "ihtimal": 0.7359,
+     "guven": "GÜÇLÜ",
+     "pay": null
+    },
+    {
+     "id": "161d35ff6d6df7a6b38137769b10291a",
+     "mac_id": "161d35ff6d6df7a6b38137769b10291a",
+     "ev": "Trabzonspor",
+     "dep": "FK Jablonec",
+     "baslama": "2026-12-10T17:45:00Z",
+     "spor": "futbol",
+     "lig_kodu": null,
+     "metin": "MS 1",
+     "secim": "MS 1",
+     "secim_metin": "MS 1",
+     "p": 0.7219920336460881,
+     "ihtimal": 0.722,
+     "guven": "GÜÇLÜ",
+     "pay": null
+    }
+   ],
+   "zaman": "2026-12-10T14:45:03.156961+00:00"
+  },
+  {
+   "ihtimal": 0.4829,
+   "ayaklar": [
+    {
+     "id": "0a39ca511dc2a00eddcfdbdef9235655",
+     "mac_id": "0a39ca511dc2a00eddcfdbdef9235655",
+     "ev": "Hapoel Be'er Sheva",
+     "dep": "Juventus",
+     "baslama": "2026-12-10T17:45:00Z",
+     "spor": "futbol",
+     "lig_kodu": null,
+     "metin": "2,5 Üst",
+     "secim": "2,5 Üst",
+     "secim_metin": "2,5 Üst",
+     "p": 0.6810133320696782,
+     "ihtimal": 0.681,
+     "guven": "ORTA",
+     "pay": null
+    },
+    {
+     "id": "125a811d4892638eccd0ef01051664c9",
+     "mac_id": "125a811d4892638eccd0ef01051664c9",
+     "ev": "Bayer Leverkusen",
+     "dep": "Besiktas JK",
+     "baslama": "2026-12-10T20:00:00Z",
+     "spor": "futbol",
+     "lig_kodu": null,
+     "metin": "2,5 Üst",
+     "secim": "2,5 Üst",
+     "secim_metin": "2,5 Üst",
+     "p": 0.7091143467270415,
+     "ihtimal": 0.7091,
+     "guven": "GÜÇLÜ",
+     "pay": null
+    }
+   ],
+   "zaman": "2026-12-10T14:45:03.156964+00:00"
+  },
+  {
+   "ihtimal": 0.4482,
+   "ayaklar": [
+    {
+     "id": "62756acb4634f1b47e135cca1ca7f96e",
+     "mac_id": "62756acb4634f1b47e135cca1ca7f96e",
+     "ev": "Anderlecht",
+     "dep": "TSG Hoffenheim",
+     "baslama": "2026-12-10T17:45:00Z",
+     "spor": "futbol",
+     "lig_kodu": null,
+     "metin": "KG Var",
+     "secim": "KG Var",
+     "secim_metin": "KG Var",
+     "p": 0.673075147646096,
+     "ihtimal": 0.6731,
+     "guven": "ORTA",
+     "pay": null
+    },
+    {
+     "id": "b6223a8630a2bb549b8b0b92db3a673d",
+     "mac_id": "b6223a8630a2bb549b8b0b92db3a673d",
+     "ev": "Omonoia FC",
+     "dep": "Celtic",
+     "baslama": "2026-12-10T17:45:00Z",
+     "spor": "futbol",
+     "lig_kodu": null,
+     "metin": "KG Var",
+     "secim": "KG Var",
+     "secim_metin": "KG Var",
+     "p": 0.6658790628344469,
+     "ihtimal": 0.6659,
+     "guven": "ORTA",
+     "pay": null
+    }
+   ],
+   "zaman": "2026-12-10T14:45:03.156967+00:00"
+  },
+  {
+   "ihtimal": 0.3587,
+   "ayaklar": [
+    {
+     "id": "2e5ea90c709ce99730ba75eede871274",
+     "mac_id": "2e5ea90c709ce99730ba75eede871274",
+     "ev": "Marseille",
+     "dep": "Celta Vigo",
+     "baslama": "2026-12-10T17:45:00Z",
+     "spor": "futbol",
+     "lig_kodu": null,
+     "metin": "KG Var",
+     "secim": "KG Var",
+     "secim_metin": "KG Var",
+     "p": 0.6069870519182891,
+     "ihtimal": 0.607,
+     "guven": "ORTA",
+     "pay": null
+    },
+    {
+     "id": "ef46f626f7ee0898f088da67257069b8",
+     "mac_id": "ef46f626f7ee0898f088da67257069b8",
+     "ev": "Tampa Bay Lightning",
+     "dep": "Boston Bruins",
+     "baslama": "2026-12-11T00:10:00Z",
+     "spor": "hokey",
+     "lig_kodu": null,
+     "metin": "Tampa Bay Lightning kazanır",
+     "secim": "Tampa Bay Lightning kazanır",
+     "secim_metin": "Tampa Bay Lightning kazanır",
+     "p": 0.5908962048246025,
+     "ihtimal": 0.5909,
+     "guven": "ORTA",
+     "pay": null
+    }
+   ],
+   "zaman": "2026-12-10T14:45:03.156970+00:00"
+  },
+  {
+   "ihtimal": 0.3425,
+   "ayaklar": [
+    {
+     "id": "3c293caf5f59afaaa0c7c75137297798",
+     "mac_id": "3c293caf5f59afaaa0c7c75137297798",
+     "ev": "FC Kairat",
+     "dep": "Universitatea Craiova",
+     "baslama": "2026-12-10T15:30:00Z",
+     "spor": "futbol",
+     "lig_kodu": null,
+     "metin": "2,5 Alt",
+     "secim": "2,5 Alt",
+     "secim_metin": "2,5 Alt",
+     "p": 0.5818036395467154,
+     "ihtimal": 0.5818,
+     "guven": "ORTA",
+     "pay": null
+    },
+    {
+     "id": "8db8757f07e81f9737b3023f4f23a6c7",
+     "mac_id": "8db8757f07e81f9737b3023f4f23a6c7",
+     "ev": "Rennes",
+     "dep": "Dinamo Zagreb",
+     "baslama": "2026-12-10T17:45:00Z",
+     "spor": "futbol",
+     "lig_kodu": null,
+     "metin": "MS 1",
+     "secim": "MS 1",
+     "secim_metin": "MS 1",
+     "p": 0.5886598886806679,
+     "ihtimal": 0.5887,
+     "guven": "ORTA",
+     "pay": null
+    }
+   ],
+   "zaman": "2026-12-10T14:45:03.156972+00:00"
+  }
+ ]
+}
