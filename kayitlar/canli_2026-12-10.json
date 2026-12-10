@@ -2556,6 +2556,131 @@
    },
    "kategori": "korner",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "3c293caf5f59afaaa0c7c75137297798#1",
+   "mac_id": "3c293caf5f59afaaa0c7c75137297798",
+   "ev": "FC Kairat",
+   "dep": "Universitatea Craiova",
+   "dakika": 57,
+   "skor": "0-2",
+   "metin": "KG Yok",
+   "ihtimal": 0.682,
+   "kural": [
+    "kg",
+    false
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T16:44:13.312666+00:00",
+   "kategori": "kg",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "3c293caf5f59afaaa0c7c75137297798#s1644akart96",
+   "mac_id": "3c293caf5f59afaaa0c7c75137297798",
+   "ev": "FC Kairat",
+   "dep": "Universitatea Craiova",
+   "dakika": 57,
+   "skor": "0-2",
+   "metin": "Kart 1,5 Alt (şu an 0)",
+   "ihtimal": 0.829,
+   "kural": [
+    "kart_alt",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T16:44:13.312666+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "3c293caf5f59afaaa0c7c75137297798",
+    "ev": "FC Kairat",
+    "dep": "Universitatea Craiova",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T15:30:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "3c293caf5f59afaaa0c7c75137297798#s1644agol97",
+   "mac_id": "3c293caf5f59afaaa0c7c75137297798",
+   "ev": "FC Kairat",
+   "dep": "Universitatea Craiova",
+   "dakika": 57,
+   "skor": "0-2",
+   "metin": "MS 2,5 Üst",
+   "ihtimal": 0.591,
+   "kural": [
+    "gol",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T16:44:13.312666+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "3c293caf5f59afaaa0c7c75137297798",
+    "ev": "FC Kairat",
+    "dep": "Universitatea Craiova",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T15:30:00Z"
+   },
+   "kategori": "gol",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "3c293caf5f59afaaa0c7c75137297798#s1644agol98",
+   "mac_id": "3c293caf5f59afaaa0c7c75137297798",
+   "ev": "FC Kairat",
+   "dep": "Universitatea Craiova",
+   "dakika": 57,
+   "skor": "0-2",
+   "metin": "MS 2,5 Alt",
+   "ihtimal": 0.409,
+   "kural": [
+    "alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T16:44:13.312666+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "3c293caf5f59afaaa0c7c75137297798",
+    "ev": "FC Kairat",
+    "dep": "Universitatea Craiova",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T15:30:00Z"
+   },
+   "kategori": "gol",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "3c293caf5f59afaaa0c7c75137297798#s1644agol99",
+   "mac_id": "3c293caf5f59afaaa0c7c75137297798",
+   "ev": "FC Kairat",
+   "dep": "Universitatea Craiova",
+   "dakika": 57,
+   "skor": "0-2",
+   "metin": "MS 3,5 Üst",
+   "ihtimal": 0.225,
+   "kural": [
+    "gol",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T16:44:13.312666+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "3c293caf5f59afaaa0c7c75137297798",
+    "ev": "FC Kairat",
+    "dep": "Universitatea Craiova",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T15:30:00Z"
+   },
+   "kategori": "gol",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
