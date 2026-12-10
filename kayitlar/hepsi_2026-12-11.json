@@ -90,6 +90,34 @@
     "p": 0.7550992571171112
    },
    "zaman": "2026-12-10T21:05:15.216022+00:00"
+  },
+  {
+   "mac_id": "f5f6ac810876c8f95af2db0717fdce20",
+   "ev": "New York Islanders",
+   "dep": "Calgary Flames",
+   "spor": "hokey",
+   "lig_kodu": "icehockey_nhl",
+   "bot_metin": "New York Islanders kazanır",
+   "baslama": "2026-12-11T00:10:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.6291039213234818,
+     "ust": null
+    },
+    "siteler": {
+     "ev": 0.625,
+     "ust": null
+    }
+   },
+   "genel": {
+    "ev": 0.627054248239858,
+    "ust": null
+   },
+   "ortak": {
+    "metin": "New York Islanders kazanır",
+    "p": 0.627054248239858
+   },
+   "zaman": "2026-12-10T21:08:59.513982+00:00"
   }
  ]
 }
