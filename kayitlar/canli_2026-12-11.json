@@ -1347,6 +1347,381 @@
    },
    "kategori": "sonuc",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "41c7087b2fc732932a7f4fb1fbe9c949#1",
+   "mac_id": "41c7087b2fc732932a7f4fb1fbe9c949",
+   "ev": "Lyon",
+   "dep": "Union Saint-Gilloise",
+   "dakika": 57,
+   "skor": "1-1",
+   "metin": "Korner 11,5 Alt (şu an 6)",
+   "ihtimal": 0.769,
+   "kural": [
+    "korner_alt",
+    11
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:17:12.730903+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "41c7087b2fc732932a7f4fb1fbe9c949#s2117akart55",
+   "mac_id": "41c7087b2fc732932a7f4fb1fbe9c949",
+   "ev": "Lyon",
+   "dep": "Union Saint-Gilloise",
+   "dakika": 57,
+   "skor": "1-1",
+   "metin": "Kart 7,5 Alt (şu an 4)",
+   "ihtimal": 0.781,
+   "kural": [
+    "kart_alt",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:17:12.730903+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "41c7087b2fc732932a7f4fb1fbe9c949",
+    "ev": "Lyon",
+    "dep": "Union Saint-Gilloise",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "41c7087b2fc732932a7f4fb1fbe9c949#s2117akorner56",
+   "mac_id": "41c7087b2fc732932a7f4fb1fbe9c949",
+   "ev": "Lyon",
+   "dep": "Union Saint-Gilloise",
+   "dakika": 57,
+   "skor": "1-1",
+   "metin": "Korner 9,5 Üst (şu an 6)",
+   "ihtimal": 0.545,
+   "kural": [
+    "korner_ust",
+    10
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:17:12.730903+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "41c7087b2fc732932a7f4fb1fbe9c949",
+    "ev": "Lyon",
+    "dep": "Union Saint-Gilloise",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "41c7087b2fc732932a7f4fb1fbe9c949#s2117asonuc57",
+   "mac_id": "41c7087b2fc732932a7f4fb1fbe9c949",
+   "ev": "Lyon",
+   "dep": "Union Saint-Gilloise",
+   "dakika": 57,
+   "skor": "1-1",
+   "metin": "Beraberlik (MS X)",
+   "ihtimal": 0.439,
+   "kural": [
+    "ms_x",
+    null
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:17:12.730903+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "41c7087b2fc732932a7f4fb1fbe9c949",
+    "ev": "Lyon",
+    "dep": "Union Saint-Gilloise",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "sonuc",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "41c7087b2fc732932a7f4fb1fbe9c949#s2117akart58",
+   "mac_id": "41c7087b2fc732932a7f4fb1fbe9c949",
+   "ev": "Lyon",
+   "dep": "Union Saint-Gilloise",
+   "dakika": 57,
+   "skor": "1-1",
+   "metin": "Kart 7,5 Üst (şu an 4)",
+   "ihtimal": 0.219,
+   "kural": [
+    "kart_ust",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:17:12.730903+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "41c7087b2fc732932a7f4fb1fbe9c949",
+    "ev": "Lyon",
+    "dep": "Union Saint-Gilloise",
+    "lig": "Avrupa Ligi",
+    "lig_kodu": "soccer_uefa_europa_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "4251855bfa310239e70cc7bfd980448e#1",
+   "mac_id": "4251855bfa310239e70cc7bfd980448e",
+   "ev": "Brighton and Hove Albion",
+   "dep": "AS Monaco",
+   "dakika": 58,
+   "skor": "2-0",
+   "metin": "MS 2,5 Üst",
+   "ihtimal": 0.728,
+   "kural": [
+    "gol",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:17:12.730903+00:00",
+   "kategori": "gol",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "4251855bfa310239e70cc7bfd980448e#s2117akorner60",
+   "mac_id": "4251855bfa310239e70cc7bfd980448e",
+   "ev": "Brighton and Hove Albion",
+   "dep": "AS Monaco",
+   "dakika": 58,
+   "skor": "2-0",
+   "metin": "Korner 8,5 Alt (şu an 4)",
+   "ihtimal": 0.776,
+   "kural": [
+    "korner_alt",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:17:12.730903+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "4251855bfa310239e70cc7bfd980448e",
+    "ev": "Brighton and Hove Albion",
+    "dep": "AS Monaco",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "4251855bfa310239e70cc7bfd980448e#s2117akorner61",
+   "mac_id": "4251855bfa310239e70cc7bfd980448e",
+   "ev": "Brighton and Hove Albion",
+   "dep": "AS Monaco",
+   "dakika": 58,
+   "skor": "2-0",
+   "metin": "Korner 6,5 Üst (şu an 4)",
+   "ihtimal": 0.58,
+   "kural": [
+    "korner_ust",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:17:12.730903+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "4251855bfa310239e70cc7bfd980448e",
+    "ev": "Brighton and Hove Albion",
+    "dep": "AS Monaco",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "4251855bfa310239e70cc7bfd980448e#s2117akorner62",
+   "mac_id": "4251855bfa310239e70cc7bfd980448e",
+   "ev": "Brighton and Hove Albion",
+   "dep": "AS Monaco",
+   "dakika": 58,
+   "skor": "2-0",
+   "metin": "Korner 6,5 Alt (şu an 4)",
+   "ihtimal": 0.42,
+   "kural": [
+    "korner_alt",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:17:12.730903+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "4251855bfa310239e70cc7bfd980448e",
+    "ev": "Brighton and Hove Albion",
+    "dep": "AS Monaco",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "4251855bfa310239e70cc7bfd980448e#s2117akorner63",
+   "mac_id": "4251855bfa310239e70cc7bfd980448e",
+   "ev": "Brighton and Hove Albion",
+   "dep": "AS Monaco",
+   "dakika": 58,
+   "skor": "2-0",
+   "metin": "Korner 8,5 Üst (şu an 4)",
+   "ihtimal": 0.224,
+   "kural": [
+    "korner_ust",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:17:12.730903+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "4251855bfa310239e70cc7bfd980448e",
+    "ev": "Brighton and Hove Albion",
+    "dep": "AS Monaco",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "916533f9980236a56456f6d2c6fe7b83#1",
+   "mac_id": "916533f9980236a56456f6d2c6fe7b83",
+   "ev": "Hajduk Split",
+   "dep": "FC Nordsjaelland",
+   "dakika": 56,
+   "skor": "0-2",
+   "metin": "MS 3,5 Alt",
+   "ihtimal": 0.762,
+   "kural": [
+    "alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:17:12.730903+00:00",
+   "kategori": "gol",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "916533f9980236a56456f6d2c6fe7b83#s2117akorner65",
+   "mac_id": "916533f9980236a56456f6d2c6fe7b83",
+   "ev": "Hajduk Split",
+   "dep": "FC Nordsjaelland",
+   "dakika": 56,
+   "skor": "0-2",
+   "metin": "Korner 4,5 Üst (şu an 3)",
+   "ihtimal": 0.765,
+   "kural": [
+    "korner_ust",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:17:12.730903+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "916533f9980236a56456f6d2c6fe7b83",
+    "ev": "Hajduk Split",
+    "dep": "FC Nordsjaelland",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "916533f9980236a56456f6d2c6fe7b83#s2117akart66",
+   "mac_id": "916533f9980236a56456f6d2c6fe7b83",
+   "ev": "Hajduk Split",
+   "dep": "FC Nordsjaelland",
+   "dakika": 56,
+   "skor": "0-2",
+   "metin": "Kart 8,5 Üst (şu an 6)",
+   "ihtimal": 0.575,
+   "kural": [
+    "kart_ust",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:17:12.730903+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "916533f9980236a56456f6d2c6fe7b83",
+    "ev": "Hajduk Split",
+    "dep": "FC Nordsjaelland",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "916533f9980236a56456f6d2c6fe7b83#s2117akart67",
+   "mac_id": "916533f9980236a56456f6d2c6fe7b83",
+   "ev": "Hajduk Split",
+   "dep": "FC Nordsjaelland",
+   "dakika": 56,
+   "skor": "0-2",
+   "metin": "Kart 8,5 Alt (şu an 6)",
+   "ihtimal": 0.425,
+   "kural": [
+    "kart_alt",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:17:12.730903+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "916533f9980236a56456f6d2c6fe7b83",
+    "ev": "Hajduk Split",
+    "dep": "FC Nordsjaelland",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "916533f9980236a56456f6d2c6fe7b83#s2117akart68",
+   "mac_id": "916533f9980236a56456f6d2c6fe7b83",
+   "ev": "Hajduk Split",
+   "dep": "FC Nordsjaelland",
+   "dakika": 56,
+   "skor": "0-2",
+   "metin": "Kart 7,5 Alt (şu an 6)",
+   "ihtimal": 0.223,
+   "kural": [
+    "kart_alt",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T21:17:12.730903+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "916533f9980236a56456f6d2c6fe7b83",
+    "ev": "Hajduk Split",
+    "dep": "FC Nordsjaelland",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": []
