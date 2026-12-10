@@ -2284,6 +2284,256 @@
    },
    "kategori": "korner",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "23101ed4cd6c3b550acd301eae463335#1",
+   "mac_id": "23101ed4cd6c3b550acd301eae463335",
+   "ev": "Al-Faisaly KSA FC",
+   "dep": "Al-Khaleej",
+   "dakika": 55,
+   "skor": "2-0",
+   "metin": "MS 2,5 Üst",
+   "ihtimal": 0.784,
+   "kural": [
+    "gol",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T15:57:32.653683+00:00",
+   "kategori": "gol",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "23101ed4cd6c3b550acd301eae463335#s1557asonuc86",
+   "mac_id": "23101ed4cd6c3b550acd301eae463335",
+   "ev": "Al-Faisaly KSA FC",
+   "dep": "Al-Khaleej",
+   "dakika": 55,
+   "skor": "2-0",
+   "metin": "Al-Faisaly KSA FC kazanır",
+   "ihtimal": 0.892,
+   "kural": [
+    "kazanir",
+    "ev"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T15:57:32.653683+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "23101ed4cd6c3b550acd301eae463335",
+    "ev": "Al-Faisaly KSA FC",
+    "dep": "Al-Khaleej",
+    "lig": "Suudi Arabistan Pro Lig",
+    "lig_kodu": "soccer_saudi_arabia_pro_league",
+    "baslama": "2026-12-10T14:45:00Z"
+   },
+   "kategori": "sonuc"
+  },
+  {
+   "anahtar": "23101ed4cd6c3b550acd301eae463335#s1557akorner87",
+   "mac_id": "23101ed4cd6c3b550acd301eae463335",
+   "ev": "Al-Faisaly KSA FC",
+   "dep": "Al-Khaleej",
+   "dakika": 55,
+   "skor": "2-0",
+   "metin": "Korner 12,5 Üst (şu an 8)",
+   "ihtimal": 0.556,
+   "kural": [
+    "korner_ust",
+    13
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T15:57:32.653683+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "23101ed4cd6c3b550acd301eae463335",
+    "ev": "Al-Faisaly KSA FC",
+    "dep": "Al-Khaleej",
+    "lig": "Suudi Arabistan Pro Lig",
+    "lig_kodu": "soccer_saudi_arabia_pro_league",
+    "baslama": "2026-12-10T14:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "23101ed4cd6c3b550acd301eae463335#s1557akorner88",
+   "mac_id": "23101ed4cd6c3b550acd301eae463335",
+   "ev": "Al-Faisaly KSA FC",
+   "dep": "Al-Khaleej",
+   "dakika": 55,
+   "skor": "2-0",
+   "metin": "Korner 12,5 Alt (şu an 8)",
+   "ihtimal": 0.444,
+   "kural": [
+    "korner_alt",
+    12
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T15:57:32.653683+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "23101ed4cd6c3b550acd301eae463335",
+    "ev": "Al-Faisaly KSA FC",
+    "dep": "Al-Khaleej",
+    "lig": "Suudi Arabistan Pro Lig",
+    "lig_kodu": "soccer_saudi_arabia_pro_league",
+    "baslama": "2026-12-10T14:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "23101ed4cd6c3b550acd301eae463335#s1557agol89",
+   "mac_id": "23101ed4cd6c3b550acd301eae463335",
+   "ev": "Al-Faisaly KSA FC",
+   "dep": "Al-Khaleej",
+   "dakika": 55,
+   "skor": "2-0",
+   "metin": "MS 2,5 Alt",
+   "ihtimal": 0.216,
+   "kural": [
+    "alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T15:57:32.653683+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "23101ed4cd6c3b550acd301eae463335",
+    "ev": "Al-Faisaly KSA FC",
+    "dep": "Al-Khaleej",
+    "lig": "Suudi Arabistan Pro Lig",
+    "lig_kodu": "soccer_saudi_arabia_pro_league",
+    "baslama": "2026-12-10T14:45:00Z"
+   },
+   "kategori": "gol",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "3c293caf5f59afaaa0c7c75137297798#0",
+   "mac_id": "3c293caf5f59afaaa0c7c75137297798",
+   "ev": "FC Kairat",
+   "dep": "Universitatea Craiova",
+   "dakika": 27,
+   "skor": "0-2",
+   "metin": "Korner 6,5 Üst (şu an 2)",
+   "ihtimal": 0.73,
+   "kural": [
+    "korner_ust",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T15:57:32.653683+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "3c293caf5f59afaaa0c7c75137297798#s1557agol91",
+   "mac_id": "3c293caf5f59afaaa0c7c75137297798",
+   "ev": "FC Kairat",
+   "dep": "Universitatea Craiova",
+   "dakika": 27,
+   "skor": "0-2",
+   "metin": "MS 4,5 Alt",
+   "ihtimal": 0.721,
+   "kural": [
+    "alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T15:57:32.653683+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "3c293caf5f59afaaa0c7c75137297798",
+    "ev": "FC Kairat",
+    "dep": "Universitatea Craiova",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T15:30:00Z"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "3c293caf5f59afaaa0c7c75137297798#s1557aiy92",
+   "mac_id": "3c293caf5f59afaaa0c7c75137297798",
+   "ev": "FC Kairat",
+   "dep": "Universitatea Craiova",
+   "dakika": 27,
+   "skor": "0-2",
+   "metin": "İY 2,5 Alt",
+   "ihtimal": 0.583,
+   "kural": [
+    "iy_alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T15:57:32.653683+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "3c293caf5f59afaaa0c7c75137297798",
+    "ev": "FC Kairat",
+    "dep": "Universitatea Craiova",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T15:30:00Z"
+   },
+   "kategori": "iy",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "3c293caf5f59afaaa0c7c75137297798#s1557aiy93",
+   "mac_id": "3c293caf5f59afaaa0c7c75137297798",
+   "ev": "FC Kairat",
+   "dep": "Universitatea Craiova",
+   "dakika": 27,
+   "skor": "0-2",
+   "metin": "İY 2,5 Üst",
+   "ihtimal": 0.417,
+   "kural": [
+    "iy_ust",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T15:57:32.653683+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "3c293caf5f59afaaa0c7c75137297798",
+    "ev": "FC Kairat",
+    "dep": "Universitatea Craiova",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T15:30:00Z"
+   },
+   "kategori": "iy",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "3c293caf5f59afaaa0c7c75137297798#s1557akorner94",
+   "mac_id": "3c293caf5f59afaaa0c7c75137297798",
+   "ev": "FC Kairat",
+   "dep": "Universitatea Craiova",
+   "dakika": 27,
+   "skor": "0-2",
+   "metin": "Korner 10,5 Üst (şu an 2)",
+   "ihtimal": 0.212,
+   "kural": [
+    "korner_ust",
+    11
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-10T15:57:32.653683+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "3c293caf5f59afaaa0c7c75137297798",
+    "ev": "FC Kairat",
+    "dep": "Universitatea Craiova",
+    "lig": "Konferans Ligi",
+    "lig_kodu": "soccer_uefa_europa_conference_league",
+    "baslama": "2026-12-10T15:30:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
