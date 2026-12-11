@@ -1136,55 +1136,55 @@
    "ev": "Panathinaikos",
    "dep": "Olympiacos",
    "baslama": "2026-12-11T19:15:00Z",
-   "p_ev": 0.577439657846526,
-   "fark_ort": 2.5,
-   "toplam_ort": 164.5,
-   "toplam_cizgi": 164.5,
+   "p_ev": 0.7012731777032877,
+   "fark_ort": 5.9287554085474365,
+   "toplam_ort": 161.5,
+   "toplam_cizgi": 161.5,
    "lig_kodu": "basketball_euroleague",
    "lig": "Euroleague",
    "spor": "basketbol",
    "secim": "MS 1",
    "secim_metin": "Panathinaikos kazanır",
-   "ihtimal": 0.5899,
-   "en_dusuk_oran": 1.7,
-   "guven": null,
+   "ihtimal": 0.705,
+   "en_dusuk_oran": 1.42,
+   "guven": "GÜÇLÜ",
    "pazarlar": {
-    "MS 1": 0.5899,
-    "MS 2": 0.4101
+    "MS 1": 0.705,
+    "MS 2": 0.295
    },
    "secenekler": [
     {
      "metin": "Panathinaikos kazanır",
-     "p": 0.5899,
-     "en_dusuk": 1.7
-    },
-    {
-     "metin": "Handikap: Olympiacos +8,5",
-     "p": 0.7073,
+     "p": 0.705,
      "en_dusuk": 1.42
     },
     {
-     "metin": "Toplam 156,5 Üst",
+     "metin": "Toplam 153,5 Üst",
      "p": 0.7031,
      "en_dusuk": 1.43
     },
     {
-     "metin": "Toplam 172,5 Alt",
+     "metin": "Toplam 169,5 Alt",
      "p": 0.7031,
      "en_dusuk": 1.43
     },
     {
-     "metin": "Handikap: Panathinaikos -4,5",
-     "p": 0.4279,
-     "en_dusuk": 2.34,
-     "iddaa": 2.1,
+     "metin": "Handikap: Olympiacos +11,5",
+     "p": 0.6937,
+     "en_dusuk": 1.45
+    },
+    {
+     "metin": "Toplam 164,5 Üst",
+     "p": 0.4207,
+     "en_dusuk": 2.38,
+     "iddaa": 2.14,
      "sistem": true
     },
     {
-     "metin": "Toplam 176,5 Üst",
-     "p": 0.2119,
-     "en_dusuk": 4.73,
-     "iddaa": 4.25,
+     "metin": "Handikap: Panathinaikos -14,5",
+     "p": 0.2179,
+     "en_dusuk": 4.59,
+     "iddaa": 4.13,
      "surpriz": true
     }
    ]
@@ -1194,55 +1194,55 @@
    "ev": "Virtus Segafredo Bologna",
    "dep": "Maccabi Tel Aviv",
    "baslama": "2026-12-11T19:30:00Z",
-   "p_ev": 0.6360368763800486,
-   "fark_ort": 3.9593450796089007,
-   "toplam_ort": 176.5,
-   "toplam_cizgi": 176.5,
+   "p_ev": 0.6314650255750089,
+   "fark_ort": 4.0,
+   "toplam_ort": 178.5630736163036,
+   "toplam_cizgi": 178.5,
    "lig_kodu": "basketball_euroleague",
    "lig": "Euroleague",
    "spor": "basketbol",
    "secim": "MS 1",
    "secim_metin": "Virtus Segafredo Bologna kazanır",
-   "ihtimal": 0.6406,
-   "en_dusuk_oran": 1.57,
+   "ihtimal": 0.6419,
+   "en_dusuk_oran": 1.56,
    "guven": "ORTA",
    "pazarlar": {
-    "MS 1": 0.6406,
-    "MS 2": 0.3594
+    "MS 1": 0.6419,
+    "MS 2": 0.3581
    },
    "secenekler": [
     {
      "metin": "Virtus Segafredo Bologna kazanır",
-     "p": 0.6406,
-     "en_dusuk": 1.57
+     "p": 0.6419,
+     "en_dusuk": 1.56
     },
     {
-     "metin": "Toplam 168,5 Üst",
-     "p": 0.7031,
-     "en_dusuk": 1.43
+     "metin": "Toplam 170,5 Üst",
+     "p": 0.7046,
+     "en_dusuk": 1.42
     },
     {
-     "metin": "Toplam 184,5 Alt",
-     "p": 0.7031,
+     "metin": "Toplam 186,5 Alt",
+     "p": 0.7016,
      "en_dusuk": 1.43
     },
     {
      "metin": "Handikap: Maccabi Tel Aviv +9,5",
-     "p": 0.6928,
+     "p": 0.6915,
      "en_dusuk": 1.45
     },
     {
-     "metin": "Toplam 179,5 Üst",
-     "p": 0.4207,
-     "en_dusuk": 2.38,
-     "iddaa": 2.14,
+     "metin": "Toplam 181,5 Üst",
+     "p": 0.4224,
+     "en_dusuk": 2.37,
+     "iddaa": 2.13,
      "sistem": true
     },
     {
      "metin": "Handikap: Virtus Segafredo Bologna -12,5",
-     "p": 0.2187,
-     "en_dusuk": 4.58,
-     "iddaa": 4.11,
+     "p": 0.2198,
+     "en_dusuk": 4.55,
+     "iddaa": 4.09,
      "surpriz": true
     }
    ]
@@ -1252,55 +1252,55 @@
    "ev": "KK Partizan NIS",
    "dep": "FC Barcelona Bàsquet",
    "baslama": "2026-12-11T19:45:00Z",
-   "p_ev": 0.6867089802132808,
-   "fark_ort": 5.867587655594039,
-   "toplam_ort": 165.28142170208392,
-   "toplam_cizgi": 165.5,
+   "p_ev": 0.6745710256190232,
+   "fark_ort": 5.661074835731347,
+   "toplam_ort": 163.5,
+   "toplam_cizgi": 163.5,
    "lig_kodu": "basketball_euroleague",
    "lig": "Euroleague",
    "spor": "basketbol",
    "secim": "MS 1",
    "secim_metin": "KK Partizan NIS kazanır",
-   "ihtimal": 0.7031,
-   "en_dusuk_oran": 1.43,
-   "guven": "GÜÇLÜ",
+   "ihtimal": 0.6966,
+   "en_dusuk_oran": 1.44,
+   "guven": "ORTA",
    "pazarlar": {
-    "MS 1": 0.7031,
-    "MS 2": 0.2969
+    "MS 1": 0.6966,
+    "MS 2": 0.3034
    },
    "secenekler": [
     {
      "metin": "KK Partizan NIS kazanır",
+     "p": 0.6966,
+     "en_dusuk": 1.44
+    },
+    {
+     "metin": "Toplam 155,5 Üst",
      "p": 0.7031,
      "en_dusuk": 1.43
     },
     {
-     "metin": "Toplam 173,5 Alt",
-     "p": 0.7081,
-     "en_dusuk": 1.42
-    },
-    {
-     "metin": "Toplam 157,5 Üst",
-     "p": 0.698,
-     "en_dusuk": 1.44
+     "metin": "Toplam 171,5 Alt",
+     "p": 0.7031,
+     "en_dusuk": 1.43
     },
     {
      "metin": "Handikap: FC Barcelona Bàsquet +11,5",
-     "p": 0.6957,
-     "en_dusuk": 1.44
+     "p": 0.7022,
+     "en_dusuk": 1.43
     },
     {
-     "metin": "Toplam 162,5 Alt",
-     "p": 0.4264,
-     "en_dusuk": 2.35,
-     "iddaa": 2.11,
+     "metin": "Handikap: KK Partizan NIS -7,5",
+     "p": 0.4336,
+     "en_dusuk": 2.31,
+     "iddaa": 2.08,
      "sistem": true
     },
     {
-     "metin": "Handikap: KK Partizan NIS -14,5",
-     "p": 0.2163,
-     "en_dusuk": 4.63,
-     "iddaa": 4.16,
+     "metin": "Toplam 175,5 Üst",
+     "p": 0.2119,
+     "en_dusuk": 4.73,
+     "iddaa": 4.25,
      "surpriz": true
     }
    ]
@@ -1310,55 +1310,55 @@
    "ev": "Boston Celtics",
    "dep": "San Antonio Spurs",
    "baslama": "2026-12-12T01:10:00Z",
-   "p_ev": 0.4473056819899724,
-   "fark_ort": -2.5454380884998966,
-   "toplam_ort": 212.03862634738363,
-   "toplam_cizgi": 212.5,
+   "p_ev": 0.45087468567924643,
+   "fark_ort": -2.4327565491085608,
+   "toplam_ort": 213.5,
+   "toplam_cizgi": 213.5,
    "lig_kodu": "basketball_nba",
    "lig": "NBA",
    "spor": "basketbol",
    "secim": "MS 2",
    "secim_metin": "San Antonio Spurs kazanır",
-   "ihtimal": 0.5807,
-   "en_dusuk_oran": 1.73,
+   "ihtimal": 0.5772,
+   "en_dusuk_oran": 1.74,
    "guven": null,
    "pazarlar": {
-    "MS 1": 0.4193,
-    "MS 2": 0.5807
+    "MS 1": 0.4228,
+    "MS 2": 0.5772
    },
    "secenekler": [
     {
      "metin": "San Antonio Spurs kazanır",
-     "p": 0.5807,
-     "en_dusuk": 1.73
+     "p": 0.5772,
+     "en_dusuk": 1.74
     },
     {
-     "metin": "Handikap: Boston Celtics +9,5",
-     "p": 0.711,
-     "en_dusuk": 1.41
+     "metin": "Toplam 204,5 Üst",
+     "p": 0.7017,
+     "en_dusuk": 1.43
     },
     {
-     "metin": "Toplam 203,5 Üst",
-     "p": 0.6923,
-     "en_dusuk": 1.45
+     "metin": "Toplam 222,5 Alt",
+     "p": 0.7017,
+     "en_dusuk": 1.43
     },
     {
-     "metin": "Toplam 220,5 Alt",
-     "p": 0.6907,
-     "en_dusuk": 1.45
+     "metin": "Handikap: Boston Celtics +8,5",
+     "p": 0.6863,
+     "en_dusuk": 1.46
     },
     {
-     "metin": "Handikap: Boston Celtics +0,5",
-     "p": 0.435,
-     "en_dusuk": 2.3,
-     "iddaa": 2.07,
+     "metin": "Toplam 216,5 Üst",
+     "p": 0.43,
+     "en_dusuk": 2.33,
+     "iddaa": 2.09,
      "sistem": true
     },
     {
-     "metin": "Toplam 225,5 Üst",
-     "p": 0.2142,
-     "en_dusuk": 4.67,
-     "iddaa": 4.2,
+     "metin": "Toplam 226,5 Üst",
+     "p": 0.2222,
+     "en_dusuk": 4.5,
+     "iddaa": 4.05,
      "surpriz": true
     }
    ]
@@ -1496,6 +1496,7 @@
   "97c753cd144d320869fe16855811442c",
   "9cfc9baa9752f981c0113b26b79b944b",
   "ab300cf206757206cdec046fb0c4c002",
+  "b60dd9f33901146263a76930d4ba6f92",
   "b62920451369fd2629189d8714720a53",
   "c2118d4a94590da00a033fa52ad00cf5",
   "e550e0b7b0826a1e9635c986954bf4f8",
@@ -1505,7 +1506,7 @@
  ],
  "cekilis": {
   "hokey": "2026-12-11T05:15:38.244208+00:00",
-  "basketbol": "2026-12-11T05:15:36.447013+00:00",
+  "basketbol": "2026-12-11T19:03:49.091094+00:00",
   "tenis": "2026-12-11T05:15:40.003931+00:00"
  }
 }
