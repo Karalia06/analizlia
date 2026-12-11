@@ -2897,10 +2897,12 @@
     "kart_alt",
     2
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-11T19:27:55.248393+00:00",
    "kategori": "kart",
-   "sohbet_carpan": 1.0
+   "sohbet_carpan": 1.0,
+   "bitis_skor": "2-4",
+   "bildirildi": true
   },
   {
    "anahtar": "55ccb51925e82210374d3489c0ff7685#s1927akorner108",
@@ -2915,7 +2917,7 @@
     "korner_ust",
     7
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-11T19:27:55.248393+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2926,7 +2928,9 @@
     "lig_kodu": "soccer_france_ligue_two",
     "baslama": "2026-12-11T19:00:00Z"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "2-4",
+   "bildirildi": true
   },
   {
    "anahtar": "55ccb51925e82210374d3489c0ff7685#s1927akg109",
@@ -2941,7 +2945,7 @@
     "kg",
     true
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-11T19:27:55.248393+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2953,7 +2957,9 @@
     "baslama": "2026-12-11T19:00:00Z"
    },
    "kategori": "kg",
-   "tur": "yuksek"
+   "tur": "yuksek",
+   "bitis_skor": "2-4",
+   "bildirildi": true
   },
   {
    "anahtar": "55ccb51925e82210374d3489c0ff7685#s1927akg110",
@@ -2968,7 +2974,7 @@
     "kg",
     false
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-11T19:27:55.248393+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2980,7 +2986,9 @@
     "baslama": "2026-12-11T19:00:00Z"
    },
    "kategori": "kg",
-   "tur": "sistem"
+   "tur": "sistem",
+   "bitis_skor": "2-4",
+   "bildirildi": true
   },
   {
    "anahtar": "55ccb51925e82210374d3489c0ff7685#s1927akart111",
@@ -2995,7 +3003,7 @@
     "kart_alt",
     0
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-11T19:27:55.248393+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -3007,7 +3015,9 @@
     "baslama": "2026-12-11T19:00:00Z"
    },
    "kategori": "kart",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "2-4",
+   "bildirildi": true
   },
   {
    "anahtar": "dd58d91fd38ea068041fc37be366c5eb#0",
@@ -3479,6 +3489,12 @@
    1,
    1,
    0,
+   0
+  ],
+  "55ccb51925e82210374d3489c0ff7685": [
+   2,
+   4,
+   2,
    0
   ]
  },
