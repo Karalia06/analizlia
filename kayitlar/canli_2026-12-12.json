@@ -347,6 +347,131 @@
    },
    "kategori": "korner",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "47bfe91f9fbf172b58a05ba2416f2f32#1",
+   "mac_id": "47bfe91f9fbf172b58a05ba2416f2f32",
+   "ev": "Elche CF",
+   "dep": "Sevilla",
+   "dakika": 55,
+   "skor": "0-0",
+   "metin": "Kart 1,5 Üst (şu an 1)",
+   "ihtimal": 0.735,
+   "kural": [
+    "kart_ust",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T21:15:13.232987+00:00",
+   "kategori": "kart",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "47bfe91f9fbf172b58a05ba2416f2f32#s2115akorner15",
+   "mac_id": "47bfe91f9fbf172b58a05ba2416f2f32",
+   "ev": "Elche CF",
+   "dep": "Sevilla",
+   "dakika": 55,
+   "skor": "0-0",
+   "metin": "Korner 4,5 Üst (şu an 3)",
+   "ihtimal": 0.781,
+   "kural": [
+    "korner_ust",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T21:15:13.232987+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "47bfe91f9fbf172b58a05ba2416f2f32",
+    "ev": "Elche CF",
+    "dep": "Sevilla",
+    "lig": "İspanya La Liga",
+    "lig_kodu": "soccer_spain_la_liga",
+    "baslama": "2026-12-11T20:00:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "47bfe91f9fbf172b58a05ba2416f2f32#s2115akart16",
+   "mac_id": "47bfe91f9fbf172b58a05ba2416f2f32",
+   "ev": "Elche CF",
+   "dep": "Sevilla",
+   "dakika": 55,
+   "skor": "0-0",
+   "metin": "Kart 2,5 Alt (şu an 1)",
+   "ihtimal": 0.57,
+   "kural": [
+    "kart_alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T21:15:13.232987+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "47bfe91f9fbf172b58a05ba2416f2f32",
+    "ev": "Elche CF",
+    "dep": "Sevilla",
+    "lig": "İspanya La Liga",
+    "lig_kodu": "soccer_spain_la_liga",
+    "baslama": "2026-12-11T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "47bfe91f9fbf172b58a05ba2416f2f32#s2115akart17",
+   "mac_id": "47bfe91f9fbf172b58a05ba2416f2f32",
+   "ev": "Elche CF",
+   "dep": "Sevilla",
+   "dakika": 55,
+   "skor": "0-0",
+   "metin": "Kart 2,5 Üst (şu an 1)",
+   "ihtimal": 0.43,
+   "kural": [
+    "kart_ust",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T21:15:13.232987+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "47bfe91f9fbf172b58a05ba2416f2f32",
+    "ev": "Elche CF",
+    "dep": "Sevilla",
+    "lig": "İspanya La Liga",
+    "lig_kodu": "soccer_spain_la_liga",
+    "baslama": "2026-12-11T20:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "47bfe91f9fbf172b58a05ba2416f2f32#s2115akorner18",
+   "mac_id": "47bfe91f9fbf172b58a05ba2416f2f32",
+   "ev": "Elche CF",
+   "dep": "Sevilla",
+   "dakika": 55,
+   "skor": "0-0",
+   "metin": "Korner 4,5 Alt (şu an 3)",
+   "ihtimal": 0.219,
+   "kural": [
+    "korner_alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T21:15:13.232987+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "47bfe91f9fbf172b58a05ba2416f2f32",
+    "ev": "Elche CF",
+    "dep": "Sevilla",
+    "lig": "İspanya La Liga",
+    "lig_kodu": "soccer_spain_la_liga",
+    "baslama": "2026-12-11T20:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": []
