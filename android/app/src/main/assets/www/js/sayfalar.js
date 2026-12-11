@@ -72,11 +72,13 @@ function pazarSatiri(m, v, metin, p, tur, gun) {
 SAYFA.mac = {
   baslik: () => "Maç detayı",
   async yenile(ust) {
-    const v = await gunYukle(ust.gun);
+    await Promise.all([gunYukle(ust.gun), kaynakYukle(ust.gun)]);
     const m = macBul(ust); if (!m) { ciz(); return; }
+    if (durum.sayfalar[durum.sayfalar.length - 1] === ust) ciz();
     const it = {mid: m.id, ev: m.ev, dep: m.dep, bas: m.baslama, ekod: espnKodu(m.lig_kodu)};
     const o = await macOlayi(it);
     if (o && !ust.ozet) ust.ozet = await dis(`${ESPN}${it.ekod}/summary?event=${o.id}`);
+    if (ust.ozet && !ust.hava) ust.hava = await havaDurumu(ust.ozet, m.baslama);
     if (durum.sayfalar[durum.sayfalar.length - 1] === ust) ciz();
   },
   ciz(ust) {
@@ -87,7 +89,14 @@ SAYFA.mac = {
     let html = skorKarti(it, s, `<div class="satir" style="margin-top:8px">${rozetGuven(m.guven)}<span class="ara"></span>
       <button class="btn kucukbtn ikincil" onclick="favoriTakimEkle(${h(JSON.stringify(m.ev))})">⭐ ${h(m.ev)}</button>
       <button class="btn kucukbtn ikincil" onclick="favoriTakimEkle(${h(JSON.stringify(m.dep))})">⭐ ${h(m.dep)}</button></div>`);
-    html += `<h2>Botun gerekçesi</h2><div class="kart gerekce">${gerekce(m)}</div>`;
+    const kk = macKaynaklari(ust.gun, m);
+    html += `<h2>Analiz yorumu</h2><div class="kart gerekce">${analizYorumu(m, kk)}
+      <div class="satir" style="margin-top:8px"><span class="kucuk ara">Otomatik üretildi · ${m.buro_sayisi ? m.buro_sayisi + " bahis şirketi" : "oranlar"}${kk.hepsi ? " + " + Object.keys(kk.hepsi.kaynaklar).length + " kaynak" : ""}${kk.videolar.length ? " + " + kk.videolar.length + " video" : ""}</span>
+      <button class="btn kucukbtn ikincil" onclick="icerikBildir(${h(JSON.stringify(m.ev + " – " + m.dep))})">⚑ Bildir</button></div></div>`;
+    html += `<h2>Kaynaklar – kim ne diyor?</h2><div class="kart">${kaynakListesi(m, kk)}</div>`;
+    const notlar = [...kk.videolar.flatMap(v => (v.bilgiler || []).map(b => [b, v.kanal])), ...kk.insta.filter(p => p.sonuc.yorum_ozeti).map(p => [p.sonuc.yorum_ozeti, "@" + p.sayfa])];
+    if (notlar.length) html += `<h2>Maç önü notları</h2><div class="kart">${notlar.slice(0, 8).map(([b, k]) => `<div class="dsatir"><span class="ara">• ${h(b)}</span><span class="kucuk">${h(k)}</span></div>`).join("")}</div>`;
+    html += `<h2>Modelin hesabı</h2><div class="kart gerekce">${gerekce(m)}</div>`;
     // ana seçim + seçenekler
     const anaMetin = m.secim_metin || m.secim;
     html += `<h2>Önerilen seçimler</h2><div class="kart">` + pazarSatiri(m, v, m.secim, m.ihtimal, "banko", ust.gun) +
@@ -132,7 +141,26 @@ SAYFA.mac = {
             <span class="ara">${h(ev.team && ev.team.displayName)} <b>${h(ev.score)}-${h(dep.score)}</b> ${h(dep.team && dep.team.displayName)}</span></div>`;
         }).join("")}</div>`;
       }
-    } else if (it.ekod) html += `<div class="kucuk" style="padding:8px 4px">Form ve puan durumu yükleniyor…</div>`;
+      // maç bilgisi: stat, hakem, hava
+      const gi = oz.gameInfo || {};
+      const hakem = (gi.officials || []).map(x => x.displayName || x.fullName).filter(Boolean);
+      const bilgi = [];
+      if (gi.venue) bilgi.push(["🏟️ Stat", `${h(gi.venue.fullName || "")}${gi.venue.address && gi.venue.address.city ? ", " + h(gi.venue.address.city) : ""}`]);
+      if (hakem.length) bilgi.push(["🧑‍⚖️ Hakem", h(hakem[0])]);
+      if (gi.attendance) bilgi.push(["👥 Seyirci", gi.attendance.toLocaleString("tr-TR")]);
+      if (ust.hava) bilgi.push(["🌦️ Hava (başlama saati)", ust.hava]);
+      if (bilgi.length) html += `<h2>Maç bilgisi</h2><div class="kart">${bilgi.map(([a, b]) => `<div class="dsatir"><span class="ara">${a}</span><span>${b}</span></div>`).join("")}</div>`;
+      // kadrolar
+      const kadro = (oz.rosters || []).filter(r => (r.roster || []).some(x => x.starter));
+      if (kadro.length) {
+        html += `<h2>İlk 11</h2><div class="kart kadro">${kadro.map(r => `<div><b>${h(r.team && r.team.displayName)}</b>${r.formation ? ` <span class="kucuk">${h(r.formation)}</span>` : ""}
+          ${(r.roster || []).filter(x => x.starter).map(x => `<div class="kucuk">${h(x.jersey || "")} ${h(x.athlete && x.athlete.displayName)} <span>${h(x.position && x.position.abbreviation || "")}</span>${x.subbedOut ? " ↓" : ""}</div>`).join("")}</div>`).join("")}</div>`;
+      }
+      const sakat = (oz.injuries || []).flatMap(t => (t.injuries || []).map(i => [t.team && t.team.displayName, i.athlete && i.athlete.displayName, i.status]));
+      if (sakat.length) html += `<h2>Sakat / cezalı</h2><div class="kart">${sakat.slice(0, 12).map(([t, a, d]) => `<div class="dsatir"><span class="ara">${h(a)}</span><span class="kucuk">${h(t)} · ${h(d)}</span></div>`).join("")}</div>`;
+      const anlar = (oz.keyEvents || []).filter(e => /goal|card|penalty|substitution/i.test((e.type && e.type.type) || "") && e.shortText).slice(-12);
+      if (anlar.length) html += `<h2>Önemli anlar</h2><div class="kart">${anlar.map(e => `<div class="dsatir"><span class="kucuk" style="width:42px">${h(e.clock && e.clock.displayValue)}</span><span class="ara">${/goal/i.test(e.type.type) ? "⚽" : /red/i.test(e.type.type) ? "🟥" : /card/i.test(e.type.type) ? "🟨" : "🔁"} ${h(e.shortText)}</span></div>`).join("")}</div>`;
+    } else if (it.ekod) html += `<div class="kucuk" style="padding:8px 4px">Form, kadro ve puan durumu yükleniyor…</div>`;
     html += `<div class="kart kucuk" style="margin-top:12px">${m.buro_sayisi ? m.buro_sayisi + " bahis şirketinin oranı" : "Oranlar"} kullanıldı · Yüzdeler ihtimaldir, kesinlik değildir. ≈ oranlar tahminidir; iddaa'daki oranla karşılaştır.</div>`;
     return html;
   }
@@ -528,3 +556,26 @@ SAYFA.sartlar = {
     <p>7. Bu şartlar güncellenebilir; önemli değişikliklerde uygulama içinde yeniden onayın istenir.</p>
     <p>Sorun yaşıyorsan: YEDAM 115 (Yeşilay, ücretsiz, 7/24).</p></div>`
 };
+
+// ---------- hava durumu (Open-Meteo, ücretsiz)
+const HAVA_KOD = {0: "☀️ Açık", 1: "🌤️ Az bulutlu", 2: "⛅ Parçalı bulutlu", 3: "☁️ Kapalı", 45: "🌫️ Sisli", 48: "🌫️ Sisli", 51: "🌦️ Çiseleme", 53: "🌦️ Çiseleme", 55: "🌦️ Çiseleme",
+  61: "🌧️ Hafif yağmur", 63: "🌧️ Yağmur", 65: "🌧️ Kuvvetli yağmur", 71: "🌨️ Kar", 73: "🌨️ Kar", 75: "❄️ Yoğun kar", 80: "🌦️ Sağanak", 81: "🌧️ Sağanak", 82: "⛈️ Kuvvetli sağanak", 95: "⛈️ Fırtına"};
+async function havaDurumu(oz, bas) {
+  try {
+    const sehir = oz.gameInfo && oz.gameInfo.venue && oz.gameInfo.venue.address && oz.gameInfo.venue.address.city;
+    if (!sehir || !bas || Math.abs(Date.parse(bas) - Date.now()) > 6 * 864e5) return null;
+    const g = await dis(`https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(sehir)}&count=1&language=tr`);
+    const y = g && g.results && g.results[0]; if (!y) return null;
+    const gun = bas.slice(0, 10);
+    const f = await dis(`https://api.open-meteo.com/v1/forecast?latitude=${y.latitude}&longitude=${y.longitude}&hourly=temperature_2m,precipitation_probability,wind_speed_10m,weather_code&start_date=${gun}&end_date=${gun}&timezone=UTC`);
+    const i = f && f.hourly && f.hourly.time.findIndex(t => t.slice(11, 13) === bas.slice(11, 13));
+    if (i == null || i < 0) return null;
+    const H = f.hourly;
+    return `${HAVA_KOD[H.weather_code[i]] || ""} ${Math.round(H.temperature_2m[i])}°C · yağış %${H.precipitation_probability[i] ?? "–"} · rüzgâr ${Math.round(H.wind_speed_10m[i])} km/sa`;
+  } catch (e) { return null; }
+}
+function icerikBildir(mac) {
+  durum.ayar.gbTur = "Hata";
+  sayfaAc("geribildirim");
+  setTimeout(() => { const t = document.getElementById("gbmetin"); if (t) t.value = `[İçerik bildirimi] ${mac} analiz yorumu hatalı/uygunsuz: `; }, 50);
+}

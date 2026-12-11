@@ -17,3 +17,9 @@ favori lig/takım (+ sabah bildirimi) · görsel paylaşım · açık/koyu tema,
 ## Açık işler
 - GERI_EPOSTA (js/temel.js) boş: geri bildirim şimdilik paylaşım menüsüyle gidiyor.
 - Gizlilik politikası için web adresi (Play Console ister).
+
+## v1.3 (araştırma raporundaki öneriler)
+- Maç detayı: otomatik analiz yorumu, "kim ne diyor" kaynak kartı (model, tahmin siteleri, YouTube videoları linkli, Instagram paylaşımları, Polymarket/ClubElo), maç önü notları, stat/hakem/seyirci/hava durumu (Open-Meteo), ilk 11, sakat listesi, önemli anlar, içerik bildir.
+- Kuponlarım: ekran görüntüsü → ML Kit (cihaz üzerinde) → satır ayrıştırma → bülten/ESPN eşleştirme → onay ekranı; "Paylaş → Analizlia" ile görsel alma; canlı tutma olasılığı (Poisson kalan süre), sistem k/n Poisson-binom + kâra geçme olasılığı, senaryolar, güven etiketi ve aralık; maçlar otomatik Takip'e; kupon tuttu/yattı bildirimi. Telegram'dan eklenen bot kuponları da listelenir.
+- Kaynak karnesi (hepsi_ kayıtları + karne_sonuclar), ortak kuponlar (hepsikupon_), kupon makinesi, alarmlar (canlı min yüzde, favori lig), takip kartında zaman çizelgesi, tahmin kartında kaynak uyumu.
+- Yapılmayanlar (veri/sunucu gerekir): oran hareketi/düşen oranlar ve CLV (oran snapshot'ı toplanmalı), xG/momentum (lisanslı veri), topluluk, çoklu dil.

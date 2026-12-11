@@ -207,6 +207,7 @@ function basla() {
     if (document.hidden) return;
     const ust = durum.sayfalar[durum.sayfalar.length - 1];
     if (!ust && durum.sekme === "takip") takipYenile(true);
+    else if (ust && ust.ad === "kuponlarim") SAYFA.kuponlarim.yenile(ust);
   }, 20000);
   setInterval(() => {
     if (document.hidden || durum.sayfalar.length) return;

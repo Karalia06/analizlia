@@ -3,7 +3,7 @@ package com.karalia.analizlia
 import android.content.Context
 
 object BuildConfigBilgi {
-    const val SURUM = "1.2"
+    const val SURUM = "1.3"
 }
 
 /** Bildirim tercihleri ve "görülmüş" kayıtları. */

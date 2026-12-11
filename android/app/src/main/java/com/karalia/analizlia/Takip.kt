@@ -108,6 +108,34 @@ object Takip {
         return null
     }
 
+    /** Kuponlarım: bütün maçları sonuçlanan ya da bir maçı yatan kuponu bildir. */
+    private fun kuponKontrol(c: Context, sonuclar: JSONObject) {
+        if (!Ayar.al(c, "b_takip") || kilitliMi(c)) return
+        val kuponlar = try { JSONArray(Ayar.metin(c, "kv_kuponlarim") ?: "[]") } catch (_: Exception) { return }
+        val bildirilen = Ayar.kume(c, "kupon_bildirilen")
+        for (i in 0 until kuponlar.length()) {
+            val k = kuponlar.getJSONObject(i)
+            val id = k.optString("id")
+            if (id in bildirilen) continue
+            val ay = k.optJSONArray("ayaklar") ?: continue
+            val r = (0 until ay.length()).map { ay.getJSONObject(it) }.map { a ->
+                if (sonuclar.has(a.optString("a"))) sonuclar.getBoolean(a.optString("a")) else null
+            }
+            val tip = k.optString("tip")
+            val gerek = if (tip == "sistem") k.optInt("k", ay.length()) else ay.length()
+            val tutan = r.count { it == true }; val yatan = r.count { it == false }
+            val baslik = when {
+                tutan >= gerek && (tip == "sistem" || r.all { it == true }) -> "🎉 Kuponun TUTTU"
+                ay.length() - yatan < gerek -> "❌ Kuponun yattı"
+                else -> null
+            } ?: continue
+            bildirilen.add(id)
+            Bildirim.goster(c, Bildirim.KANAL_TAKIP, ("kp$id").hashCode(), baslik,
+                "$tutan tuttu · $yatan yattı · ${ay.length()} maç" + (if (tip == "sistem") " (sistem ${k.optInt("k")}/${ay.length()})" else ""), "kuponlarim")
+        }
+        Ayar.kumeYaz(c, "kupon_bildirilen", bildirilen)
+    }
+
     /** Arka plan kontrolü: gol, başlama ve bitişte bildirim. */
     fun kontrol(c: Context, ilk: Boolean) {
         val liste = liste(c)
@@ -124,6 +152,7 @@ object Takip {
             maclar.getOrPut(x.optString("mid")) { mutableListOf() }.add(x)
         }
         val onbellek = HashMap<String, List<JSONObject>>()
+        val sonuclar = try { JSONObject(Ayar.metin(c, "takip_sonuc") ?: "{}") } catch (_: Exception) { JSONObject() }
         val gunFmt = DateTimeFormatter.ofPattern("yyyyMMdd").withZone(ZoneOffset.UTC)
         var listeDegisti = false
         for ((mid, kalemler) in maclar) {
@@ -168,6 +197,7 @@ object Takip {
             when {
                 durum == "post" && eskiDurum != "post" -> {
                     val iy = if (iyEv != null && iyDep != null) Pair(iyEv, iyDep) else null
+                    for (k in kalemler) sonuc(k.optString("metin"), ev, dep, evAd, depAd, iy)?.let { sonuclar.put(k.optString("a"), it) }
                     val satir = kalemler.joinToString("\n") {
                         val r = sonuc(it.optString("metin"), ev, dep, evAd, depAd, iy)
                         (if (r == true) "✅ " else if (r == false) "❌ " else "• ") + it.optString("metin")
@@ -184,6 +214,8 @@ object Takip {
             }
         }
         Ayar.metinYaz(c, "takip_durum", durumlar.toString())
+        Ayar.metinYaz(c, "takip_sonuc", sonuclar.toString())
+        if (!ilk) kuponKontrol(c, sonuclar)
         if (listeDegisti) Ayar.metinYaz(c, "takip", liste.toString())
     }
 }

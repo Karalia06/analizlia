@@ -13,8 +13,8 @@ android {
         applicationId = "com.karalia.analizlia"
         minSdk = 26
         targetSdk = 35
-        versionCode = 3
-        versionName = "1.2"
+        versionCode = 4
+        versionName = "1.3"
     }
 
     // İmza bilgileri depoda tutulmaz: imza/imza.properties (gitignore'da)
@@ -49,4 +49,6 @@ dependencies {
     implementation("androidx.appcompat:appcompat:1.7.0")
     implementation("androidx.webkit:webkit:1.12.1")
     implementation("androidx.work:work-runtime-ktx:2.9.1")
+    implementation("androidx.activity:activity-ktx:1.9.3")
+    implementation("com.google.mlkit:text-recognition:16.0.1")
 }

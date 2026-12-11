@@ -13,7 +13,7 @@ async function yenile(sessiz) {
   if (!sessiz) document.getElementById("icerik").classList.add("yukleniyor");
   const g = durum.gun;
   durum.cevrimdisi = null;
-  const [v, ist] = await Promise.all([gunYukle(g, true), al("istatistik.json")]);
+  const [v, ist] = await Promise.all([gunYukle(g, true), al("istatistik.json"), kaynakYukle(g)]);
   durum.hata = !v && ist === undefined;
   if (ist) durum.ist = ist;
   if (v) durum.son = new Date();
@@ -29,6 +29,7 @@ function gunKaydir(n) {
   ciz(); yenile();
 }
 function sekmeAc(s) {
+  if (s && typeof SAYFA !== "undefined" && SAYFA[s]) { durum.sekme = "menu"; durum.sayfalar = []; sayfaAc(s); return; }
   durum.sekme = s || "bugun";
   durum.sayfalar = [];
   ciz();
@@ -162,6 +163,7 @@ function macKarti(m, v) {
     <div class="secim"><span class="m">${h(anaMetin)}</span>
       <span class="oran">${m.piyasa_oran ? "" : "≈"}${sayi(oran)}</span><span class="yuzde">${yz(m.ihtimal)}</span>${eylem(sabahObj(m, m.secim, m.ihtimal, oran, "banko"), true)}</div>
     ${cubuk(m.ihtimal)}
+    ${kaynakOzetCipi(durum.gun, m)}
     <div class="kucuk" style="margin-top:6px">değerli ≥ <b style="color:var(--yazi)">${sayi(m.en_dusuk_oran)}</b>${ek.length ? ` · +${ek.length} seçenek` : ""}${ek.some(s => s.sistem) ? " · " + rozetTur("sistem") : ""}${ek.some(s => s.surpriz) ? " " + rozetTur("surpriz") : ""} · <span class="mavi">detay ›</span></div>
   </div>`;
 }
@@ -259,6 +261,7 @@ function cizKupon(v) {
   let html = "";
   const g = v.gunluk;
   const harita = Object.fromEntries(((g && g.tum) || []).map(m => [m.id, m]));
+  html += `<div class="kart tikla" onclick="sayfaAc('kuponlarim')"><div class="satir"><span class="ara"><b>🎟️ Kuponlarım</b> · ${durum.kuponlarim.length ? durum.kuponlarim.length + " kupon canlı takipte" : "oynadığın kuponun ekran görüntüsünü yükle"}</span><span class="mavi">aç ›</span></div></div>`;
   if (durum.kuponum.length) html += `<div class="kart tikla" onclick="sayfaAc('kuponum')"><div class="satir"><span class="ara"><b>🧾 Kuponum</b> · ${durum.kuponum.length} maç</span><span class="mavi">aç ›</span></div></div>`;
   if (g) html += karneTablosu(sabahGruplari(v), "Sabah karnesi");
   const sabah = (g && g.kuponlar) || [];
@@ -290,6 +293,7 @@ function cizKupon(v) {
         .replace("toplam oran ≈", "kombine oranı ≈");
     });
   }
+  html += ortakKuponlar(durum.gun);
   const c = v.canli;
   const ck = (c && c.canli_kuponlar) || [];
   if (ck.length) {
@@ -305,7 +309,7 @@ function cizKupon(v) {
         `${saat(k.zaman)} · değerli oran ≥ <b style="color:var(--yazi)">${sayi(k.asgari_oran)}</b>`, kuponSonucu(ayaklar), idler);
     });
   }
-  if (!sabah.length && !sistem.length && !ck.length) html += `<div class="bos">🎟️ Bu gün için kupon yok.<br><span class="kucuk">Kombineler sabah seçimlerinden ve canlı tahminlerden kurulur. Kendi kuponunu kurmak için tahminlerin yanındaki ＋'ya dokun.</span></div>`;
+  if (!sabah.length && !sistem.length && !ck.length && !ortakKuponlar(durum.gun)) html += `<div class="bos">🎟️ Bu gün için kupon yok.<br><span class="kucuk">Kombineler sabah seçimlerinden ve canlı tahminlerden kurulur. Kendi kuponunu kurmak için tahminlerin yanındaki ＋'ya dokun.</span></div>`;
   else html += `<div class="kucuk" style="padding:0 4px">📉 iddaa marjı her maçta katlanır: uzun vadede 2'li ≈ %77, 3'lü ≈ %68, 4'lü ≈ %60, 5'li ≈ %53 geri döner.</div>`;
   return html;
 }
@@ -378,6 +382,7 @@ function skorKarti(it, s, icerik) {
       <div class="tk sagt">${h(it.dep)}</div>
     </div>
     ${olayListe ? `<div class="olaylar">${olayListe}</div>` : ""}
+    ${s && s.durum !== "pre" ? zamanCizelgesi(s) : ""}
     ${s && s.durum !== "pre" ? `<div class="istler">
       ${karsilastir("Şut (isabetli)", s.sut[0], s.sut[1], false, ` (${s.isabet[0]})`, ` (${s.isabet[1]})`)}
       ${karsilastir("Korner", s.korner[0], s.korner[1])}
@@ -437,10 +442,11 @@ function bitenleriTemizle() {
 
 // ---------- MENÜ
 const MENU = [
+  ["Kuponlar", [["kuponlarim", "🎟️", "Kuponlarım", "Ekran görüntüsünden ekle, canlı takip ve tutma olasılığı"], ["makine", "🎰", "Kupon makinesi", "Ölçütlerini seç, sana uygun kombineyi kursun"]]],
   ["Oyun", [["kuponum", "🧾", "Kuponum", "Kendi kombineni kur, güven ve değerini gör"], ["defter", "📒", "Oynadıklarım", "Oynadığın kuponlar, kâr/zarar ve kasa"],
-    ["performans", "📊", "Performans", "Botun geçmiş isabeti, ROI ve kalibrasyon"], ["deger", "💰", "Değer hesapla", "iddaa oranı + bot yüzdesi → değerli mi?"]]],
+    ["performans", "📊", "Performans", "Botun geçmiş isabeti, ROI ve kalibrasyon"], ["kaynakkarne", "🏅", "Kaynak karnesi", "Model, siteler, videolar: kim ne kadar tuttu?"], ["deger", "💰", "Değer hesapla", "iddaa oranı + bot yüzdesi → değerli mi?"]]],
   ["Kişisel", [["favoriler", "⭐", "Favori lig ve takımlar", "Sadece sevdiğin ligler, favori takım bildirimi"],
-    ["bildirimler", "🔔", "Bildirimler", "Hangi bildirimler gelsin"], ["gorunum", "🎨", "Görünüm", "Açık/koyu tema, yazı boyutu"]]],
+    ["bildirimler", "🔔", "Bildirimler", "Hangi bildirimler gelsin"], ["alarmlar", "⏰", "Alarmlar", "Yalnızca yüksek yüzdeli canlı tahminler, favori ligler"], ["gorunum", "🎨", "Görünüm", "Açık/koyu tema, yazı boyutu"]]],
   ["Güvenlik", [["sorumlu", "🛡️", "Sorumlu oyun", "Limitler, mola hatırlatıcı, kendini dışlama"]]],
   ["Uygulama", [["geribildirim", "✉️", "Geri bildirim", "Hata bildir, öneri gönder"], ["hakkinda", "ℹ️", "Hakkında", "Model, veri kaynakları, sürüm"],
     ["gizlilik", "🔒", "Gizlilik politikası", ""], ["sartlar", "📄", "Kullanım şartları", ""]]]
@@ -449,6 +455,28 @@ function cizMenu() {
   const net = defterOzeti().net;
   return MENU.map(([baslik, l]) => `<h2>${baslik}</h2><div class="kart menu">${l.map(([ad, i, b, a]) =>
     `<button class="menusatir" onclick="sayfaAc('${ad}')"><span class="mi">${i}</span><span class="ara"><b>${b}</b>${a ? `<small>${a}</small>` : ""}</span>
-      ${ad === "kuponum" && durum.kuponum.length ? `<span class="rozet r-guclu">${durum.kuponum.length}</span>` : ""}
+      ${ad === "kuponum" && durum.kuponum.length ? `<span class="rozet r-guclu">${durum.kuponum.length}</span>` : ""}${ad === "kuponlarim" && durum.kuponlarim.length ? `<span class="rozet r-guclu">${durum.kuponlarim.length}</span>` : ""}
       ${ad === "defter" && durum.defter.length ? `<span class="kucuk" style="color:${net >= 0 ? "var(--yesil)" : "var(--kirmizi)"}">${isaretliTl(net)}</span>` : ""}<span class="ok">›</span></button>`).join("")}</div>`).join("");
+}
+
+// maç zaman çizelgesi: goller ve kartlar dakikasına göre, ev sahibi üstte
+function zamanCizelgesi(s) {
+  const G = 340, Y = 54, orta = 27;
+  const dk = d => { const t = (d.clock && d.clock.displayValue) || ""; const r = t.match(/(\d+)(?:'\+(\d+))?/); return r ? Math.min(95, +r[1]) : null; };
+  const x = m => 8 + m / 95 * (G - 16);
+  let simdi = parseInt(String(s.dk)) || (s.durum === "post" ? 95 : 0); if (s.ad === "STATUS_HALFTIME") simdi = 45;
+  const isaret = s.olaylar.map(d => {
+    const m = dk(d); if (m == null) return "";
+    const tip = (d.type && d.type.text) || ""; const ev_ = d.team && d.team.id === s.evId;
+    const y = ev_ ? 10 : Y - 10;
+    if (/Goal|Penalty - Scored/i.test(tip)) return `<circle cx="${x(m)}" cy="${y}" r="6" fill="var(--yesil)"/><text x="${x(m)}" y="${y + 3.5}" text-anchor="middle" class="gd" fill="#052e16" style="font-size:8px">⚽</text>`;
+    if (/Red/i.test(tip)) return `<rect x="${x(m) - 3}" y="${y - 5}" width="6" height="9" rx="1" fill="var(--kirmizi)"/>`;
+    if (/Yellow/i.test(tip)) return `<rect x="${x(m) - 3}" y="${y - 5}" width="6" height="9" rx="1" fill="#FACC15"/>`;
+    return "";
+  }).join("");
+  return `<svg viewBox="0 0 ${G} ${Y}" class="grafik zaman" role="img" aria-label="Maç zaman çizelgesi">
+    <line x1="8" x2="${G - 8}" y1="${orta}" y2="${orta}" stroke="var(--cizgi)" stroke-width="4" stroke-linecap="round"/>
+    <line x1="8" x2="${x(simdi)}" y1="${orta}" y2="${orta}" stroke="var(--yesil)" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+    <line x1="${x(45)}" x2="${x(45)}" y1="${orta - 6}" y2="${orta + 6}" stroke="var(--soluk)"/>
+    <text x="${x(45)}" y="${orta + 16}" text-anchor="middle" class="gy">İY</text>${isaret}</svg>`;
 }

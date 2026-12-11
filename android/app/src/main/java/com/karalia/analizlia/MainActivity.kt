@@ -21,6 +21,39 @@ import androidx.webkit.WebViewAssetLoader
 class MainActivity : AppCompatActivity() {
 
     private lateinit var web: WebView
+    private var sayfaHazir = false
+    private var bekleyenGorsel: Uri? = null
+
+    /** Galeriden kupon ekran görüntüsü seçimi. */
+    private val gorselSec = registerForActivityResult(
+        androidx.activity.result.contract.ActivityResultContracts.PickVisualMedia()
+    ) { uri -> if (uri != null) kuponOku(uri) else web.evaluateJavascript("window.__ocr && __ocr(null)", null) }
+
+    /** Görseli cihaz üzerinde okur (ML Kit; görüntü telefondan çıkmaz), satırları konumlarıyla JS'e verir. */
+    private fun kuponOku(uri: Uri) {
+        if (!sayfaHazir) { bekleyenGorsel = uri; return }
+        web.evaluateJavascript("window.__ocrBasladi && __ocrBasladi()", null)
+        try {
+            val girdi = com.google.mlkit.vision.common.InputImage.fromFilePath(this, uri)
+            val okuyucu = com.google.mlkit.vision.text.TextRecognition.getClient(
+                com.google.mlkit.vision.text.latin.TextRecognizerOptions.DEFAULT_OPTIONS
+            )
+            okuyucu.process(girdi).addOnSuccessListener { sonuc ->
+                val satirlar = org.json.JSONArray()
+                for (blok in sonuc.textBlocks) for (satir in blok.lines) {
+                    val k = satir.boundingBox ?: continue
+                    satirlar.put(org.json.JSONObject().put("t", satir.text).put("x", k.left).put("y", k.top)
+                        .put("w", k.width()).put("h", k.height()))
+                }
+                val j = org.json.JSONObject().put("satirlar", satirlar).put("en", girdi.width).put("boy", girdi.height)
+                web.evaluateJavascript("window.__ocr && __ocr(${org.json.JSONObject.quote(j.toString())})", null)
+            }.addOnFailureListener {
+                web.evaluateJavascript("window.__ocr && __ocr(null)", null)
+            }
+        } catch (e: Exception) {
+            web.evaluateJavascript("window.__ocr && __ocr(null)", null)
+        }
+    }
 
     @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -39,6 +72,11 @@ class MainActivity : AppCompatActivity() {
         web.settings.textZoom = 100
         web.addJavascriptInterface(Kopru(), "Android")
         web.webViewClient = object : WebViewClient() {
+            override fun onPageFinished(v: WebView, url: String) {
+                sayfaHazir = true
+                bekleyenGorsel?.let { bekleyenGorsel = null; v.postDelayed({ kuponOku(it) }, 800) }
+            }
+
             override fun shouldInterceptRequest(v: WebView, r: WebResourceRequest): WebResourceResponse? =
                 yukleyici.shouldInterceptRequest(r.url)
 
@@ -51,7 +89,8 @@ class MainActivity : AppCompatActivity() {
         }
         setContentView(web)
 
-        val sekme = intent?.getStringExtra("sekme") ?: ""
+        paylasilanGorsel(intent)
+        val sekme = intent?.getStringExtra("sekme") ?: (if (bekleyenGorsel != null) "kuponlarim" else "")
         web.loadUrl("https://appassets.androidplatform.net/assets/www/index.html#$sekme")
 
         onBackPressedDispatcher.addCallback(this, object : OnBackPressedCallback(true) {
@@ -70,8 +109,17 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
+    private fun paylasilanGorsel(i: Intent?) {
+        if (i?.action == Intent.ACTION_SEND && i.type?.startsWith("image/") == true) {
+            @Suppress("DEPRECATION")
+            val uri = i.getParcelableExtra<Uri>(Intent.EXTRA_STREAM) ?: return
+            if (sayfaHazir) kuponOku(uri) else bekleyenGorsel = uri
+        }
+    }
+
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
+        if (intent.action == Intent.ACTION_SEND) { paylasilanGorsel(intent); return }
         val sekme = intent.getStringExtra("sekme") ?: return
         web.evaluateJavascript("sekmeAc('$sekme'); yenile();", null)
     }
@@ -188,6 +236,12 @@ class MainActivity : AppCompatActivity() {
         fun kapat() = runOnUiThread { finishAffinity() }
 
         @JavascriptInterface
+        fun kuponGorseliSec() = runOnUiThread {
+            gorselSec.launch(androidx.activity.result.PickVisualMediaRequest(
+                androidx.activity.result.contract.ActivityResultContracts.PickVisualMedia.ImageOnly))
+        }
+
+        @JavascriptInterface
         fun takipAl(): String = Takip.liste(this@MainActivity).toString()
 
         @JavascriptInterface
@@ -197,7 +251,8 @@ class MainActivity : AppCompatActivity() {
         @JavascriptInterface
         fun indir(url: String, no: Int) {
             Thread {
-                val m = if (url.startsWith("https://site.api.espn.com/")) Takip.getir(url) else null
+                val m = if (url.startsWith("https://site.api.espn.com/") || url.startsWith("https://api.open-meteo.com/") ||
+                    url.startsWith("https://geocoding-api.open-meteo.com/")) Takip.getir(url) else null
                 val arg = if (m == null) "null" else org.json.JSONObject.quote(m)
                 runOnUiThread { web.evaluateJavascript("window.__cevap($no,$arg)", null) }
             }.start()

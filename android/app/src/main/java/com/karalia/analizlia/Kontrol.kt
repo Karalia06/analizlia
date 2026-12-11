@@ -183,6 +183,17 @@ class Kontrol(c: Context, p: WorkerParameters) : CoroutineWorker(c, p) {
         Ayar.kumeYaz(c, "gorulen_k", gorulenK)
         if (ilk) return
 
+        // koşul alarmları: en düşük yüzde ve yalnız favori ligler
+        try {
+            val al_ = JSONObject(Ayar.metin(c, "kv_alarm") ?: "{}")
+            val min = al_.optDouble("canli_min", 0.0)
+            val fav = JSONObject(Ayar.metin(c, "kv_favori") ?: "{}").optJSONArray("ligler") ?: JSONArray()
+            val favL = (0 until fav.length()).map { fav.getString(it) }.toSet()
+            yeniler.removeAll { x ->
+                x.optDouble("ihtimal") < min ||
+                    (al_.optBoolean("sadece_fav") && favL.isNotEmpty() && x.optJSONObject("mac")?.optString("lig_kodu") !in favL)
+            }
+        } catch (_: Exception) {}
         if (Ayar.al(c, "b_canli")) {
             if (yeniler.size in 1..3) {
                 for (x in yeniler) {
