@@ -1362,6 +1362,122 @@
      "surpriz": true
     }
    ]
+  },
+  {
+   "id": "4563ee054876f9ae7b70e88f7c86041f",
+   "ev": "Philadelphia Flyers",
+   "dep": "Calgary Flames",
+   "baslama": "2026-12-12T00:10:00Z",
+   "p": [
+    0.6251594130820856,
+    0.37484058691791455
+   ],
+   "pay": 0.017526777020447692,
+   "en_iyi_oran": {
+    "MS 1": 1.58,
+    "MS 2": 2.6
+   },
+   "buro_sayisi": 9,
+   "spor": "hokey",
+   "lig": "NHL",
+   "lig_kodu": "icehockey_nhl",
+   "secim": "MS 1",
+   "secim_metin": "Philadelphia Flyers kazanır",
+   "ihtimal": 0.6252,
+   "en_dusuk_oran": 1.6,
+   "piyasa_oran": 1.58,
+   "guven": "ORTA",
+   "pazarlar": {
+    "MS 1": 0.6252,
+    "MS 2": 0.3748
+   }
+  },
+  {
+   "id": "c2118d4a94590da00a033fa52ad00cf5",
+   "ev": "Carolina Hurricanes",
+   "dep": "New York Islanders",
+   "baslama": "2026-12-12T00:10:00Z",
+   "p": [
+    0.7896838737815157,
+    0.2103161262184843
+   ],
+   "pay": 0.01104209799861966,
+   "en_iyi_oran": {
+    "MS 1": 1.27,
+    "MS 2": 4.6
+   },
+   "buro_sayisi": 9,
+   "spor": "hokey",
+   "lig": "NHL",
+   "lig_kodu": "icehockey_nhl",
+   "secim": "MS 1",
+   "secim_metin": "Carolina Hurricanes kazanır",
+   "ihtimal": 0.7897,
+   "en_dusuk_oran": 1.27,
+   "piyasa_oran": 1.27,
+   "guven": "GÜÇLÜ",
+   "pazarlar": {
+    "MS 1": 0.7897,
+    "MS 2": 0.2103
+   }
+  },
+  {
+   "id": "07afdff9a3d27435fe0f66e6b6c563e5",
+   "ev": "Detroit Red Wings",
+   "dep": "New York Rangers",
+   "baslama": "2026-12-12T00:10:00Z",
+   "p": [
+    0.5143773889152402,
+    0.48562261108475985
+   ],
+   "pay": 0.0186097143745787,
+   "en_iyi_oran": {
+    "MS 1": 1.91,
+    "MS 2": 2.02
+   },
+   "buro_sayisi": 9,
+   "spor": "hokey",
+   "lig": "NHL",
+   "lig_kodu": "icehockey_nhl",
+   "secim": "MS 1",
+   "secim_metin": "Detroit Red Wings kazanır",
+   "ihtimal": 0.5144,
+   "en_dusuk_oran": 1.95,
+   "piyasa_oran": 1.91,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.5144,
+    "MS 2": 0.4856
+   }
+  },
+  {
+   "id": "095c22fcdc6cd93b03694aac1bb73274",
+   "ev": "San Jose Sharks",
+   "dep": "Los Angeles Kings",
+   "baslama": "2026-12-12T03:10:00Z",
+   "p": [
+    0.44898503772484766,
+    0.5510149622751525
+   ],
+   "pay": 0.02262724589654641,
+   "en_iyi_oran": {
+    "MS 1": 2.18,
+    "MS 2": 1.79
+   },
+   "buro_sayisi": 9,
+   "spor": "hokey",
+   "lig": "NHL",
+   "lig_kodu": "icehockey_nhl",
+   "secim": "MS 2",
+   "secim_metin": "Los Angeles Kings kazanır",
+   "ihtimal": 0.551,
+   "en_dusuk_oran": 1.82,
+   "piyasa_oran": 1.79,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.449,
+    "MS 2": 0.551
+   }
   }
  ],
  "secilen": [
@@ -1370,6 +1486,7 @@
   "1af300143fbee13bca5263988e896a0a",
   "34ff61dda661c447d568b9cfa765c26d",
   "35dddd31c396b6cd5573b92259be43a0",
+  "4563ee054876f9ae7b70e88f7c86041f",
   "456ee3d3fa53a44da6a036690af83fd9",
   "478c873076947541deaa246014de6935",
   "6dacdae4979ae754c7a39c8bde25ff46",
@@ -1380,13 +1497,14 @@
   "9cfc9baa9752f981c0113b26b79b944b",
   "ab300cf206757206cdec046fb0c4c002",
   "b62920451369fd2629189d8714720a53",
+  "c2118d4a94590da00a033fa52ad00cf5",
   "e550e0b7b0826a1e9635c986954bf4f8",
   "ef46f626f7ee0898f088da67257069b8",
   "f5f6ac810876c8f95af2db0717fdce20",
   "fdc77c491b14b9cce2d565849c6b7bf9"
  ],
  "cekilis": {
-  "hokey": "2026-12-10T21:02:24.198269+00:00",
+  "hokey": "2026-12-11T05:15:38.244208+00:00",
   "basketbol": "2026-12-11T05:15:36.447013+00:00"
  }
 }
