@@ -285,6 +285,51 @@
     "p": 0.631979695431472
    },
    "zaman": "2026-12-11T05:57:01.940299+00:00"
+  },
+  {
+   "mac_id": "ttid2504979477610542",
+   "ev": "Wen, Ruibo",
+   "dep": "Jang, Woojin",
+   "spor": "masatenisi",
+   "lig_kodu": "masatenisi",
+   "bot_metin": "Jang, Woojin kazanır",
+   "baslama": "2026-12-11T06:10:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.3680203045685279,
+     "ust": null
+    }
+   },
+   "genel": {
+    "ev": 0.36802030456852797,
+    "ust": null
+   },
+   "ortak": {
+    "metin": "Jang, Woojin kazanır",
+    "p": 0.631979695431472
+   },
+   "zaman": "2026-12-11T06:07:14.362096+00:00"
+  },
+  {
+   "mac_id": "ttid2503212977707210",
+   "ev": "Stapor, Dawid",
+   "dep": "Stepien, Marcin",
+   "spor": "masatenisi",
+   "lig_kodu": "masatenisi",
+   "bot_metin": "Stepien, Marcin kazanır",
+   "baslama": "2026-12-11T06:30:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.48238430635222573,
+     "ust": null
+    }
+   },
+   "genel": {
+    "ev": 0.48238430635222573,
+    "ust": null
+   },
+   "ortak": null,
+   "zaman": "2026-12-11T06:07:14.362096+00:00"
   }
  ]
 }
