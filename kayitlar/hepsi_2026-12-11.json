@@ -240,6 +240,51 @@
     "p": 0.6438100053214004
    },
    "zaman": "2026-12-10T21:20:16.105417+00:00"
+  },
+  {
+   "mac_id": "ttid2503212977707208",
+   "ev": "Chojnacki, Jakub",
+   "dep": "Gola, Pawel",
+   "spor": "masatenisi",
+   "lig_kodu": "masatenisi",
+   "bot_metin": "Chojnacki, Jakub kazanır",
+   "baslama": "2026-12-11T06:00:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.504926049043696,
+     "ust": null
+    }
+   },
+   "genel": {
+    "ev": 0.504926049043696,
+    "ust": null
+   },
+   "ortak": null,
+   "zaman": "2026-12-11T05:57:01.940299+00:00"
+  },
+  {
+   "mac_id": "ttid2504979477610542",
+   "ev": "Wen, Ruibo",
+   "dep": "Jang, Woojin",
+   "spor": "masatenisi",
+   "lig_kodu": "masatenisi",
+   "bot_metin": "Jang, Woojin kazanır",
+   "baslama": "2026-12-11T06:10:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.3680203045685279,
+     "ust": null
+    }
+   },
+   "genel": {
+    "ev": 0.36802030456852797,
+    "ust": null
+   },
+   "ortak": {
+    "metin": "Jang, Woojin kazanır",
+    "p": 0.631979695431472
+   },
+   "zaman": "2026-12-11T05:57:01.940299+00:00"
   }
  ]
 }
