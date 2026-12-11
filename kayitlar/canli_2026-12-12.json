@@ -148,10 +148,12 @@
     "gol",
     4
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-11T21:03:01.838662+00:00",
    "kategori": "gol",
-   "sohbet_carpan": 1.0
+   "sohbet_carpan": 1.0,
+   "bitis_skor": "2-3",
+   "bildirildi": true
   },
   {
    "anahtar": "1b63a3566be0565c98f62582f98a34e3#s2103akorner6",
@@ -166,7 +168,7 @@
     "korner_ust",
     9
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-11T21:03:01.838662+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -177,7 +179,9 @@
     "lig_kodu": "soccer_italy_serie_a",
     "baslama": "2026-12-11T19:45:00Z"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "2-3",
+   "bildirildi": true
   },
   {
    "anahtar": "1b63a3566be0565c98f62582f98a34e3#s2103akart7",
@@ -192,7 +196,7 @@
     "kart_alt",
     3
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-11T21:03:01.838662+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -204,7 +208,9 @@
     "baslama": "2026-12-11T19:45:00Z"
    },
    "kategori": "kart",
-   "tur": "yuksek"
+   "tur": "yuksek",
+   "bitis_skor": "2-3",
+   "bildirildi": true
   },
   {
    "anahtar": "1b63a3566be0565c98f62582f98a34e3#s2103akart8",
@@ -219,7 +225,7 @@
     "kart_ust",
     4
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-11T21:03:01.838662+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -231,7 +237,9 @@
     "baslama": "2026-12-11T19:45:00Z"
    },
    "kategori": "kart",
-   "tur": "sistem"
+   "tur": "sistem",
+   "bitis_skor": "2-3",
+   "bildirildi": true
   },
   {
    "anahtar": "1b63a3566be0565c98f62582f98a34e3#s2103akart9",
@@ -246,7 +254,7 @@
     "kart_ust",
     5
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-11T21:03:01.838662+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -258,7 +266,9 @@
     "baslama": "2026-12-11T19:45:00Z"
    },
    "kategori": "kart",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "2-3",
+   "bildirildi": true
   },
   {
    "anahtar": "04006bf5491b1c28063fcc8f2dfeda90#1",
@@ -505,6 +515,12 @@
    1,
    0,
    0
+  ],
+  "1b63a3566be0565c98f62582f98a34e3": [
+   2,
+   3,
+   1,
+   2
   ]
  }
 }
