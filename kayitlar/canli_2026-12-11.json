@@ -2145,7 +2145,8 @@
   "97c753cd144d320869fe16855811442c",
   "08522dc3db2b639b91f104d6bfb17fc4",
   "6dacdae4979ae754c7a39c8bde25ff46",
-  "9cfc9baa9752f981c0113b26b79b944b"
+  "9cfc9baa9752f981c0113b26b79b944b",
+  "fdc77c491b14b9cce2d565849c6b7bf9"
  ],
  "mac_skor": {
   "1d860010d70f018a5ea87b50f00d44de": [
@@ -2263,6 +2264,10 @@
   "9cfc9baa9752f981c0113b26b79b944b": [
    103,
    114
+  ],
+  "fdc77c491b14b9cce2d565849c6b7bf9": [
+   3,
+   4
   ]
  },
  "mac_sonuc": {
@@ -2278,7 +2283,8 @@
   "97c753cd144d320869fe16855811442c": false,
   "08522dc3db2b639b91f104d6bfb17fc4": false,
   "6dacdae4979ae754c7a39c8bde25ff46": true,
-  "9cfc9baa9752f981c0113b26b79b944b": true
+  "9cfc9baa9752f981c0113b26b79b944b": true,
+  "fdc77c491b14b9cce2d565849c6b7bf9": false
  },
  "bildirilen_kuponlar": [
   "2026-12-10#2",
