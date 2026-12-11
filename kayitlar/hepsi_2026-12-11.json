@@ -674,6 +674,67 @@
     "p": 0.7450047809470728
    },
    "zaman": "2026-12-11T06:58:41.403264+00:00"
+  },
+  {
+   "mac_id": "b60dd9f33901146263a76930d4ba6f92",
+   "ev": "Panathinaikos",
+   "dep": "Olympiacos",
+   "spor": "basketbol",
+   "lig_kodu": "basketball_euroleague",
+   "bot_metin": "Panathinaikos kazanır",
+   "baslama": "2026-12-11T19:15:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.577439657846526,
+     "ust": 0.5
+    },
+    "siteler": {
+     "ev": 0.715,
+     "ust": 0.4683894333501947
+    },
+    "video": {
+     "ev": 0.6478663815387716,
+     "ust": null,
+     "n": 1
+    }
+   },
+   "genel": {
+    "ev": 0.6488328794125389,
+    "ust": 0.48417889195381486
+   },
+   "ortak": {
+    "metin": "Panathinaikos kazanır",
+    "p": 0.6488328794125389
+   },
+   "zaman": "2026-12-11T19:03:49.090233+00:00"
+  },
+  {
+   "mac_id": "70acad8bcc786172093f1a1b865bd80a",
+   "ev": "Virtus Segafredo Bologna",
+   "dep": "Maccabi Tel Aviv",
+   "spor": "basketbol",
+   "lig_kodu": "basketball_euroleague",
+   "bot_metin": "Virtus Segafredo Bologna kazanır",
+   "baslama": "2026-12-11T19:30:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.6360368763800486,
+     "ust": 0.5
+    },
+    "siteler": {
+     "ev": 0.625,
+     "ust": 0.5070353343519147
+    }
+   },
+   "genel": {
+    "ev": 0.6305355019446963,
+    "ust": 0.5035178413034014
+   },
+   "ortak": {
+    "metin": "Virtus Segafredo Bologna kazanır",
+    "p": 0.6305355019446963
+   },
+   "zaman": "2026-12-11T19:03:49.090233+00:00"
   }
  ]
 }
