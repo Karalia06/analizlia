@@ -2718,6 +2718,256 @@
    },
    "kategori": "korner",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "49e1158c46629f14d4db6d6320091bd6#0",
+   "mac_id": "49e1158c46629f14d4db6d6320091bd6",
+   "ev": "Nancy",
+   "dep": "Clermont",
+   "dakika": 28,
+   "skor": "0-0",
+   "metin": "Kart 2,5 Alt (şu an 0)",
+   "ihtimal": 0.721,
+   "kural": [
+    "kart_alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:27:55.248393+00:00",
+   "kategori": "kart",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "49e1158c46629f14d4db6d6320091bd6#s1927akorner103",
+   "mac_id": "49e1158c46629f14d4db6d6320091bd6",
+   "ev": "Nancy",
+   "dep": "Clermont",
+   "dakika": 28,
+   "skor": "0-0",
+   "metin": "Korner 9,5 Üst (şu an 4)",
+   "ihtimal": 0.78,
+   "kural": [
+    "korner_ust",
+    10
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:27:55.248393+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "49e1158c46629f14d4db6d6320091bd6",
+    "ev": "Nancy",
+    "dep": "Clermont",
+    "lig": "Fransa Ligue 2",
+    "lig_kodu": "soccer_france_ligue_two",
+    "baslama": "2026-12-11T19:00:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "49e1158c46629f14d4db6d6320091bd6#s1927aiy104",
+   "mac_id": "49e1158c46629f14d4db6d6320091bd6",
+   "ev": "Nancy",
+   "dep": "Clermont",
+   "dakika": 28,
+   "skor": "0-0",
+   "metin": "İY 0,5 Alt",
+   "ihtimal": 0.553,
+   "kural": [
+    "iy_alt",
+    0
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:27:55.248393+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "49e1158c46629f14d4db6d6320091bd6",
+    "ev": "Nancy",
+    "dep": "Clermont",
+    "lig": "Fransa Ligue 2",
+    "lig_kodu": "soccer_france_ligue_two",
+    "baslama": "2026-12-11T19:00:00Z"
+   },
+   "kategori": "iy",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "49e1158c46629f14d4db6d6320091bd6#s1927aiy105",
+   "mac_id": "49e1158c46629f14d4db6d6320091bd6",
+   "ev": "Nancy",
+   "dep": "Clermont",
+   "dakika": 28,
+   "skor": "0-0",
+   "metin": "İY 0,5 Üst",
+   "ihtimal": 0.447,
+   "kural": [
+    "iy_ust",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:27:55.248393+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "49e1158c46629f14d4db6d6320091bd6",
+    "ev": "Nancy",
+    "dep": "Clermont",
+    "lig": "Fransa Ligue 2",
+    "lig_kodu": "soccer_france_ligue_two",
+    "baslama": "2026-12-11T19:00:00Z"
+   },
+   "kategori": "iy",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "49e1158c46629f14d4db6d6320091bd6#s1927akorner106",
+   "mac_id": "49e1158c46629f14d4db6d6320091bd6",
+   "ev": "Nancy",
+   "dep": "Clermont",
+   "dakika": 28,
+   "skor": "0-0",
+   "metin": "Korner 9,5 Alt (şu an 4)",
+   "ihtimal": 0.22,
+   "kural": [
+    "korner_alt",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:27:55.248393+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "49e1158c46629f14d4db6d6320091bd6",
+    "ev": "Nancy",
+    "dep": "Clermont",
+    "lig": "Fransa Ligue 2",
+    "lig_kodu": "soccer_france_ligue_two",
+    "baslama": "2026-12-11T19:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "55ccb51925e82210374d3489c0ff7685#0",
+   "mac_id": "55ccb51925e82210374d3489c0ff7685",
+   "ev": "Stade Lavallois",
+   "dep": "USL Dunkerque",
+   "dakika": 28,
+   "skor": "2-0",
+   "metin": "Kart 2,5 Alt (şu an 0)",
+   "ihtimal": 0.721,
+   "kural": [
+    "kart_alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:27:55.248393+00:00",
+   "kategori": "kart",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "55ccb51925e82210374d3489c0ff7685#s1927akorner108",
+   "mac_id": "55ccb51925e82210374d3489c0ff7685",
+   "ev": "Stade Lavallois",
+   "dep": "USL Dunkerque",
+   "dakika": 28,
+   "skor": "2-0",
+   "metin": "Korner 6,5 Üst (şu an 2)",
+   "ihtimal": 0.709,
+   "kural": [
+    "korner_ust",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:27:55.248393+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "55ccb51925e82210374d3489c0ff7685",
+    "ev": "Stade Lavallois",
+    "dep": "USL Dunkerque",
+    "lig": "Fransa Ligue 2",
+    "lig_kodu": "soccer_france_ligue_two",
+    "baslama": "2026-12-11T19:00:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "55ccb51925e82210374d3489c0ff7685#s1927akg109",
+   "mac_id": "55ccb51925e82210374d3489c0ff7685",
+   "ev": "Stade Lavallois",
+   "dep": "USL Dunkerque",
+   "dakika": 28,
+   "skor": "2-0",
+   "metin": "KG Var",
+   "ihtimal": 0.565,
+   "kural": [
+    "kg",
+    true
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:27:55.248393+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "55ccb51925e82210374d3489c0ff7685",
+    "ev": "Stade Lavallois",
+    "dep": "USL Dunkerque",
+    "lig": "Fransa Ligue 2",
+    "lig_kodu": "soccer_france_ligue_two",
+    "baslama": "2026-12-11T19:00:00Z"
+   },
+   "kategori": "kg",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "55ccb51925e82210374d3489c0ff7685#s1927akg110",
+   "mac_id": "55ccb51925e82210374d3489c0ff7685",
+   "ev": "Stade Lavallois",
+   "dep": "USL Dunkerque",
+   "dakika": 28,
+   "skor": "2-0",
+   "metin": "KG Yok",
+   "ihtimal": 0.435,
+   "kural": [
+    "kg",
+    false
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:27:55.248393+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "55ccb51925e82210374d3489c0ff7685",
+    "ev": "Stade Lavallois",
+    "dep": "USL Dunkerque",
+    "lig": "Fransa Ligue 2",
+    "lig_kodu": "soccer_france_ligue_two",
+    "baslama": "2026-12-11T19:00:00Z"
+   },
+   "kategori": "kg",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "55ccb51925e82210374d3489c0ff7685#s1927akart111",
+   "mac_id": "55ccb51925e82210374d3489c0ff7685",
+   "ev": "Stade Lavallois",
+   "dep": "USL Dunkerque",
+   "dakika": 28,
+   "skor": "2-0",
+   "metin": "Kart 0,5 Alt (şu an 0)",
+   "ihtimal": 0.21,
+   "kural": [
+    "kart_alt",
+    0
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:27:55.248393+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "55ccb51925e82210374d3489c0ff7685",
+    "ev": "Stade Lavallois",
+    "dep": "USL Dunkerque",
+    "lig": "Fransa Ligue 2",
+    "lig_kodu": "soccer_france_ligue_two",
+    "baslama": "2026-12-11T19:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
