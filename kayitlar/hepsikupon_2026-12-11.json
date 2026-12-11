@@ -189,6 +189,146 @@
     }
    ],
    "zaman": "2026-12-10T21:24:59.160958+00:00"
+  },
+  {
+   "ihtimal": 0.3485,
+   "ayaklar": [
+    {
+     "id": "1af300143fbee13bca5263988e896a0a",
+     "mac_id": "1af300143fbee13bca5263988e896a0a",
+     "ev": "Dubai Basketball",
+     "dep": "Beşiktaş J.K.",
+     "baslama": "2026-12-11T16:00:00Z",
+     "spor": "basketbol",
+     "lig_kodu": "basketball_euroleague",
+     "metin": "Dubai Basketball kazanır",
+     "secim": "Dubai Basketball kazanır",
+     "secim_metin": "Dubai Basketball kazanır",
+     "p": 0.7839086699437411,
+     "ihtimal": 0.7839,
+     "guven": "GÜÇLÜ",
+     "pay": null
+    },
+    {
+     "id": "04006bf5491b1c28063fcc8f2dfeda90",
+     "mac_id": "04006bf5491b1c28063fcc8f2dfeda90",
+     "ev": "Auxerre",
+     "dep": "Toulouse",
+     "baslama": "2026-12-11T19:45:00Z",
+     "spor": "futbol",
+     "lig_kodu": "soccer_france_ligue_one",
+     "metin": "Çifte Şans X-2",
+     "secim": "Çifte Şans X-2",
+     "secim_metin": "Çifte Şans X-2",
+     "p": 0.7578402392680301,
+     "ihtimal": 0.7578,
+     "guven": "GÜÇLÜ",
+     "pay": null
+    },
+    {
+     "id": "47bfe91f9fbf172b58a05ba2416f2f32",
+     "mac_id": "47bfe91f9fbf172b58a05ba2416f2f32",
+     "ev": "Elche CF",
+     "dep": "Sevilla",
+     "baslama": "2026-12-11T20:00:00Z",
+     "spor": "futbol",
+     "lig_kodu": "soccer_spain_la_liga",
+     "metin": "Çifte Şans X-2",
+     "secim": "Çifte Şans X-2",
+     "secim_metin": "Çifte Şans X-2",
+     "p": 0.7450047809470728,
+     "ihtimal": 0.745,
+     "guven": "GÜÇLÜ",
+     "pay": null
+    },
+    {
+     "id": "c2118d4a94590da00a033fa52ad00cf5",
+     "mac_id": "c2118d4a94590da00a033fa52ad00cf5",
+     "ev": "Carolina Hurricanes",
+     "dep": "New York Islanders",
+     "baslama": "2026-12-12T00:10:00Z",
+     "spor": "hokey",
+     "lig_kodu": "icehockey_nhl",
+     "metin": "Carolina Hurricanes kazanır",
+     "secim": "Carolina Hurricanes kazanır",
+     "secim_metin": "Carolina Hurricanes kazanır",
+     "p": 0.7873513498330129,
+     "ihtimal": 0.7874,
+     "guven": "GÜÇLÜ",
+     "pay": null
+    }
+   ],
+   "zaman": "2026-12-11T07:03:43.338400+00:00"
+  },
+  {
+   "ihtimal": 0.1772,
+   "ayaklar": [
+    {
+     "id": "7d708975904b236fd85b683792334805",
+     "mac_id": "7d708975904b236fd85b683792334805",
+     "ev": "Çorum FK",
+     "dep": "Amed SK",
+     "baslama": "2026-12-11T17:00:00Z",
+     "spor": "futbol",
+     "lig_kodu": "soccer_turkey_super_league",
+     "metin": "Çifte Şans X-2",
+     "secim": "Çifte Şans X-2",
+     "secim_metin": "Çifte Şans X-2",
+     "p": 0.6481097459489418,
+     "ihtimal": 0.6481,
+     "guven": "ORTA",
+     "pay": null
+    },
+    {
+     "id": "dd58d91fd38ea068041fc37be366c5eb",
+     "mac_id": "dd58d91fd38ea068041fc37be366c5eb",
+     "ev": "Hamburger SV",
+     "dep": "FC Schalke 04",
+     "baslama": "2026-12-11T19:30:00Z",
+     "spor": "futbol",
+     "lig_kodu": "soccer_germany_bundesliga",
+     "metin": "Çifte Şans 1-X",
+     "secim": "Çifte Şans 1-X",
+     "secim_metin": "Çifte Şans 1-X",
+     "p": 0.7158936177955126,
+     "ihtimal": 0.7159,
+     "guven": "GÜÇLÜ",
+     "pay": null
+    },
+    {
+     "id": "1b63a3566be0565c98f62582f98a34e3",
+     "mac_id": "1b63a3566be0565c98f62582f98a34e3",
+     "ev": "Udinese",
+     "dep": "Frosinone",
+     "baslama": "2026-12-11T19:45:00Z",
+     "spor": "futbol",
+     "lig_kodu": "soccer_italy_serie_a",
+     "metin": "KG Var",
+     "secim": "KG Var",
+     "secim_metin": "KG Var",
+     "p": 0.6158288686364893,
+     "ihtimal": 0.6158,
+     "guven": "ORTA",
+     "pay": null
+    },
+    {
+     "id": "4563ee054876f9ae7b70e88f7c86041f",
+     "mac_id": "4563ee054876f9ae7b70e88f7c86041f",
+     "ev": "Philadelphia Flyers",
+     "dep": "Calgary Flames",
+     "baslama": "2026-12-12T00:10:00Z",
+     "spor": "hokey",
+     "lig_kodu": "icehockey_nhl",
+     "metin": "Philadelphia Flyers kazanır",
+     "secim": "Philadelphia Flyers kazanır",
+     "secim_metin": "Philadelphia Flyers kazanır",
+     "p": 0.6200928605259108,
+     "ihtimal": 0.6201,
+     "guven": "ORTA",
+     "pay": null
+    }
+   ],
+   "zaman": "2026-12-11T07:03:43.338411+00:00"
   }
  ]
 }
