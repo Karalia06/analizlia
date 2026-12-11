@@ -2343,6 +2343,381 @@
    "tur": "surpriz",
    "bitis_skor": "0-4",
    "bildirildi": true
+  },
+  {
+   "anahtar": "ff5743d920fac804832cafec879f75ca#0",
+   "mac_id": "ff5743d920fac804832cafec879f75ca",
+   "ev": "Nantes",
+   "dep": "Annecy FC",
+   "dakika": 25,
+   "skor": "0-1",
+   "metin": "KG Var",
+   "ihtimal": 0.744,
+   "kural": [
+    "kg",
+    true
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:24:50.011065+00:00",
+   "kategori": "kg",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "ff5743d920fac804832cafec879f75ca#s1924akart88",
+   "mac_id": "ff5743d920fac804832cafec879f75ca",
+   "ev": "Nantes",
+   "dep": "Annecy FC",
+   "dakika": 25,
+   "skor": "0-1",
+   "metin": "Kart 8,5 Üst (şu an 4)",
+   "ihtimal": 0.743,
+   "kural": [
+    "kart_ust",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:24:50.011065+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "ff5743d920fac804832cafec879f75ca",
+    "ev": "Nantes",
+    "dep": "Annecy FC",
+    "lig": "Fransa Ligue 2",
+    "lig_kodu": "soccer_france_ligue_two",
+    "baslama": "2026-12-11T19:00:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "ff5743d920fac804832cafec879f75ca#s1924agol89",
+   "mac_id": "ff5743d920fac804832cafec879f75ca",
+   "ev": "Nantes",
+   "dep": "Annecy FC",
+   "dakika": 25,
+   "skor": "0-1",
+   "metin": "MS 2,5 Üst",
+   "ihtimal": 0.573,
+   "kural": [
+    "gol",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:24:50.011065+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "ff5743d920fac804832cafec879f75ca",
+    "ev": "Nantes",
+    "dep": "Annecy FC",
+    "lig": "Fransa Ligue 2",
+    "lig_kodu": "soccer_france_ligue_two",
+    "baslama": "2026-12-11T19:00:00Z"
+   },
+   "kategori": "gol",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "ff5743d920fac804832cafec879f75ca#s1924agol90",
+   "mac_id": "ff5743d920fac804832cafec879f75ca",
+   "ev": "Nantes",
+   "dep": "Annecy FC",
+   "dakika": 25,
+   "skor": "0-1",
+   "metin": "MS 2,5 Alt",
+   "ihtimal": 0.427,
+   "kural": [
+    "alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:24:50.011065+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "ff5743d920fac804832cafec879f75ca",
+    "ev": "Nantes",
+    "dep": "Annecy FC",
+    "lig": "Fransa Ligue 2",
+    "lig_kodu": "soccer_france_ligue_two",
+    "baslama": "2026-12-11T19:00:00Z"
+   },
+   "kategori": "gol",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "ff5743d920fac804832cafec879f75ca#s1924akorner91",
+   "mac_id": "ff5743d920fac804832cafec879f75ca",
+   "ev": "Nantes",
+   "dep": "Annecy FC",
+   "dakika": 25,
+   "skor": "0-1",
+   "metin": "Korner 6,5 Üst (şu an 0)",
+   "ihtimal": 0.219,
+   "kural": [
+    "korner_ust",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:24:50.011065+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "ff5743d920fac804832cafec879f75ca",
+    "ev": "Nantes",
+    "dep": "Annecy FC",
+    "lig": "Fransa Ligue 2",
+    "lig_kodu": "soccer_france_ligue_two",
+    "baslama": "2026-12-11T19:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "4485fb89f58d777a63b840352e3c6e46#0",
+   "mac_id": "4485fb89f58d777a63b840352e3c6e46",
+   "ev": "Boulogne",
+   "dep": "Rodez AF",
+   "dakika": 25,
+   "skor": "1-0",
+   "metin": "Korner 8,5 Üst (şu an 3)",
+   "ihtimal": 0.753,
+   "kural": [
+    "korner_ust",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:24:50.011065+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "4485fb89f58d777a63b840352e3c6e46#s1924asonuc93",
+   "mac_id": "4485fb89f58d777a63b840352e3c6e46",
+   "ev": "Boulogne",
+   "dep": "Rodez AF",
+   "dakika": 25,
+   "skor": "1-0",
+   "metin": "Boulogne kazanır",
+   "ihtimal": 0.734,
+   "kural": [
+    "kazanir",
+    "ev"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:24:50.011065+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "4485fb89f58d777a63b840352e3c6e46",
+    "ev": "Boulogne",
+    "dep": "Rodez AF",
+    "lig": "Fransa Ligue 2",
+    "lig_kodu": "soccer_france_ligue_two",
+    "baslama": "2026-12-11T19:00:00Z"
+   },
+   "kategori": "sonuc"
+  },
+  {
+   "anahtar": "4485fb89f58d777a63b840352e3c6e46#s1924akart94",
+   "mac_id": "4485fb89f58d777a63b840352e3c6e46",
+   "ev": "Boulogne",
+   "dep": "Rodez AF",
+   "dakika": 25,
+   "skor": "1-0",
+   "metin": "Kart 1,5 Üst (şu an 0)",
+   "ihtimal": 0.508,
+   "kural": [
+    "kart_ust",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:24:50.011065+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "4485fb89f58d777a63b840352e3c6e46",
+    "ev": "Boulogne",
+    "dep": "Rodez AF",
+    "lig": "Fransa Ligue 2",
+    "lig_kodu": "soccer_france_ligue_two",
+    "baslama": "2026-12-11T19:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "4485fb89f58d777a63b840352e3c6e46#s1924akg95",
+   "mac_id": "4485fb89f58d777a63b840352e3c6e46",
+   "ev": "Boulogne",
+   "dep": "Rodez AF",
+   "dakika": 25,
+   "skor": "1-0",
+   "metin": "KG Yok",
+   "ihtimal": 0.396,
+   "kural": [
+    "kg",
+    false
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:24:50.011065+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "4485fb89f58d777a63b840352e3c6e46",
+    "ev": "Boulogne",
+    "dep": "Rodez AF",
+    "lig": "Fransa Ligue 2",
+    "lig_kodu": "soccer_france_ligue_two",
+    "baslama": "2026-12-11T19:00:00Z"
+   },
+   "kategori": "kg",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "4485fb89f58d777a63b840352e3c6e46#s1924akart96",
+   "mac_id": "4485fb89f58d777a63b840352e3c6e46",
+   "ev": "Boulogne",
+   "dep": "Rodez AF",
+   "dakika": 25,
+   "skor": "1-0",
+   "metin": "Kart 0,5 Alt (şu an 0)",
+   "ihtimal": 0.209,
+   "kural": [
+    "kart_alt",
+    0
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:24:50.011065+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "4485fb89f58d777a63b840352e3c6e46",
+    "ev": "Boulogne",
+    "dep": "Rodez AF",
+    "lig": "Fransa Ligue 2",
+    "lig_kodu": "soccer_france_ligue_two",
+    "baslama": "2026-12-11T19:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "ebc58d214b8abafb9859f08151077fa7#0",
+   "mac_id": "ebc58d214b8abafb9859f08151077fa7",
+   "ev": "Guingamp",
+   "dep": "Dijon",
+   "dakika": 25,
+   "skor": "0-0",
+   "metin": "Korner 6,5 Alt (şu an 0)",
+   "ihtimal": 0.781,
+   "kural": [
+    "korner_alt",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:24:50.011065+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "ebc58d214b8abafb9859f08151077fa7#s1924agol98",
+   "mac_id": "ebc58d214b8abafb9859f08151077fa7",
+   "ev": "Guingamp",
+   "dep": "Dijon",
+   "dakika": 25,
+   "skor": "0-0",
+   "metin": "MS 2,5 Alt",
+   "ihtimal": 0.696,
+   "kural": [
+    "alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:24:50.011065+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "ebc58d214b8abafb9859f08151077fa7",
+    "ev": "Guingamp",
+    "dep": "Dijon",
+    "lig": "Fransa Ligue 2",
+    "lig_kodu": "soccer_france_ligue_two",
+    "baslama": "2026-12-11T19:00:00Z"
+   },
+   "kategori": "gol"
+  },
+  {
+   "anahtar": "ebc58d214b8abafb9859f08151077fa7#s1924agol99",
+   "mac_id": "ebc58d214b8abafb9859f08151077fa7",
+   "ev": "Guingamp",
+   "dep": "Dijon",
+   "dakika": 25,
+   "skor": "0-0",
+   "metin": "MS 1,5 Üst",
+   "ihtimal": 0.574,
+   "kural": [
+    "gol",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:24:50.011065+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "ebc58d214b8abafb9859f08151077fa7",
+    "ev": "Guingamp",
+    "dep": "Dijon",
+    "lig": "Fransa Ligue 2",
+    "lig_kodu": "soccer_france_ligue_two",
+    "baslama": "2026-12-11T19:00:00Z"
+   },
+   "kategori": "gol",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "ebc58d214b8abafb9859f08151077fa7#s1924agol100",
+   "mac_id": "ebc58d214b8abafb9859f08151077fa7",
+   "ev": "Guingamp",
+   "dep": "Dijon",
+   "dakika": 25,
+   "skor": "0-0",
+   "metin": "MS 1,5 Alt",
+   "ihtimal": 0.426,
+   "kural": [
+    "alt",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:24:50.011065+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "ebc58d214b8abafb9859f08151077fa7",
+    "ev": "Guingamp",
+    "dep": "Dijon",
+    "lig": "Fransa Ligue 2",
+    "lig_kodu": "soccer_france_ligue_two",
+    "baslama": "2026-12-11T19:00:00Z"
+   },
+   "kategori": "gol",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "ebc58d214b8abafb9859f08151077fa7#s1924akorner101",
+   "mac_id": "ebc58d214b8abafb9859f08151077fa7",
+   "ev": "Guingamp",
+   "dep": "Dijon",
+   "dakika": 25,
+   "skor": "0-0",
+   "metin": "Korner 6,5 Üst (şu an 0)",
+   "ihtimal": 0.219,
+   "kural": [
+    "korner_ust",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:24:50.011065+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "ebc58d214b8abafb9859f08151077fa7",
+    "ev": "Guingamp",
+    "dep": "Dijon",
+    "lig": "Fransa Ligue 2",
+    "lig_kodu": "soccer_france_ligue_two",
+    "baslama": "2026-12-11T19:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
