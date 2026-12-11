@@ -459,7 +459,25 @@
      "iddaa": 3.72,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    1,
+    0
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "AZ Alkmaar",
+    "dep": "SK Sturm Graz",
+    "secim": "MS 1",
+    "secim_metin": "MS 1",
+    "spor": "futbol",
+    "lig": "Avrupa Ligi",
+    "guven": "ORTA",
+    "ihtimal": 0.6837,
+    "skor": "1-0",
+    "tuttu": true
+   }
   },
   {
    "id": "62756acb4634f1b47e135cca1ca7f96e",
@@ -554,7 +572,25 @@
      "iddaa": 4.23,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    1,
+    4
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Anderlecht",
+    "dep": "TSG Hoffenheim",
+    "secim": "KG Var",
+    "secim_metin": "KG Var",
+    "spor": "futbol",
+    "lig": "Avrupa Ligi",
+    "guven": "ORTA",
+    "ihtimal": 0.6505,
+    "skor": "1-4",
+    "tuttu": true
+   }
   },
   {
    "id": "2e5ea90c709ce99730ba75eede871274",
@@ -732,7 +768,25 @@
      "iddaa": 4.23,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    2,
+    3
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Omonoia FC",
+    "dep": "Celtic",
+    "secim": "KG Var",
+    "secim_metin": "KG Var",
+    "spor": "futbol",
+    "lig": "Avrupa Ligi",
+    "guven": "ORTA",
+    "ihtimal": 0.6311,
+    "skor": "2-3",
+    "tuttu": true
+   }
   },
   {
    "id": "7a3ee787c3b9e721e3198a75f1c73f6c",
@@ -827,7 +881,25 @@
      "iddaa": 4.05,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    2,
+    2
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Jagiellonia Białystok",
+    "dep": "Crystal Palace",
+    "secim": "2,5 Üst",
+    "secim_metin": "2,5 Üst",
+    "spor": "futbol",
+    "lig": "Avrupa Ligi",
+    "guven": "ORTA",
+    "ihtimal": 0.6174,
+    "skor": "2-2",
+    "tuttu": true
+   }
   },
   {
    "id": "8db8757f07e81f9737b3023f4f23a6c7",
@@ -1012,7 +1084,25 @@
      "iddaa": 4.98,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    2,
+    3
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "FC Ararat-Armenia",
+    "dep": "NEC Nijmegen",
+    "secim": "2,5 Üst",
+    "secim_metin": "2,5 Üst",
+    "spor": "futbol",
+    "lig": "Avrupa Ligi",
+    "guven": "ORTA",
+    "ihtimal": 0.6811,
+    "skor": "2-3",
+    "tuttu": true
+   }
   },
   {
    "id": "0a39ca511dc2a00eddcfdbdef9235655",
@@ -1102,7 +1192,25 @@
      "iddaa": 4.56,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    1,
+    5
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Hapoel Be'er Sheva",
+    "dep": "Juventus",
+    "secim": "MS 2",
+    "secim_metin": "MS 2",
+    "spor": "futbol",
+    "lig": "Avrupa Ligi",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.7838,
+    "skor": "1-5",
+    "tuttu": true
+   }
   },
   {
    "id": "d53edd76832cb10e01dc73412241d3f4",
@@ -1192,7 +1300,25 @@
      "iddaa": 4.24,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    1,
+    1
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "NK Celje",
+    "dep": "Olympiakos Piraeus",
+    "secim": "MS 2",
+    "secim_metin": "MS 2",
+    "spor": "futbol",
+    "lig": "Avrupa Ligi",
+    "guven": "ORTA",
+    "ihtimal": 0.6433,
+    "skor": "1-1",
+    "tuttu": false
+   }
   },
   {
    "id": "23d7ab98be2847a627ca6657665ce228",
@@ -1282,7 +1408,25 @@
      "iddaa": 4.03,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    1,
+    6
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Riga FC",
+    "dep": "Atalanta BC",
+    "secim": "MS 2",
+    "secim_metin": "MS 2",
+    "spor": "futbol",
+    "lig": "Konferans Ligi",
+    "guven": "ORTA",
+    "ihtimal": 0.6629,
+    "skor": "1-6",
+    "tuttu": true
+   }
   },
   {
    "id": "4458dae1c0484d55d68e30a7c4a3ab2e",
@@ -1467,7 +1611,25 @@
      "iddaa": 4.46,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    0,
+    1
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "FC Iberia 1999",
+    "dep": "Red Star Belgrade",
+    "secim": "MS 2",
+    "secim_metin": "MS 2",
+    "spor": "futbol",
+    "lig": "Konferans Ligi",
+    "guven": "ORTA",
+    "ihtimal": 0.6545,
+    "skor": "0-1",
+    "tuttu": true
+   }
   },
   {
    "id": "d7f2662c36686eba478012abd04ebb5d",
@@ -1557,7 +1719,25 @@
      "iddaa": 4.63,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    0,
+    4
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Lincoln Red Imps FC",
+    "dep": "FC Midtjylland",
+    "secim": "MS 2",
+    "secim_metin": "MS 2",
+    "spor": "futbol",
+    "lig": "Konferans Ligi",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.7563,
+    "skor": "0-4",
+    "tuttu": true
+   }
   },
   {
    "id": "161d35ff6d6df7a6b38137769b10291a",
@@ -1647,7 +1827,25 @@
      "iddaa": 3.89,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    2,
+    0
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Trabzonspor",
+    "dep": "FK Jablonec",
+    "secim": "MS 1",
+    "secim_metin": "MS 1",
+    "spor": "futbol",
+    "lig": "Konferans Ligi",
+    "guven": "ORTA",
+    "ihtimal": 0.686,
+    "skor": "2-0",
+    "tuttu": true
+   }
   },
   {
    "id": "e318db33dadbd04eb494dc55eb3b9765",
@@ -1742,7 +1940,25 @@
      "iddaa": 4.06,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    4,
+    1
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Getafe",
+    "dep": "Inter Club d'Escaldes",
+    "secim": "MS 1",
+    "secim_metin": "MS 1",
+    "spor": "futbol",
+    "lig": "Konferans Ligi",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.8286,
+    "skor": "4-1",
+    "tuttu": true
+   }
   },
   {
    "id": "5b40390c4ab04aac6ef0c8d56c7ea3e8",
@@ -2210,7 +2426,25 @@
      "iddaa": 4.86,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    4,
+    0
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Bayer Leverkusen",
+    "dep": "Besiktas JK",
+    "secim": "2,5 Üst",
+    "secim_metin": "2,5 Üst",
+    "spor": "futbol",
+    "lig": "Avrupa Ligi",
+    "guven": "ORTA",
+    "ihtimal": 0.6927,
+    "skor": "4-0",
+    "tuttu": true
+   }
   },
   {
    "id": "1d860010d70f018a5ea87b50f00d44de",
@@ -2300,7 +2534,25 @@
      "iddaa": 4.02,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    6,
+    1
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Benfica",
+    "dep": "OFI Crete",
+    "secim": "MS 1",
+    "secim_metin": "MS 1",
+    "spor": "futbol",
+    "lig": "Avrupa Ligi",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.8757,
+    "skor": "6-1",
+    "tuttu": true
+   }
   },
   {
    "id": "d62405187df08a62c8248b1e99618f92",
@@ -2390,7 +2642,25 @@
      "iddaa": 4.64,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    2,
+    3
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Bournemouth",
+    "dep": "Viktoria Plzeň",
+    "secim": "MS 1",
+    "secim_metin": "MS 1",
+    "spor": "futbol",
+    "lig": "Avrupa Ligi",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.7893,
+    "skor": "2-3",
+    "tuttu": false
+   }
   },
   {
    "id": "6c9201a6b009c1ef18018ccbaf9c8e58",
@@ -2748,7 +3018,25 @@
      "iddaa": 4.75,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    3,
+    2
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Real Sociedad",
+    "dep": "Torreense",
+    "secim": "MS 1",
+    "secim_metin": "MS 1",
+    "spor": "futbol",
+    "lig": "Avrupa Ligi",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.8762,
+    "skor": "3-2",
+    "tuttu": true
+   }
   },
   {
    "id": "ab3c975c1f43f7ba6b479dc06b2d2394",
@@ -2843,7 +3131,25 @@
      "iddaa": 4.0,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    1,
+    0
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Salzburg",
+    "dep": "Sparta Prague",
+    "secim": "KG Var",
+    "secim_metin": "KG Var",
+    "spor": "futbol",
+    "lig": "Avrupa Ligi",
+    "guven": "ORTA",
+    "ihtimal": 0.6346,
+    "skor": "1-0",
+    "tuttu": false
+   }
   },
   {
    "id": "53c0f3973337086defe6726f48f1cd98",
@@ -2938,7 +3244,25 @@
      "iddaa": 4.47,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    1,
+    0
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "AGF Aarhus",
+    "dep": "FC Twente Enschede",
+    "secim": "KG Var",
+    "secim_metin": "KG Var",
+    "spor": "futbol",
+    "lig": "Konferans Ligi",
+    "guven": "ORTA",
+    "ihtimal": 0.6189,
+    "skor": "1-0",
+    "tuttu": false
+   }
   },
   {
    "id": "4251855bfa310239e70cc7bfd980448e",
@@ -3028,7 +3352,25 @@
      "iddaa": 4.35,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    2,
+    2
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Brighton and Hove Albion",
+    "dep": "AS Monaco",
+    "secim": "MS 1",
+    "secim_metin": "MS 1",
+    "spor": "futbol",
+    "lig": "Konferans Ligi",
+    "guven": "ORTA",
+    "ihtimal": 0.6523,
+    "skor": "2-2",
+    "tuttu": false
+   }
   },
   {
    "id": "a2614561a38a29c8859dcae8f942833f",
@@ -3123,7 +3465,25 @@
      "iddaa": 3.93,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    2,
+    0
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Sint Truiden",
+    "dep": "Ajax",
+    "secim": "KG Var",
+    "secim_metin": "KG Var",
+    "spor": "futbol",
+    "lig": "Konferans Ligi",
+    "guven": "ORTA",
+    "ihtimal": 0.6375,
+    "skor": "2-0",
+    "tuttu": false
+   }
   },
   {
    "id": "916533f9980236a56456f6d2c6fe7b83",

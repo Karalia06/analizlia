@@ -1,0 +1,866 @@
+{
+ "tarih": "2026-12-11",
+ "tum": [
+  {
+   "id": "7d708975904b236fd85b683792334805",
+   "ev": "Çorum FK",
+   "dep": "Amed SK",
+   "baslama": "2026-12-11T17:00:00Z",
+   "p": [
+    0.3704183396239687,
+    0.2751534594569211,
+    0.3544282009191102
+   ],
+   "pay": 0.008054963278843807,
+   "cizgi": null,
+   "p_ust": null,
+   "en_iyi_oran": {
+    "MS 1": 2.68,
+    "MS X": 3.65,
+    "MS 2": 2.8
+   },
+   "buro_sayisi": 21,
+   "spor": "futbol",
+   "lig": "Türkiye Süper Lig",
+   "lig_kodu": "soccer_turkey_super_league",
+   "lh": 1.33,
+   "la": 1.29,
+   "secim": "MS 1",
+   "secim_metin": "MS 1",
+   "ihtimal": 0.3704,
+   "en_dusuk_oran": 2.7,
+   "piyasa_oran": 2.68,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.3704,
+    "MS X": 0.2752,
+    "MS 2": 0.3544,
+    "KG Var": 0.5394,
+    "KG Yok": 0.4606,
+    "1,5 Üst": 0.7428,
+    "1,5 Alt": 0.2572,
+    "2,5 Üst": 0.4867,
+    "2,5 Alt": 0.5133,
+    "3,5 Üst": 0.2685,
+    "3,5 Alt": 0.7315,
+    "Çifte Şans 1-X": 0.6456,
+    "Çifte Şans X-2": 0.6296,
+    "Çifte Şans 1-2": 0.7248,
+    "4,5 Üst": 0.1255,
+    "KG Var ve 2,5 Üst": 0.4083,
+    "İY/MS X/X": 0.1684,
+    "İY/MS X/2": 0.1253,
+    "İY/MS X/1": 0.1326,
+    "İY/MS 2/2": 0.1887,
+    "İY/MS 2/X": 0.0605,
+    "İY/MS 2/1": 0.0272,
+    "İY/MS 1/1": 0.2076,
+    "İY/MS 1/X": 0.0605,
+    "İY/MS 1/2": 0.0293
+   },
+   "secenekler": [
+    {
+     "metin": "MS 1",
+     "p": 0.3704,
+     "en_dusuk": 2.7,
+     "yuksek": true
+    },
+    {
+     "metin": "Çifte Şans 1-X",
+     "p": 0.6456,
+     "en_dusuk": 1.55
+    },
+    {
+     "metin": "İY/MS 1/1",
+     "p": 0.2076,
+     "en_dusuk": 4.82,
+     "iddaa": 4.34,
+     "surpriz": true
+    }
+   ]
+  },
+  {
+   "id": "ff5743d920fac804832cafec879f75ca",
+   "ev": "Nantes",
+   "dep": "Annecy FC",
+   "baslama": "2026-12-11T19:00:00Z",
+   "p": [
+    0.6219034300642609,
+    0.22518000467507332,
+    0.15291656526066583
+   ],
+   "pay": 0.04772834865193376,
+   "cizgi": 2.5,
+   "p_ust": 0.5305989125200546,
+   "en_iyi_oran": {
+    "MS 1": 1.63,
+    "MS X": 4.2,
+    "MS 2": 6.0
+   },
+   "buro_sayisi": 21,
+   "spor": "futbol",
+   "lig": "Fransa Ligue 2",
+   "lig_kodu": "soccer_france_ligue_two",
+   "lh": 1.94,
+   "la": 0.86,
+   "secim": "MS 1",
+   "secim_metin": "MS 1",
+   "ihtimal": 0.6219,
+   "en_dusuk_oran": 1.61,
+   "piyasa_oran": 1.63,
+   "guven": "ORTA",
+   "pazarlar": {
+    "MS 1": 0.6219,
+    "MS X": 0.2252,
+    "MS 2": 0.1529,
+    "KG Var": 0.4986,
+    "KG Yok": 0.5014,
+    "1,5 Üst": 0.7738,
+    "1,5 Alt": 0.2262,
+    "2,5 Üst": 0.5303,
+    "2,5 Alt": 0.4697,
+    "3,5 Üst": 0.3079,
+    "3,5 Alt": 0.6921,
+    "Çifte Şans 1-X": 0.8471,
+    "Çifte Şans X-2": 0.3781,
+    "Çifte Şans 1-2": 0.7748,
+    "4,5 Üst": 0.1522,
+    "KG Var ve 2,5 Üst": 0.3921,
+    "İY/MS X/X": 0.1385,
+    "İY/MS X/2": 0.0609,
+    "İY/MS X/1": 0.1923,
+    "İY/MS 2/2": 0.0779,
+    "İY/MS 2/X": 0.0486,
+    "İY/MS 2/1": 0.0363,
+    "İY/MS 1/1": 0.3824,
+    "İY/MS 1/X": 0.0486,
+    "İY/MS 1/2": 0.0144
+   },
+   "secenekler": [
+    {
+     "metin": "MS 1",
+     "p": 0.6219,
+     "en_dusuk": 1.61
+    },
+    {
+     "metin": "Çifte Şans 1-X",
+     "p": 0.8471,
+     "en_dusuk": 1.19
+    },
+    {
+     "metin": "1,5 Üst",
+     "p": 0.7738,
+     "en_dusuk": 1.3
+    },
+    {
+     "metin": "KG Yok",
+     "p": 0.5014,
+     "en_dusuk": 2.0,
+     "yuksek": true
+    },
+    {
+     "metin": "KG Var ve 2,5 Üst",
+     "p": 0.3921,
+     "en_dusuk": 2.56,
+     "iddaa": 2.3,
+     "sistem": true
+    },
+    {
+     "metin": "MS X",
+     "p": 0.2252,
+     "en_dusuk": 4.45,
+     "iddaa": 4.0,
+     "surpriz": true
+    }
+   ]
+  },
+  {
+   "id": "4485fb89f58d777a63b840352e3c6e46",
+   "ev": "Boulogne",
+   "dep": "Rodez AF",
+   "baslama": "2026-12-11T19:00:00Z",
+   "p": [
+    0.4338391349446303,
+    0.28101693464452193,
+    0.28514393041084785
+   ],
+   "pay": 0.014165849406124087,
+   "cizgi": 2.5,
+   "p_ust": 0.48910393210598935,
+   "en_iyi_oran": {
+    "MS 1": 2.28,
+    "MS X": 3.5,
+    "MS 2": 3.45
+   },
+   "buro_sayisi": 21,
+   "spor": "futbol",
+   "lig": "Fransa Ligue 2",
+   "lig_kodu": "soccer_france_ligue_two",
+   "lh": 1.47,
+   "la": 1.15,
+   "secim": "KG Var",
+   "secim_metin": "KG Var",
+   "ihtimal": 0.5331,
+   "en_dusuk_oran": 1.88,
+   "piyasa_oran": null,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.4338,
+    "MS X": 0.281,
+    "MS 2": 0.2851,
+    "KG Var": 0.5331,
+    "KG Yok": 0.4669,
+    "1,5 Üst": 0.7431,
+    "1,5 Alt": 0.2569,
+    "2,5 Üst": 0.4873,
+    "2,5 Alt": 0.5127,
+    "3,5 Üst": 0.269,
+    "3,5 Alt": 0.731,
+    "Çifte Şans 1-X": 0.7149,
+    "Çifte Şans X-2": 0.5662,
+    "Çifte Şans 1-2": 0.719,
+    "4,5 Üst": 0.1258,
+    "KG Var ve 2,5 Üst": 0.4039,
+    "İY/MS X/X": 0.1663,
+    "İY/MS X/2": 0.1064,
+    "İY/MS X/1": 0.1515,
+    "İY/MS 2/2": 0.1518,
+    "İY/MS 2/X": 0.0592,
+    "İY/MS 2/1": 0.0304,
+    "İY/MS 1/1": 0.2504,
+    "İY/MS 1/X": 0.0592,
+    "İY/MS 1/2": 0.0249
+   },
+   "secenekler": [
+    {
+     "metin": "KG Var",
+     "p": 0.5331,
+     "en_dusuk": 1.88,
+     "yuksek": true
+    },
+    {
+     "metin": "1,5 Üst",
+     "p": 0.7431,
+     "en_dusuk": 1.35
+    },
+    {
+     "metin": "Çifte Şans 1-X",
+     "p": 0.7149,
+     "en_dusuk": 1.4
+    },
+    {
+     "metin": "MS 1",
+     "p": 0.4338,
+     "en_dusuk": 2.31,
+     "iddaa": 2.07,
+     "sistem": true
+    },
+    {
+     "metin": "İY/MS 1/1",
+     "p": 0.2504,
+     "en_dusuk": 4.0,
+     "iddaa": 3.59,
+     "surpriz": true
+    }
+   ]
+  },
+  {
+   "id": "49e1158c46629f14d4db6d6320091bd6",
+   "ev": "Nancy",
+   "dep": "Clermont",
+   "baslama": "2026-12-11T19:00:00Z",
+   "p": [
+    0.6432470705455003,
+    0.22962048158066062,
+    0.1271324478738389
+   ],
+   "pay": 0.0466624271704601,
+   "cizgi": 2.5,
+   "p_ust": 0.45495916702911204,
+   "en_iyi_oran": {
+    "MS 1": 1.56,
+    "MS X": 4.2,
+    "MS 2": 8.2
+   },
+   "buro_sayisi": 21,
+   "spor": "futbol",
+   "lig": "Fransa Ligue 2",
+   "lig_kodu": "soccer_france_ligue_two",
+   "lh": 1.82,
+   "la": 0.68,
+   "secim": "MS 1",
+   "secim_metin": "MS 1",
+   "ihtimal": 0.6432,
+   "en_dusuk_oran": 1.56,
+   "piyasa_oran": 1.56,
+   "guven": "ORTA",
+   "pazarlar": {
+    "MS 1": 0.6432,
+    "MS X": 0.2296,
+    "MS 2": 0.1271,
+    "KG Var": 0.4164,
+    "KG Yok": 0.5836,
+    "1,5 Üst": 0.7168,
+    "1,5 Alt": 0.2832,
+    "2,5 Üst": 0.455,
+    "2,5 Alt": 0.545,
+    "3,5 Üst": 0.2414,
+    "3,5 Alt": 0.7586,
+    "Çifte Şans 1-X": 0.8729,
+    "Çifte Şans X-2": 0.3568,
+    "Çifte Şans 1-2": 0.7704,
+    "4,5 Üst": 0.1082,
+    "KG Var ve 2,5 Üst": 0.31,
+    "İY/MS X/X": 0.1559,
+    "İY/MS X/2": 0.054,
+    "İY/MS X/1": 0.2073,
+    "İY/MS 2/2": 0.0629,
+    "İY/MS 2/X": 0.043,
+    "İY/MS 2/1": 0.0303,
+    "İY/MS 1/1": 0.3937,
+    "İY/MS 1/X": 0.043,
+    "İY/MS 1/2": 0.0099
+   },
+   "secenekler": [
+    {
+     "metin": "MS 1",
+     "p": 0.6432,
+     "en_dusuk": 1.56
+    },
+    {
+     "metin": "3,5 Alt",
+     "p": 0.7586,
+     "en_dusuk": 1.32
+    },
+    {
+     "metin": "KG Yok",
+     "p": 0.5836,
+     "en_dusuk": 1.72,
+     "yuksek": true
+    },
+    {
+     "metin": "KG Var",
+     "p": 0.4164,
+     "en_dusuk": 2.41,
+     "iddaa": 2.16,
+     "sistem": true
+    },
+    {
+     "metin": "MS X",
+     "p": 0.2296,
+     "en_dusuk": 4.36,
+     "iddaa": 3.92,
+     "surpriz": true
+    }
+   ]
+  },
+  {
+   "id": "ebc58d214b8abafb9859f08151077fa7",
+   "ev": "Guingamp",
+   "dep": "Dijon",
+   "baslama": "2026-12-11T19:00:00Z",
+   "p": [
+    0.4152644787936883,
+    0.2597495403783223,
+    0.3249859808279894
+   ],
+   "pay": 0.041391643919527876,
+   "cizgi": 2.5,
+   "p_ust": 0.5698157453138255,
+   "en_iyi_oran": {
+    "MS 1": 2.38,
+    "MS X": 3.66,
+    "MS 2": 3.15
+   },
+   "buro_sayisi": 21,
+   "spor": "futbol",
+   "lig": "Fransa Ligue 2",
+   "lig_kodu": "soccer_france_ligue_two",
+   "lh": 1.58,
+   "la": 1.38,
+   "secim": "KG Var",
+   "secim_metin": "KG Var",
+   "ihtimal": 0.6007,
+   "en_dusuk_oran": 1.67,
+   "piyasa_oran": null,
+   "guven": "ORTA",
+   "pazarlar": {
+    "MS 1": 0.4153,
+    "MS X": 0.2597,
+    "MS 2": 0.325,
+    "KG Var": 0.6007,
+    "KG Yok": 0.3993,
+    "1,5 Üst": 0.8012,
+    "1,5 Alt": 0.1988,
+    "2,5 Üst": 0.5689,
+    "2,5 Alt": 0.4311,
+    "3,5 Üst": 0.3449,
+    "3,5 Alt": 0.6551,
+    "Çifte Şans 1-X": 0.675,
+    "Çifte Şans X-2": 0.5847,
+    "Çifte Şans 1-2": 0.7403,
+    "4,5 Üst": 0.1789,
+    "KG Var ve 2,5 Üst": 0.4823,
+    "İY/MS X/X": 0.1444,
+    "İY/MS X/2": 0.1115,
+    "İY/MS X/1": 0.1384,
+    "İY/MS 2/2": 0.175,
+    "İY/MS 2/X": 0.0622,
+    "İY/MS 2/1": 0.0342,
+    "İY/MS 1/1": 0.2402,
+    "İY/MS 1/X": 0.0622,
+    "İY/MS 1/2": 0.0318
+   },
+   "secenekler": [
+    {
+     "metin": "KG Var",
+     "p": 0.6007,
+     "en_dusuk": 1.67
+    },
+    {
+     "metin": "Çifte Şans 1-X",
+     "p": 0.675,
+     "en_dusuk": 1.49
+    },
+    {
+     "metin": "3,5 Alt",
+     "p": 0.6551,
+     "en_dusuk": 1.53
+    },
+    {
+     "metin": "Çifte Şans X-2",
+     "p": 0.6007,
+     "en_dusuk": 1.67,
+     "yuksek": true
+    },
+    {
+     "metin": "2,5 Alt",
+     "p": 0.4311,
+     "en_dusuk": 2.32,
+     "iddaa": 2.09,
+     "sistem": true
+    },
+    {
+     "metin": "İY/MS 1/1",
+     "p": 0.2402,
+     "en_dusuk": 4.17,
+     "iddaa": 3.75,
+     "surpriz": true
+    }
+   ]
+  },
+  {
+   "id": "55ccb51925e82210374d3489c0ff7685",
+   "ev": "Stade Lavallois",
+   "dep": "USL Dunkerque",
+   "baslama": "2026-12-11T19:00:00Z",
+   "p": [
+    0.4280740912764668,
+    0.2606900958948775,
+    0.3112358128286557
+   ],
+   "pay": 0.0429360498542708,
+   "cizgi": 2.5,
+   "p_ust": 0.558037847845839,
+   "en_iyi_oran": {
+    "MS 1": 2.36,
+    "MS X": 3.75,
+    "MS 2": 3.15
+   },
+   "buro_sayisi": 20,
+   "spor": "futbol",
+   "lig": "Fransa Ligue 2",
+   "lig_kodu": "soccer_france_ligue_two",
+   "lh": 1.59,
+   "la": 1.33,
+   "secim": "KG Var",
+   "secim_metin": "KG Var",
+   "ihtimal": 0.5901,
+   "en_dusuk_oran": 1.7,
+   "piyasa_oran": null,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.4281,
+    "MS X": 0.2607,
+    "MS 2": 0.3112,
+    "KG Var": 0.5901,
+    "KG Yok": 0.4099,
+    "1,5 Üst": 0.7934,
+    "1,5 Alt": 0.2066,
+    "2,5 Üst": 0.5573,
+    "2,5 Alt": 0.4427,
+    "3,5 Üst": 0.3335,
+    "3,5 Alt": 0.6665,
+    "Çifte Şans 1-X": 0.6888,
+    "Çifte Şans X-2": 0.5719,
+    "Çifte Şans 1-2": 0.7393,
+    "4,5 Üst": 0.1705,
+    "KG Var ve 2,5 Üst": 0.4702,
+    "İY/MS X/X": 0.1471,
+    "İY/MS X/2": 0.1084,
+    "İY/MS X/1": 0.1428,
+    "İY/MS 2/2": 0.1665,
+    "İY/MS 2/X": 0.0616,
+    "İY/MS 2/1": 0.0341,
+    "İY/MS 1/1": 0.2478,
+    "İY/MS 1/X": 0.0616,
+    "İY/MS 1/2": 0.03
+   },
+   "secenekler": [
+    {
+     "metin": "KG Var",
+     "p": 0.5901,
+     "en_dusuk": 1.7,
+     "yuksek": true
+    },
+    {
+     "metin": "1,5 Üst",
+     "p": 0.7934,
+     "en_dusuk": 1.27
+    },
+    {
+     "metin": "Çifte Şans 1-X",
+     "p": 0.6888,
+     "en_dusuk": 1.46
+    },
+    {
+     "metin": "MS 1",
+     "p": 0.4281,
+     "en_dusuk": 2.34,
+     "iddaa": 2.1,
+     "sistem": true
+    },
+    {
+     "metin": "1,5 Alt",
+     "p": 0.2066,
+     "en_dusuk": 4.85,
+     "iddaa": 4.36,
+     "surpriz": true
+    }
+   ]
+  },
+  {
+   "id": "dd58d91fd38ea068041fc37be366c5eb",
+   "ev": "Hamburger SV",
+   "dep": "FC Schalke 04",
+   "baslama": "2026-12-11T19:30:00Z",
+   "p": [
+    0.4262227046392177,
+    0.26679731402138324,
+    0.3069799813393992
+   ],
+   "pay": 0.03114985041704843,
+   "cizgi": null,
+   "p_ust": null,
+   "en_iyi_oran": {
+    "MS 1": 2.36,
+    "MS X": 3.65,
+    "MS 2": 3.3
+   },
+   "buro_sayisi": 23,
+   "spor": "futbol",
+   "lig": "Almanya Bundesliga",
+   "lig_kodu": "soccer_germany_bundesliga",
+   "lh": 1.49,
+   "la": 1.23,
+   "secim": "MS 1",
+   "secim_metin": "MS 1",
+   "ihtimal": 0.4262,
+   "en_dusuk_oran": 2.35,
+   "piyasa_oran": 2.36,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.4262,
+    "MS X": 0.2668,
+    "MS 2": 0.307,
+    "KG Var": 0.5537,
+    "KG Yok": 0.4463,
+    "1,5 Üst": 0.7605,
+    "1,5 Alt": 0.2395,
+    "2,5 Üst": 0.5106,
+    "2,5 Alt": 0.4894,
+    "3,5 Üst": 0.2897,
+    "3,5 Alt": 0.7103,
+    "Çifte Şans 1-X": 0.693,
+    "Çifte Şans X-2": 0.5738,
+    "Çifte Şans 1-2": 0.7332,
+    "4,5 Üst": 0.1397,
+    "KG Var ve 2,5 Üst": 0.4269,
+    "İY/MS X/X": 0.16,
+    "İY/MS X/2": 0.1096,
+    "İY/MS X/1": 0.1461,
+    "İY/MS 2/2": 0.1615,
+    "İY/MS 2/X": 0.0603,
+    "İY/MS 2/1": 0.0312,
+    "İY/MS 1/1": 0.2436,
+    "İY/MS 1/X": 0.0603,
+    "İY/MS 1/2": 0.0272
+   },
+   "secenekler": [
+    {
+     "metin": "MS 1",
+     "p": 0.4262,
+     "en_dusuk": 2.35,
+     "yuksek": true,
+     "sistem": true,
+     "iddaa": 2.11
+    },
+    {
+     "metin": "Çifte Şans 1-X",
+     "p": 0.693,
+     "en_dusuk": 1.45
+    },
+    {
+     "metin": "İY/MS 1/1",
+     "p": 0.2436,
+     "en_dusuk": 4.11,
+     "iddaa": 3.69,
+     "surpriz": true
+    }
+   ]
+  },
+  {
+   "id": "1b63a3566be0565c98f62582f98a34e3",
+   "ev": "Udinese",
+   "dep": "Frosinone",
+   "baslama": "2026-12-11T19:45:00Z",
+   "p": [
+    0.31092666148340653,
+    0.2571438362629191,
+    0.4319295022536744
+   ],
+   "pay": 0.03140096361070821,
+   "cizgi": null,
+   "p_ust": null,
+   "en_iyi_oran": {
+    "MS 1": 3.2,
+    "MS X": 3.9,
+    "MS 2": 2.32
+   },
+   "buro_sayisi": 25,
+   "spor": "futbol",
+   "lig": "İtalya Serie A",
+   "lig_kodu": "soccer_italy_serie_a",
+   "lh": 1.31,
+   "la": 1.58,
+   "secim": "MS 2",
+   "secim_metin": "MS 2",
+   "ihtimal": 0.4319,
+   "en_dusuk_oran": 2.32,
+   "piyasa_oran": 2.32,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.3109,
+    "MS X": 0.2571,
+    "MS 2": 0.4319,
+    "KG Var": 0.5858,
+    "KG Yok": 0.4142,
+    "1,5 Üst": 0.7898,
+    "1,5 Alt": 0.2102,
+    "2,5 Üst": 0.5521,
+    "2,5 Alt": 0.4479,
+    "3,5 Üst": 0.3285,
+    "3,5 Alt": 0.6715,
+    "Çifte Şans 1-X": 0.5681,
+    "Çifte Şans X-2": 0.6891,
+    "Çifte Şans 1-2": 0.7429,
+    "4,5 Üst": 0.1668,
+    "KG Var ve 2,5 Üst": 0.465,
+    "İY/MS X/X": 0.1489,
+    "İY/MS X/2": 0.1413,
+    "İY/MS X/1": 0.1105,
+    "İY/MS 2/2": 0.2383,
+    "İY/MS 2/X": 0.0616,
+    "İY/MS 2/1": 0.0267,
+    "İY/MS 1/1": 0.1732,
+    "İY/MS 1/X": 0.0616,
+    "İY/MS 1/2": 0.0378
+   },
+   "secenekler": [
+    {
+     "metin": "MS 2",
+     "p": 0.4319,
+     "en_dusuk": 2.32,
+     "yuksek": true,
+     "sistem": true,
+     "iddaa": 2.08
+    },
+    {
+     "metin": "Çifte Şans X-2",
+     "p": 0.6891,
+     "en_dusuk": 1.46
+    },
+    {
+     "metin": "İY/MS 2/2",
+     "p": 0.2383,
+     "en_dusuk": 4.2,
+     "iddaa": 3.78,
+     "surpriz": true
+    }
+   ]
+  },
+  {
+   "id": "04006bf5491b1c28063fcc8f2dfeda90",
+   "ev": "Auxerre",
+   "dep": "Toulouse",
+   "baslama": "2026-12-11T19:45:00Z",
+   "p": [
+    0.23140931653409663,
+    0.25013701482410566,
+    0.5184536686417978
+   ],
+   "pay": 0.03232788544998133,
+   "cizgi": null,
+   "p_ust": null,
+   "en_iyi_oran": {
+    "MS 1": 4.4,
+    "MS X": 3.9,
+    "MS 2": 1.91
+   },
+   "buro_sayisi": 22,
+   "spor": "futbol",
+   "lig": "Fransa Ligue 1",
+   "lig_kodu": "soccer_france_ligue_one",
+   "lh": 1.07,
+   "la": 1.72,
+   "secim": "MS 2",
+   "secim_metin": "MS 2",
+   "ihtimal": 0.5185,
+   "en_dusuk_oran": 1.93,
+   "piyasa_oran": 1.91,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.2314,
+    "MS X": 0.2501,
+    "MS 2": 0.5185,
+    "KG Var": 0.5454,
+    "KG Yok": 0.4546,
+    "1,5 Üst": 0.7727,
+    "1,5 Alt": 0.2273,
+    "2,5 Üst": 0.5279,
+    "2,5 Alt": 0.4721,
+    "3,5 Üst": 0.3056,
+    "3,5 Alt": 0.6944,
+    "Çifte Şans 1-X": 0.4815,
+    "Çifte Şans X-2": 0.7686,
+    "Çifte Şans 1-2": 0.7499,
+    "4,5 Üst": 0.1506,
+    "KG Var ve 2,5 Üst": 0.4265,
+    "İY/MS X/X": 0.1511,
+    "İY/MS X/2": 0.1662,
+    "İY/MS X/1": 0.0882,
+    "İY/MS 2/2": 0.2946,
+    "İY/MS 2/X": 0.0573,
+    "İY/MS 2/1": 0.0197,
+    "İY/MS 1/1": 0.126,
+    "İY/MS 1/X": 0.0573,
+    "İY/MS 1/2": 0.0397
+   },
+   "secenekler": [
+    {
+     "metin": "MS 2",
+     "p": 0.5185,
+     "en_dusuk": 1.93,
+     "yuksek": true
+    },
+    {
+     "metin": "Çifte Şans X-2",
+     "p": 0.7686,
+     "en_dusuk": 1.31
+    },
+    {
+     "metin": "MS 1",
+     "p": 0.2314,
+     "en_dusuk": 4.33,
+     "iddaa": 3.89,
+     "surpriz": true
+    }
+   ]
+  },
+  {
+   "id": "47bfe91f9fbf172b58a05ba2416f2f32",
+   "ev": "Elche CF",
+   "dep": "Sevilla",
+   "baslama": "2026-12-11T20:00:00Z",
+   "p": [
+    0.23658030515968495,
+    0.26421568465686296,
+    0.4992040101834521
+   ],
+   "pay": 0.03321092777181245,
+   "cizgi": null,
+   "p_ust": null,
+   "en_iyi_oran": {
+    "MS 1": 4.2,
+    "MS X": 3.72,
+    "MS 2": 2.02
+   },
+   "buro_sayisi": 21,
+   "spor": "futbol",
+   "lig": "İspanya La Liga",
+   "lig_kodu": "soccer_spain_la_liga",
+   "lh": 1.01,
+   "la": 1.58,
+   "secim": "MS 2",
+   "secim_metin": "MS 2",
+   "ihtimal": 0.4992,
+   "en_dusuk_oran": 2.01,
+   "piyasa_oran": 2.02,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.2366,
+    "MS X": 0.2642,
+    "MS 2": 0.4992,
+    "KG Var": 0.5102,
+    "KG Yok": 0.4898,
+    "1,5 Üst": 0.7359,
+    "1,5 Alt": 0.2641,
+    "2,5 Üst": 0.478,
+    "2,5 Alt": 0.522,
+    "3,5 Üst": 0.2609,
+    "3,5 Alt": 0.7391,
+    "Çifte Şans 1-X": 0.5008,
+    "Çifte Şans X-2": 0.7634,
+    "Çifte Şans 1-2": 0.7358,
+    "4,5 Üst": 0.1206,
+    "KG Var ve 2,5 Üst": 0.3843,
+    "İY/MS X/X": 0.1666,
+    "İY/MS X/2": 0.1667,
+    "İY/MS X/1": 0.0925,
+    "İY/MS 2/2": 0.2794,
+    "İY/MS 2/X": 0.0565,
+    "İY/MS 2/1": 0.0183,
+    "İY/MS 1/1": 0.128,
+    "İY/MS 1/X": 0.0565,
+    "İY/MS 1/2": 0.0355
+   },
+   "secenekler": [
+    {
+     "metin": "MS 2",
+     "p": 0.4992,
+     "en_dusuk": 2.01,
+     "yuksek": true
+    },
+    {
+     "metin": "Çifte Şans X-2",
+     "p": 0.7634,
+     "en_dusuk": 1.31
+    },
+    {
+     "metin": "MS 1",
+     "p": 0.2366,
+     "en_dusuk": 4.23,
+     "iddaa": 3.8,
+     "surpriz": true
+    }
+   ]
+  }
+ ],
+ "secilen": [
+  "ff5743d920fac804832cafec879f75ca",
+  "49e1158c46629f14d4db6d6320091bd6",
+  "ebc58d214b8abafb9859f08151077fa7"
+ ],
+ "kuponlar": [],
+ "sistem_kuponlari": []
+}
