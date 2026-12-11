@@ -389,10 +389,12 @@
     "kart_ust",
     2
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-11T21:15:13.232987+00:00",
    "kategori": "kart",
-   "sohbet_carpan": 1.0
+   "sohbet_carpan": 1.0,
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "47bfe91f9fbf172b58a05ba2416f2f32#s2115akorner15",
@@ -407,7 +409,7 @@
     "korner_ust",
     5
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-11T21:15:13.232987+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -418,7 +420,9 @@
     "lig_kodu": "soccer_spain_la_liga",
     "baslama": "2026-12-11T20:00:00Z"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "47bfe91f9fbf172b58a05ba2416f2f32#s2115akart16",
@@ -433,7 +437,7 @@
     "kart_alt",
     2
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-11T21:15:13.232987+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -445,7 +449,9 @@
     "baslama": "2026-12-11T20:00:00Z"
    },
    "kategori": "kart",
-   "tur": "yuksek"
+   "tur": "yuksek",
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "47bfe91f9fbf172b58a05ba2416f2f32#s2115akart17",
@@ -460,7 +466,7 @@
     "kart_ust",
     3
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-11T21:15:13.232987+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -472,7 +478,9 @@
     "baslama": "2026-12-11T20:00:00Z"
    },
    "kategori": "kart",
-   "tur": "sistem"
+   "tur": "sistem",
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "47bfe91f9fbf172b58a05ba2416f2f32#s2115akorner18",
@@ -487,7 +495,7 @@
     "korner_alt",
     4
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-11T21:15:13.232987+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -499,7 +507,9 @@
     "baslama": "2026-12-11T20:00:00Z"
    },
    "kategori": "korner",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "0-0",
+   "bildirildi": true
   }
  ],
  "bildirilen_sonuclar": [],
@@ -521,6 +531,12 @@
    3,
    1,
    2
+  ],
+  "47bfe91f9fbf172b58a05ba2416f2f32": [
+   0,
+   0,
+   0,
+   0
   ]
  }
 }
