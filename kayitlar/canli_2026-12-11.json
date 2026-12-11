@@ -2968,6 +2968,131 @@
    },
    "kategori": "kart",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "dd58d91fd38ea068041fc37be366c5eb#0",
+   "mac_id": "dd58d91fd38ea068041fc37be366c5eb",
+   "ev": "Hamburger SV",
+   "dep": "FC Schalke 04",
+   "dakika": 29,
+   "skor": "0-2",
+   "metin": "KG Var",
+   "ihtimal": 0.746,
+   "kural": [
+    "kg",
+    true
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:58:36.324116+00:00",
+   "kategori": "kg",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "dd58d91fd38ea068041fc37be366c5eb#s1958akorner113",
+   "mac_id": "dd58d91fd38ea068041fc37be366c5eb",
+   "ev": "Hamburger SV",
+   "dep": "FC Schalke 04",
+   "dakika": 29,
+   "skor": "0-2",
+   "metin": "Korner 5,5 Alt (şu an 0)",
+   "ihtimal": 0.755,
+   "kural": [
+    "korner_alt",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:58:36.324116+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "dd58d91fd38ea068041fc37be366c5eb",
+    "ev": "Hamburger SV",
+    "dep": "FC Schalke 04",
+    "lig": "Almanya Bundesliga",
+    "lig_kodu": "soccer_germany_bundesliga",
+    "baslama": "2026-12-11T19:30:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "dd58d91fd38ea068041fc37be366c5eb#s1958agol114",
+   "mac_id": "dd58d91fd38ea068041fc37be366c5eb",
+   "ev": "Hamburger SV",
+   "dep": "FC Schalke 04",
+   "dakika": 29,
+   "skor": "0-2",
+   "metin": "MS 4,5 Alt",
+   "ihtimal": 0.57,
+   "kural": [
+    "alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:58:36.324116+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "dd58d91fd38ea068041fc37be366c5eb",
+    "ev": "Hamburger SV",
+    "dep": "FC Schalke 04",
+    "lig": "Almanya Bundesliga",
+    "lig_kodu": "soccer_germany_bundesliga",
+    "baslama": "2026-12-11T19:30:00Z"
+   },
+   "kategori": "gol",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "dd58d91fd38ea068041fc37be366c5eb#s1958agol115",
+   "mac_id": "dd58d91fd38ea068041fc37be366c5eb",
+   "ev": "Hamburger SV",
+   "dep": "FC Schalke 04",
+   "dakika": 29,
+   "skor": "0-2",
+   "metin": "MS 4,5 Üst",
+   "ihtimal": 0.43,
+   "kural": [
+    "gol",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:58:36.324116+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "dd58d91fd38ea068041fc37be366c5eb",
+    "ev": "Hamburger SV",
+    "dep": "FC Schalke 04",
+    "lig": "Almanya Bundesliga",
+    "lig_kodu": "soccer_germany_bundesliga",
+    "baslama": "2026-12-11T19:30:00Z"
+   },
+   "kategori": "gol",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "dd58d91fd38ea068041fc37be366c5eb#s1958akart116",
+   "mac_id": "dd58d91fd38ea068041fc37be366c5eb",
+   "ev": "Hamburger SV",
+   "dep": "FC Schalke 04",
+   "dakika": 29,
+   "skor": "0-2",
+   "metin": "Kart 0,5 Alt (şu an 0)",
+   "ihtimal": 0.239,
+   "kural": [
+    "kart_alt",
+    0
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T19:58:36.324116+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "dd58d91fd38ea068041fc37be366c5eb",
+    "ev": "Hamburger SV",
+    "dep": "FC Schalke 04",
+    "lig": "Almanya Bundesliga",
+    "lig_kodu": "soccer_germany_bundesliga",
+    "baslama": "2026-12-11T19:30:00Z"
+   },
+   "kategori": "kart",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
