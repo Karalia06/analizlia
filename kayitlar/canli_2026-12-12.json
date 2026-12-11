@@ -1,0 +1,353 @@
+{
+ "tahminler": [
+  {
+   "anahtar": "dd58d91fd38ea068041fc37be366c5eb#1",
+   "mac_id": "dd58d91fd38ea068041fc37be366c5eb",
+   "ev": "Hamburger SV",
+   "dep": "FC Schalke 04",
+   "dakika": 73,
+   "skor": "0-3",
+   "metin": "Korner 5,5 Üst (şu an 5)",
+   "ihtimal": 0.755,
+   "kural": [
+    "korner_ust",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T21:03:01.838662+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "dd58d91fd38ea068041fc37be366c5eb#s2103akart1",
+   "mac_id": "dd58d91fd38ea068041fc37be366c5eb",
+   "ev": "Hamburger SV",
+   "dep": "FC Schalke 04",
+   "dakika": 73,
+   "skor": "0-3",
+   "metin": "Kart 4,5 Alt (şu an 3)",
+   "ihtimal": 0.818,
+   "kural": [
+    "kart_alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T21:03:01.838662+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "dd58d91fd38ea068041fc37be366c5eb",
+    "ev": "Hamburger SV",
+    "dep": "FC Schalke 04",
+    "lig": "Almanya Bundesliga",
+    "lig_kodu": "soccer_germany_bundesliga",
+    "baslama": "2026-12-11T19:30:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "dd58d91fd38ea068041fc37be366c5eb#s2103akorner2",
+   "mac_id": "dd58d91fd38ea068041fc37be366c5eb",
+   "ev": "Hamburger SV",
+   "dep": "FC Schalke 04",
+   "dakika": 73,
+   "skor": "0-3",
+   "metin": "Korner 6,5 Alt (şu an 5)",
+   "ihtimal": 0.554,
+   "kural": [
+    "korner_alt",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T21:03:01.838662+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "dd58d91fd38ea068041fc37be366c5eb",
+    "ev": "Hamburger SV",
+    "dep": "FC Schalke 04",
+    "lig": "Almanya Bundesliga",
+    "lig_kodu": "soccer_germany_bundesliga",
+    "baslama": "2026-12-11T19:30:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "dd58d91fd38ea068041fc37be366c5eb#s2103akorner3",
+   "mac_id": "dd58d91fd38ea068041fc37be366c5eb",
+   "ev": "Hamburger SV",
+   "dep": "FC Schalke 04",
+   "dakika": 73,
+   "skor": "0-3",
+   "metin": "Korner 6,5 Üst (şu an 5)",
+   "ihtimal": 0.446,
+   "kural": [
+    "korner_ust",
+    7
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T21:03:01.838662+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "dd58d91fd38ea068041fc37be366c5eb",
+    "ev": "Hamburger SV",
+    "dep": "FC Schalke 04",
+    "lig": "Almanya Bundesliga",
+    "lig_kodu": "soccer_germany_bundesliga",
+    "baslama": "2026-12-11T19:30:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "dd58d91fd38ea068041fc37be366c5eb#s2103akorner4",
+   "mac_id": "dd58d91fd38ea068041fc37be366c5eb",
+   "ev": "Hamburger SV",
+   "dep": "FC Schalke 04",
+   "dakika": 73,
+   "skor": "0-3",
+   "metin": "Korner 7,5 Üst (şu an 5)",
+   "ihtimal": 0.22,
+   "kural": [
+    "korner_ust",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T21:03:01.838662+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "dd58d91fd38ea068041fc37be366c5eb",
+    "ev": "Hamburger SV",
+    "dep": "FC Schalke 04",
+    "lig": "Almanya Bundesliga",
+    "lig_kodu": "soccer_germany_bundesliga",
+    "baslama": "2026-12-11T19:30:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "1b63a3566be0565c98f62582f98a34e3#1",
+   "mac_id": "1b63a3566be0565c98f62582f98a34e3",
+   "ev": "Udinese",
+   "dep": "Frosinone",
+   "dakika": 58,
+   "skor": "1-2",
+   "metin": "MS 3,5 Üst",
+   "ihtimal": 0.755,
+   "kural": [
+    "gol",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T21:03:01.838662+00:00",
+   "kategori": "gol",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "1b63a3566be0565c98f62582f98a34e3#s2103akorner6",
+   "mac_id": "1b63a3566be0565c98f62582f98a34e3",
+   "ev": "Udinese",
+   "dep": "Frosinone",
+   "dakika": 58,
+   "skor": "1-2",
+   "metin": "Korner 8,5 Üst (şu an 6)",
+   "ihtimal": 0.762,
+   "kural": [
+    "korner_ust",
+    9
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T21:03:01.838662+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "1b63a3566be0565c98f62582f98a34e3",
+    "ev": "Udinese",
+    "dep": "Frosinone",
+    "lig": "İtalya Serie A",
+    "lig_kodu": "soccer_italy_serie_a",
+    "baslama": "2026-12-11T19:45:00Z"
+   },
+   "kategori": "korner"
+  },
+  {
+   "anahtar": "1b63a3566be0565c98f62582f98a34e3#s2103akart7",
+   "mac_id": "1b63a3566be0565c98f62582f98a34e3",
+   "ev": "Udinese",
+   "dep": "Frosinone",
+   "dakika": 58,
+   "skor": "1-2",
+   "metin": "Kart 3,5 Alt (şu an 2)",
+   "ihtimal": 0.568,
+   "kural": [
+    "kart_alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T21:03:01.838662+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "1b63a3566be0565c98f62582f98a34e3",
+    "ev": "Udinese",
+    "dep": "Frosinone",
+    "lig": "İtalya Serie A",
+    "lig_kodu": "soccer_italy_serie_a",
+    "baslama": "2026-12-11T19:45:00Z"
+   },
+   "kategori": "kart",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "1b63a3566be0565c98f62582f98a34e3#s2103akart8",
+   "mac_id": "1b63a3566be0565c98f62582f98a34e3",
+   "ev": "Udinese",
+   "dep": "Frosinone",
+   "dakika": 58,
+   "skor": "1-2",
+   "metin": "Kart 3,5 Üst (şu an 2)",
+   "ihtimal": 0.432,
+   "kural": [
+    "kart_ust",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T21:03:01.838662+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "1b63a3566be0565c98f62582f98a34e3",
+    "ev": "Udinese",
+    "dep": "Frosinone",
+    "lig": "İtalya Serie A",
+    "lig_kodu": "soccer_italy_serie_a",
+    "baslama": "2026-12-11T19:45:00Z"
+   },
+   "kategori": "kart",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "1b63a3566be0565c98f62582f98a34e3#s2103akart9",
+   "mac_id": "1b63a3566be0565c98f62582f98a34e3",
+   "ev": "Udinese",
+   "dep": "Frosinone",
+   "dakika": 58,
+   "skor": "1-2",
+   "metin": "Kart 4,5 Üst (şu an 2)",
+   "ihtimal": 0.218,
+   "kural": [
+    "kart_ust",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T21:03:01.838662+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "1b63a3566be0565c98f62582f98a34e3",
+    "ev": "Udinese",
+    "dep": "Frosinone",
+    "lig": "İtalya Serie A",
+    "lig_kodu": "soccer_italy_serie_a",
+    "baslama": "2026-12-11T19:45:00Z"
+   },
+   "kategori": "kart",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "04006bf5491b1c28063fcc8f2dfeda90#1",
+   "mac_id": "04006bf5491b1c28063fcc8f2dfeda90",
+   "ev": "Auxerre",
+   "dep": "Toulouse",
+   "dakika": 62,
+   "skor": "0-1",
+   "metin": "KG Yok",
+   "ihtimal": 0.707,
+   "kural": [
+    "kg",
+    false
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T21:03:01.838662+00:00",
+   "kategori": "kg",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "04006bf5491b1c28063fcc8f2dfeda90#s2103akart11",
+   "mac_id": "04006bf5491b1c28063fcc8f2dfeda90",
+   "ev": "Auxerre",
+   "dep": "Toulouse",
+   "dakika": 62,
+   "skor": "0-1",
+   "metin": "Kart 2,5 Alt (şu an 1)",
+   "ihtimal": 0.692,
+   "kural": [
+    "kart_alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T21:03:01.838662+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "04006bf5491b1c28063fcc8f2dfeda90",
+    "ev": "Auxerre",
+    "dep": "Toulouse",
+    "lig": "Fransa Ligue 1",
+    "lig_kodu": "soccer_france_ligue_one",
+    "baslama": "2026-12-11T19:45:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "04006bf5491b1c28063fcc8f2dfeda90#s2103akorner12",
+   "mac_id": "04006bf5491b1c28063fcc8f2dfeda90",
+   "ev": "Auxerre",
+   "dep": "Toulouse",
+   "dakika": 62,
+   "skor": "0-1",
+   "metin": "Korner 13,5 Alt (şu an 9)",
+   "ihtimal": 0.515,
+   "kural": [
+    "korner_alt",
+    13
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T21:03:01.838662+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "04006bf5491b1c28063fcc8f2dfeda90",
+    "ev": "Auxerre",
+    "dep": "Toulouse",
+    "lig": "Fransa Ligue 1",
+    "lig_kodu": "soccer_france_ligue_one",
+    "baslama": "2026-12-11T19:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "04006bf5491b1c28063fcc8f2dfeda90#s2103akorner13",
+   "mac_id": "04006bf5491b1c28063fcc8f2dfeda90",
+   "ev": "Auxerre",
+   "dep": "Toulouse",
+   "dakika": 62,
+   "skor": "0-1",
+   "metin": "Korner 15,5 Üst (şu an 9)",
+   "ihtimal": 0.209,
+   "kural": [
+    "korner_ust",
+    16
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-11T21:03:01.838662+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "04006bf5491b1c28063fcc8f2dfeda90",
+    "ev": "Auxerre",
+    "dep": "Toulouse",
+    "lig": "Fransa Ligue 1",
+    "lig_kodu": "soccer_france_ligue_one",
+    "baslama": "2026-12-11T19:45:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
+  }
+ ],
+ "bildirilen_sonuclar": []
+}
