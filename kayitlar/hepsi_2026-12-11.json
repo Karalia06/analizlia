@@ -330,6 +330,62 @@
    },
    "ortak": null,
    "zaman": "2026-12-11T06:07:14.362096+00:00"
+  },
+  {
+   "mac_id": "4563ee054876f9ae7b70e88f7c86041f",
+   "ev": "Philadelphia Flyers",
+   "dep": "Calgary Flames",
+   "spor": "hokey",
+   "lig_kodu": "icehockey_nhl",
+   "bot_metin": "Philadelphia Flyers kazanır",
+   "baslama": "2026-12-12T00:10:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.6251594130820856,
+     "ust": null
+    },
+    "siteler": {
+     "ev": 0.615,
+     "ust": null
+    }
+   },
+   "genel": {
+    "ev": 0.6200928605259108,
+    "ust": null
+   },
+   "ortak": {
+    "metin": "Philadelphia Flyers kazanır",
+    "p": 0.6200928605259108
+   },
+   "zaman": "2026-12-11T06:14:16.396771+00:00"
+  },
+  {
+   "mac_id": "c2118d4a94590da00a033fa52ad00cf5",
+   "ev": "Carolina Hurricanes",
+   "dep": "New York Islanders",
+   "spor": "hokey",
+   "lig_kodu": "icehockey_nhl",
+   "bot_metin": "Carolina Hurricanes kazanır",
+   "baslama": "2026-12-12T00:10:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.7896838737815157,
+     "ust": null
+    },
+    "siteler": {
+     "ev": 0.785,
+     "ust": null
+    }
+   },
+   "genel": {
+    "ev": 0.7873513498330129,
+    "ust": null
+   },
+   "ortak": {
+    "metin": "Carolina Hurricanes kazanır",
+    "p": 0.7873513498330129
+   },
+   "zaman": "2026-12-11T06:14:16.396771+00:00"
   }
  ]
 }
