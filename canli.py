@@ -619,7 +619,7 @@ YARDIM = ("🤖 <b>Analizlia komutları</b>\n"
           "/karne [gün] – /hepsi, /ortalama ve kupon tahminlerinin kaçı tuttu/yattı (varsayılan 30 gün)\n"
           "/hepsikupon [2|3|4] – güncel /hepsi tahminlerinden birbiriyle maç paylaşmayan kuponlar\n"
           "/kuponolustur [bütçe] – günün tüm maçlarından kombine + sistem kuponları (bütçe yazarsan dağıtım önerisi)\n"
-          "/hepsi [takım|basketbol|hokey|tenis] – bot + siteler + video + Instagram + YouTube yorum + sohbet: tek ortalama tahmin\n"
+          "/hepsi [takım|basketbol|hokey|tenis|masa tenisi] – bot + siteler + video + Instagram + YouTube yorum + sohbet: tek ortalama tahmin\n"
           "/insta ekle|sil|liste <sayfa> · /insta [takım] – takip edilen Instagram tahmin sayfalarının tahminleri vs bot\n"
           "/videoanaliz [takım|basketbol] – maçın analiz videosunu Gemini izler; tahminler botla karşılaştırılır\n"
           "/yenidenbaslat – botu kapatıp yeniden başlat (yeni anahtarları yükler)\n"
@@ -1980,9 +1980,18 @@ def hepsi_komutu(metin):
                       or max(sonuc.benzerlik(arg, m["ev"]), sonuc.benzerlik(arg, m["dep"])) >= 0.7)
     # diğer sporların oranları yalnızca istenirse ya da takım futbolda yoksa çekilir (oran hakkı harcanmasın)
     al = arg.lower()
-    istenen = ("basketbol" if al.startswith("basket") else "hokey" if al.startswith(("hokey", "buz", "nhl"))
+    istenen = ("masatenisi" if al.replace(" ", "").startswith(("masatenis", "pingpong")) or al in ("tt", "masa")
+               else "basketbol" if al.startswith("basket") else "hokey" if al.startswith(("hokey", "buz", "nhl"))
                else "tenis" if al.startswith("tenis") else None)
     sira = [istenen] if istenen else (["basketbol", "hokey", "tenis"] if arg and not any(_uy0(m) for m in tum) else [])
+    tt_hata = None
+    if istenen == "masatenisi":
+        import masatenisi
+        try:
+            tum += masatenisi.maclar(adet=2)
+        except Exception as e:
+            tt_hata = str(e)[:150]
+        sira = []
     for sp in sira:
         try:
             tum += [m for m in spor_verisi(sp, sessiz=True) if m["id"] not in {x["id"] for x in tum}
@@ -1991,7 +2000,7 @@ def hepsi_komutu(metin):
             print("hepsi", sp, "verisi:", e, file=sys.stderr)
         if not istenen and any(_uy0(m) for m in tum):
             break
-    diger = [m for m in tum if m.get("spor") in ("basketbol", "hokey", "tenis")
+    diger = [m for m in tum if m.get("spor") in ("basketbol", "hokey", "tenis", "masatenisi")
              and zaman(m["baslama"]) > simd - timedelta(hours=1)]
     if istenen:
         hedef = sorted([m for m in diger if m["spor"] == istenen], key=lambda m: m["baslama"])[:2]
@@ -2001,8 +2010,10 @@ def hepsi_komutu(metin):
         hedef = [m for m in futbol if m.get("lig_kodu") in kupon.KUPON_LIGLERI][:3]
     if not hedef:
         telegram.mesaj("Uygun maç bulunamadı" + ("" if futbol or istenen else " (bugünün futbol analizi henüz yok, 09:30'da gelir)")
-                       + (" (bu sporda önümüzdeki 24 saatte maç yok; tenis sezonu Aralık'ta tatilde olabilir)" if istenen else "")
-                       + ".\nÖrnek: /hepsi galatasaray · /hepsi basketbol · /hepsi hokey · /hepsi tenis")
+                       + ((f" (masa tenisi: {tt_hata})" if tt_hata else " (önümüzdeki 12 saatte oranı açılmış masa tenisi maçı yok)")
+                          if istenen == "masatenisi" else
+                          " (bu sporda önümüzdeki 24 saatte maç yok; tenis sezonu Aralık'ta tatilde olabilir)" if istenen else "")
+                       + ".\nÖrnek: /hepsi galatasaray · /hepsi basketbol · /hepsi hokey · /hepsi tenis · /hepsi masa tenisi")
         return
     yt, gem = bool(sosyal.YT_ANAHTAR), bool(video.GEMINI_ANAHTAR)
     eksikler = ([] if yt else ["YouTube yorum/video (YOUTUBE_API_KEY yok)"]) + \
@@ -2030,7 +2041,7 @@ def hepsi_komutu(metin):
     kayit = []
     for m in hedef:
         spor = m.get("spor", "futbol")
-        basket_mi = spor in ("basketbol", "hokey", "tenis")     # iki sonuçlu yol (kazanan [+ toplam])
+        basket_mi = spor in ("basketbol", "hokey", "tenis", "masatenisi")   # iki sonuçlu yol (kazanan [+ toplam])
         ev, dep, bas = m["ev"], m["dep"], zaman(m["baslama"])
         kaynak, sayi, notlar = {}, {}, []
         # 1) bot
@@ -2038,7 +2049,7 @@ def hepsi_komutu(metin):
             sig = basketbol.LIG.get(m.get("lig_kodu"), ("", 12, 17))[2]
             cizgi = m.get("toplam_cizgi") or m.get("toplam_ort")
             bot = {"ev": m["p_ev"], "ust": konsensus._norm_ust(cizgi, m["toplam_ort"], sig) if cizgi else None}
-        elif basket_mi:      # hokey / tenis: yalnızca kazanan
+        elif basket_mi:      # hokey / tenis / masa tenisi: yalnızca kazanan
             cizgi = None
             bot = {"ev": m["p"][0], "ust": None}
         else:
@@ -2063,7 +2074,7 @@ def hepsi_komutu(metin):
         except Exception as e:
             print("hepsi siteler:", e, file=sys.stderr)
         # 3) video (Gemini)
-        if yt and gem:
+        if yt and gem and spor != "masatenisi":
             try:
                 o = H.Oylar()
                 for v in video.videolari_bul(ev, dep, bas, spor):
@@ -2108,7 +2119,7 @@ def hepsi_komutu(metin):
                 kaynak["telegram"] = H.basket_oy_ihtimal(o, bot) if basket_mi else H.futbol_oy_ihtimal(o, bot)
                 sayi["telegram"] = len({k_ for k_, _, _l in tgt[m["id"]]})
         # 5) YouTube yorumları
-        if yt:
+        if yt and spor != "masatenisi":
             try:
                 if basket_mi:
                     t = (sosyal.taraftar_basket(ev, dep, bas, cizgi) if spor == "basketbol"
@@ -2140,7 +2151,7 @@ def hepsi_komutu(metin):
             genel, ortak, uyum = H.birlestir_futbol(kaynak)
             tablo = H.tablo_futbol(kaynak, genel, sayi)
         saat = bas.astimezone(TR)
-        satir = [f"🧩 {dict(futbol='⚽', basketbol='🏀', hokey='🏒', tenis='🎾').get(spor, '⚽')} <b>{_h.escape(ev)} – {_h.escape(dep)}</b> · {saat:%H:%M} · "
+        satir = [f"🧩 {dict(futbol='⚽', basketbol='🏀', hokey='🏒', tenis='🎾', masatenisi='🏓').get(spor, '⚽')} <b>{_h.escape(ev)} – {_h.escape(dep)}</b> · {saat:%H:%M} · "
                  f"{_h.escape(str(m.get('lig', '')))}",
                  "<pre>" + _h.escape(tablo) + "</pre>"]
         if ortak:
@@ -2155,6 +2166,9 @@ def hepsi_komutu(metin):
                          + (" ✅ genel tahminle aynı" if ortak and ortak["metin"] == bs else ""))
         if notlar:
             satir.append("\n" + "\n".join(_h.escape(x) for x in notlar[:7]))
+        if spor == "masatenisi":
+            satir.append(f"<i>🏓 Masa tenisinde Analizlia satırı {m.get('buro', '?')} bahis bürosunun marjı arındırılmış "
+                         "ortalamasıdır (OddsPapi). Video ve YouTube yorumu bu sporda taranmaz.</i>")
         katilmayan = [x for x in ("siteler", "video", "insta", "telegram", "yorum", "sohbet") if x not in kaynak]
         if katilmayan:
             satir.append("<i>Bu maçta veri gelmeyen kaynaklar: " +

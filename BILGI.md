@@ -239,3 +239,10 @@ Dolan (anahtar, model) çiftleri gün boyu hatırlanır. Not: aynı Google proje
 - /tg [takım]: son 36 saatin mesajları (metin + en fazla 3 foto) Gemini'ye (insta._istem), tahminler
   _mac_bul ile eşleşir, botla karşılaştırılır. Önbellek kayitlar/tg_GÜN.json, takip kayitlar/tg_takip.json.
 - /hepsi'de "Telegram" kaynağı olarak eşit ağırlıkla ortalamaya girer.
+
+## Masa tenisi: /hepsi masa tenisi (Aralık 2026)
+`masatenisi.py`. The Odds API ve ESPN'de masa tenisi yok, Polymarket masa tenisi pazarları işlem görmüyor.
+OddsPapi ücretsiz paket (ODDSPAPI_KEY, ayda 250 istek; sayaç kayitlar/oddspapi_kullanim.json, 235'te durur).
+/fixtures sportId=25 (30 dk önbellek) + /odds fixtureId (20 dk) → market 251, outcome 251/252, players["0"].price.
+Büro başına marj arındırma, medyan (Pinnacle 2 kat); en az 2 büro. /hepsi masa tenisi: önümüzdeki 12 saatin ilk 2 maçı
+(1+2 istek). Kaynaklar: oranlar (Analizlia satırı) + Instagram + Telegram kanalları; video/YouTube taranmaz.
