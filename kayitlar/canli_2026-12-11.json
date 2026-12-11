@@ -3032,10 +3032,12 @@
     "kg",
     true
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-11T19:58:36.324116+00:00",
    "kategori": "kg",
-   "sohbet_carpan": 1.0
+   "sohbet_carpan": 1.0,
+   "bitis_skor": "1-3",
+   "bildirildi": true
   },
   {
    "anahtar": "dd58d91fd38ea068041fc37be366c5eb#s1958akorner113",
@@ -3050,7 +3052,7 @@
     "korner_alt",
     5
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-11T19:58:36.324116+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -3061,7 +3063,9 @@
     "lig_kodu": "soccer_germany_bundesliga",
     "baslama": "2026-12-11T19:30:00Z"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "1-3",
+   "bildirildi": true
   },
   {
    "anahtar": "dd58d91fd38ea068041fc37be366c5eb#s1958agol114",
@@ -3076,7 +3080,7 @@
     "alt",
     4
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-11T19:58:36.324116+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -3088,7 +3092,9 @@
     "baslama": "2026-12-11T19:30:00Z"
    },
    "kategori": "gol",
-   "tur": "yuksek"
+   "tur": "yuksek",
+   "bitis_skor": "1-3",
+   "bildirildi": true
   },
   {
    "anahtar": "dd58d91fd38ea068041fc37be366c5eb#s1958agol115",
@@ -3103,7 +3109,7 @@
     "gol",
     5
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-11T19:58:36.324116+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -3115,7 +3121,9 @@
     "baslama": "2026-12-11T19:30:00Z"
    },
    "kategori": "gol",
-   "tur": "sistem"
+   "tur": "sistem",
+   "bitis_skor": "1-3",
+   "bildirildi": true
   },
   {
    "anahtar": "dd58d91fd38ea068041fc37be366c5eb#s1958akart116",
@@ -3130,7 +3138,7 @@
     "kart_alt",
     0
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-11T19:58:36.324116+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -3142,7 +3150,9 @@
     "baslama": "2026-12-11T19:30:00Z"
    },
    "kategori": "kart",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "1-3",
+   "bildirildi": true
   },
   {
    "anahtar": "04006bf5491b1c28063fcc8f2dfeda90#0",
