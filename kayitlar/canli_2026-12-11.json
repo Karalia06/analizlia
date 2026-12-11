@@ -3180,7 +3180,7 @@
     "iy_alt",
     0
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-11T20:10:51.433726+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -3192,7 +3192,8 @@
     "baslama": "2026-12-11T19:45:00Z"
    },
    "kategori": "iy",
-   "tur": "sistem"
+   "tur": "sistem",
+   "bitis_skor": "0-0"
   },
   {
    "anahtar": "04006bf5491b1c28063fcc8f2dfeda90#s2010asonuc121",
