@@ -1542,6 +1542,381 @@
    },
    "kategori": "sonuc",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "801891db3ea7475f18fd0a6454759397#0",
+   "mac_id": "801891db3ea7475f18fd0a6454759397",
+   "ev": "Fulham",
+   "dep": "Brentford",
+   "dakika": 26,
+   "skor": "0-2",
+   "metin": "Korner 8,5 Alt (şu an 1)",
+   "ihtimal": 0.708,
+   "kural": [
+    "korner_alt",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T15:26:14.335242+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "801891db3ea7475f18fd0a6454759397#s1526akart59",
+   "mac_id": "801891db3ea7475f18fd0a6454759397",
+   "ev": "Fulham",
+   "dep": "Brentford",
+   "dakika": 26,
+   "skor": "0-2",
+   "metin": "Kart 6,5 Alt (şu an 2)",
+   "ihtimal": 0.715,
+   "kural": [
+    "kart_alt",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T15:26:14.335242+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "801891db3ea7475f18fd0a6454759397",
+    "ev": "Fulham",
+    "dep": "Brentford",
+    "lig": "İngiltere Premier Lig",
+    "lig_kodu": "soccer_epl",
+    "baslama": "2026-12-12T15:00:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "801891db3ea7475f18fd0a6454759397#s1526akart60",
+   "mac_id": "801891db3ea7475f18fd0a6454759397",
+   "ev": "Fulham",
+   "dep": "Brentford",
+   "dakika": 26,
+   "skor": "0-2",
+   "metin": "Kart 5,5 Alt (şu an 2)",
+   "ihtimal": 0.555,
+   "kural": [
+    "kart_alt",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T15:26:14.335242+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "801891db3ea7475f18fd0a6454759397",
+    "ev": "Fulham",
+    "dep": "Brentford",
+    "lig": "İngiltere Premier Lig",
+    "lig_kodu": "soccer_epl",
+    "baslama": "2026-12-12T15:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "801891db3ea7475f18fd0a6454759397#s1526akart61",
+   "mac_id": "801891db3ea7475f18fd0a6454759397",
+   "ev": "Fulham",
+   "dep": "Brentford",
+   "dakika": 26,
+   "skor": "0-2",
+   "metin": "Kart 5,5 Üst (şu an 2)",
+   "ihtimal": 0.445,
+   "kural": [
+    "kart_ust",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T15:26:14.335242+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "801891db3ea7475f18fd0a6454759397",
+    "ev": "Fulham",
+    "dep": "Brentford",
+    "lig": "İngiltere Premier Lig",
+    "lig_kodu": "soccer_epl",
+    "baslama": "2026-12-12T15:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "801891db3ea7475f18fd0a6454759397#s1526akorner62",
+   "mac_id": "801891db3ea7475f18fd0a6454759397",
+   "ev": "Fulham",
+   "dep": "Brentford",
+   "dakika": 26,
+   "skor": "0-2",
+   "metin": "Korner 4,5 Alt (şu an 1)",
+   "ihtimal": 0.2,
+   "kural": [
+    "korner_alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T15:26:14.335242+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "801891db3ea7475f18fd0a6454759397",
+    "ev": "Fulham",
+    "dep": "Brentford",
+    "lig": "İngiltere Premier Lig",
+    "lig_kodu": "soccer_epl",
+    "baslama": "2026-12-12T15:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "719efb642d4e7a8c77f8eb9bd37e0039#0",
+   "mac_id": "719efb642d4e7a8c77f8eb9bd37e0039",
+   "ev": "Ipswich Town",
+   "dep": "Newcastle United",
+   "dakika": 26,
+   "skor": "0-3",
+   "metin": "Korner 12,5 Üst (şu an 5)",
+   "ihtimal": 0.679,
+   "kural": [
+    "korner_ust",
+    13
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T15:26:14.335242+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "719efb642d4e7a8c77f8eb9bd37e0039#s1526akart64",
+   "mac_id": "719efb642d4e7a8c77f8eb9bd37e0039",
+   "ev": "Ipswich Town",
+   "dep": "Newcastle United",
+   "dakika": 26,
+   "skor": "0-3",
+   "metin": "Kart 3,5 Alt (şu an 0)",
+   "ihtimal": 0.813,
+   "kural": [
+    "kart_alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T15:26:14.335242+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "719efb642d4e7a8c77f8eb9bd37e0039",
+    "ev": "Ipswich Town",
+    "dep": "Newcastle United",
+    "lig": "İngiltere Premier Lig",
+    "lig_kodu": "soccer_epl",
+    "baslama": "2026-12-12T15:00:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "719efb642d4e7a8c77f8eb9bd37e0039#s1526akart65",
+   "mac_id": "719efb642d4e7a8c77f8eb9bd37e0039",
+   "ev": "Ipswich Town",
+   "dep": "Newcastle United",
+   "dakika": 26,
+   "skor": "0-3",
+   "metin": "Kart 1,5 Üst (şu an 0)",
+   "ihtimal": 0.582,
+   "kural": [
+    "kart_ust",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T15:26:14.335242+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "719efb642d4e7a8c77f8eb9bd37e0039",
+    "ev": "Ipswich Town",
+    "dep": "Newcastle United",
+    "lig": "İngiltere Premier Lig",
+    "lig_kodu": "soccer_epl",
+    "baslama": "2026-12-12T15:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "719efb642d4e7a8c77f8eb9bd37e0039#s1526akart66",
+   "mac_id": "719efb642d4e7a8c77f8eb9bd37e0039",
+   "ev": "Ipswich Town",
+   "dep": "Newcastle United",
+   "dakika": 26,
+   "skor": "0-3",
+   "metin": "Kart 1,5 Alt (şu an 0)",
+   "ihtimal": 0.418,
+   "kural": [
+    "kart_alt",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T15:26:14.335242+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "719efb642d4e7a8c77f8eb9bd37e0039",
+    "ev": "Ipswich Town",
+    "dep": "Newcastle United",
+    "lig": "İngiltere Premier Lig",
+    "lig_kodu": "soccer_epl",
+    "baslama": "2026-12-12T15:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "719efb642d4e7a8c77f8eb9bd37e0039#s1526akart67",
+   "mac_id": "719efb642d4e7a8c77f8eb9bd37e0039",
+   "ev": "Ipswich Town",
+   "dep": "Newcastle United",
+   "dakika": 26,
+   "skor": "0-3",
+   "metin": "Kart 3,5 Üst (şu an 0)",
+   "ihtimal": 0.187,
+   "kural": [
+    "kart_ust",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T15:26:14.335242+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "719efb642d4e7a8c77f8eb9bd37e0039",
+    "ev": "Ipswich Town",
+    "dep": "Newcastle United",
+    "lig": "İngiltere Premier Lig",
+    "lig_kodu": "soccer_epl",
+    "baslama": "2026-12-12T15:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "6531f078db2bf0b53d3ea3c067f0ea9d#0",
+   "mac_id": "6531f078db2bf0b53d3ea3c067f0ea9d",
+   "ev": "Liverpool",
+   "dep": "Leeds United",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "Korner 10,5 Alt (şu an 2)",
+   "ihtimal": 0.696,
+   "kural": [
+    "korner_alt",
+    10
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T15:26:14.335242+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.012
+  },
+  {
+   "anahtar": "6531f078db2bf0b53d3ea3c067f0ea9d#s1526akart69",
+   "mac_id": "6531f078db2bf0b53d3ea3c067f0ea9d",
+   "ev": "Liverpool",
+   "dep": "Leeds United",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "Kart 3,5 Alt (şu an 0)",
+   "ihtimal": 0.781,
+   "kural": [
+    "kart_alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T15:26:14.335242+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "6531f078db2bf0b53d3ea3c067f0ea9d",
+    "ev": "Liverpool",
+    "dep": "Leeds United",
+    "lig": "İngiltere Premier Lig",
+    "lig_kodu": "soccer_epl",
+    "baslama": "2026-12-12T15:00:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "6531f078db2bf0b53d3ea3c067f0ea9d#s1526aiy70",
+   "mac_id": "6531f078db2bf0b53d3ea3c067f0ea9d",
+   "ev": "Liverpool",
+   "dep": "Leeds United",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "İY 0,5 Alt",
+   "ihtimal": 0.539,
+   "kural": [
+    "iy_alt",
+    0
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T15:26:14.335242+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "6531f078db2bf0b53d3ea3c067f0ea9d",
+    "ev": "Liverpool",
+    "dep": "Leeds United",
+    "lig": "İngiltere Premier Lig",
+    "lig_kodu": "soccer_epl",
+    "baslama": "2026-12-12T15:00:00Z"
+   },
+   "kategori": "iy",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "6531f078db2bf0b53d3ea3c067f0ea9d#s1526aiy71",
+   "mac_id": "6531f078db2bf0b53d3ea3c067f0ea9d",
+   "ev": "Liverpool",
+   "dep": "Leeds United",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "İY 0,5 Üst",
+   "ihtimal": 0.461,
+   "kural": [
+    "iy_ust",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T15:26:14.335242+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "6531f078db2bf0b53d3ea3c067f0ea9d",
+    "ev": "Liverpool",
+    "dep": "Leeds United",
+    "lig": "İngiltere Premier Lig",
+    "lig_kodu": "soccer_epl",
+    "baslama": "2026-12-12T15:00:00Z"
+   },
+   "kategori": "iy",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "6531f078db2bf0b53d3ea3c067f0ea9d#s1526akart72",
+   "mac_id": "6531f078db2bf0b53d3ea3c067f0ea9d",
+   "ev": "Liverpool",
+   "dep": "Leeds United",
+   "dakika": 26,
+   "skor": "0-0",
+   "metin": "Kart 3,5 Üst (şu an 0)",
+   "ihtimal": 0.219,
+   "kural": [
+    "kart_ust",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T15:26:14.335242+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "6531f078db2bf0b53d3ea3c067f0ea9d",
+    "ev": "Liverpool",
+    "dep": "Leeds United",
+    "lig": "İngiltere Premier Lig",
+    "lig_kodu": "soccer_epl",
+    "baslama": "2026-12-12T15:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
