@@ -1306,10 +1306,12 @@
     "korner_ust",
     7
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-12T14:27:19.797495+00:00",
    "kategori": "korner",
-   "sohbet_carpan": 1.0
+   "sohbet_carpan": 1.0,
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "e7d99229906cb5415e41b96f3e1319bc#s1427agol49",
@@ -1324,7 +1326,7 @@
     "gol",
     1
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-12T14:27:19.797495+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1335,7 +1337,9 @@
     "lig_kodu": "soccer_italy_serie_a",
     "baslama": "2026-12-12T14:00:00Z"
    },
-   "kategori": "gol"
+   "kategori": "gol",
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "e7d99229906cb5415e41b96f3e1319bc#s1427agol50",
@@ -1350,7 +1354,7 @@
     "alt",
     1
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-12T14:27:19.797495+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1362,7 +1366,9 @@
     "baslama": "2026-12-12T14:00:00Z"
    },
    "kategori": "gol",
-   "tur": "yuksek"
+   "tur": "yuksek",
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "e7d99229906cb5415e41b96f3e1319bc#s1427agol51",
@@ -1377,7 +1383,7 @@
     "gol",
     2
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-12T14:27:19.797495+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1389,7 +1395,9 @@
     "baslama": "2026-12-12T14:00:00Z"
    },
    "kategori": "gol",
-   "tur": "sistem"
+   "tur": "sistem",
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "e7d99229906cb5415e41b96f3e1319bc#s1427agol52",
@@ -1404,7 +1412,7 @@
     "alt",
     0
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-12T14:27:19.797495+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1416,7 +1424,9 @@
     "baslama": "2026-12-12T14:00:00Z"
    },
    "kategori": "gol",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "e7d99229906cb5415e41b96f3e1319bc#1",
@@ -1431,10 +1441,12 @@
     "kart_alt",
     1
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-12T15:11:00.798583+00:00",
    "kategori": "kart",
-   "sohbet_carpan": 1.0
+   "sohbet_carpan": 1.0,
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "e7d99229906cb5415e41b96f3e1319bc#s1511akg54",
@@ -1449,7 +1461,7 @@
     "kg",
     false
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-12T15:11:00.798583+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1460,7 +1472,9 @@
     "lig_kodu": "soccer_italy_serie_a",
     "baslama": "2026-12-12T14:00:00Z"
    },
-   "kategori": "kg"
+   "kategori": "kg",
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "e7d99229906cb5415e41b96f3e1319bc#s1511akorner55",
@@ -1475,7 +1489,7 @@
     "korner_ust",
     16
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-12T15:11:00.798583+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1487,7 +1501,9 @@
     "baslama": "2026-12-12T14:00:00Z"
    },
    "kategori": "korner",
-   "tur": "yuksek"
+   "tur": "yuksek",
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "e7d99229906cb5415e41b96f3e1319bc#s1511asonuc56",
@@ -1502,7 +1518,7 @@
     "ms_x",
     null
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-12T15:11:00.798583+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1514,7 +1530,9 @@
     "baslama": "2026-12-12T14:00:00Z"
    },
    "kategori": "sonuc",
-   "tur": "sistem"
+   "tur": "sistem",
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "e7d99229906cb5415e41b96f3e1319bc#s1511asonuc57",
@@ -1529,7 +1547,7 @@
     "kazanir",
     "dep"
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-12T15:11:00.798583+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1541,7 +1559,9 @@
     "baslama": "2026-12-12T14:00:00Z"
    },
    "kategori": "sonuc",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "801891db3ea7475f18fd0a6454759397#0",
@@ -2097,6 +2117,12 @@
    3,
    3,
    2,
+   0
+  ],
+  "e7d99229906cb5415e41b96f3e1319bc": [
+   0,
+   0,
+   0,
    0
   ]
  },
