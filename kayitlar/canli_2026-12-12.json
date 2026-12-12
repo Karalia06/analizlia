@@ -794,10 +794,12 @@
     "alt",
     2
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-12T13:26:39.278343+00:00",
    "kategori": "gol",
-   "sohbet_carpan": 1.0
+   "sohbet_carpan": 1.0,
+   "bitis_skor": "1-2",
+   "bildirildi": true
   },
   {
    "anahtar": "1ecd00743f9c036a5618d96b3a362bb8#s1326akart30",
@@ -812,7 +814,7 @@
     "kart_alt",
     4
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-12T13:26:39.278343+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -823,7 +825,9 @@
     "lig_kodu": "soccer_turkey_super_league",
     "baslama": "2026-12-12T13:00:00Z"
    },
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "1-2",
+   "bildirildi": true
   },
   {
    "anahtar": "1ecd00743f9c036a5618d96b3a362bb8#s1326akart31",
@@ -838,7 +842,7 @@
     "kart_ust",
     3
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-12T13:26:39.278343+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -850,7 +854,9 @@
     "baslama": "2026-12-12T13:00:00Z"
    },
    "kategori": "kart",
-   "tur": "yuksek"
+   "tur": "yuksek",
+   "bitis_skor": "1-2",
+   "bildirildi": true
   },
   {
    "anahtar": "1ecd00743f9c036a5618d96b3a362bb8#s1326akart32",
@@ -865,7 +871,7 @@
     "kart_alt",
     2
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-12T13:26:39.278343+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -877,7 +883,9 @@
     "baslama": "2026-12-12T13:00:00Z"
    },
    "kategori": "kart",
-   "tur": "sistem"
+   "tur": "sistem",
+   "bitis_skor": "1-2",
+   "bildirildi": true
   },
   {
    "anahtar": "1ecd00743f9c036a5618d96b3a362bb8#s1326akorner33",
@@ -892,7 +900,7 @@
     "korner_ust",
     13
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-12T13:26:39.278343+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -904,7 +912,9 @@
     "baslama": "2026-12-12T13:00:00Z"
    },
    "kategori": "korner",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "1-2",
+   "bildirildi": true
   },
   {
    "anahtar": "1f5686124b17d6802d5f8ed5cbbfa1b1#0",
@@ -1143,10 +1153,12 @@
     "kart_alt",
     4
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-12T14:18:11.154393+00:00",
    "kategori": "kart",
-   "sohbet_carpan": 1.0
+   "sohbet_carpan": 1.0,
+   "bitis_skor": "1-2",
+   "bildirildi": true
   },
   {
    "anahtar": "1ecd00743f9c036a5618d96b3a362bb8#s1418akorner44",
@@ -1161,7 +1173,7 @@
     "korner_alt",
     10
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-12T14:18:11.154393+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1172,7 +1184,9 @@
     "lig_kodu": "soccer_turkey_super_league",
     "baslama": "2026-12-12T13:00:00Z"
    },
-   "kategori": "korner"
+   "kategori": "korner",
+   "bitis_skor": "1-2",
+   "bildirildi": true
   },
   {
    "anahtar": "1ecd00743f9c036a5618d96b3a362bb8#s1418akg45",
@@ -1187,7 +1201,7 @@
     "kg",
     false
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-12T14:18:11.154393+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1199,7 +1213,9 @@
     "baslama": "2026-12-12T13:00:00Z"
    },
    "kategori": "kg",
-   "tur": "yuksek"
+   "tur": "yuksek",
+   "bitis_skor": "1-2",
+   "bildirildi": true
   },
   {
    "anahtar": "1ecd00743f9c036a5618d96b3a362bb8#s1418akg46",
@@ -1214,7 +1230,7 @@
     "kg",
     true
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-12T14:18:11.154393+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1226,7 +1242,9 @@
     "baslama": "2026-12-12T13:00:00Z"
    },
    "kategori": "kg",
-   "tur": "sistem"
+   "tur": "sistem",
+   "bitis_skor": "1-2",
+   "bildirildi": true
   },
   {
    "anahtar": "1ecd00743f9c036a5618d96b3a362bb8#s1418akart47",
@@ -1241,7 +1259,7 @@
     "kart_alt",
     2
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-12T14:18:11.154393+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1253,7 +1271,9 @@
     "baslama": "2026-12-12T13:00:00Z"
    },
    "kategori": "kart",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "1-2",
+   "bildirildi": true
   },
   {
    "anahtar": "e7d99229906cb5415e41b96f3e1319bc#0",
@@ -1423,6 +1443,12 @@
    1,
    0,
    1
+  ],
+  "1ecd00743f9c036a5618d96b3a362bb8": [
+   1,
+   2,
+   0,
+   2
   ]
  },
  "mac_sonuc": {
