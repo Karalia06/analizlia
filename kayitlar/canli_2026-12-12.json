@@ -637,6 +637,131 @@
    },
    "kategori": "korner",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "3d638be17e2915d1d80ad916bd21aaf3#1",
+   "mac_id": "3d638be17e2915d1d80ad916bd21aaf3",
+   "ev": "Erzurum BB",
+   "dep": "Kasimpasa SK",
+   "dakika": 57,
+   "skor": "0-1",
+   "metin": "Kart 4,5 Alt (şu an 2)",
+   "ihtimal": 0.757,
+   "kural": [
+    "kart_alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T11:47:00.118007+00:00",
+   "kategori": "kart",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "3d638be17e2915d1d80ad916bd21aaf3#s1147asonuc25",
+   "mac_id": "3d638be17e2915d1d80ad916bd21aaf3",
+   "ev": "Erzurum BB",
+   "dep": "Kasimpasa SK",
+   "dakika": 57,
+   "skor": "0-1",
+   "metin": "Kasimpasa SK kazanır",
+   "ihtimal": 0.735,
+   "kural": [
+    "kazanir",
+    "dep"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T11:47:00.118007+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "3d638be17e2915d1d80ad916bd21aaf3",
+    "ev": "Erzurum BB",
+    "dep": "Kasimpasa SK",
+    "lig": "Türkiye Süper Lig",
+    "lig_kodu": "soccer_turkey_super_league",
+    "baslama": "2026-12-12T10:30:00Z"
+   },
+   "kategori": "sonuc"
+  },
+  {
+   "anahtar": "3d638be17e2915d1d80ad916bd21aaf3#s1147akg26",
+   "mac_id": "3d638be17e2915d1d80ad916bd21aaf3",
+   "ev": "Erzurum BB",
+   "dep": "Kasimpasa SK",
+   "dakika": 57,
+   "skor": "0-1",
+   "metin": "KG Yok",
+   "ihtimal": 0.581,
+   "kural": [
+    "kg",
+    false
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T11:47:00.118007+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "3d638be17e2915d1d80ad916bd21aaf3",
+    "ev": "Erzurum BB",
+    "dep": "Kasimpasa SK",
+    "lig": "Türkiye Süper Lig",
+    "lig_kodu": "soccer_turkey_super_league",
+    "baslama": "2026-12-12T10:30:00Z"
+   },
+   "kategori": "kg",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "3d638be17e2915d1d80ad916bd21aaf3#s1147akg27",
+   "mac_id": "3d638be17e2915d1d80ad916bd21aaf3",
+   "ev": "Erzurum BB",
+   "dep": "Kasimpasa SK",
+   "dakika": 57,
+   "skor": "0-1",
+   "metin": "KG Var",
+   "ihtimal": 0.419,
+   "kural": [
+    "kg",
+    true
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T11:47:00.118007+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "3d638be17e2915d1d80ad916bd21aaf3",
+    "ev": "Erzurum BB",
+    "dep": "Kasimpasa SK",
+    "lig": "Türkiye Süper Lig",
+    "lig_kodu": "soccer_turkey_super_league",
+    "baslama": "2026-12-12T10:30:00Z"
+   },
+   "kategori": "kg",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "3d638be17e2915d1d80ad916bd21aaf3#s1147asonuc28",
+   "mac_id": "3d638be17e2915d1d80ad916bd21aaf3",
+   "ev": "Erzurum BB",
+   "dep": "Kasimpasa SK",
+   "dakika": 57,
+   "skor": "0-1",
+   "metin": "Beraberlik (MS X)",
+   "ihtimal": 0.203,
+   "kural": [
+    "ms_x",
+    null
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T11:47:00.118007+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "3d638be17e2915d1d80ad916bd21aaf3",
+    "ev": "Erzurum BB",
+    "dep": "Kasimpasa SK",
+    "lig": "Türkiye Süper Lig",
+    "lig_kodu": "soccer_turkey_super_league",
+    "baslama": "2026-12-12T10:30:00Z"
+   },
+   "kategori": "sonuc",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
