@@ -2,7 +2,7 @@
 import math
 from datetime import datetime, timezone
 
-BOYUTLAR = (2, 3, 4, 5)
+BOYUTLAR = (2, 3)   # rapor 12.12: 5'li ve üstü 0/8 → 4'lü/5'li varsayılan değil
 MARJ_ESIK = 0.10   # Rehber 3 §12.1: uluslararası marjı yüksek (sığ piyasa) maçları kupona alma
 KUPON_LIGLERI = {
     "soccer_turkey_super_league", "soccer_uefa_champs_league", "soccer_uefa_europa_league",
@@ -66,7 +66,7 @@ def ad(n):
 # ---------------------------------------------------------------- sistem kuponları
 from itertools import combinations
 
-SISTEMLER = [((2,), 3), ((3,), 4), ((3, 4), 5)]   # 3'ten 2, 4'ten 3, 5'ten 3-4
+SISTEMLER = [((2,), 3)]   # rapor 12.12: sistemler 1/9 → yalnız 3'ten 2 (4'ten 3, 5'ten 3-4 kaldırıldı)
 IDDAA_PAYI = 0.90
 
 

@@ -101,14 +101,19 @@ def _cizgi_bul(ort, sd, hedef, yon):
     return min(adaylar, key=lambda x: abs(p(x) - hedef)), p
 
 
+FARK_GENISLET = 1.15   # rapor 12.12: kazanır %67 dedi, %58 tuttu
+KAZANIR_KUCULT = 0.75
+
+
 def secenekler(m, sd_fark, sd_top, hedef, alt, ust, mevcut=(0, 0)):
     """[(kategori, metin, ihtimal, kural)] — kazanır, handikap, toplam üst/alt.
     Canlıda ortalamalar maç sonu içindir; sd kalan süreye göre küçültülmüş olmalı."""
     c = []
     ev, dep = m["ev"], m["dep"]
+    sd_fark = sd_fark * FARK_GENISLET  # rapor 12.12: favoriler fazla güvenli → çizgiler 1-2 sayı geniş
     p_ev = norm.sf((0 - m["fark_ort"]) / sd_fark) if sd_fark > 0 else float(m["fark_ort"] > 0)
     fav, fav_yon = (ev, 1) if p_ev >= 0.5 else (dep, -1)
-    p_fav = max(p_ev, 1 - p_ev)
+    p_fav = 0.5 + (max(p_ev, 1 - p_ev) - 0.5) * KAZANIR_KUCULT
     c.append(("sonuc", f"{fav} kazanır", p_fav, ("kazanir", "ev" if fav_yon > 0 else "dep")))
     alt_t = dep if fav_yon > 0 else ev
     c.append(("sonuc", f"{alt_t} kazanır", 1 - p_fav, ("kazanir", "dep" if fav_yon > 0 else "ev")))

@@ -4,6 +4,7 @@ from model import gol_beklentisi, skor_tablosu, pazarlar, iy_ms
 
 GUCLU = 0.70
 ORTA = 0.60
+SECIM_DUZELTME = 0.92   # rapor 12.12: ★ ana seçim %68 dedi, %62 tuttu (en yüksek pazarı seçme yanlılığı)
 
 # Tahmin olarak önerilebilecek pazarlar (çok düşük oranlı çifte şans / 1,5 üst hariç)
 ADAYLAR = ["MS 1", "MS 2", "2,5 Üst", "2,5 Alt", "KG Var", "KG Yok"]
@@ -58,8 +59,8 @@ def _analiz_futbol(mac):
     return {
         **mac,
         "lh": round(lh, 2), "la": round(la, 2),
-        "secim": secim, "secim_metin": secim, "ihtimal": round(float(p), 4),
-        "en_dusuk_oran": en_dusuk_oran(p),
+        "secim": secim, "secim_metin": secim, "ihtimal": round(float(p) * SECIM_DUZELTME, 4),
+        "en_dusuk_oran": en_dusuk_oran(p * SECIM_DUZELTME),
         "piyasa_oran": mac["en_iyi_oran"].get(secim),
         "guven": guven,
         "pazarlar": {k: round(float(v), 4) for k, v in pz.items()},
@@ -118,6 +119,10 @@ def secenekler(m, en_fazla=4):
     if ana and not any(x["metin"] == ana for x in out) and ana in pz:
         out.insert(0, {"metin": ana, "p": pz[ana], "en_dusuk": en_dusuk_oran(pz[ana])})
     out = out[:en_fazla]
+    for x in out:  # ★ ana seçimin gösterilen ihtimali yanlılık için düşürülür
+        if x["metin"] == ana:
+            x["p"] = round(float(x["p"]) * SECIM_DUZELTME, 4)
+            x["en_dusuk"] = en_dusuk_oran(x["p"])
     # her maçta bir de 1,50+ oranlı seçenek olsun (ihtimal ≤ %60 → iddaa'da ~1,50 ve üstü)
     yk = [x for x in out if x["p"] <= YUKSEK_UST]
     if yk:

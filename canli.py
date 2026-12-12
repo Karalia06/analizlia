@@ -307,6 +307,8 @@ YUKSEK_ALT, YUKSEK_UST = 0.40, IDDAA_PAYI / EN_DUSUK_ORAN   # 1,50+ oranlı seç
 YUKSEK_HEDEF = 0.57
 OTO_ALT, OTO_UST = 0.65, 0.90          # otomatik canlı tahmin (güvenli, takip edilen)
 GUNLUK_OTO_LIMIT = 25
+OTO_DUZELTME = 0.94                    # rapor 12.12: otomatik canlı %79 dedi, %74 tuttu
+OTO_YASAK = (30, 45)                   # rapor 12.12: 30-45. dakika en zayıf dilim (Brier 0,29)
 SISTEM_ALT, SISTEM_UST, SISTEM_HEDEF = IDDAA_PAYI / 2.30, IDDAA_PAYI / 1.90, 0.43   # ≈1,90-2,30
 SURPRIZ_ALT, SURPRIZ_UST, SURPRIZ_HEDEF = 0.12, IDDAA_PAYI / 3.10, 0.22          # ≈3,10+
 
@@ -432,7 +434,7 @@ def kontrol(durum, dun_durum=None):
         if ad not in ("STATUS_FIRST_HALF", "STATUS_SECOND_HALF"):
             continue
         for i, (a, b) in enumerate(PENCERELER):
-            if not (a <= dk <= b):
+            if not (a <= dk <= b) or OTO_YASAK[0] <= dk <= OTO_YASAK[1]:
                 continue
             anahtar = f"{m['id']}#{i}"
             if any(t["anahtar"] == anahtar for t in tum_tahminler):
@@ -469,7 +471,7 @@ def kontrol(durum, dun_durum=None):
             kategori, metin, p, kural = sec[0]
             durum["tahminler"].append({
                 "anahtar": anahtar, "mac_id": m["id"], "ev": m["ev"], "dep": m["dep"],
-                "dakika": dk, "skor": f"{ev}-{dep}", "metin": metin, "ihtimal": round(p, 3),
+                "dakika": dk, "skor": f"{ev}-{dep}", "metin": metin, "ihtimal": round(p * OTO_DUZELTME, 3),
                 "kural": list(kural), "sonuc": None, "zaman": simd.isoformat(),
                 "kategori": kategori, "sohbet_carpan": round(sx, 3)})
             mac_bilgi = {k_: m[k_] for k_ in ("id", "ev", "dep", "lig", "lig_kodu", "baslama") if k_ in m}
@@ -1501,7 +1503,7 @@ def ortalama_komutu(metin=""):
                f"<i>{bilgi} Sayılar yüzde ihtimal.</i>\n\n") if i == 0 else ""
         telegram.mesaj(bas + metin)
     kmaclar = konsensus.kupon_maclari(sonuclar)
-    kuponlar = kupon.olustur(kmaclar, boyutlar=(2, 3, 4))
+    kuponlar = kupon.olustur(kmaclar, boyutlar=(2, 3))
     if kuponlar:
         telegram.gorsel(kart.kuponlar(kuponlar, kmaclar, baslik="ORTALAMA KUPONLARI"),
                         "🎟 <b>Ortalama kuponları</b>: her maçta kaynakların ortak tahmini kullanıldı.\n"

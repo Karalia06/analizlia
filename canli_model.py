@@ -60,6 +60,7 @@ KART_ORT = {"soccer_turkey_super_league": 5.1, "soccer_spain_la_liga": 5.2,
             "soccer_argentina_primera_division": 5.7, "soccer_brazil_campeonato": 5.2,
             "soccer_greece_super_league": 5.2, "soccer_uefa_champs_league": 4.0}
 DAGILIM = {"korner": 1.25, "kart": 1.35}   # sayılar Poisson'dan daha oynak (varyans/ortalama)
+KART_ONSEL_KAT = 2   # rapor 12.12: canlı kart %58 dedi, %54 tuttu → lig ortalamasına daha çok güven
 ONSEL_DK = 45                              # lig ortalaması kaç dakikalık gözlem değerinde
 
 
@@ -72,7 +73,8 @@ def kalan_sayim(tur, lig, simdiki, dk, carpan=1.0):
     ort = (KORNER_ORT if tur == "korner" else KART_ORT).get(lig, 9.8 if tur == "korner" else 4.5)
     l0 = ort / 93
     gecen = max(1, dk)
-    tempo = (l0 * ONSEL_DK + simdiki) / (ONSEL_DK + gecen)
+    w = ONSEL_DK * (KART_ONSEL_KAT if tur == "kart" else 1)
+    tempo = (l0 * w + simdiki) / (w + gecen)
     return tempo * max(0, 95 - dk) * carpan
 
 

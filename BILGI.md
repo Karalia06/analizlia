@@ -246,3 +246,11 @@ OddsPapi ücretsiz paket (ODDSPAPI_KEY, ayda 250 istek; sayaç kayitlar/oddspapi
 /fixtures sportId=25 (30 dk önbellek) + /odds fixtureId (20 dk) → market 251, outcome 251/252, players["0"].price.
 Büro başına marj arındırma, medyan (Pinnacle 2 kat); en az 2 büro. /hepsi masa tenisi: önümüzdeki 12 saatin ilk 2 maçı
 (1+2 istek). Kaynaklar: oranlar (Analizlia satırı) + Instagram + Telegram kanalları; video/YouTube taranmaz.
+
+## Rapor düzeltmeleri (12.12.2026)
+- ★ ana seçimin gösterilen ihtimali ×0,92 (seçim yanlılığı), otomatik canlı ×0,94.
+- Otomatik canlı tahmin 30-45. dakikalarda verilmez.
+- Basketbol: fark σ ×1,15 (handikap çizgileri daha geniş), kazanır ihtimali 0,5'e doğru ×0,75.
+- Canlı kart: lig ortalaması 2 kat ağırlıklı.
+- Günlük kuponlar yalnız 2'li ve 3'lü; sistem yalnız 3'ten 2.
+- İzlenecek: MS X ve 4,5 Üst (az tahmin edilmiş olabilir) — yeni veriyle tekrar bakılacak.
