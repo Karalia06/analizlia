@@ -513,7 +513,8 @@
   }
  ],
  "bildirilen_sonuclar": [
-  "4563ee054876f9ae7b70e88f7c86041f"
+  "4563ee054876f9ae7b70e88f7c86041f",
+  "c2118d4a94590da00a033fa52ad00cf5"
  ],
  "mac_skor": {
   "dd58d91fd38ea068041fc37be366c5eb": [
@@ -543,9 +544,14 @@
   "4563ee054876f9ae7b70e88f7c86041f": [
    4,
    0
+  ],
+  "c2118d4a94590da00a033fa52ad00cf5": [
+   3,
+   2
   ]
  },
  "mac_sonuc": {
-  "4563ee054876f9ae7b70e88f7c86041f": true
+  "4563ee054876f9ae7b70e88f7c86041f": true,
+  "c2118d4a94590da00a033fa52ad00cf5": true
  }
 }
