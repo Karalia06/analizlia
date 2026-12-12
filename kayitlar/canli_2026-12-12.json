@@ -1030,6 +1030,105 @@
    },
    "kategori": "kart",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "1f5686124b17d6802d5f8ed5cbbfa1b1#1",
+   "mac_id": "1f5686124b17d6802d5f8ed5cbbfa1b1",
+   "ev": "Levante",
+   "dep": "Alavés",
+   "dakika": 55,
+   "skor": "3-0",
+   "metin": "MS 3,5 Üst",
+   "ihtimal": 0.681,
+   "kural": [
+    "gol",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T14:15:07.098146+00:00",
+   "kategori": "gol",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "1f5686124b17d6802d5f8ed5cbbfa1b1#s1415akg40",
+   "mac_id": "1f5686124b17d6802d5f8ed5cbbfa1b1",
+   "ev": "Levante",
+   "dep": "Alavés",
+   "dakika": 55,
+   "skor": "3-0",
+   "metin": "KG Yok",
+   "ihtimal": 0.567,
+   "kural": [
+    "kg",
+    false
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T14:15:07.098146+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "1f5686124b17d6802d5f8ed5cbbfa1b1",
+    "ev": "Levante",
+    "dep": "Alavés",
+    "lig": "İspanya La Liga",
+    "lig_kodu": "soccer_spain_la_liga",
+    "baslama": "2026-12-12T13:00:00Z"
+   },
+   "kategori": "kg",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "1f5686124b17d6802d5f8ed5cbbfa1b1#s1415akg41",
+   "mac_id": "1f5686124b17d6802d5f8ed5cbbfa1b1",
+   "ev": "Levante",
+   "dep": "Alavés",
+   "dakika": 55,
+   "skor": "3-0",
+   "metin": "KG Var",
+   "ihtimal": 0.433,
+   "kural": [
+    "kg",
+    true
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T14:15:07.098146+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "1f5686124b17d6802d5f8ed5cbbfa1b1",
+    "ev": "Levante",
+    "dep": "Alavés",
+    "lig": "İspanya La Liga",
+    "lig_kodu": "soccer_spain_la_liga",
+    "baslama": "2026-12-12T13:00:00Z"
+   },
+   "kategori": "kg",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "1f5686124b17d6802d5f8ed5cbbfa1b1#s1415agol42",
+   "mac_id": "1f5686124b17d6802d5f8ed5cbbfa1b1",
+   "ev": "Levante",
+   "dep": "Alavés",
+   "dakika": 55,
+   "skor": "3-0",
+   "metin": "MS 3,5 Alt",
+   "ihtimal": 0.276,
+   "kural": [
+    "alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T14:15:07.098146+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "1f5686124b17d6802d5f8ed5cbbfa1b1",
+    "ev": "Levante",
+    "dep": "Alavés",
+    "lig": "İspanya La Liga",
+    "lig_kodu": "soccer_spain_la_liga",
+    "baslama": "2026-12-12T13:00:00Z"
+   },
+   "kategori": "gol",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
