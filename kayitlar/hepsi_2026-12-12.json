@@ -62,6 +62,59 @@
    },
    "ortak": null,
    "zaman": "2026-12-12T14:29:46.105870+00:00"
+  },
+  {
+   "mac_id": "2bc28d93b1ed10f1fe59e33cbcff8120",
+   "ev": "Memphis Grizzlies",
+   "dep": "Milwaukee Bucks",
+   "spor": "basketbol",
+   "lig_kodu": "basketball_nba",
+   "bot_metin": "Memphis Grizzlies kazanır",
+   "baslama": "2026-12-12T22:10:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.7547010857568043,
+     "ust": 0.5058415696280206
+    },
+    "siteler": {
+     "ev": 0.755,
+     "ust": 0.505
+    }
+   },
+   "genel": {
+    "ev": 0.7548505736412795,
+    "ust": 0.5054207886536779
+   },
+   "ortak": {
+    "metin": "Memphis Grizzlies kazanır",
+    "p": 0.7548505736412795
+   },
+   "zaman": "2026-12-12T14:50:27.898129+00:00"
+  },
+  {
+   "mac_id": "60f59ebe9a78cc2431a8f7222a5c2c4b",
+   "ev": "Washington Wizards",
+   "dep": "Charlotte Hornets",
+   "spor": "basketbol",
+   "lig_kodu": "basketball_nba",
+   "bot_metin": "Charlotte Hornets kazanır",
+   "baslama": "2026-12-13T00:10:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.5026614142042427,
+     "ust": 0.5
+    },
+    "siteler": {
+     "ev": 0.505,
+     "ust": 0.4849999999999999
+    }
+   },
+   "genel": {
+    "ev": 0.5038307280535398,
+    "ust": 0.4924983117401976
+   },
+   "ortak": null,
+   "zaman": "2026-12-12T14:50:27.898129+00:00"
   }
  ]
 }
