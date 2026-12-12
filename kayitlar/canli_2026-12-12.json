@@ -2741,6 +2741,131 @@
    "tur": "surpriz",
    "bitis_skor": "2-0",
    "bildirildi": true
+  },
+  {
+   "anahtar": "022b0aa470032a22dd22a0c55d67e88a#1",
+   "mac_id": "022b0aa470032a22dd22a0c55d67e88a",
+   "ev": "Eyüpspor",
+   "dep": "Galatasaray",
+   "dakika": 57,
+   "skor": "0-3",
+   "metin": "MS 5,5 Alt",
+   "ihtimal": 0.69,
+   "kural": [
+    "alt",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T17:16:13.891817+00:00",
+   "kategori": "gol",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "022b0aa470032a22dd22a0c55d67e88a#s1716akart103",
+   "mac_id": "022b0aa470032a22dd22a0c55d67e88a",
+   "ev": "Eyüpspor",
+   "dep": "Galatasaray",
+   "dakika": 57,
+   "skor": "0-3",
+   "metin": "Kart 1,5 Üst (şu an 1)",
+   "ihtimal": 0.702,
+   "kural": [
+    "kart_ust",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T17:16:13.891817+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "022b0aa470032a22dd22a0c55d67e88a",
+    "ev": "Eyüpspor",
+    "dep": "Galatasaray",
+    "lig": "Türkiye Süper Lig",
+    "lig_kodu": "soccer_turkey_super_league",
+    "baslama": "2026-12-12T16:00:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "022b0aa470032a22dd22a0c55d67e88a#s1716akorner104",
+   "mac_id": "022b0aa470032a22dd22a0c55d67e88a",
+   "ev": "Eyüpspor",
+   "dep": "Galatasaray",
+   "dakika": 57,
+   "skor": "0-3",
+   "metin": "Korner 2,5 Üst (şu an 1)",
+   "ihtimal": 0.533,
+   "kural": [
+    "korner_ust",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T17:16:13.891817+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "022b0aa470032a22dd22a0c55d67e88a",
+    "ev": "Eyüpspor",
+    "dep": "Galatasaray",
+    "lig": "Türkiye Süper Lig",
+    "lig_kodu": "soccer_turkey_super_league",
+    "baslama": "2026-12-12T16:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "022b0aa470032a22dd22a0c55d67e88a#s1716akorner105",
+   "mac_id": "022b0aa470032a22dd22a0c55d67e88a",
+   "ev": "Eyüpspor",
+   "dep": "Galatasaray",
+   "dakika": 57,
+   "skor": "0-3",
+   "metin": "Korner 2,5 Alt (şu an 1)",
+   "ihtimal": 0.467,
+   "kural": [
+    "korner_alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T17:16:13.891817+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "022b0aa470032a22dd22a0c55d67e88a",
+    "ev": "Eyüpspor",
+    "dep": "Galatasaray",
+    "lig": "Türkiye Süper Lig",
+    "lig_kodu": "soccer_turkey_super_league",
+    "baslama": "2026-12-12T16:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "022b0aa470032a22dd22a0c55d67e88a#s1716akg106",
+   "mac_id": "022b0aa470032a22dd22a0c55d67e88a",
+   "ev": "Eyüpspor",
+   "dep": "Galatasaray",
+   "dakika": 57,
+   "skor": "0-3",
+   "metin": "KG Var",
+   "ihtimal": 0.19,
+   "kural": [
+    "kg",
+    true
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T17:16:13.891817+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "022b0aa470032a22dd22a0c55d67e88a",
+    "ev": "Eyüpspor",
+    "dep": "Galatasaray",
+    "lig": "Türkiye Süper Lig",
+    "lig_kodu": "soccer_turkey_super_league",
+    "baslama": "2026-12-12T16:00:00Z"
+   },
+   "kategori": "kg",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
