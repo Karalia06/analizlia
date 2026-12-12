@@ -568,7 +568,7 @@
     "iy_alt",
     1
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-12T10:58:15.136625+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -580,7 +580,8 @@
     "baslama": "2026-12-12T10:30:00Z"
    },
    "kategori": "iy",
-   "tur": "yuksek"
+   "tur": "yuksek",
+   "bitis_skor": "0-1"
   },
   {
    "anahtar": "3d638be17e2915d1d80ad916bd21aaf3#s1058aiy22",
@@ -595,7 +596,7 @@
     "iy_ust",
     2
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-12T10:58:15.136625+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -607,7 +608,8 @@
     "baslama": "2026-12-12T10:30:00Z"
    },
    "kategori": "iy",
-   "tur": "sistem"
+   "tur": "sistem",
+   "bitis_skor": "0-1"
   },
   {
    "anahtar": "3d638be17e2915d1d80ad916bd21aaf3#s1058akorner23",
