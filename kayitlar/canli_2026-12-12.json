@@ -2314,6 +2314,105 @@
    },
    "kategori": "kg",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "801891db3ea7475f18fd0a6454759397#1",
+   "mac_id": "801891db3ea7475f18fd0a6454759397",
+   "ev": "Fulham",
+   "dep": "Brentford",
+   "dakika": 56,
+   "skor": "0-2",
+   "metin": "MS 2,5 Üst",
+   "ihtimal": 0.695,
+   "kural": [
+    "gol",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T16:18:02.312158+00:00",
+   "kategori": "gol",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "801891db3ea7475f18fd0a6454759397#s1618akorner89",
+   "mac_id": "801891db3ea7475f18fd0a6454759397",
+   "ev": "Fulham",
+   "dep": "Brentford",
+   "dakika": 56,
+   "skor": "0-2",
+   "metin": "Korner 5,5 Üst (şu an 3)",
+   "ihtimal": 0.569,
+   "kural": [
+    "korner_ust",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T16:18:02.312158+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "801891db3ea7475f18fd0a6454759397",
+    "ev": "Fulham",
+    "dep": "Brentford",
+    "lig": "İngiltere Premier Lig",
+    "lig_kodu": "soccer_epl",
+    "baslama": "2026-12-12T15:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "801891db3ea7475f18fd0a6454759397#s1618akorner90",
+   "mac_id": "801891db3ea7475f18fd0a6454759397",
+   "ev": "Fulham",
+   "dep": "Brentford",
+   "dakika": 56,
+   "skor": "0-2",
+   "metin": "Korner 5,5 Alt (şu an 3)",
+   "ihtimal": 0.431,
+   "kural": [
+    "korner_alt",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T16:18:02.312158+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "801891db3ea7475f18fd0a6454759397",
+    "ev": "Fulham",
+    "dep": "Brentford",
+    "lig": "İngiltere Premier Lig",
+    "lig_kodu": "soccer_epl",
+    "baslama": "2026-12-12T15:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "801891db3ea7475f18fd0a6454759397#s1618akorner91",
+   "mac_id": "801891db3ea7475f18fd0a6454759397",
+   "ev": "Fulham",
+   "dep": "Brentford",
+   "dakika": 56,
+   "skor": "0-2",
+   "metin": "Korner 4,5 Alt (şu an 3)",
+   "ihtimal": 0.221,
+   "kural": [
+    "korner_alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T16:18:02.312158+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "801891db3ea7475f18fd0a6454759397",
+    "ev": "Fulham",
+    "dep": "Brentford",
+    "lig": "İngiltere Premier Lig",
+    "lig_kodu": "soccer_epl",
+    "baslama": "2026-12-12T15:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
