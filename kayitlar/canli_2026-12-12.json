@@ -3009,6 +3009,131 @@
    },
    "kategori": "korner",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "6f104e29ae14ebba34d3b1059afbb51b#0",
+   "mac_id": "6f104e29ae14ebba34d3b1059afbb51b",
+   "ev": "Manchester City",
+   "dep": "Chelsea",
+   "dakika": 25,
+   "skor": "0-1",
+   "metin": "KG Var",
+   "ihtimal": 0.716,
+   "kural": [
+    "kg",
+    true
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T17:56:30.902985+00:00",
+   "kategori": "kg",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "6f104e29ae14ebba34d3b1059afbb51b#s1756asonuc113",
+   "mac_id": "6f104e29ae14ebba34d3b1059afbb51b",
+   "ev": "Manchester City",
+   "dep": "Chelsea",
+   "dakika": 25,
+   "skor": "0-1",
+   "metin": "Çifte Şans: Chelsea kaybetmez",
+   "ihtimal": 0.764,
+   "kural": [
+    "cs",
+    "dep"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T17:56:30.902985+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "6f104e29ae14ebba34d3b1059afbb51b",
+    "ev": "Manchester City",
+    "dep": "Chelsea",
+    "lig": "İngiltere Premier Lig",
+    "lig_kodu": "soccer_epl",
+    "baslama": "2026-12-12T17:30:00Z"
+   },
+   "kategori": "sonuc"
+  },
+  {
+   "anahtar": "6f104e29ae14ebba34d3b1059afbb51b#s1756agol114",
+   "mac_id": "6f104e29ae14ebba34d3b1059afbb51b",
+   "ev": "Manchester City",
+   "dep": "Chelsea",
+   "dakika": 25,
+   "skor": "0-1",
+   "metin": "MS 3,5 Alt",
+   "ihtimal": 0.573,
+   "kural": [
+    "alt",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T17:56:30.902985+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "6f104e29ae14ebba34d3b1059afbb51b",
+    "ev": "Manchester City",
+    "dep": "Chelsea",
+    "lig": "İngiltere Premier Lig",
+    "lig_kodu": "soccer_epl",
+    "baslama": "2026-12-12T17:30:00Z"
+   },
+   "kategori": "gol",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "6f104e29ae14ebba34d3b1059afbb51b#s1756agol115",
+   "mac_id": "6f104e29ae14ebba34d3b1059afbb51b",
+   "ev": "Manchester City",
+   "dep": "Chelsea",
+   "dakika": 25,
+   "skor": "0-1",
+   "metin": "MS 3,5 Üst",
+   "ihtimal": 0.427,
+   "kural": [
+    "gol",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T17:56:30.902985+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "6f104e29ae14ebba34d3b1059afbb51b",
+    "ev": "Manchester City",
+    "dep": "Chelsea",
+    "lig": "İngiltere Premier Lig",
+    "lig_kodu": "soccer_epl",
+    "baslama": "2026-12-12T17:30:00Z"
+   },
+   "kategori": "gol",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "6f104e29ae14ebba34d3b1059afbb51b#s1756akorner116",
+   "mac_id": "6f104e29ae14ebba34d3b1059afbb51b",
+   "ev": "Manchester City",
+   "dep": "Chelsea",
+   "dakika": 25,
+   "skor": "0-1",
+   "metin": "Korner 6,5 Alt (şu an 2)",
+   "ihtimal": 0.206,
+   "kural": [
+    "korner_alt",
+    6
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T17:56:30.902985+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "6f104e29ae14ebba34d3b1059afbb51b",
+    "ev": "Manchester City",
+    "dep": "Chelsea",
+    "lig": "İngiltere Premier Lig",
+    "lig_kodu": "soccer_epl",
+    "baslama": "2026-12-12T17:30:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
