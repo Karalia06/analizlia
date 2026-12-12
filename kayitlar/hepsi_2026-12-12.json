@@ -1,0 +1,67 @@
+{
+ "kayitlar": [
+  {
+   "mac_id": "cd4d6c252dcada028532b63ea337796f",
+   "ev": "Boston Bruins",
+   "dep": "New Jersey Devils",
+   "spor": "hokey",
+   "lig_kodu": "icehockey_nhl",
+   "bot_metin": "New Jersey Devils kazanır",
+   "baslama": "2026-12-12T18:10:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.4132202944758379,
+     "ust": null
+    },
+    "siteler": {
+     "ev": 0.405,
+     "ust": null
+    },
+    "video": {
+     "ev": 0.20661014723791896,
+     "ust": null,
+     "n": 2
+    }
+   },
+   "genel": {
+    "ev": 0.33323093722998237,
+    "ust": null
+   },
+   "ortak": {
+    "metin": "New Jersey Devils kazanır",
+    "p": 0.6667690627700176
+   },
+   "zaman": "2026-12-12T14:29:46.105870+00:00"
+  },
+  {
+   "mac_id": "25ac7d975297fc5f07966b2e275c18df",
+   "ev": "Columbus Blue Jackets",
+   "dep": "Montréal Canadiens",
+   "spor": "hokey",
+   "lig_kodu": "icehockey_nhl",
+   "bot_metin": "Montréal Canadiens kazanır",
+   "baslama": "2026-12-12T18:10:00Z",
+   "kaynaklar": {
+    "analizlia": {
+     "ev": 0.47362161687400045,
+     "ust": null
+    },
+    "siteler": {
+     "ev": 0.475,
+     "ust": null
+    },
+    "video": {
+     "ev": 0.7368108084370002,
+     "ust": null,
+     "n": 2
+    }
+   },
+   "genel": {
+    "ev": 0.5682188198819205,
+    "ust": null
+   },
+   "ortak": null,
+   "zaman": "2026-12-12T14:29:46.105870+00:00"
+  }
+ ]
+}
