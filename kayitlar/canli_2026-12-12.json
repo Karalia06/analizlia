@@ -780,6 +780,256 @@
    "tur": "surpriz",
    "bitis_skor": "0-1",
    "bildirildi": true
+  },
+  {
+   "anahtar": "1ecd00743f9c036a5618d96b3a362bb8#0",
+   "mac_id": "1ecd00743f9c036a5618d96b3a362bb8",
+   "ev": "Alanyaspor",
+   "dep": "Samsunspor",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "MS 2,5 Alt",
+   "ihtimal": 0.704,
+   "kural": [
+    "alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T13:26:39.278343+00:00",
+   "kategori": "gol",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "1ecd00743f9c036a5618d96b3a362bb8#s1326akart30",
+   "mac_id": "1ecd00743f9c036a5618d96b3a362bb8",
+   "ev": "Alanyaspor",
+   "dep": "Samsunspor",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Kart 4,5 Alt (şu an 0)",
+   "ihtimal": 0.769,
+   "kural": [
+    "kart_alt",
+    4
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T13:26:39.278343+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "1ecd00743f9c036a5618d96b3a362bb8",
+    "ev": "Alanyaspor",
+    "dep": "Samsunspor",
+    "lig": "Türkiye Süper Lig",
+    "lig_kodu": "soccer_turkey_super_league",
+    "baslama": "2026-12-12T13:00:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "1ecd00743f9c036a5618d96b3a362bb8#s1326akart31",
+   "mac_id": "1ecd00743f9c036a5618d96b3a362bb8",
+   "ev": "Alanyaspor",
+   "dep": "Samsunspor",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Kart 2,5 Üst (şu an 0)",
+   "ihtimal": 0.574,
+   "kural": [
+    "kart_ust",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T13:26:39.278343+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "1ecd00743f9c036a5618d96b3a362bb8",
+    "ev": "Alanyaspor",
+    "dep": "Samsunspor",
+    "lig": "Türkiye Süper Lig",
+    "lig_kodu": "soccer_turkey_super_league",
+    "baslama": "2026-12-12T13:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "1ecd00743f9c036a5618d96b3a362bb8#s1326akart32",
+   "mac_id": "1ecd00743f9c036a5618d96b3a362bb8",
+   "ev": "Alanyaspor",
+   "dep": "Samsunspor",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Kart 2,5 Alt (şu an 0)",
+   "ihtimal": 0.426,
+   "kural": [
+    "kart_alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T13:26:39.278343+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "1ecd00743f9c036a5618d96b3a362bb8",
+    "ev": "Alanyaspor",
+    "dep": "Samsunspor",
+    "lig": "Türkiye Süper Lig",
+    "lig_kodu": "soccer_turkey_super_league",
+    "baslama": "2026-12-12T13:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "1ecd00743f9c036a5618d96b3a362bb8#s1326akorner33",
+   "mac_id": "1ecd00743f9c036a5618d96b3a362bb8",
+   "ev": "Alanyaspor",
+   "dep": "Samsunspor",
+   "dakika": 27,
+   "skor": "0-0",
+   "metin": "Korner 12,5 Üst (şu an 3)",
+   "ihtimal": 0.222,
+   "kural": [
+    "korner_ust",
+    13
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T13:26:39.278343+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "1ecd00743f9c036a5618d96b3a362bb8",
+    "ev": "Alanyaspor",
+    "dep": "Samsunspor",
+    "lig": "Türkiye Süper Lig",
+    "lig_kodu": "soccer_turkey_super_league",
+    "baslama": "2026-12-12T13:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
+  },
+  {
+   "anahtar": "1f5686124b17d6802d5f8ed5cbbfa1b1#0",
+   "mac_id": "1f5686124b17d6802d5f8ed5cbbfa1b1",
+   "ev": "Levante",
+   "dep": "Alavés",
+   "dakika": 25,
+   "skor": "2-0",
+   "metin": "Korner 8,5 Alt (şu an 1)",
+   "ihtimal": 0.716,
+   "kural": [
+    "korner_alt",
+    8
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T13:26:39.278343+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "1f5686124b17d6802d5f8ed5cbbfa1b1#s1326akart35",
+   "mac_id": "1f5686124b17d6802d5f8ed5cbbfa1b1",
+   "ev": "Levante",
+   "dep": "Alavés",
+   "dakika": 25,
+   "skor": "2-0",
+   "metin": "Kart 1,5 Üst (şu an 0)",
+   "ihtimal": 0.764,
+   "kural": [
+    "kart_ust",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T13:26:39.278343+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "1f5686124b17d6802d5f8ed5cbbfa1b1",
+    "ev": "Levante",
+    "dep": "Alavés",
+    "lig": "İspanya La Liga",
+    "lig_kodu": "soccer_spain_la_liga",
+    "baslama": "2026-12-12T13:00:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "1f5686124b17d6802d5f8ed5cbbfa1b1#s1326akart36",
+   "mac_id": "1f5686124b17d6802d5f8ed5cbbfa1b1",
+   "ev": "Levante",
+   "dep": "Alavés",
+   "dakika": 25,
+   "skor": "2-0",
+   "metin": "Kart 2,5 Üst (şu an 0)",
+   "ihtimal": 0.556,
+   "kural": [
+    "kart_ust",
+    3
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T13:26:39.278343+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "1f5686124b17d6802d5f8ed5cbbfa1b1",
+    "ev": "Levante",
+    "dep": "Alavés",
+    "lig": "İspanya La Liga",
+    "lig_kodu": "soccer_spain_la_liga",
+    "baslama": "2026-12-12T13:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "1f5686124b17d6802d5f8ed5cbbfa1b1#s1326akart37",
+   "mac_id": "1f5686124b17d6802d5f8ed5cbbfa1b1",
+   "ev": "Levante",
+   "dep": "Alavés",
+   "dakika": 25,
+   "skor": "2-0",
+   "metin": "Kart 2,5 Alt (şu an 0)",
+   "ihtimal": 0.444,
+   "kural": [
+    "kart_alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T13:26:39.278343+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "1f5686124b17d6802d5f8ed5cbbfa1b1",
+    "ev": "Levante",
+    "dep": "Alavés",
+    "lig": "İspanya La Liga",
+    "lig_kodu": "soccer_spain_la_liga",
+    "baslama": "2026-12-12T13:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "1f5686124b17d6802d5f8ed5cbbfa1b1#s1326akart38",
+   "mac_id": "1f5686124b17d6802d5f8ed5cbbfa1b1",
+   "ev": "Levante",
+   "dep": "Alavés",
+   "dakika": 25,
+   "skor": "2-0",
+   "metin": "Kart 4,5 Üst (şu an 0)",
+   "ihtimal": 0.216,
+   "kural": [
+    "kart_ust",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T13:26:39.278343+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "1f5686124b17d6802d5f8ed5cbbfa1b1",
+    "ev": "Levante",
+    "dep": "Alavés",
+    "lig": "İspanya La Liga",
+    "lig_kodu": "soccer_spain_la_liga",
+    "baslama": "2026-12-12T13:00:00Z"
+   },
+   "kategori": "kart",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
