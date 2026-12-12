@@ -1,0 +1,391 @@
+{
+ "tum": [
+  {
+   "id": "cd4d6c252dcada028532b63ea337796f",
+   "ev": "Boston Bruins",
+   "dep": "New Jersey Devils",
+   "baslama": "2026-12-12T18:10:00Z",
+   "p": [
+    0.4132202944758379,
+    0.586779705524162
+   ],
+   "pay": 0.026152822560008282,
+   "en_iyi_oran": {
+    "MS 1": 2.44,
+    "MS 2": 1.68
+   },
+   "buro_sayisi": 11,
+   "spor": "hokey",
+   "lig": "NHL",
+   "lig_kodu": "icehockey_nhl",
+   "secim": "MS 2",
+   "secim_metin": "New Jersey Devils kazanır",
+   "ihtimal": 0.5868,
+   "en_dusuk_oran": 1.71,
+   "piyasa_oran": 1.68,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.4132,
+    "MS 2": 0.5868
+   }
+  },
+  {
+   "id": "25ac7d975297fc5f07966b2e275c18df",
+   "ev": "Columbus Blue Jackets",
+   "dep": "Montréal Canadiens",
+   "baslama": "2026-12-12T18:10:00Z",
+   "p": [
+    0.47362161687400045,
+    0.5263783831259995
+   ],
+   "pay": 0.023071301806034006,
+   "en_iyi_oran": {
+    "MS 1": 2.1,
+    "MS 2": 1.9
+   },
+   "buro_sayisi": 11,
+   "spor": "hokey",
+   "lig": "NHL",
+   "lig_kodu": "icehockey_nhl",
+   "secim": "MS 2",
+   "secim_metin": "Montréal Canadiens kazanır",
+   "ihtimal": 0.5264,
+   "en_dusuk_oran": 1.9,
+   "piyasa_oran": 1.9,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.4736,
+    "MS 2": 0.5264
+   }
+  },
+  {
+   "id": "a3066dd507a75c9412afe7c8c369591b",
+   "ev": "Minnesota Wild",
+   "dep": "Winnipeg Jets",
+   "baslama": "2026-12-12T20:40:00Z",
+   "p": [
+    0.6511478366335566,
+    0.3488521633664434
+   ],
+   "pay": 0.02588801926550266,
+   "en_iyi_oran": {
+    "MS 1": 1.53,
+    "MS 2": 2.86
+   },
+   "buro_sayisi": 11,
+   "spor": "hokey",
+   "lig": "NHL",
+   "lig_kodu": "icehockey_nhl",
+   "secim": "MS 1",
+   "secim_metin": "Minnesota Wild kazanır",
+   "ihtimal": 0.6511,
+   "en_dusuk_oran": 1.54,
+   "piyasa_oran": 1.53,
+   "guven": "ORTA",
+   "pazarlar": {
+    "MS 1": 0.6511,
+    "MS 2": 0.3489
+   }
+  },
+  {
+   "id": "841609ac3b663bebe3c992a14ad278a8",
+   "ev": "Tampa Bay Lightning",
+   "dep": "Pittsburgh Penguins",
+   "baslama": "2026-12-12T20:40:00Z",
+   "p": [
+    0.575762814481588,
+    0.4242371855184121
+   ],
+   "pay": 0.026831785345717396,
+   "en_iyi_oran": {
+    "MS 1": 1.71,
+    "MS 2": 2.4
+   },
+   "buro_sayisi": 11,
+   "spor": "hokey",
+   "lig": "NHL",
+   "lig_kodu": "icehockey_nhl",
+   "secim": "MS 1",
+   "secim_metin": "Tampa Bay Lightning kazanır",
+   "ihtimal": 0.5758,
+   "en_dusuk_oran": 1.74,
+   "piyasa_oran": 1.71,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.5758,
+    "MS 2": 0.4242
+   }
+  },
+  {
+   "id": "1b921c60ae6a78a7f450f633028c2b4d",
+   "ev": "Buffalo Sabres",
+   "dep": "Anaheim Ducks",
+   "baslama": "2026-12-13T00:10:00Z",
+   "p": [
+    0.5435389160936784,
+    0.4564610839063216
+   ],
+   "pay": 0.025039123630672844,
+   "en_iyi_oran": {
+    "MS 1": 1.81,
+    "MS 2": 2.18
+   },
+   "buro_sayisi": 11,
+   "spor": "hokey",
+   "lig": "NHL",
+   "lig_kodu": "icehockey_nhl",
+   "secim": "MS 1",
+   "secim_metin": "Buffalo Sabres kazanır",
+   "ihtimal": 0.5435,
+   "en_dusuk_oran": 1.84,
+   "piyasa_oran": 1.81,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.5435,
+    "MS 2": 0.4565
+   }
+  },
+  {
+   "id": "c6256585fbe453140d5f7901e7df4030",
+   "ev": "Chicago Blackhawks",
+   "dep": "Utah Mammoth",
+   "baslama": "2026-12-13T00:10:00Z",
+   "p": [
+    0.33501639079557055,
+    0.6649836092044296
+   ],
+   "pay": 0.02532602532602546,
+   "en_iyi_oran": {
+    "MS 1": 2.9,
+    "MS 2": 1.5
+   },
+   "buro_sayisi": 11,
+   "spor": "hokey",
+   "lig": "NHL",
+   "lig_kodu": "icehockey_nhl",
+   "secim": "MS 2",
+   "secim_metin": "Utah Mammoth kazanır",
+   "ihtimal": 0.665,
+   "en_dusuk_oran": 1.51,
+   "piyasa_oran": 1.5,
+   "guven": "ORTA",
+   "pazarlar": {
+    "MS 1": 0.335,
+    "MS 2": 0.665
+   }
+  },
+  {
+   "id": "02990df1da855144ec73b4ac0382ee9e",
+   "ev": "Detroit Red Wings",
+   "dep": "Florida Panthers",
+   "baslama": "2026-12-13T00:10:00Z",
+   "p": [
+    0.34748001160083825,
+    0.6525199883991616
+   ],
+   "pay": 0.012504665920119562,
+   "en_iyi_oran": {
+    "MS 1": 2.82,
+    "MS 2": 1.53
+   },
+   "buro_sayisi": 11,
+   "spor": "hokey",
+   "lig": "NHL",
+   "lig_kodu": "icehockey_nhl",
+   "secim": "MS 2",
+   "secim_metin": "Florida Panthers kazanır",
+   "ihtimal": 0.6525,
+   "en_dusuk_oran": 1.54,
+   "piyasa_oran": 1.53,
+   "guven": "ORTA",
+   "pazarlar": {
+    "MS 1": 0.3475,
+    "MS 2": 0.6525
+   }
+  },
+  {
+   "id": "9b364c91baaa73e1c8f6e30294dcaf0e",
+   "ev": "Ottawa Senators",
+   "dep": "Edmonton Oilers",
+   "baslama": "2026-12-13T00:10:00Z",
+   "p": [
+    0.5665550524393627,
+    0.43344494756063734
+   ],
+   "pay": 0.024463253509496408,
+   "en_iyi_oran": {
+    "MS 1": 1.77,
+    "MS 2": 2.26
+   },
+   "buro_sayisi": 11,
+   "spor": "hokey",
+   "lig": "NHL",
+   "lig_kodu": "icehockey_nhl",
+   "secim": "MS 1",
+   "secim_metin": "Ottawa Senators kazanır",
+   "ihtimal": 0.5666,
+   "en_dusuk_oran": 1.77,
+   "piyasa_oran": 1.77,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.5666,
+    "MS 2": 0.4334
+   }
+  },
+  {
+   "id": "b4047c12d26cd05e2b535cbad982602a",
+   "ev": "Toronto Maple Leafs",
+   "dep": "Vegas Golden Knights",
+   "baslama": "2026-12-13T00:10:00Z",
+   "p": [
+    0.427928861296617,
+    0.5720711387033831
+   ],
+   "pay": 0.02727319774362158,
+   "en_iyi_oran": {
+    "MS 1": 2.35,
+    "MS 2": 1.77
+   },
+   "buro_sayisi": 11,
+   "spor": "hokey",
+   "lig": "NHL",
+   "lig_kodu": "icehockey_nhl",
+   "secim": "MS 2",
+   "secim_metin": "Vegas Golden Knights kazanır",
+   "ihtimal": 0.5721,
+   "en_dusuk_oran": 1.75,
+   "piyasa_oran": 1.77,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.4279,
+    "MS 2": 0.5721
+   }
+  },
+  {
+   "id": "87338bd47177a7e0825e609914a42ca2",
+   "ev": "Dallas Stars",
+   "dep": "St Louis Blues",
+   "baslama": "2026-12-13T01:10:00Z",
+   "p": [
+    0.6383438645550182,
+    0.3616561354449819
+   ],
+   "pay": 0.025290498974709585,
+   "en_iyi_oran": {
+    "MS 1": 1.56,
+    "MS 2": 2.76
+   },
+   "buro_sayisi": 11,
+   "spor": "hokey",
+   "lig": "NHL",
+   "lig_kodu": "icehockey_nhl",
+   "secim": "MS 1",
+   "secim_metin": "Dallas Stars kazanır",
+   "ihtimal": 0.6383,
+   "en_dusuk_oran": 1.57,
+   "piyasa_oran": 1.56,
+   "guven": "ORTA",
+   "pazarlar": {
+    "MS 1": 0.6383,
+    "MS 2": 0.3617
+   }
+  },
+  {
+   "id": "2487a8e959551ef4e5f6ebdffddcf493",
+   "ev": "Colorado Avalanche",
+   "dep": "Washington Capitals",
+   "baslama": "2026-12-13T02:10:00Z",
+   "p": [
+    0.5564264905182839,
+    0.4435735094817162
+   ],
+   "pay": 0.024802822748028364,
+   "en_iyi_oran": {
+    "MS 1": 1.79,
+    "MS 2": 2.3
+   },
+   "buro_sayisi": 11,
+   "spor": "hokey",
+   "lig": "NHL",
+   "lig_kodu": "icehockey_nhl",
+   "secim": "MS 1",
+   "secim_metin": "Colorado Avalanche kazanır",
+   "ihtimal": 0.5564,
+   "en_dusuk_oran": 1.8,
+   "piyasa_oran": 1.79,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.5564,
+    "MS 2": 0.4436
+   }
+  },
+  {
+   "id": "5f054b2711b045e762f56ce49f345520",
+   "ev": "Los Angeles Kings",
+   "dep": "Vancouver Canucks",
+   "baslama": "2026-12-13T03:10:00Z",
+   "p": [
+    0.6964384029974977,
+    0.3035615970025023
+   ],
+   "pay": 0.006993006993007089,
+   "en_iyi_oran": {
+    "MS 1": 1.43,
+    "MS 2": 3.25
+   },
+   "buro_sayisi": 11,
+   "spor": "hokey",
+   "lig": "NHL",
+   "lig_kodu": "icehockey_nhl",
+   "secim": "MS 1",
+   "secim_metin": "Los Angeles Kings kazanır",
+   "ihtimal": 0.6964,
+   "en_dusuk_oran": 1.44,
+   "piyasa_oran": 1.43,
+   "guven": "ORTA",
+   "pazarlar": {
+    "MS 1": 0.6964,
+    "MS 2": 0.3036
+   }
+  },
+  {
+   "id": "651812cd9f87fb995b4d36ecb9475ec6",
+   "ev": "Seattle Kraken",
+   "dep": "Nashville Predators",
+   "baslama": "2026-12-13T03:10:00Z",
+   "p": [
+    0.4087360658042315,
+    0.5912639341957686
+   ],
+   "pay": 0.02435056682425918,
+   "en_iyi_oran": {
+    "MS 1": 2.42,
+    "MS 2": 1.67
+   },
+   "buro_sayisi": 11,
+   "spor": "hokey",
+   "lig": "NHL",
+   "lig_kodu": "icehockey_nhl",
+   "secim": "MS 2",
+   "secim_metin": "Nashville Predators kazanır",
+   "ihtimal": 0.5913,
+   "en_dusuk_oran": 1.7,
+   "piyasa_oran": 1.67,
+   "guven": null,
+   "pazarlar": {
+    "MS 1": 0.4087,
+    "MS 2": 0.5913
+   }
+  }
+ ],
+ "secilen": [
+  "02990df1da855144ec73b4ac0382ee9e",
+  "5f054b2711b045e762f56ce49f345520",
+  "87338bd47177a7e0825e609914a42ca2",
+  "a3066dd507a75c9412afe7c8c369591b",
+  "c6256585fbe453140d5f7901e7df4030"
+ ],
+ "cekilis": {
+  "hokey": "2026-12-12T14:29:46.106330+00:00"
+ }
+}
