@@ -524,10 +524,12 @@
     "korner_ust",
     5
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-12T10:58:15.136625+00:00",
    "kategori": "korner",
-   "sohbet_carpan": 1.0
+   "sohbet_carpan": 1.0,
+   "bitis_skor": "0-1",
+   "bildirildi": true
   },
   {
    "anahtar": "3d638be17e2915d1d80ad916bd21aaf3#s1058agol20",
@@ -542,7 +544,7 @@
     "alt",
     3
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-12T10:58:15.136625+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -553,7 +555,9 @@
     "lig_kodu": "soccer_turkey_super_league",
     "baslama": "2026-12-12T10:30:00Z"
    },
-   "kategori": "gol"
+   "kategori": "gol",
+   "bitis_skor": "0-1",
+   "bildirildi": true
   },
   {
    "anahtar": "3d638be17e2915d1d80ad916bd21aaf3#s1058aiy21",
@@ -581,7 +585,8 @@
    },
    "kategori": "iy",
    "tur": "yuksek",
-   "bitis_skor": "0-1"
+   "bitis_skor": "0-1",
+   "bildirildi": true
   },
   {
    "anahtar": "3d638be17e2915d1d80ad916bd21aaf3#s1058aiy22",
@@ -609,7 +614,8 @@
    },
    "kategori": "iy",
    "tur": "sistem",
-   "bitis_skor": "0-1"
+   "bitis_skor": "0-1",
+   "bildirildi": true
   },
   {
    "anahtar": "3d638be17e2915d1d80ad916bd21aaf3#s1058akorner23",
@@ -624,7 +630,7 @@
     "korner_ust",
     9
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-12T10:58:15.136625+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -636,7 +642,9 @@
     "baslama": "2026-12-12T10:30:00Z"
    },
    "kategori": "korner",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "0-1",
+   "bildirildi": true
   },
   {
    "anahtar": "3d638be17e2915d1d80ad916bd21aaf3#1",
@@ -651,10 +659,12 @@
     "kart_alt",
     4
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-12T11:47:00.118007+00:00",
    "kategori": "kart",
-   "sohbet_carpan": 1.0
+   "sohbet_carpan": 1.0,
+   "bitis_skor": "0-1",
+   "bildirildi": true
   },
   {
    "anahtar": "3d638be17e2915d1d80ad916bd21aaf3#s1147asonuc25",
@@ -669,7 +679,7 @@
     "kazanir",
     "dep"
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-12T11:47:00.118007+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -680,7 +690,9 @@
     "lig_kodu": "soccer_turkey_super_league",
     "baslama": "2026-12-12T10:30:00Z"
    },
-   "kategori": "sonuc"
+   "kategori": "sonuc",
+   "bitis_skor": "0-1",
+   "bildirildi": true
   },
   {
    "anahtar": "3d638be17e2915d1d80ad916bd21aaf3#s1147akg26",
@@ -695,7 +707,7 @@
     "kg",
     false
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-12T11:47:00.118007+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -707,7 +719,9 @@
     "baslama": "2026-12-12T10:30:00Z"
    },
    "kategori": "kg",
-   "tur": "yuksek"
+   "tur": "yuksek",
+   "bitis_skor": "0-1",
+   "bildirildi": true
   },
   {
    "anahtar": "3d638be17e2915d1d80ad916bd21aaf3#s1147akg27",
@@ -722,7 +736,7 @@
     "kg",
     true
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-12T11:47:00.118007+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -734,7 +748,9 @@
     "baslama": "2026-12-12T10:30:00Z"
    },
    "kategori": "kg",
-   "tur": "sistem"
+   "tur": "sistem",
+   "bitis_skor": "0-1",
+   "bildirildi": true
   },
   {
    "anahtar": "3d638be17e2915d1d80ad916bd21aaf3#s1147asonuc28",
@@ -749,7 +765,7 @@
     "ms_x",
     null
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-12T11:47:00.118007+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -761,7 +777,9 @@
     "baslama": "2026-12-12T10:30:00Z"
    },
    "kategori": "sonuc",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "0-1",
+   "bildirildi": true
   }
  ],
  "bildirilen_sonuclar": [
@@ -800,6 +818,12 @@
   "c2118d4a94590da00a033fa52ad00cf5": [
    3,
    2
+  ],
+  "3d638be17e2915d1d80ad916bd21aaf3": [
+   0,
+   1,
+   0,
+   1
   ]
  },
  "mac_sonuc": {
