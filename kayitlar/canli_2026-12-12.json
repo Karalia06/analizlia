@@ -1917,6 +1917,131 @@
    },
    "kategori": "kart",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "b98705db1a69c7166527803c3fb333fb#0",
+   "mac_id": "b98705db1a69c7166527803c3fb333fb",
+   "ev": "Villarreal",
+   "dep": "Rayo Vallecano",
+   "dakika": 26,
+   "skor": "1-0",
+   "metin": "Korner 14,5 Alt (şu an 4)",
+   "ihtimal": 0.702,
+   "kural": [
+    "korner_alt",
+    14
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T15:41:25.756880+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "b98705db1a69c7166527803c3fb333fb#s1541akart74",
+   "mac_id": "b98705db1a69c7166527803c3fb333fb",
+   "ev": "Villarreal",
+   "dep": "Rayo Vallecano",
+   "dakika": 26,
+   "skor": "1-0",
+   "metin": "Kart 1,5 Üst (şu an 0)",
+   "ihtimal": 0.713,
+   "kural": [
+    "kart_ust",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T15:41:25.756880+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "b98705db1a69c7166527803c3fb333fb",
+    "ev": "Villarreal",
+    "dep": "Rayo Vallecano",
+    "lig": "İspanya La Liga",
+    "lig_kodu": "soccer_spain_la_liga",
+    "baslama": "2026-12-12T15:15:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "b98705db1a69c7166527803c3fb333fb#s1541akorner75",
+   "mac_id": "b98705db1a69c7166527803c3fb333fb",
+   "ev": "Villarreal",
+   "dep": "Rayo Vallecano",
+   "dakika": 26,
+   "skor": "1-0",
+   "metin": "Korner 11,5 Üst (şu an 4)",
+   "ihtimal": 0.593,
+   "kural": [
+    "korner_ust",
+    12
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T15:41:25.756880+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "b98705db1a69c7166527803c3fb333fb",
+    "ev": "Villarreal",
+    "dep": "Rayo Vallecano",
+    "lig": "İspanya La Liga",
+    "lig_kodu": "soccer_spain_la_liga",
+    "baslama": "2026-12-12T15:15:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "b98705db1a69c7166527803c3fb333fb#s1541akorner76",
+   "mac_id": "b98705db1a69c7166527803c3fb333fb",
+   "ev": "Villarreal",
+   "dep": "Rayo Vallecano",
+   "dakika": 26,
+   "skor": "1-0",
+   "metin": "Korner 11,5 Alt (şu an 4)",
+   "ihtimal": 0.407,
+   "kural": [
+    "korner_alt",
+    11
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T15:41:25.756880+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "b98705db1a69c7166527803c3fb333fb",
+    "ev": "Villarreal",
+    "dep": "Rayo Vallecano",
+    "lig": "İspanya La Liga",
+    "lig_kodu": "soccer_spain_la_liga",
+    "baslama": "2026-12-12T15:15:00Z"
+   },
+   "kategori": "korner",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "b98705db1a69c7166527803c3fb333fb#s1541akorner77",
+   "mac_id": "b98705db1a69c7166527803c3fb333fb",
+   "ev": "Villarreal",
+   "dep": "Rayo Vallecano",
+   "dakika": 26,
+   "skor": "1-0",
+   "metin": "Korner 14,5 Üst (şu an 4)",
+   "ihtimal": 0.253,
+   "kural": [
+    "korner_ust",
+    15
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T15:41:25.756880+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "b98705db1a69c7166527803c3fb333fb",
+    "ev": "Villarreal",
+    "dep": "Rayo Vallecano",
+    "lig": "İspanya La Liga",
+    "lig_kodu": "soccer_spain_la_liga",
+    "baslama": "2026-12-12T15:15:00Z"
+   },
+   "kategori": "korner",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
