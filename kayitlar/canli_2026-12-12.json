@@ -1701,10 +1701,12 @@
     "korner_ust",
     13
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-12T15:26:14.335242+00:00",
    "kategori": "korner",
-   "sohbet_carpan": 1.0
+   "sohbet_carpan": 1.0,
+   "bitis_skor": "0-3",
+   "bildirildi": true
   },
   {
    "anahtar": "719efb642d4e7a8c77f8eb9bd37e0039#s1526akart64",
@@ -1719,7 +1721,7 @@
     "kart_alt",
     3
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-12T15:26:14.335242+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1730,7 +1732,9 @@
     "lig_kodu": "soccer_epl",
     "baslama": "2026-12-12T15:00:00Z"
    },
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "0-3",
+   "bildirildi": true
   },
   {
    "anahtar": "719efb642d4e7a8c77f8eb9bd37e0039#s1526akart65",
@@ -1745,7 +1749,7 @@
     "kart_ust",
     2
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-12T15:26:14.335242+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1757,7 +1761,9 @@
     "baslama": "2026-12-12T15:00:00Z"
    },
    "kategori": "kart",
-   "tur": "yuksek"
+   "tur": "yuksek",
+   "bitis_skor": "0-3",
+   "bildirildi": true
   },
   {
    "anahtar": "719efb642d4e7a8c77f8eb9bd37e0039#s1526akart66",
@@ -1772,7 +1778,7 @@
     "kart_alt",
     1
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-12T15:26:14.335242+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1784,7 +1790,9 @@
     "baslama": "2026-12-12T15:00:00Z"
    },
    "kategori": "kart",
-   "tur": "sistem"
+   "tur": "sistem",
+   "bitis_skor": "0-3",
+   "bildirildi": true
   },
   {
    "anahtar": "719efb642d4e7a8c77f8eb9bd37e0039#s1526akart67",
@@ -1799,7 +1807,7 @@
     "kart_ust",
     4
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-12T15:26:14.335242+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1811,7 +1819,9 @@
     "baslama": "2026-12-12T15:00:00Z"
    },
    "kategori": "kart",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "0-3",
+   "bildirildi": true
   },
   {
    "anahtar": "6531f078db2bf0b53d3ea3c067f0ea9d#0",
@@ -1826,10 +1836,12 @@
     "korner_alt",
     10
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-12T15:26:14.335242+00:00",
    "kategori": "korner",
-   "sohbet_carpan": 1.012
+   "sohbet_carpan": 1.012,
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "6531f078db2bf0b53d3ea3c067f0ea9d#s1526akart69",
@@ -1844,7 +1856,7 @@
     "kart_alt",
     3
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-12T15:26:14.335242+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1855,7 +1867,9 @@
     "lig_kodu": "soccer_epl",
     "baslama": "2026-12-12T15:00:00Z"
    },
-   "kategori": "kart"
+   "kategori": "kart",
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "6531f078db2bf0b53d3ea3c067f0ea9d#s1526aiy70",
@@ -1883,7 +1897,8 @@
    },
    "kategori": "iy",
    "tur": "yuksek",
-   "bitis_skor": "0-0"
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "6531f078db2bf0b53d3ea3c067f0ea9d#s1526aiy71",
@@ -1911,7 +1926,8 @@
    },
    "kategori": "iy",
    "tur": "sistem",
-   "bitis_skor": "0-0"
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "6531f078db2bf0b53d3ea3c067f0ea9d#s1526akart72",
@@ -1926,7 +1942,7 @@
     "kart_ust",
     4
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-12T15:26:14.335242+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -1938,7 +1954,9 @@
     "baslama": "2026-12-12T15:00:00Z"
    },
    "kategori": "kart",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "b98705db1a69c7166527803c3fb333fb#0",
@@ -2078,10 +2096,12 @@
     "alt",
     4
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-12T16:14:56.779265+00:00",
    "kategori": "gol",
-   "sohbet_carpan": 1.0
+   "sohbet_carpan": 1.0,
+   "bitis_skor": "0-3",
+   "bildirildi": true
   },
   {
    "anahtar": "719efb642d4e7a8c77f8eb9bd37e0039#s1614akg79",
@@ -2096,7 +2116,7 @@
     "kg",
     false
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-12T16:14:56.779265+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2107,7 +2127,9 @@
     "lig_kodu": "soccer_epl",
     "baslama": "2026-12-12T15:00:00Z"
    },
-   "kategori": "kg"
+   "kategori": "kg",
+   "bitis_skor": "0-3",
+   "bildirildi": true
   },
   {
    "anahtar": "719efb642d4e7a8c77f8eb9bd37e0039#s1614akart80",
@@ -2122,7 +2144,7 @@
     "kart_alt",
     3
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-12T16:14:56.779265+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2134,7 +2156,9 @@
     "baslama": "2026-12-12T15:00:00Z"
    },
    "kategori": "kart",
-   "tur": "yuksek"
+   "tur": "yuksek",
+   "bitis_skor": "0-3",
+   "bildirildi": true
   },
   {
    "anahtar": "719efb642d4e7a8c77f8eb9bd37e0039#s1614akart81",
@@ -2149,7 +2173,7 @@
     "kart_ust",
     4
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-12T16:14:56.779265+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2161,7 +2185,9 @@
     "baslama": "2026-12-12T15:00:00Z"
    },
    "kategori": "kart",
-   "tur": "sistem"
+   "tur": "sistem",
+   "bitis_skor": "0-3",
+   "bildirildi": true
   },
   {
    "anahtar": "719efb642d4e7a8c77f8eb9bd37e0039#s1614akart82",
@@ -2176,7 +2202,7 @@
     "kart_ust",
     5
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-12T16:14:56.779265+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2188,7 +2214,9 @@
     "baslama": "2026-12-12T15:00:00Z"
    },
    "kategori": "kart",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "0-3",
+   "bildirildi": true
   },
   {
    "anahtar": "6531f078db2bf0b53d3ea3c067f0ea9d#1",
@@ -2203,10 +2231,12 @@
     "gol",
     1
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-12T16:14:56.779265+00:00",
    "kategori": "gol",
-   "sohbet_carpan": 1.0
+   "sohbet_carpan": 1.0,
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "6531f078db2bf0b53d3ea3c067f0ea9d#s1614akg84",
@@ -2221,7 +2251,7 @@
     "kg",
     false
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-12T16:14:56.779265+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2232,7 +2262,9 @@
     "lig_kodu": "soccer_epl",
     "baslama": "2026-12-12T15:00:00Z"
    },
-   "kategori": "kg"
+   "kategori": "kg",
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "6531f078db2bf0b53d3ea3c067f0ea9d#s1614akorner85",
@@ -2247,7 +2279,7 @@
     "korner_ust",
     10
    ],
-   "sonuc": null,
+   "sonuc": true,
    "zaman": "2026-12-12T16:14:56.779265+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2259,7 +2291,9 @@
     "baslama": "2026-12-12T15:00:00Z"
    },
    "kategori": "korner",
-   "tur": "yuksek"
+   "tur": "yuksek",
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "6531f078db2bf0b53d3ea3c067f0ea9d#s1614asonuc86",
@@ -2274,7 +2308,7 @@
     "kazanir",
     "ev"
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-12T16:14:56.779265+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2286,7 +2320,9 @@
     "baslama": "2026-12-12T15:00:00Z"
    },
    "kategori": "sonuc",
-   "tur": "sistem"
+   "tur": "sistem",
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "6531f078db2bf0b53d3ea3c067f0ea9d#s1614akg87",
@@ -2301,7 +2337,7 @@
     "kg",
     true
    ],
-   "sonuc": null,
+   "sonuc": false,
    "zaman": "2026-12-12T16:14:56.779265+00:00",
    "kaynak": "secenek",
    "mac": {
@@ -2313,7 +2349,9 @@
     "baslama": "2026-12-12T15:00:00Z"
    },
    "kategori": "kg",
-   "tur": "surpriz"
+   "tur": "surpriz",
+   "bitis_skor": "0-0",
+   "bildirildi": true
   },
   {
    "anahtar": "801891db3ea7475f18fd0a6454759397#1",
@@ -2725,10 +2763,26 @@
    0,
    0,
    0
+  ],
+  "719efb642d4e7a8c77f8eb9bd37e0039": [
+   0,
+   3,
+   0,
+   3
+  ],
+  "6531f078db2bf0b53d3ea3c067f0ea9d": [
+   0,
+   0,
+   0,
+   0
   ]
  },
  "mac_sonuc": {
   "4563ee054876f9ae7b70e88f7c86041f": true,
   "c2118d4a94590da00a033fa52ad00cf5": true
- }
+ },
+ "bildirilen_sistem": [
+  "2026-12-12#SİSTEM 2/3",
+  "2026-12-12#SİSTEM 3/4"
+ ]
 }
