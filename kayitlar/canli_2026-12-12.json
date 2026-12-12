@@ -1417,6 +1417,131 @@
    },
    "kategori": "gol",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "e7d99229906cb5415e41b96f3e1319bc#1",
+   "mac_id": "e7d99229906cb5415e41b96f3e1319bc",
+   "ev": "Cagliari",
+   "dep": "Venezia",
+   "dakika": 55,
+   "skor": "0-0",
+   "metin": "Kart 1,5 Alt (şu an 0)",
+   "ihtimal": 0.656,
+   "kural": [
+    "kart_alt",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T15:11:00.798583+00:00",
+   "kategori": "kart",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "e7d99229906cb5415e41b96f3e1319bc#s1511akg54",
+   "mac_id": "e7d99229906cb5415e41b96f3e1319bc",
+   "ev": "Cagliari",
+   "dep": "Venezia",
+   "dakika": 55,
+   "skor": "0-0",
+   "metin": "KG Yok",
+   "ihtimal": 0.844,
+   "kural": [
+    "kg",
+    false
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T15:11:00.798583+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "e7d99229906cb5415e41b96f3e1319bc",
+    "ev": "Cagliari",
+    "dep": "Venezia",
+    "lig": "İtalya Serie A",
+    "lig_kodu": "soccer_italy_serie_a",
+    "baslama": "2026-12-12T14:00:00Z"
+   },
+   "kategori": "kg"
+  },
+  {
+   "anahtar": "e7d99229906cb5415e41b96f3e1319bc#s1511akorner55",
+   "mac_id": "e7d99229906cb5415e41b96f3e1319bc",
+   "ev": "Cagliari",
+   "dep": "Venezia",
+   "dakika": 55,
+   "skor": "0-0",
+   "metin": "Korner 15,5 Üst (şu an 10)",
+   "ihtimal": 0.521,
+   "kural": [
+    "korner_ust",
+    16
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T15:11:00.798583+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "e7d99229906cb5415e41b96f3e1319bc",
+    "ev": "Cagliari",
+    "dep": "Venezia",
+    "lig": "İtalya Serie A",
+    "lig_kodu": "soccer_italy_serie_a",
+    "baslama": "2026-12-12T14:00:00Z"
+   },
+   "kategori": "korner",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "e7d99229906cb5415e41b96f3e1319bc#s1511asonuc56",
+   "mac_id": "e7d99229906cb5415e41b96f3e1319bc",
+   "ev": "Cagliari",
+   "dep": "Venezia",
+   "dakika": 55,
+   "skor": "0-0",
+   "metin": "Beraberlik (MS X)",
+   "ihtimal": 0.458,
+   "kural": [
+    "ms_x",
+    null
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T15:11:00.798583+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "e7d99229906cb5415e41b96f3e1319bc",
+    "ev": "Cagliari",
+    "dep": "Venezia",
+    "lig": "İtalya Serie A",
+    "lig_kodu": "soccer_italy_serie_a",
+    "baslama": "2026-12-12T14:00:00Z"
+   },
+   "kategori": "sonuc",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "e7d99229906cb5415e41b96f3e1319bc#s1511asonuc57",
+   "mac_id": "e7d99229906cb5415e41b96f3e1319bc",
+   "ev": "Cagliari",
+   "dep": "Venezia",
+   "dakika": 55,
+   "skor": "0-0",
+   "metin": "Venezia kazanır",
+   "ihtimal": 0.218,
+   "kural": [
+    "kazanir",
+    "dep"
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T15:11:00.798583+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "e7d99229906cb5415e41b96f3e1319bc",
+    "ev": "Cagliari",
+    "dep": "Venezia",
+    "lig": "İtalya Serie A",
+    "lig_kodu": "soccer_italy_serie_a",
+    "baslama": "2026-12-12T14:00:00Z"
+   },
+   "kategori": "sonuc",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
