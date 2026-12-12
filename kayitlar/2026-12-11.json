@@ -172,7 +172,25 @@
      "iddaa": 4.0,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    2,
+    2
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Nantes",
+    "dep": "Annecy FC",
+    "secim": "MS 1",
+    "secim_metin": "MS 1",
+    "spor": "futbol",
+    "lig": "Fransa Ligue 2",
+    "guven": "ORTA",
+    "ihtimal": 0.6219,
+    "skor": "2-2",
+    "tuttu": false
+   }
   },
   {
    "id": "4485fb89f58d777a63b840352e3c6e46",
@@ -352,7 +370,25 @@
      "iddaa": 3.92,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    1,
+    1
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Nancy",
+    "dep": "Clermont",
+    "secim": "MS 1",
+    "secim_metin": "MS 1",
+    "spor": "futbol",
+    "lig": "Fransa Ligue 2",
+    "guven": "ORTA",
+    "ihtimal": 0.6432,
+    "skor": "1-1",
+    "tuttu": false
+   }
   },
   {
    "id": "ebc58d214b8abafb9859f08151077fa7",
@@ -447,7 +483,25 @@
      "iddaa": 3.75,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    0,
+    1
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Guingamp",
+    "dep": "Dijon",
+    "secim": "KG Var",
+    "secim_metin": "KG Var",
+    "spor": "futbol",
+    "lig": "Fransa Ligue 2",
+    "guven": "ORTA",
+    "ihtimal": 0.6007,
+    "skor": "0-1",
+    "tuttu": false
+   }
   },
   {
    "id": "55ccb51925e82210374d3489c0ff7685",

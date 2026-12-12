@@ -27,6 +27,24 @@
    "pazarlar": {
     "MS 1": 0.6182,
     "MS 2": 0.3818
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    3,
+    4
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Montréal Canadiens",
+    "dep": "Anaheim Ducks",
+    "secim": "MS 1",
+    "secim_metin": "Montréal Canadiens kazanır",
+    "spor": "hokey",
+    "lig": "NHL",
+    "guven": "ORTA",
+    "ihtimal": 0.6182,
+    "skor": "3-4",
+    "tuttu": false
    }
   },
   {
@@ -56,6 +74,24 @@
    "pazarlar": {
     "MS 1": 0.6058,
     "MS 2": 0.3942
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    1,
+    5
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Tampa Bay Lightning",
+    "dep": "Boston Bruins",
+    "secim": "MS 1",
+    "secim_metin": "Tampa Bay Lightning kazanır",
+    "spor": "hokey",
+    "lig": "NHL",
+    "guven": "ORTA",
+    "ihtimal": 0.6058,
+    "skor": "1-5",
+    "tuttu": false
    }
   },
   {
@@ -114,6 +150,24 @@
    "pazarlar": {
     "MS 1": 0.6291,
     "MS 2": 0.3709
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    2,
+    3
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "New York Islanders",
+    "dep": "Calgary Flames",
+    "secim": "MS 1",
+    "secim_metin": "New York Islanders kazanır",
+    "spor": "hokey",
+    "lig": "NHL",
+    "guven": "ORTA",
+    "ihtimal": 0.6291,
+    "skor": "2-3",
+    "tuttu": false
    }
   },
   {
@@ -143,6 +197,24 @@
    "pazarlar": {
     "MS 1": 0.674,
     "MS 2": 0.326
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    5,
+    2
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Winnipeg Jets",
+    "dep": "Chicago Blackhawks",
+    "secim": "MS 1",
+    "secim_metin": "Winnipeg Jets kazanır",
+    "spor": "hokey",
+    "lig": "NHL",
+    "guven": "ORTA",
+    "ihtimal": 0.674,
+    "skor": "5-2",
+    "tuttu": true
    }
   },
   {
@@ -201,6 +273,24 @@
    "pazarlar": {
     "MS 1": 0.6517,
     "MS 2": 0.3483
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    2,
+    0
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Florida Panthers",
+    "dep": "Pittsburgh Penguins",
+    "secim": "MS 1",
+    "secim_metin": "Florida Panthers kazanır",
+    "spor": "hokey",
+    "lig": "NHL",
+    "guven": "ORTA",
+    "ihtimal": 0.6517,
+    "skor": "2-0",
+    "tuttu": true
    }
   },
   {
@@ -259,6 +349,24 @@
    "pazarlar": {
     "MS 1": 0.2755,
     "MS 2": 0.7245
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    1,
+    5
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Vancouver Canucks",
+    "dep": "Nashville Predators",
+    "secim": "MS 2",
+    "secim_metin": "Nashville Predators kazanır",
+    "spor": "hokey",
+    "lig": "NHL",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.7245,
+    "skor": "1-5",
+    "tuttu": true
    }
   },
   {
@@ -317,6 +425,24 @@
    "pazarlar": {
     "MS 1": 0.3574,
     "MS 2": 0.6426
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    3,
+    6
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Seattle Kraken",
+    "dep": "Washington Capitals",
+    "secim": "MS 2",
+    "secim_metin": "Washington Capitals kazanır",
+    "spor": "hokey",
+    "lig": "NHL",
+    "guven": "ORTA",
+    "ihtimal": 0.6426,
+    "skor": "3-6",
+    "tuttu": true
    }
   },
   {
@@ -375,7 +501,25 @@
      "iddaa": 4.09,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    103,
+    114
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Charlotte Hornets",
+    "dep": "New York Knicks",
+    "secim": "MS 2",
+    "secim_metin": "New York Knicks kazanır",
+    "spor": "basketbol",
+    "lig": "NBA",
+    "guven": "ORTA",
+    "ihtimal": 0.6406,
+    "skor": "103-114",
+    "tuttu": true
+   }
   },
   {
    "id": "08522dc3db2b639b91f104d6bfb17fc4",
@@ -433,7 +577,25 @@
      "iddaa": 4.05,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    101,
+    106
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Orlando Magic",
+    "dep": "Chicago Bulls",
+    "secim": "MS 1",
+    "secim_metin": "Orlando Magic kazanır",
+    "spor": "basketbol",
+    "lig": "NBA",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.7517,
+    "skor": "101-106",
+    "tuttu": false
+   }
   },
   {
    "id": "0127f11f2b5ec6f56a381eb4782930f2",
@@ -491,7 +653,25 @@
      "iddaa": 4.21,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    93,
+    110
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Philadelphia 76ers",
+    "dep": "Detroit Pistons",
+    "secim": "MS 1",
+    "secim_metin": "Philadelphia 76ers kazanır",
+    "spor": "basketbol",
+    "lig": "NBA",
+    "guven": "ORTA",
+    "ihtimal": 0.6406,
+    "skor": "93-110",
+    "tuttu": false
+   }
   },
   {
    "id": "97c753cd144d320869fe16855811442c",
@@ -549,7 +729,25 @@
      "iddaa": 4.16,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    106,
+    105
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Washington Wizards",
+    "dep": "Indiana Pacers",
+    "secim": "MS 2",
+    "secim_metin": "Indiana Pacers kazanır",
+    "spor": "basketbol",
+    "lig": "NBA",
+    "guven": "ORTA",
+    "ihtimal": 0.67,
+    "skor": "106-105",
+    "tuttu": false
+   }
   },
   {
    "id": "b7805ab7469f9b223ebcc6617187b894",
@@ -781,7 +979,25 @@
      "iddaa": 4.12,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    119,
+    130
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Milwaukee Bucks",
+    "dep": "Toronto Raptors",
+    "secim": "MS 2",
+    "secim_metin": "Toronto Raptors kazanır",
+    "spor": "basketbol",
+    "lig": "NBA",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.7056,
+    "skor": "119-130",
+    "tuttu": true
+   }
   },
   {
    "id": "88c22bc043ecfdd25c812ef826078964",
@@ -839,7 +1055,25 @@
      "iddaa": 4.1,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    104,
+    123
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Phoenix Suns",
+    "dep": "Oklahoma City Thunder",
+    "secim": "MS 2",
+    "secim_metin": "Oklahoma City Thunder kazanır",
+    "spor": "basketbol",
+    "lig": "NBA",
+    "guven": "ORTA",
+    "ihtimal": 0.6188,
+    "skor": "104-123",
+    "tuttu": true
+   }
   },
   {
    "id": "082229b34046755cce9df8b6652744d5",
@@ -955,7 +1189,25 @@
      "iddaa": 4.05,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    119,
+    120
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Los Angeles Lakers",
+    "dep": "Utah Jazz",
+    "secim": "MS 1",
+    "secim_metin": "Los Angeles Lakers kazanır",
+    "spor": "basketbol",
+    "lig": "NBA",
+    "guven": "ORTA",
+    "ihtimal": 0.6961,
+    "skor": "119-120",
+    "tuttu": false
+   }
   },
   {
    "id": "ab300cf206757206cdec046fb0c4c002",
@@ -1013,7 +1265,25 @@
      "iddaa": 4.13,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    109,
+    106
+   ],
+   "tuttu": false,
+   "_satir": {
+    "ev": "Sacramento Kings",
+    "dep": "Minnesota Timberwolves",
+    "secim": "MS 2",
+    "secim_metin": "Minnesota Timberwolves kazanır",
+    "spor": "basketbol",
+    "lig": "NBA",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.7935,
+    "skor": "109-106",
+    "tuttu": false
+   }
   },
   {
    "id": "34ff61dda661c447d568b9cfa765c26d",
@@ -1071,7 +1341,25 @@
      "iddaa": 4.13,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    113,
+    127
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Los Angeles Clippers",
+    "dep": "Houston Rockets",
+    "secim": "MS 2",
+    "secim_metin": "Houston Rockets kazanır",
+    "spor": "basketbol",
+    "lig": "NBA",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.7728,
+    "skor": "113-127",
+    "tuttu": true
+   }
   },
   {
    "id": "1af300143fbee13bca5263988e896a0a",
@@ -1129,7 +1417,25 @@
      "iddaa": 4.09,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    103,
+    82
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Dubai Basketball",
+    "dep": "Beşiktaş J.K.",
+    "secim": "MS 1",
+    "secim_metin": "Dubai Basketball kazanır",
+    "spor": "basketbol",
+    "lig": "Euroleague",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.7802,
+    "skor": "103-82",
+    "tuttu": true
+   }
   },
   {
    "id": "b60dd9f33901146263a76930d4ba6f92",
@@ -1187,7 +1493,25 @@
      "iddaa": 4.13,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    83,
+    76
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Panathinaikos",
+    "dep": "Olympiacos",
+    "secim": "MS 1",
+    "secim_metin": "Panathinaikos kazanır",
+    "spor": "basketbol",
+    "lig": "Euroleague",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.705,
+    "skor": "83-76",
+    "tuttu": true
+   }
   },
   {
    "id": "70acad8bcc786172093f1a1b865bd80a",
@@ -1245,7 +1569,25 @@
      "iddaa": 4.09,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    100,
+    87
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Virtus Segafredo Bologna",
+    "dep": "Maccabi Tel Aviv",
+    "secim": "MS 1",
+    "secim_metin": "Virtus Segafredo Bologna kazanır",
+    "spor": "basketbol",
+    "lig": "Euroleague",
+    "guven": "ORTA",
+    "ihtimal": 0.6419,
+    "skor": "100-87",
+    "tuttu": true
+   }
   },
   {
    "id": "e550e0b7b0826a1e9635c986954bf4f8",
@@ -1303,7 +1645,25 @@
      "iddaa": 4.25,
      "surpriz": true
     }
-   ]
+   ],
+   "sonuc_durum": "bitti",
+   "skor": [
+    83,
+    76
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "KK Partizan NIS",
+    "dep": "FC Barcelona Bàsquet",
+    "secim": "MS 1",
+    "secim_metin": "KK Partizan NIS kazanır",
+    "spor": "basketbol",
+    "lig": "Euroleague",
+    "guven": "ORTA",
+    "ihtimal": 0.6966,
+    "skor": "83-76",
+    "tuttu": true
+   }
   },
   {
    "id": "dbacd94b21acb42d8ed42a76ed0f7a73",
@@ -1390,6 +1750,24 @@
    "pazarlar": {
     "MS 1": 0.6252,
     "MS 2": 0.3748
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    4,
+    0
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Philadelphia Flyers",
+    "dep": "Calgary Flames",
+    "secim": "MS 1",
+    "secim_metin": "Philadelphia Flyers kazanır",
+    "spor": "hokey",
+    "lig": "NHL",
+    "guven": "ORTA",
+    "ihtimal": 0.6252,
+    "skor": "4-0",
+    "tuttu": true
    }
   },
   {
@@ -1419,6 +1797,24 @@
    "pazarlar": {
     "MS 1": 0.7897,
     "MS 2": 0.2103
+   },
+   "sonuc_durum": "bitti",
+   "skor": [
+    3,
+    2
+   ],
+   "tuttu": true,
+   "_satir": {
+    "ev": "Carolina Hurricanes",
+    "dep": "New York Islanders",
+    "secim": "MS 1",
+    "secim_metin": "Carolina Hurricanes kazanır",
+    "spor": "hokey",
+    "lig": "NHL",
+    "guven": "GÜÇLÜ",
+    "ihtimal": 0.7897,
+    "skor": "3-2",
+    "tuttu": true
    }
   },
   {
