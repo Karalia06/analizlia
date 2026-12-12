@@ -3134,6 +3134,131 @@
    },
    "kategori": "korner",
    "tur": "surpriz"
+  },
+  {
+   "anahtar": "a0779dbc294bff027431b9ab20c1ef45#0",
+   "mac_id": "a0779dbc294bff027431b9ab20c1ef45",
+   "ev": "Málaga",
+   "dep": "Barcelona",
+   "dakika": 27,
+   "skor": "0-1",
+   "metin": "Korner 4,5 Üst (şu an 1)",
+   "ihtimal": 0.712,
+   "kural": [
+    "korner_ust",
+    5
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T17:59:34.841089+00:00",
+   "kategori": "korner",
+   "sohbet_carpan": 1.0
+  },
+  {
+   "anahtar": "a0779dbc294bff027431b9ab20c1ef45#s1759akart118",
+   "mac_id": "a0779dbc294bff027431b9ab20c1ef45",
+   "ev": "Málaga",
+   "dep": "Barcelona",
+   "dakika": 27,
+   "skor": "0-1",
+   "metin": "Kart 1,5 Üst (şu an 0)",
+   "ihtimal": 0.742,
+   "kural": [
+    "kart_ust",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T17:59:34.841089+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "a0779dbc294bff027431b9ab20c1ef45",
+    "ev": "Málaga",
+    "dep": "Barcelona",
+    "lig": "İspanya La Liga",
+    "lig_kodu": "soccer_spain_la_liga",
+    "baslama": "2026-12-12T17:30:00Z"
+   },
+   "kategori": "kart"
+  },
+  {
+   "anahtar": "a0779dbc294bff027431b9ab20c1ef45#s1759aiy119",
+   "mac_id": "a0779dbc294bff027431b9ab20c1ef45",
+   "ev": "Málaga",
+   "dep": "Barcelona",
+   "dakika": 27,
+   "skor": "0-1",
+   "metin": "İY 1,5 Üst",
+   "ihtimal": 0.559,
+   "kural": [
+    "iy_ust",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T17:59:34.841089+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "a0779dbc294bff027431b9ab20c1ef45",
+    "ev": "Málaga",
+    "dep": "Barcelona",
+    "lig": "İspanya La Liga",
+    "lig_kodu": "soccer_spain_la_liga",
+    "baslama": "2026-12-12T17:30:00Z"
+   },
+   "kategori": "iy",
+   "tur": "yuksek"
+  },
+  {
+   "anahtar": "a0779dbc294bff027431b9ab20c1ef45#s1759aiy120",
+   "mac_id": "a0779dbc294bff027431b9ab20c1ef45",
+   "ev": "Málaga",
+   "dep": "Barcelona",
+   "dakika": 27,
+   "skor": "0-1",
+   "metin": "İY 1,5 Alt",
+   "ihtimal": 0.441,
+   "kural": [
+    "iy_alt",
+    1
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T17:59:34.841089+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "a0779dbc294bff027431b9ab20c1ef45",
+    "ev": "Málaga",
+    "dep": "Barcelona",
+    "lig": "İspanya La Liga",
+    "lig_kodu": "soccer_spain_la_liga",
+    "baslama": "2026-12-12T17:30:00Z"
+   },
+   "kategori": "iy",
+   "tur": "sistem"
+  },
+  {
+   "anahtar": "a0779dbc294bff027431b9ab20c1ef45#s1759agol121",
+   "mac_id": "a0779dbc294bff027431b9ab20c1ef45",
+   "ev": "Málaga",
+   "dep": "Barcelona",
+   "dakika": 27,
+   "skor": "0-1",
+   "metin": "MS 2,5 Alt",
+   "ihtimal": 0.234,
+   "kural": [
+    "alt",
+    2
+   ],
+   "sonuc": null,
+   "zaman": "2026-12-12T17:59:34.841089+00:00",
+   "kaynak": "secenek",
+   "mac": {
+    "id": "a0779dbc294bff027431b9ab20c1ef45",
+    "ev": "Málaga",
+    "dep": "Barcelona",
+    "lig": "İspanya La Liga",
+    "lig_kodu": "soccer_spain_la_liga",
+    "baslama": "2026-12-12T17:30:00Z"
+   },
+   "kategori": "gol",
+   "tur": "surpriz"
   }
  ],
  "bildirilen_sonuclar": [
